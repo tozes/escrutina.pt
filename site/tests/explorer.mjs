@@ -584,6 +584,80 @@ async function checkNetwork() {
   await s.context.close();
 }
 
+/** Escape while the index is still being read, before and around the loading notice. */
+async function checkLateRead(size, theme) {
+  const s = await session(size, theme);
+  const { page } = s;
+  let held;
+  await page.route("**/search-index.json", async (route) => {
+    await held;
+    await route.continue();
+  });
+  const dismissed = async (at, path, focused, leave) => {
+    let release;
+    held = new Promise((done) => (release = done));
+    await s.open(path);
+    await combobox(page).fill("Marina Sola");
+    await leave();
+    const closed = (state) => state.expanded === "false" && state.options === 0 && state.query === "Marina Sola" &&
+      state.focused === focused && page.url() === origin + path;
+    let state = await searchState(page);
+    check(`${at}: fecha`, closed(state), state);
+    const read = page.waitForResponse("**/search-index.json");
+    release();
+    await (await read).finished();
+    await page.waitForTimeout(250);
+    state = await searchState(page);
+    check(`${at}: a resposta não reabre`, closed(state) && !(await page.locator(".pesquisa-painel").isVisible()), state);
+    // The read did succeed: asking again answers without another one.
+    await combobox(page).press("ArrowDown");
+    check(`${at}: seta mostra os resultados`, (await searchState(page)).options === 2);
+  };
+  for (const path of ["/", "/about/", "/design/"]) {
+    for (const delay of [0, 25, 75, 125]) {
+      await dismissed(`${s.label} ${path} Escape aos ${delay} ms`, path, true, async () => {
+        await page.waitForTimeout(delay);
+        await page.keyboard.press("Escape");
+      });
+    }
+  }
+  await dismissed(`${s.label} Escape no botão`, "/about/", false, async () => {
+    await page.keyboard.press("Tab");
+    await page.keyboard.press("Escape");
+  });
+  await s.context.close();
+}
+
+/** An index with one bad part is refused whole; the real one answers the retry. */
+async function checkPartialIndex() {
+  const holder = (change) => ({ ...INDEX, p: INDEX.p.map((row) => (row[0] === 4968 ? change(row) : row)) });
+  const { a: _, ...withoutAliases } = INDEX;
+  const cases = {
+    "sem a lista a": withoutAliases,
+    "titular com três campos": holder((row) => row.slice(0, 3)),
+    "contagem em texto": holder((row) => row.with(4, "bad")),
+    "titular -4968": holder((row) => row.with(0, -4968)),
+  };
+  for (const [name, json] of Object.entries(cases)) {
+    const s = await session("desktop", "dark");
+    const { page } = s;
+    await page.route("**/search-index.json", (route) => route.fulfill({ json }));
+    await s.open("/about/");
+    await type(page, "José Luís Pereira Carneiro");
+    const retry = page.getByRole("button", { name: "Tentar de novo" });
+    await page.locator("[role=option]").or(retry).filter({ visible: true }).first().waitFor();
+    let state = await searchState(page);
+    check(`índice ${name}: é avisado, sem resultados`, state.options === 0 && state.expanded === "false" && (await retry.isVisible()), state);
+    check(`índice ${name}: sem data no painel`, !(await page.locator(".pesquisa-painel .ds-fonte").isVisible()));
+    await page.unroute("**/search-index.json");
+    if (await retry.isVisible()) await retry.click();
+    await page.locator("[role=option]").first().waitFor({ timeout: 5000 }).catch(() => {});
+    const links = await page.locator("[role=option]").evaluateAll((all) => all.map((e) => e.getAttribute("href")).join());
+    check(`índice ${name}: tentar de novo recupera`, links === "/politicos/4968/,/politicos/6029/", links);
+    await s.context.close();
+  }
+}
+
 /** The index must be from the day of the page's data; the browser cache is on. */
 async function checkSnapshotDate() {
   const day = INDEX.generatedAt.slice(0, 10);
@@ -712,6 +786,7 @@ try {
     for (const theme of THEMES) {
       for (const path of DELIVERED) await checkSurface(size, theme, path);
       await checkHomonyms(size, theme);
+      await checkLateRead(size, theme);
     }
     await checkLegacyRoutes(size);
     await checkTheme(size);
@@ -728,6 +803,7 @@ try {
   await checkNavigation();
   await checkBackNavigation();
   await checkNetwork();
+  await checkPartialIndex();
   await checkSnapshotDate();
   await checkLegacyControls();
 } catch (error) {

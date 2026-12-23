@@ -64,6 +64,38 @@ describe("search suggestions", () => {
     for (const raw of malformed) expect(() => parseSearchIndex(raw, "2026-12-16")).toThrow("índice inválido");
   });
 
+  // One cell of an otherwise valid published index at a time.
+  const broken = (key: "p" | "e" | "b" | "a", change: (row: unknown[]) => unknown[]) => ({
+    ...published, [key]: (published[key] as unknown[][]).map((row, i) => (i === 1 ? change(row) : row)),
+  });
+  const cell = (at: number, value: unknown) => (row: unknown[]) => row.map((old, i) => (i === at ? value : old));
+  test.each<[string, unknown]>([
+    ["no alias array", { ...published, a: undefined }],
+    ["a three-cell holder", broken("p", (row) => row.slice(0, 3))],
+    ["a holder without its class", broken("p", (row) => row.slice(0, 5))],
+    ["an entity without its class", broken("e", (row) => row.slice(0, 4))],
+    ["a buyer without its count", broken("b", (row) => row.slice(0, 3))],
+    ["half an alias pair", broken("a", (row) => row.slice(0, 1))],
+    ["a negative holder", broken("p", cell(0, -4968))],
+    ["holder zero", broken("p", cell(0, 0))],
+    ["a negative alias", broken("a", cell(1, -985))],
+    ["a text count", broken("p", cell(4, "bad"))],
+    ["a negative count", broken("e", cell(3, -1))],
+    ["a fractional count", broken("b", cell(3, 1.5))],
+    ["an endless count", broken("p", cell(4, Infinity))],
+    ["a text amount", broken("e", cell(2, "5"))],
+    ["a numeric class", broken("p", cell(5, 1))],
+    ["a NIF that is a path", broken("e", cell(0, "../about"))],
+  ])("refuses the published index with %s", (_, raw) => {
+    expect(() => parseSearchIndex(raw, published.generatedAt.slice(0, 10))).toThrow("índice inválido");
+  });
+
+  test("extra fields, extra cells and unknown classes are harmless", () => {
+    const raw = { ...broken("p", (row) => [...row.slice(0, 5), "Z", "novo"]), explorer: {} };
+    const day = published.generatedAt.slice(0, 10);
+    expect(parseSearchIndex(raw, day)).toEqual(parseSearchIndex(published, day));
+  });
+
   test("refuses an index from another day than the page", () => {
     expect(parseSearchIndex(base, "2026-12-16").generatedAt).toBe(base.generatedAt);
     for (const day of ["2020-01-01", "2026-12-17", ""]) {

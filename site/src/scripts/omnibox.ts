@@ -206,8 +206,9 @@ export function mountOmnibox(root: HTMLElement): void {
     if (event.key === "Enter") {
       event.preventDefault();
       enter();
-    } else if (event.key === "Escape" && !panel.hidden) {
-      event.preventDefault();
+    } else if (event.key === "Escape") {
+      if (!panel.hidden) event.preventDefault();
+      // Even with nothing on screen yet: a read may be about to open the list.
       close();
     } else if (move(event.key)) {
       event.preventDefault();
@@ -237,8 +238,8 @@ export function mountOmnibox(root: HTMLElement): void {
     if (!root.contains(event.relatedTarget as Node | null)) close();
   });
   root.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && event.target !== input && !panel.hidden) {
-      input.focus();
+    if (event.key === "Escape" && event.target !== input) {
+      if (!panel.hidden) input.focus();
       close();
     }
   });

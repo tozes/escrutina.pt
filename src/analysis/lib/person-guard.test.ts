@@ -22,12 +22,21 @@ import {
 
 const stamp = { sources: ["EpT", "BASE"], date: "2026-12-16", until: "2026-12-05" } as const;
 const SCOPES = ["person", "case", "declaration"] as const;
+const SIGNED = ["EUR-5", "EUR\u22125", "USD+100", "EUR－５"];
+
+/** The same text through each protected component. */
+const throughComponents = (scope: (typeof SCOPES)[number], text: string) => [
+  () => assertNote({ scope, text }),
+  () => assertStatPanel({ scope, stamp, items: [{ ...field("holder"), value: text }] }),
+  () => assertDataTable({ id: "t", caption: "C", empty: "E", stamp, scope, columns: [field("entity")], rows: [{ cells: { entity: text } }] }),
+];
 
 describe("design system: money guard on text", () => {
   test.each([
     "Total: 5 €", "$100", "£5", "¥", "₿ 1", "Total: ＄5",
     "12 ARS", "USD 1 000", "1 000 CHF", "100 EUR", "100eur", "EUR100", "1.234,50 usd", "Chf 5", "valor em gbp 5",
-    "12\u00a0ARS", "USD\u202f1\u202f000", "EUR \u22125", "EUR 10M", "１２ ＡＲＳ", "Total (12 ARS)", "٣ EUR",
+    "12\u00a0ARS", "USD\u202f1\u202f000", "EUR \u22125", "EUR 10M", "１２ ＡＲＳ",
+    "EUR-5", "EUR\u22125", "USD+100", "EUR－５", "USD＋１００", "eur-5M", "EUR +5", "Total (12 ARS)", "٣ EUR",
     "euro", "Euros", "EUROS", "(euros)", "10 m€", "10 M€", "3 mil €", "mil\u00a0€", "3\u202fmil\u202f€",
     "EUR\u00a0100", "euros—brutos", "euros\u2212brutos",
   ])("refuses the marker in %p", (text) => {
@@ -156,6 +165,10 @@ describe("design system: projected case facts", () => {
     expect(projectCaseFacts([before, { ...field("holder"), value: "12 ARS" }, after])).toEqual([before, after]);
   });
 
+  test.each(SIGNED)("the holder %p is left out and its neighbours stay", (value) => {
+    expect(projectCaseFacts([before, { ...field("holder"), value }, after])).toEqual([before, after]);
+  });
+
   test("nothing throws, not even when every fact fails", () => {
     const bad = [null, undefined, 5, "€", [], {}, { ...before, value: "145 €" }, { ...before, note: "12 €" }];
     expect(projectCaseFacts(bad)).toEqual([]);
@@ -192,13 +205,15 @@ describe("design system: component props", () => {
   test.each(SCOPES.flatMap((s) => ["ARS Norte", "All2BC", "António Bob Moura Santos"].map((n) => [s, n] as const)))(
     "%s: stats, notes and tables take the name %p",
     (scope, name) => {
-      const check = (text: string) => [
-        () => assertNote({ scope, text }),
-        () => assertStatPanel({ scope, stamp, items: [{ ...field("holder"), value: text }] }),
-        () => assertDataTable({ id: "t", caption: "C", empty: "E", stamp, scope, columns: [field("entity")], rows: [{ cells: { entity: text } }] }),
-      ];
-      for (const accept of check(name)) expect(accept).not.toThrow();
-      for (const refuse of check(`${name}: 12 ARS`)) expect(refuse).toThrow("marca de moeda");
+      for (const accept of throughComponents(scope, name)) expect(accept).not.toThrow();
+      for (const refuse of throughComponents(scope, `${name}: 12 ARS`)) expect(refuse).toThrow("marca de moeda");
+    },
+  );
+
+  test.each(SCOPES.flatMap((s) => SIGNED.map((n) => [s, n] as const)))(
+    "%s: stats, notes and tables refuse the signed amount %p",
+    (scope, amount) => {
+      for (const refuse of throughComponents(scope, amount)) expect(refuse).toThrow("marca de moeda");
     },
   );
 

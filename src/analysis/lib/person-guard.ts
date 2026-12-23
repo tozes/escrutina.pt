@@ -127,7 +127,7 @@ const MARKER = new RegExp(
     String.raw`\p{Sc}`,
     String.raw`(?<![\p{L}\p{M}])euros?(?![\p{L}\p{M}])`,
     String.raw`(?<![\p{L}\p{M}\p{N}])\p{N}+\s*${CODE}(?![\p{L}\p{M}\p{N}])`,
-    String.raw`(?<![\p{L}\p{M}\p{N}])${CODE}(?:\s+[+-]?\p{N}|\p{N}+(?![\p{L}\p{M}\p{N}]))`,
+    String.raw`(?<![\p{L}\p{M}\p{N}])${CODE}(?:(?:\s+[+-]?|[+-])\p{N}|\p{N}+(?![\p{L}\p{M}\p{N}]))`,
   ].join("|"),
   "u",
 );

@@ -39,14 +39,38 @@ export function fold(text: string): string {
     .trim();
 }
 
-function tuples(raw: unknown): unknown[][] {
-  if (!Array.isArray(raw) || !raw.every(Array.isArray)) throw new Error("índice inválido");
-  return raw;
+type Check = (cell: unknown) => boolean;
+const isId: Check = (cell) => Number.isSafeInteger(cell) && (cell as number) > 0;
+const isCount: Check = (cell) => Number.isSafeInteger(cell) && (cell as number) >= 0;
+const isNif: Check = (cell) => typeof cell === "string" && /^\d{9}$/.test(cell);
+const isText: Check = (cell) => typeof cell === "string";
+const isTextOrNull: Check = (cell) => cell === null || isText(cell);
+
+/** The cells of each v1 tuple, in order. A missing cell passes no check. */
+const TUPLES = {
+  // Holder, name, office, euros, entities, link class.
+  p: [isId, isText, isTextOrNull, Number.isFinite, isCount, isTextOrNull],
+  // NIF, name, euros, holders, link class.
+  e: [isNif, isText, Number.isFinite, isCount, isTextOrNull],
+  // NIF, name, euros, entities.
+  b: [isNif, isText, Number.isFinite, isCount],
+  // Duplicate holder, holder kept.
+  a: [isId, isId],
+} satisfies Record<string, Check[]>;
+
+type HolderTuple = [id: number, name: string, office: string | null];
+type OrganisationTuple = [nif: string, name: string];
+
+function assertTuples(index: Record<string, unknown>): void {
+  for (const [key, checks] of Object.entries(TUPLES)) {
+    const rows = index[key];
+    const valid = Array.isArray(rows) &&
+      rows.every((row) => Array.isArray(row) && checks.every((check, i) => check(row[i])));
+    if (!valid) throw new Error("índice inválido");
+  }
 }
 
-function holderEntry([id, name, office]: unknown[]): Entry {
-  if (!Number.isSafeInteger(id) || typeof name !== "string") throw new Error("índice inválido");
-  if (office !== null && typeof office !== "string") throw new Error("índice inválido");
+function holderEntry([id, name, office]: HolderTuple): Entry {
   return {
     key: `p${id}`,
     id: String(id),
@@ -59,8 +83,7 @@ function holderEntry([id, name, office]: unknown[]): Entry {
   };
 }
 
-function organisationEntry(kind: "entidade" | "adjudicante", [nif, name]: unknown[]): Entry {
-  if (typeof nif !== "string" || typeof name !== "string") throw new Error("índice inválido");
+function organisationEntry(kind: "entidade" | "adjudicante", [nif, name]: OrganisationTuple): Entry {
   // Numbers starting with 1 to 4 are personal; a sole trader's is not shown.
   const isPersonal = /^[1-4]/.test(nif);
   const type = kind === "entidade" ? "Entidade" : "Adjudicante";
@@ -90,12 +113,13 @@ export function parseSearchIndex(raw: unknown, snapshotDate: string): Suggestion
     throw new Error("índice inválido");
   }
   if (generatedAt.slice(0, 10) !== snapshotDate) throw new Error("índice de outra data");
+  assertTuples(index);
   return {
     generatedAt,
     entries: [
-      ...tuples(index.p).map(holderEntry),
-      ...tuples(index.e).map((t) => organisationEntry("entidade", t)),
-      ...tuples(index.b).map((t) => organisationEntry("adjudicante", t)),
+      ...(index.p as HolderTuple[]).map(holderEntry),
+      ...(index.e as OrganisationTuple[]).map((t) => organisationEntry("entidade", t)),
+      ...(index.b as OrganisationTuple[]).map((t) => organisationEntry("adjudicante", t)),
     ],
   };
 }
