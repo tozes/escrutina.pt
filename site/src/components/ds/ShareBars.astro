@@ -13,7 +13,7 @@ const { title, subject } = Astro.props;
 const views = Astro.props.views.map((view, i) => ({
   measure: view.measure,
   hidden: i > 0,
-  bars: view.rows.map((row) => {
+  bars: view.rows.filter((row) => row.drawn).map((row) => {
     const name = String(row.cells[view.columns[0]!.key]);
     const part = formatShare(row.share);
     const total =

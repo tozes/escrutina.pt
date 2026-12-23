@@ -818,7 +818,7 @@ const marksIn = (page, id) => page.locator(`#${id}`).evaluate((figure) => {
     sentence: seen(".g-frase").map((p) => p.textContent).join(),
     legend: seen(".g-legenda li").map((l) => l.textContent.trim()),
     source: figure.querySelector(".ds-fonte").textContent,
-    pressed: figure.querySelector("[data-escolhe-medida][aria-pressed=true]").dataset.escolheMedida,
+    pressed: figure.querySelector("[data-escolhe-medida][aria-pressed=true]")?.dataset.escolheMedida,
   };
 });
 
@@ -996,6 +996,93 @@ async function checkTip(size) {
     const halo = await shares.locator("[data-lida] .g-calha").evaluate((e) => [getComputedStyle(e).boxShadow, getComputedStyle(e.firstElementChild).fill]);
     check(`${at}: anel à volta da barra, sem a pintar`, halo[0].includes(ACCENT) && halo[1] !== ACCENT, halo);
     await page.keyboard.press("Escape");
+  }
+  await s.context.close();
+}
+
+/** The focus change that a tap or click causes must not close the tip it opened. */
+async function checkTipAfterFocus(size) {
+  const phone = size === "phone";
+  const s = await session(size, "dark", { isMobile: phone });
+  const { page } = s;
+  const label = `${s.label} dica depois de mudar o foco`;
+  await s.open("/design/");
+  const press = (locator) => (phone ? locator.tap() : locator.click());
+  const read = async (id, at) => {
+    const mark = plotIn(page, id).locator("[data-marca]").nth(at);
+    await mark.evaluate((e) => e.scrollIntoView({ block: "center" }));
+    await page.waitForTimeout(150);
+    const spot = await mark.evaluate((e) => {
+      const box = (e.querySelector(".g-calha") ?? e).getBoundingClientRect();
+      return { x: box.x + box.width / 2, y: box.bottom - 4, key: e.dataset.marca, tip: e.dataset.tip };
+    });
+    if (phone) await page.touchscreen.tap(spot.x, spot.y);
+    else await page.mouse.click(spot.x, spot.y);
+    await page.waitForTimeout(150);
+    const tip = await tipState(page);
+    return [tip.visible && tip.inside && tip.figure === id && tip.key === spot.key && tip.text === spot.tip, [spot, tip]];
+  };
+
+  await press(page.locator("#g-anos-escuro [data-escolhe-medida=contratos]"));
+  check(`${label}: medida, depois barra`, ...(await read("g-anos-escuro", 10)));
+  check(`${label}: outra barra do mesmo gráfico`, ...(await read("g-anos-escuro", 7)));
+  check(`${label}: barra de outro gráfico`, ...(await read("g-adj-escuro", 1)));
+  check(`${label}: de volta ao primeiro`, ...(await read("g-anos-escuro", 3)));
+  await press(page.locator("#g-anos-escuro summary"));
+  await page.waitForFunction(() => location.search.includes("gt=g-anos-escuro"));
+  check(`${label}: tabela, depois barra`, ...(await read("g-anos-escuro", 10)));
+  await page.locator("#g-anos-claro summary").focus();
+  check(`${label}: foco na tabela de outro gráfico, depois barra`, ...(await read("g-anos-escuro", 10)));
+  await page.locator("#g-adj-escuro [data-medida]:not([hidden]) li a").first().focus();
+  check(`${label}: foco no nome, depois a barra desse nome`, ...(await read("g-adj-escuro", 0)));
+
+  // Focus that leaves what is being read still closes it.
+  await page.keyboard.press("Tab");
+  await page.locator("#g-adj-escuro summary").focus();
+  check(`${label}: sair do gráfico fecha`, !(await tipState(page)).visible);
+  await page.locator("#g-anos-escuro [data-escolhe-medida=contratos]").focus();
+  await page.keyboard.press("Tab");
+  check(`${label}: o teclado abre`, (await tipState(page)).visible);
+  await page.keyboard.press("Tab");
+  check(`${label}: Tab fecha o que o teclado abriu`, !(await tipState(page)).visible);
+  await s.context.close();
+}
+
+/** A chart that asks one question has no switch, and nothing else missing. */
+async function checkSingleMeasure(size) {
+  const s = await session(size, "dark");
+  const { page, label } = s;
+  // The other charts of the example are on Valor; this one has only counts.
+  await s.open("/design/?med-escuro=valor");
+  for (const [suffix] of EXAMPLES) {
+    for (const chart of ["anos", "adj"]) {
+      const id = `g-${chart}-contagem-${suffix}`;
+      const at = `${label} ${id}`;
+      const wanted = JSON.stringify(expectedMarks(chart, "count"));
+      const pairs = (rows) => JSON.stringify(rows.map((r) => [chart === "anos" ? r.ano : r.nif || "outros", Number(r.contratos)]));
+      check(`${at}: sem seletor`, (await page.locator(`#${id} [data-escolhe-medida]`).count()) === 0);
+      check(`${at}: um desenho à vista`, (await page.locator(`#${id} [data-grafico]:visible`).count()) === 1);
+      const now = await marksIn(page, id);
+      check(`${at}: marcas = contagens publicadas`, JSON.stringify(now.marks.map((m) => [m.key, m.value])) === wanted && now.marks.some((m) => m.size > 0), now.marks);
+      check(`${at}: frase e legenda`, now.sentence.includes("Número de contratos") && now.legend.length === 2, now);
+      await page.locator(`#${id} summary`).click();
+      await page.waitForFunction((wantedId) => location.search.includes(`gt=${wantedId}`), id);
+      check(`${at}: tabela = marcas`, (await page.locator(`#${id} tbody tr:visible`).count()) === now.marks.length && pairs(now.table) === wanted, now.table);
+      const button = page.locator(`#${id} [data-exportar]:visible`);
+      check(`${at}: exportar à vista`, (await button.count()) === 1);
+      if (!(await button.count())) continue;
+      await button.click();
+      const dialog = page.locator(`#${id} dialog`);
+      check(`${at}: âmbito com a medida`, /Medida\s+Contratos/.test(await dialog.innerText()));
+      const file = await download(page, () => dialog.getByRole("button", { name: "Descarregar CSV" }).click());
+      check(`${at}: CSV = marcas`, file.name.includes("contagem-contratos") && pairs(parseCsv(file.bytes.toString("utf8"))) === wanted, file.name);
+      await dialog.getByRole("button", { name: "Voltar ao gráfico" }).click();
+      if (chart === "adj") continue;
+      const svg = (await download(page, () => page.locator(`#${id} [data-imagem=svg]`).click())).bytes.toString("utf8");
+      check(`${at}: SVG com a medida e as barras`, /· Contratos</.test(svg.replace(/<\/text><text[^>]*>/g, " ")) && (svg.match(/<rect/g) ?? []).length >= now.marks.length);
+      const png = await download(page, () => page.locator(`#${id} [data-imagem=png]`).click());
+      check(`${at}: PNG`, png.bytes.subarray(1, 4).toString() === "PNG" && png.bytes.length > 5000);
+    }
   }
   await s.context.close();
 }
@@ -1199,6 +1286,8 @@ try {
     await checkKeyboard(size);
     await checkGallery(size);
     await checkTip(size);
+    await checkTipAfterFocus(size);
+    await checkSingleMeasure(size);
     await checkChartAddress(size);
     await checkChartImages(size);
   }

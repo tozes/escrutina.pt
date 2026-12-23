@@ -135,6 +135,10 @@ const shares = {
     ] as const,
   })),
 };
+/** The same charts when only the count is asked: one view, so no switch. */
+const countOnly = <V extends { measure: Measure }>(views: V[]) => views.filter((v) => v.measure === "contratos");
+const yearCounts = { ...years, id: "anos-contagem", views: countOnly(years.views) };
+const shareCounts = { ...shares, id: "adj-contagem", views: countOnly(shares.views) };
 const PATTERNS = [
   { mark: "serie", label: "Série: contratos da entidade" },
   { mark: "parcial", label: "Barra vazia: ano ou mês incompleto" },
@@ -353,7 +357,7 @@ const PALETTE = [
     <p class="texto">
       Cada gráfico diz de quem são os números, em que unidade, de que fonte e até que data. As barras, a dica,
       a tabela e o ficheiro têm as mesmas linhas. A medida vale para todos os gráficos do mesmo exemplo e fica
-      no endereço.
+      no endereço. Um gráfico com uma só medida não tem seletor.
     </p>
     <p class="texto">
       Passe o rato ou toque no gráfico para ler um valor. No teclado, o gráfico é uma só paragem: as setas
@@ -365,6 +369,9 @@ const PALETTE = [
           <h3>{name}</h3>
           <YearBars {...years} group={suffix} />
           <ShareBars {...shares} group={suffix} />
+          <h4 class="ds-titulo">Só com contagens</h4>
+          <YearBars {...yearCounts} group={suffix} />
+          <ShareBars {...shareCounts} group={suffix} />
         </div>
       ))}
     </div>

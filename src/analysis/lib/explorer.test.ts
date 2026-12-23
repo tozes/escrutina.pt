@@ -1,5 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import company from "../../../datasets/rollups/empresas/501082522.json";
+import corrected from "../../../datasets/rollups/empresas/504134353.json";
 import { chartCsv, chartProblem, shareRows, yearRows, type ChartProps, type ChartView, type Part } from "./explorer.ts";
 import { field } from "./person-guard.ts";
 
@@ -38,7 +39,7 @@ describe("chart rows: years", () => {
     expect(run({})).not.toThrow();
     expect(run({ year: 2011 })).toThrow("fora do intervalo");
     expect(run({ year: NaN })).toThrow("fora do intervalo");
-    for (const valueEUR of [NaN, Infinity, -1, "5"]) expect(run({ valueEUR })).toThrow("valor inválido");
+    for (const valueEUR of [NaN, Infinity, -Infinity, null, "5"]) expect(run({ valueEUR })).toThrow("valor inválido");
     for (const count of [1.5, -1, null]) expect(run({ count })).toThrow("contagem inválida");
     expect(run({}, [2026, 2024])).toThrow("anos inválidos");
     for (const until of ["", "2026", "2026-02-30"]) expect(run({}, [2024, 2026], until)).toThrow("data dos dados inválida");
@@ -72,7 +73,8 @@ describe("chart rows: shares", () => {
     expect(rows(3, 0.6).at(-1)).toMatchObject({ key: "outros", value: 0.3, rest: true });
     expect(rows(2, 0.3).map((r) => r.key)).toEqual(["500000002", "500000001"]);
     expect(() => rows(2, 0.31)).toThrow("não fecham o total");
-    expect(() => rows(3, 0.29)).toThrow("passam o total");
+    expect(() => rows(2, 0.29)).toThrow("não fecham o total");
+    expect(() => shareRows(parts, { count: 1, valueEUR: 0.3, distinct: 3 }, "contratos", noun)).toThrow("passam o total");
     expect(() => rows(1, 0.3)).toThrow("total de nomes inválido");
   });
 
@@ -88,6 +90,56 @@ describe("chart rows: shares", () => {
     const parts = [part("500000001", "A", 1, 0)];
     expect(shareRows(parts, { count: 1, valueEUR: 0, distinct: 1 }, "valor", noun).rows[0]!.share).toBeNull();
     expect(shareRows(parts, { count: 1, valueEUR: 0, distinct: 1 }, "contratos", noun).rows[0]!.share).toBe(1);
+  });
+});
+
+describe("chart rows: corrections below zero", () => {
+  const yearly = corrected.activity.perYear.map((y) => ({ year: y.year, ...y.supplier }));
+  const net = {
+    count: yearly.reduce((n, y) => n + y.count, 0),
+    valueEUR: yearly.reduce((n, y) => n + y.valueEUR, 0),
+    distinct: corrected.activity.distinctBuyers,
+  };
+  const summary = (rows: ReturnType<typeof shareRows>["rows"]) => rows.map((r) => [r.key, r.value, r.share, r.drawn]);
+
+  test("published entity 504134353: a year keeps its net value", () => {
+    const { rows } = yearRows(yearly, [2012, 2026], "valor", stamp.until);
+    expect(rows.find((r) => r.key === "2015")).toMatchObject({ value: -240000, cells: { valor_eur: -240000 } });
+    expect(rows.reduce((n, r) => n + r.value, 0)).toBe(37886.5);
+    expect(yearRows(yearly, [2012, 2026], "contratos", stamp.until).rows.find((r) => r.key === "2015")!.value).toBe(1);
+  });
+
+  test("published entity 504134353: shares are of the positive buyers, the other is listed and counted", () => {
+    const { rows } = shareRows(corrected.activity.topBuyers, net, "valor", noun);
+    expect(summary(rows)).toEqual([
+      ["505120151", 180000, 180000 / 228375, true],
+      ["600078299", 48375, 48375 / 228375, true],
+      ["501157280", -190488.5, null, false],
+      ["outros", 0, 0, true],
+    ]);
+    expect(rows.at(-1)!.cells.adjudicante).toBe("Outros 1 (1 sem barra: valor líquido nulo ou negativo)");
+    expect(rows.reduce((n, r) => n + r.value, 0)).toBe(net.valueEUR);
+    expect(chartCsv({ ...text, ...shareRows(corrected.activity.topBuyers, net, "valor", noun) }, stamp)).toContain(",501157280,-190488.5,,");
+    // Its contracts are still contracts: by count, every buyer has a bar.
+    expect(summary(shareRows(corrected.activity.topBuyers, net, "contratos", noun).rows))
+      .toEqual([["505120151", 5, 5 / 11, true], ["600078299", 1, 1 / 11, true], ["501157280", 5, 5 / 11, true]]);
+  });
+
+  test("an entity with nothing above zero has no shares", () => {
+    const parts = [part("500000001", "A", 1, -5), part("500000002", "B", 1, -0.5), part("500000003", "C", 1, 0)];
+    const { rows } = shareRows(parts, { count: 3, valueEUR: -5.5, distinct: 3 }, "valor", noun);
+    expect(summary(rows)).toEqual([
+      ["500000003", 0, null, false], ["500000002", -0.5, null, false], ["500000001", -5, null, false], ["outros", 0, null, true],
+    ]);
+  });
+
+  test("a part below the first five is listed too, and those not given keep their joint net", () => {
+    const parts = [60, 50, 40, 30, 20, 10, -1].map((v, i) => part(`50000000${i}`, `N${i}`, 1, v));
+    const { rows } = shareRows(parts, { count: 9, valueEUR: 205, distinct: 9 }, "valor", noun);
+    expect(summary(rows).slice(5)).toEqual([["500000006", -1, null, false], ["outros-saldo", -4, null, false], ["outros", 10, 10 / 210, true]]);
+    expect(rows.at(-1)!.cells.adjudicante).toBe("Outros 4 (3 sem barra: valor líquido nulo ou negativo)");
+    expect(rows.reduce((n, r) => n + (r.share ?? 0), 0)).toBeCloseTo(1, 9);
+    expect(rows.reduce((n, r) => n + r.value, 0)).toBe(205);
   });
 });
 

@@ -30,7 +30,7 @@ const amountColumn = (measure: Measure): OpenColumn =>
     ? { key: "valor_eur", label: "Valor (€)", type: "eur" }
     : { key: "contratos", label: "Contratos", type: "count" };
 
-/** Contracts of an organisation: how many, and their summed price. */
+/** Contracts of an organisation: how many, and their net price, which corrections can turn negative. */
 export interface Amount {
   count: number;
   valueEUR: number;
@@ -39,7 +39,7 @@ export interface Amount {
 function amount(source: Amount, measure: Measure): number {
   const { count, valueEUR } = source;
   if (!Number.isSafeInteger(count) || count < 0) throw new Error("gráfico: contagem inválida");
-  if (!Number.isFinite(valueEUR) || valueEUR < 0) throw new Error("gráfico: valor inválido");
+  if (!Number.isFinite(valueEUR)) throw new Error("gráfico: valor inválido");
   return measure === "valor" ? valueEUR : count;
 }
 
@@ -101,25 +101,24 @@ export interface Part extends Amount {
 export interface ShareRow extends OpenRow {
   key: string;
   value: number;
-  /** Part of the whole, 0 to 1; null when the whole is zero. */
+  /** Part of the sum of the positive parts, 0 to 1; null without a bar or when that sum is zero. */
   share: number | null;
   rest: boolean;
+  /** False for a net of zero or less: in the table and the file, not in the drawing. */
+  drawn: boolean;
 }
 
 export const SHARE_ITEMS = 5;
 const REST_KEY = "outros";
 
-/** Sums money in cents, so that the remainder closes the total exactly. */
-function remainder(total: number, shown: readonly number[], measure: Measure): number {
-  const unit = measure === "valor" ? 100 : 1;
-  const left = shown.reduce((sum, v) => sum - Math.round(v * unit), Math.round(total * unit));
-  if (left < 0) throw new Error("gráfico: as partes passam o total");
-  return left / unit;
-}
-
 /**
- * The largest parts by value and the others together, against the whole. The
- * selection does not follow the measure: the same names answer both questions.
+ * The largest parts by value and the others together. The selection does not
+ * follow the measure: the same names answer both questions.
+ *
+ * Corrections can leave a part at zero or below. Such a part has no share and
+ * no bar: it keeps its own row with its net value, the label of the others
+ * counts it, and the shares are of the sum of the positive parts. Every row
+ * together still closes the published total, to the cent.
  */
 export function shareRows(
   parts: readonly Part[],
@@ -127,28 +126,44 @@ export function shareRows(
   measure: Measure,
   noun: { key: string; label: string; rest: (n: number) => string },
 ): { columns: OpenColumn[]; rows: ShareRow[] } {
-  const total = amount(whole, measure);
-  const top = [...parts]
+  // Money is summed in cents.
+  const unit = measure === "valor" ? 100 : 1;
+  const sum = (values: readonly number[]) => values.reduce((n, v) => n + Math.round(v * unit), 0) / unit;
+  const known = [...parts]
     .sort((a, b) => b.valueEUR - a.valueEUR || a.name.localeCompare(b.name, "pt") || (a.nif < b.nif ? -1 : 1))
-    .slice(0, SHARE_ITEMS);
-  const others = whole.distinct - top.length;
-  if (!Number.isSafeInteger(others) || others < 0) throw new Error("gráfico: total de nomes inválido");
+    .map((part, i) => ({ ...part, value: amount(part, measure), top: i < SHARE_ITEMS }));
+  const positive = known.filter((p) => p.value > 0);
+  const shown = positive.filter((p) => p.top);
+  const below = known.filter((p) => p.value <= 0);
 
-  const row = (key: string, name: string, nif: string | null, value: number, href?: string): ShareRow => {
-    const share = total > 0 ? value / total : null;
+  // Parts that were not given are known only by their number and joint net.
+  const unknown = whole.distinct - known.length;
+  if (!Number.isSafeInteger(unknown) || unknown < 0) throw new Error("gráfico: total de nomes inválido");
+  const net = sum([amount(whole, measure), -sum(known.map((p) => p.value))]);
+  if (unknown === 0 && net !== 0) throw new Error("gráfico: as partes não fecham o total");
+  if (measure === "contratos" && net < 0) throw new Error("gráfico: as partes passam o total");
+
+  const total = sum([...positive.map((p) => p.value), Math.max(net, 0)]);
+  const row = (key: string, name: string, nif: string | null, value: number, drawn: boolean, href?: string): ShareRow => {
+    const share = drawn && total > 0 ? value / total : null;
     return {
       key,
       value,
       share,
       rest: key === REST_KEY,
+      drawn,
       cells: { [noun.key]: name, nif, [MEASURES[measure].column]: value, parte: share },
       ...(href && { hrefs: { [noun.key]: href } }),
     };
   };
-  const rows = top.map((p) => row(p.nif, p.name, p.nif, amount(p, measure), p.href));
-  const left = remainder(total, rows.map((r) => r.value), measure);
-  if (others > 0) rows.push(row(REST_KEY, noun.rest(others), null, left));
-  else if (left > 0) throw new Error("gráfico: as partes não fecham o total");
+  const rows = [...shown, ...below].map((p) => row(p.nif, p.name, p.nif, p.value, p.value > 0, p.href));
+  if (net < 0) rows.push(row(`${REST_KEY}-saldo`, `${noun.rest(unknown)}, valor líquido conjunto`, null, net, false));
+  const others = whole.distinct - shown.length;
+  if (others > 0) {
+    const barless = below.length + (net < 0 ? unknown : 0);
+    const label = noun.rest(others) + (barless ? ` (${barless} sem barra: valor líquido nulo ou negativo)` : "");
+    rows.push(row(REST_KEY, label, null, sum([total, -sum(shown.map((p) => p.value))]), true));
+  }
 
   return {
     columns: [

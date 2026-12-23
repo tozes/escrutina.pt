@@ -8,6 +8,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { transform } from "@astrojs/compiler";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
+import corrected from "../../datasets/rollups/empresas/504134353.json";
 import { shareRows, yearRows } from "../../src/analysis/lib/explorer";
 import { field } from "../../src/analysis/lib/person-guard";
 import { formatShare } from "../src/lib/ui";
@@ -118,6 +119,26 @@ describe("design system: charts", () => {
     expect(html).toContain(`width="${(2 / 364) * 100}%"`);
     expect(html).not.toContain("data-imagem");
     expect(html.split("data-ficheiros>")[1]!.split("</script>")[0]).not.toContain("<");
+  });
+
+  const published = corrected.activity;
+  const byYear = published.perYear.map((y) => ({ year: y.year, ...y.supplier }));
+  const negative = [{ year: 2024, count: 1, valueEUR: -5 }, { year: 2025, count: 1, valueEUR: -10 }];
+  const loss = [{ nif: "500000001", name: "A", count: 1, valueEUR: -5 }, { nif: "500000002", name: "B", count: 1, valueEUR: -10 }];
+  test.each([
+    ["504134353", byYear, published.topBuyers, { count: 11, valueEUR: 37886.5, distinct: 3 }, "2015 · -240", "-190", [180000 / 228375, 48375 / 228375, 0]],
+    ["nothing above zero", negative, loss, { count: 2, valueEUR: -15, distinct: 2 }, "2024 · -5", "-10", [0]],
+  ] as const)("corrections below zero, %s: no bar, the real value in tip and table", async (_, series, buyers, total, tip, cell, widths) => {
+    const range = [series[0]!.year, 2026] as const;
+    const drawn = await render("YearBars", { ...years, views: [{ ...words, measure: "valor", ...yearRows(series, range, "valor", "2026-12-05") }] });
+    const listed = await render("ShareBars", { ...shares, views: [{ ...words, measure: "valor", ...shareRows(buyers, total, "valor", noun) }] });
+    for (const html of [drawn, listed]) expect(html).not.toMatch(/NaN|Infinity|(?:width|height)="-/);
+    const below = [...drawn.matchAll(/<rect[^>]*height="([^"]+)"[^>]*data-valor="-[^>]*data-tip="([^"]+)"/g)];
+    expect(below.map((m) => m[1])).toEqual(series.filter((y) => y.valueEUR < 0).map(() => "0"));
+    expect(below[0]![2]).toStartWith(tip);
+    expect([...listed.matchAll(/g-barra[^>]*width="([\d.]+)%"/g)].map((m) => Number(m[1]) / 100)).toEqual(widths.map((w) => expect.closeTo(w, 9)));
+    expect(listed).toMatch(new RegExp(`<td[^>]*data-valor="${cell}`));
+    expect(listed).not.toMatch(/<li[^>]*data-valor="-/);
   });
 
   test("a share below the decimal shown is said to be small, not zero", () => {

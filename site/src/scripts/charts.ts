@@ -14,8 +14,9 @@ const SHARED = /^(tab|med|gt|sob|grp|q|tipo|lig|com|ord|page)(-|$)/;
 
 const figures = () => [...document.querySelectorAll<HTMLElement>("[data-figura]")];
 const measureParam = (figure: HTMLElement) => (figure.dataset.grupo ? `med-${figure.dataset.grupo}` : "med");
+/** Read from the views: a chart with a single measure has no switch. */
 const measuresOf = (figure: HTMLElement) =>
-  [...figure.querySelectorAll<HTMLElement>("[data-escolhe-medida]")].map((b) => b.dataset.escolheMedida!);
+  [...new Set([...figure.querySelectorAll<HTMLElement>("[data-medida]")].map((view) => view.dataset.medida!))];
 
 function measureOf(figure: HTMLElement): string {
   const all = measuresOf(figure);
@@ -172,14 +173,23 @@ function readWithKeys(event: KeyboardEvent): void {
   showTip(marks[next]!);
 }
 
+/**
+ * A tip read with the keyboard goes with the focus. One opened by a pointer
+ * stays through the focus change of its own tap or click, and closes when focus
+ * leaves what is being read.
+ */
+function followFocus({ target, relatedTarget }: FocusEvent): void {
+  const area = read && (plotOf(read) ?? read);
+  const leaves = area?.contains(target as Node) && !area.contains(relatedTarget as Node | null);
+  if (byKeys || leaves) hideTip();
+}
+
 function mountTip(): void {
   document.addEventListener("pointermove", (event) => {
     if (event.pointerType === "mouse") point(event);
   });
   // A finger that scrolls ends in pointercancel; one that taps ends here.
-  document.addEventListener("pointerup", (event) => {
-    if (event.pointerType !== "mouse") point(event);
-  });
+  document.addEventListener("pointerup", point);
   document.addEventListener("keydown", readWithKeys);
   document.addEventListener("focusin", (event) => {
     const target = event.target as Element;
@@ -187,7 +197,7 @@ function mountTip(): void {
     const first = target.matches("[data-grafico]") ? marksOf(target)[0] : target.closest("[data-tip]:not([data-marca])");
     if (first) showTip(first);
   });
-  document.addEventListener("focusout", hideTip);
+  document.addEventListener("focusout", followFocus);
   document.addEventListener("scroll", () => {
     if (!read) return;
     if (byKeys) place(read);

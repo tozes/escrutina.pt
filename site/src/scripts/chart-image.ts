@@ -90,7 +90,7 @@ async function compose(figure: HTMLElement): Promise<{ svg: string; width: numbe
     [...figure.querySelectorAll<T>(selector)].filter((e) => !e.closest("[hidden]"));
   const plots = seen<SVGSVGElement>(".g-corpo svg.g-svg");
   if (!plots.length) throw new Error("gráfico sem desenho");
-  const measure = figure.querySelector("[data-escolhe-medida][aria-pressed=true]")?.textContent?.trim();
+  const measure = seen<HTMLElement>(".g-frase")[0]?.dataset.nomeMedida;
   const headings = [
     { text: `[ ${text(".ds-titulo")} ]`, colour: "--tinta", ...TITLE },
     { text: [figure.dataset.assunto, text(".g-ambito"), measure].filter(Boolean).join(" · "), colour: "--tinta2", ...BODY },

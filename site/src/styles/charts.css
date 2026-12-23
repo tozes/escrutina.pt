@@ -40,6 +40,9 @@ html:not([data-js]) .g-medida { display: none; }
 .g-nome { grid-column: 1 / -1; padding: var(--e1) 0; overflow-wrap: break-word; }
 .g-nome a { display: inline-block; min-width: var(--alvo); padding: 12px 0; margin: -4px 0; }
 .g-calha { display: block; width: calc(100% - 2px); margin: 1px; background: var(--g3); box-shadow: 0 0 0 1px var(--gs); }
+/* A finger on the bar reads it. Without a rule of its own on :hover, Chromium
+   hands the tap to the link just above and leaves the page. */
+.g-calha:hover { cursor: default; }
 .g-parte { text-align: right; font: var(--t-legenda) var(--mono); letter-spacing: -0.02em; white-space: nowrap; }
 
 /* ─── The value being read ─── */

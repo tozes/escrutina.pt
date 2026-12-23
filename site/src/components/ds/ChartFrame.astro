@@ -43,7 +43,7 @@ const table = (v: (typeof views)[number]) =>
       <p class="g-ambito">{extent}</p>
       {measures.length > 1 && <MeasureSwitch measures={measures} />}
     </div>
-    {views.map((v) => <p class="g-frase" {...v.shown}>{v.sentence}</p>)}
+    {views.map((v) => <p class="g-frase" data-nome-medida={v.measure && MEASURES[v.measure as Measure].label} {...v.shown}>{v.sentence}</p>)}
   </figcaption>
   <div class="g-corpo"><slot /></div>
   {views.map((v) => <div {...v.shown}><ChartLegend id={`${v.name}-legenda`} items={v.legend} /></div>)}
