@@ -107,7 +107,7 @@ const stats = getSiteStats();
         <button type="button" class="botao-icone menu-botao" aria-expanded="false" aria-controls="menu" aria-label="Menu">
           <Icon name="menu" /><Icon name="fechar" />
         </button>
-        <Omnibox />
+        <Omnibox snapshotDate={stats?.generatedAt.slice(0, 10)} />
         <nav class="nav" id="menu" aria-label="Principal">
           {NAV.map(([label, href]) => (
             <a href={href} aria-current={Astro.url.pathname.startsWith(href) ? "page" : undefined}>{label}</a>

@@ -18,13 +18,14 @@ let index: SuggestionIndex | null = null;
 let request: Promise<SuggestionIndex> | null = null;
 
 /** One request per page, shared; a failure is forgotten so it can be retried. */
-function loadIndex(): Promise<SuggestionIndex> {
-  request ??= fetch("/search-index.json")
+function loadIndex(snapshotDate: string): Promise<SuggestionIndex> {
+  // Revalidated, or a retry could be answered with the same outdated copy.
+  request ??= fetch("/search-index.json", { cache: "no-cache" })
     .then((response) => {
       if (!response.ok) throw new Error(`índice: ${response.status}`);
       return response.json();
     })
-    .then((raw) => (index = parseSearchIndex(raw)))
+    .then((raw) => (index = parseSearchIndex(raw, snapshotDate)))
     .catch((error) => {
       request = null;
       throw error;
@@ -67,6 +68,8 @@ export function mountOmnibox(root: HTMLElement): void {
   const retry = find(".pesquisa-aviso button");
   const stamp = find(".ds-fonte");
   const status = find("[role=status]");
+  // Absent when the page has no data; then no index matches it.
+  const snapshotDate = root.dataset.snapshot ?? "";
 
   let options: Suggestion[] = [];
   let active: string | null = null;
@@ -164,7 +167,7 @@ export function mountOmnibox(root: HTMLElement): void {
       if (mine === ticket) showNotice("A carregar o índice de pesquisa…");
     }, LOADING_DELAY_MS);
     try {
-      const loaded = await loadIndex();
+      const loaded = await loadIndex(snapshotDate);
       if (mine === ticket) show(loaded, query);
     } catch {
       if (mine === ticket) showNotice("Não foi possível ler o índice de pesquisa.", true);
@@ -214,7 +217,7 @@ export function mountOmnibox(root: HTMLElement): void {
     }
   });
   input.addEventListener("focus", () => {
-    loadIndex().catch(() => {
+    loadIndex(snapshotDate).catch(() => {
       // Reported when there is a query to answer.
     });
     void refresh();

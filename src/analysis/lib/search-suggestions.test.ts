@@ -16,7 +16,7 @@ const small = parseSearchIndex({
     ["201000003", "Oficina Porto", 1, 1, null],
   ],
   b: [["501000001", "Porto Editora", 1, 1]],
-});
+}, "2026-12-16");
 
 describe("search suggestions", () => {
   test("ranks by match, kind, name and number, never by money", () => {
@@ -44,7 +44,7 @@ describe("search suggestions", () => {
   });
 
   test("the published homonyms stay distinguishable and money-free", () => {
-    const index = parseSearchIndex(published);
+    const index = parseSearchIndex(published, published.generatedAt.slice(0, 10));
     for (const [name, ids] of [["José Luís Pereira Carneiro", [4968, 6029]], ["Marina Sola Gonçalves", [5011, 6034]]] as const) {
       const found = suggest(index, name);
       expect(found.map((s) => s.href)).toEqual(ids.map((id) => `/politicos/${id}/`));
@@ -61,6 +61,13 @@ describe("search suggestions", () => {
     { ...base, e: [[501000001, "X"]] },
   ];
   test("refuses anything but a complete v1 index", () => {
-    for (const raw of malformed) expect(() => parseSearchIndex(raw)).toThrow("índice inválido");
+    for (const raw of malformed) expect(() => parseSearchIndex(raw, "2026-12-16")).toThrow("índice inválido");
+  });
+
+  test("refuses an index from another day than the page", () => {
+    expect(parseSearchIndex(base, "2026-12-16").generatedAt).toBe(base.generatedAt);
+    for (const day of ["2020-01-01", "2026-12-17", ""]) {
+      expect(() => parseSearchIndex(base, day)).toThrow("índice de outra data");
+    }
   });
 });

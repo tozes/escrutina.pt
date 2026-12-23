@@ -76,8 +76,11 @@ function organisationEntry(kind: "entidade" | "adjudicante", [nif, name]: unknow
   };
 }
 
-/** Throws on anything but a complete v1 index; the caller offers a retry. */
-export function parseSearchIndex(raw: unknown): SuggestionIndex {
+/**
+ * Throws on anything but a complete v1 index generated on the day of the page's
+ * own data (YYYY-MM-DD); the caller offers a retry.
+ */
+export function parseSearchIndex(raw: unknown, snapshotDate: string): SuggestionIndex {
   const index = raw as Record<string, unknown> | null;
   if (typeof index !== "object" || index === null || index.v !== 1) {
     throw new Error("índice inválido");
@@ -86,6 +89,7 @@ export function parseSearchIndex(raw: unknown): SuggestionIndex {
   if (typeof generatedAt !== "string" || Number.isNaN(Date.parse(generatedAt))) {
     throw new Error("índice inválido");
   }
+  if (generatedAt.slice(0, 10) !== snapshotDate) throw new Error("índice de outra data");
   return {
     generatedAt,
     entries: [

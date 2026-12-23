@@ -37,12 +37,19 @@ function check(name, ok, detail = "") {
   }
 }
 
+/** Replaces the generation time of the served index; null serves the real one. */
+let indexTime = null;
+
 function serve() {
   const server = createServer((request, response) => {
     let file = resolve(join(DIST, decodeURIComponent(new URL(request.url, "http://x").pathname)));
     if (file !== DIST && !file.startsWith(DIST + sep)) return response.writeHead(403).end();
     if (existsSync(file) && statSync(file).isDirectory()) file = join(file, "index.html");
     if (!existsSync(file)) return response.writeHead(404).end();
+    if (indexTime && file === join(DIST, "search-index.json")) {
+      response.writeHead(200, { "Content-Type": TYPES[".json"], "Cache-Control": "max-age=3600" });
+      return response.end(JSON.stringify({ ...INDEX, generatedAt: indexTime }));
+    }
     response.writeHead(200, { "Content-Type": TYPES[extname(file)] ?? "application/octet-stream" });
     createReadStream(file).pipe(response);
   });
@@ -577,6 +584,41 @@ async function checkNetwork() {
   await s.context.close();
 }
 
+/** The index must be from the day of the page's data; the browser cache is on. */
+async function checkSnapshotDate() {
+  const day = INDEX.generatedAt.slice(0, 10);
+  for (const [name, time] of [["antigo", "2020-01-01T00:00:00.000Z"], ["futuro", "2099-01-01T00:00:00.000Z"]]) {
+    const s = await session("desktop", "dark");
+    const { page } = s;
+    const notice = page.locator(".pesquisa-aviso");
+    const stamp = page.locator(".pesquisa-painel .ds-fonte");
+    indexTime = time;
+    await s.open("/about/");
+    check(`índice ${name}: a página diz a sua data`, (await page.locator("[data-pesquisa]").getAttribute("data-snapshot")) === day);
+    await combobox(page).fill("porto");
+    await page.locator("[role=option], .pesquisa-aviso button").filter({ visible: true }).first().waitFor();
+    let state = await searchState(page);
+    check(`índice ${name}: é avisado, sem resultados`, state.options === 0 && (await notice.innerText()).includes("Não foi possível ler"), state);
+    check(`índice ${name}: sem data no painel`, !(await stamp.isVisible()));
+    indexTime = null;
+    await combobox(page).evaluate((e) => (e.value = "Marina Sola"));
+    const retry = page.getByRole("button", { name: "Tentar de novo" });
+    if (await retry.isVisible()) await retry.click();
+    await page.locator("[role=option]").first().waitFor({ timeout: 5000 }).catch(() => {});
+    state = await searchState(page);
+    check(`índice ${name}: tentar de novo usa a pesquisa atual`, state.options === 2 && !(await notice.isVisible()), state);
+    await s.context.close();
+  }
+
+  const s = await session("desktop", "dark");
+  await s.open("/about/");
+  await type(s.page, "Marina Sola");
+  const year = INDEX.generatedAt.slice(0, 4);
+  check("índice da mesma data: resultados datados", (await searchState(s.page)).options === 2 &&
+    (await s.page.locator(".pesquisa-painel .ds-fonte").innerText()).includes(year));
+  await s.context.close();
+}
+
 async function checkFocusRing(theme) {
   const s = await session("desktop", theme);
   await s.open("/about/");
@@ -686,6 +728,7 @@ try {
   await checkNavigation();
   await checkBackNavigation();
   await checkNetwork();
+  await checkSnapshotDate();
   await checkLegacyControls();
 } catch (error) {
   check("execução completa", false, String(error?.stack ?? error));

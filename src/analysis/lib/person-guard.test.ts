@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+import published from "../../../datasets/rollups/search-index.json";
 import {
   FIELDS,
   assertDataTable,
@@ -25,7 +26,8 @@ const SCOPES = ["person", "case", "declaration"] as const;
 describe("design system: money guard on text", () => {
   test.each([
     "Total: 5 €", "$100", "£5", "¥", "₿ 1", "Total: ＄5",
-    "EUR", "100 EUR", "100eur", "EUR100", "usd", "Chf", "valor em gbp",
+    "12 ARS", "USD 1 000", "1 000 CHF", "100 EUR", "100eur", "EUR100", "1.234,50 usd", "Chf 5", "valor em gbp 5",
+    "12\u00a0ARS", "USD\u202f1\u202f000", "EUR \u22125", "EUR 10M", "１２ ＡＲＳ", "Total (12 ARS)", "٣ EUR",
     "euro", "Euros", "EUROS", "(euros)", "10 m€", "10 M€", "3 mil €", "mil\u00a0€", "3\u202fmil\u202f€",
     "EUR\u00a0100", "euros—brutos", "euros\u2212brutos",
   ])("refuses the marker in %p", (text) => {
@@ -40,6 +42,20 @@ describe("design system: money guard on text", () => {
     expect(textProblem(text)).toBeNull();
   });
 
+  test.each([
+    "ARS Norte", "All2BC", "António Bob Moura Santos", "SIC", "EUR", "usd", "Chf", "valor em gbp",
+    "2 Arsenais", "Barsa 12", "Bób 2", "Top, 10 vogais", "B2 All", "1.º Bob",
+  ])("takes a currency code away from a number as a word: %p", (text) => {
+    expect(textProblem(text)).toBeNull();
+  });
+
+  test("no published name or office is refused for a currency code", () => {
+    const { p, e, b } = published as unknown as Record<"p" | "e" | "b", unknown[][]>;
+    const texts = [...p.flatMap((t) => [t[1], t[2]]), ...[...e, ...b].map((t) => t[1])].filter((t) => t !== null);
+    expect(texts.length).toBeGreaterThan(10_000);
+    expect(texts.filter((t) => textProblem(t) === "marca de moeda")).toEqual([]);
+  });
+
   test.each(["690 000", "690\u00a0000", "1.234,50", "12%", "−5", "(45)", "2012–2026", "٣", "½"])(
     "refuses the bare figure %p",
     (text) => expect(textProblem(text)).toBe("algarismos sem tipo"),
@@ -51,7 +67,7 @@ describe("design system: money guard on text", () => {
   });
 
   test("checks nested text leaf by leaf, and refuses what is not text", () => {
-    expect(textProblem(["Deputado", ["XVII Legislatura", ["valor em EUR"]]])).toBe("marca de moeda");
+    expect(textProblem(["Deputado", ["XVII Legislatura", ["12 EUR"]]])).toBe("marca de moeda");
     expect(textProblem(["Total", ["690 000"]])).toBe("algarismos sem tipo");
     expect(textProblem(["Deputado", ["XVII Legislatura"]])).toBeNull();
     for (const bad of ["", " \u00a0", [], ["ok", ""], null, undefined, 5, {}, "a\0b"]) {
@@ -134,6 +150,12 @@ describe("design system: projected case facts", () => {
     expect(projectCaseFacts([before, marked, after])).toEqual([before, after]);
   });
 
+  test.each(["ARS Norte", "All2BC", "António Bob Moura Santos"])("the holder %p stays with its neighbours", (value) => {
+    const facts = [before, { ...field("holder"), value }, after];
+    expect(projectCaseFacts(facts)).toEqual(facts as ProtectedFact[]);
+    expect(projectCaseFacts([before, { ...field("holder"), value: "12 ARS" }, after])).toEqual([before, after]);
+  });
+
   test("nothing throws, not even when every fact fails", () => {
     const bad = [null, undefined, 5, "€", [], {}, { ...before, value: "145 €" }, { ...before, note: "12 €" }];
     expect(projectCaseFacts(bad)).toEqual([]);
@@ -167,11 +189,25 @@ describe("design system: component props", () => {
     expect(data({ empty: "0 €" })).toThrow("marca de moeda");
   });
 
+  test.each(SCOPES.flatMap((s) => ["ARS Norte", "All2BC", "António Bob Moura Santos"].map((n) => [s, n] as const)))(
+    "%s: stats, notes and tables take the name %p",
+    (scope, name) => {
+      const check = (text: string) => [
+        () => assertNote({ scope, text }),
+        () => assertStatPanel({ scope, stamp, items: [{ ...field("holder"), value: text }] }),
+        () => assertDataTable({ id: "t", caption: "C", empty: "E", stamp, scope, columns: [field("entity")], rows: [{ cells: { entity: text } }] }),
+      ];
+      for (const accept of check(name)) expect(accept).not.toThrow();
+      for (const refuse of check(`${name}: 12 ARS`)) expect(refuse).toThrow("marca de moeda");
+    },
+  );
+
   test.each([...SCOPES])("%s: an empty table is held to the same columns", (scope) => {
     const columns = (second: object) => () =>
       assertDataTable(table({ scope, columns: [field("entity"), second] }) as unknown as DataTableProps);
     expect(columns(field("contracts"))).not.toThrow();
-    expect(columns({ key: "contracts", kind: "count", label: "Valor EUR" })).toThrow("marca de moeda");
+    expect(columns({ key: "contracts", kind: "count", label: "Valor (€)" })).toThrow("marca de moeda");
+    expect(columns({ key: "contracts", kind: "count", label: "Valor EUR" })).toThrow("campo fora do vocabulário");
     expect(columns({ key: "contracts", kind: "count", label: "Valor" })).toThrow("campo fora do vocabulário");
     expect(columns({ key: "value", kind: "count", label: "Contratos" })).toThrow("campo fora do vocabulário");
   });

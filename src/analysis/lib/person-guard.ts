@@ -117,10 +117,18 @@ const ISO_4217 =
   "sll sos srd ssp stn svc syp szl thb tjs tmt tnd top try ttd twd tzs uah ugx usd usn uyi uyu uzs ved ves " +
   "vnd vuv wst xad xaf xag xau xba xbb xbc xbd xcd xcg xdr xof xpd xpf xpt xsu xts xua xxx yer zar zmw zwg zwl";
 
-// «m€» and «mil €» are covered by the symbol. A digit does not join a token,
-// so «100eur» is caught and «eurodeputado» is not.
+const CODE = `(?:${ISO_4217.split(" ").join("|")})`;
+
+// «m€» and «mil €» are covered by the symbol. A code is a marker only beside a
+// number: alone it is a name («ARS Norte», «Bob»), and so is one inside a longer
+// token («All2BC»).
 const MARKER = new RegExp(
-  String.raw`\p{Sc}|(?<![\p{L}\p{M}])(?:euros?|${ISO_4217.split(" ").join("|")})(?![\p{L}\p{M}])`,
+  [
+    String.raw`\p{Sc}`,
+    String.raw`(?<![\p{L}\p{M}])euros?(?![\p{L}\p{M}])`,
+    String.raw`(?<![\p{L}\p{M}\p{N}])\p{N}+\s*${CODE}(?![\p{L}\p{M}\p{N}])`,
+    String.raw`(?<![\p{L}\p{M}\p{N}])${CODE}(?:\s+[+-]?\p{N}|\p{N}+(?![\p{L}\p{M}\p{N}]))`,
+  ].join("|"),
   "u",
 );
 

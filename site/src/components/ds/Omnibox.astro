@@ -1,9 +1,16 @@
 ---
 /** The one search box of a page. Behaviour: scripts/omnibox.ts. */
 import Icon from "./Icon.astro";
+
+interface Props {
+  /** Day the page's data was generated; an index from another day is refused. */
+  snapshotDate: string | undefined;
+}
+
+const { snapshotDate } = Astro.props;
 ---
 
-<div class="pesquisa" role="search" data-pesquisa>
+<div class="pesquisa" role="search" data-pesquisa data-snapshot={snapshotDate}>
   <svg class="pesquisa-lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
     <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path>
   </svg>
