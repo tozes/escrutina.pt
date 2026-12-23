@@ -4,14 +4,14 @@
  */
 import { afterAll, beforeAll, describe, expect, test } from "bun:test";
 import { plugin } from "bun";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { transform } from "@astrojs/compiler";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import corrected from "../../datasets/rollups/empresas/504134353.json";
-import { shareRows, yearRows } from "../../src/analysis/lib/explorer";
+import { shareRows, yearRows, type Part } from "../../src/analysis/lib/explorer";
 import { field } from "../../src/analysis/lib/person-guard";
-import { formatShare } from "../src/lib/ui";
+import { formatExactEUR, formatShare } from "../src/lib/ui";
 
 const SRC = join(import.meta.dir, "../src");
 const stamp = { sources: ["EpT", "BASE"], date: "2026-12-16", until: "2026-12-05" };
@@ -127,7 +127,7 @@ describe("design system: charts", () => {
   const loss = [{ nif: "500000001", name: "A", count: 1, valueEUR: -5 }, { nif: "500000002", name: "B", count: 1, valueEUR: -10 }];
   test.each([
     ["504134353", byYear, published.topBuyers, { count: 11, valueEUR: 37886.5, distinct: 3 }, "2015 · -240", "-190", [180000 / 228375, 48375 / 228375, 0]],
-    ["nothing above zero", negative, loss, { count: 2, valueEUR: -15, distinct: 2 }, "2024 · -5", "-10", [0]],
+    ["nothing above zero", negative, loss, { count: 2, valueEUR: -15, distinct: 2 }, "2024 · -5", "-10", [0, 0]],
   ] as const)("corrections below zero, %s: no bar, the real value in tip and table", async (_, series, buyers, total, tip, cell, widths) => {
     const range = [series[0]!.year, 2026] as const;
     const drawn = await render("YearBars", { ...years, views: [{ ...words, measure: "valor", ...yearRows(series, range, "valor", "2026-12-05") }] });
@@ -137,9 +137,80 @@ describe("design system: charts", () => {
     expect(below.map((m) => m[1])).toEqual(series.filter((y) => y.valueEUR < 0).map(() => "0"));
     expect(below[0]![2]).toStartWith(tip);
     expect([...listed.matchAll(/g-barra[^>]*width="([\d.]+)%"/g)].map((m) => Number(m[1]) / 100)).toEqual(widths.map((w) => expect.closeTo(w, 9)));
-    expect(listed).toMatch(new RegExp(`<td[^>]*data-valor="${cell}`));
-    expect(listed).not.toMatch(/<li[^>]*data-valor="-/);
+    for (const tag of ["td", "li"]) expect(listed).toMatch(new RegExp(`<${tag}[^>]*data-valor="${cell}`));
   });
+
+  const ENTITIES = join(import.meta.dir, "../../datasets/rollups/empresas");
+  const activityOf = (nif: string) => {
+    const { activity } = JSON.parse(readFileSync(join(ENTITIES, `${nif}.json`), "utf8"));
+    const supplied: { count: number; valueEUR: number }[] = activity.perYear.map((y: any) => y.supplier);
+    const add = (key: "count" | "valueEUR") => supplied.reduce((n, y) => n + y[key], 0);
+    return { buyers: activity.topBuyers as Part[], total: { count: add("count"), valueEUR: add("valueEUR"), distinct: activity.distinctBuyers as number } };
+  };
+  /** The same rows as read from the drawing, the table and the file: [NIF, value]. */
+  const readShares = async (nif: string, measure: (typeof measures)[number]) => {
+    const { buyers, total } = activityOf(nif);
+    const html = await render("ShareBars", { ...shares, views: [{ ...words, measure, ...shareRows(buyers, total, measure, noun) }] });
+    const column = measure === "valor" ? "valor_eur" : "contratos";
+    const plot = [...html.matchAll(/<li data-marca="([^"]+)" data-valor="([^"]+)" data-tip="([^"]+)"[^]*?class="g-barra[^>]*width="([^"]+)%"/g)];
+    const table = [...html.matchAll(/data-coluna="nif"[^>]*?data-valor(?:="([^"]*)")?[^]*?data-coluna="(?:valor_eur|contratos)"[^>]*data-valor="([^"]+)"/g)];
+    const { csv } = Object.values(JSON.parse(html.split("data-ficheiros>")[1]!.split("</script>")[0]!))[0] as { csv: string };
+    const [head, ...lines] = csv.trimEnd().split("\r\n").map((line) => [...line.matchAll(/(?:^|,)("(?:[^"]|"")*"|[^,]*)/g)].map((m) => m[1]!));
+    return {
+      html,
+      buyers,
+      total: total.distinct,
+      plot: plot.map((m) => [m[1]!, Number(m[2])] as const),
+      tips: plot.map((m) => m[3]!),
+      widths: plot.map((m) => Number(m[4])),
+      table: table.map((m) => [m[1] || "outros", Number(m[2])] as const),
+      csv: lines.map((l) => [l[head!.indexOf("nif")] || "outros", Number(l[head!.indexOf(column)])] as const),
+    };
+  };
+
+  test.each([
+    ["512073821", [["600012662", 191.55], ["600085902", 0], ["600087018", 0]], [100, 0, 0]],
+    ["511025971", [["671001310", 0]], [0]],
+    ["504134353", [["505120151", 180000], ["600078299", 48375], ["501157280", -190488.5]], [(180000 / 228375) * 100, (48375 / 228375) * 100, 0]],
+    ["500851875", [["600037100", 75000], ["500051070", 75000], ["503148768", 35603.89], ["501621288", 32624.02], ["501617582", 6000], ["509540716", 0]], null],
+  ] as const)("shares of published entity %s: a buyer at zero or below is drawn, tabled and exported once", async (nif, rows, widths) => {
+    const read = await readShares(nif, "valor");
+    expect(read.plot).toEqual(rows as any);
+    expect(read.table).toEqual(read.plot);
+    expect(read.csv).toEqual(read.plot);
+    if (widths) expect(read.widths).toEqual(widths.map((w) => expect.closeTo(w, 9)));
+    rows.forEach(([key, value], i) => {
+      if (value > 0) return;
+      const { name } = read.buyers.find((b) => b.nif === key)!;
+      expect(read.tips[i]).toBe(`${name} · ${formatExactEUR(value)} · —`);
+      expect(read.html).toContain(`<span class="g-nome">${name} · ${formatExactEUR(value)}</span>`);
+      expect(read.widths[i]).toBe(0);
+    });
+    expect(read.html.includes("Nenhum valor acima de zero")).toBe(nif === "511025971");
+  });
+
+  test("shares of every published entity: drawing, table and file have the same rows", async () => {
+    let checked = 0;
+    for (const file of readdirSync(ENTITIES)) {
+      const nif = file.replace(".json", "");
+      if (!activityOf(nif).buyers.length) continue;
+      for (const measure of measures) {
+        const { html, plot, table, csv, widths, total } = await readShares(nif, measure);
+        const at = `${nif} ${measure}`;
+        expect([at, table]).toEqual([at, plot]);
+        expect([at, csv]).toEqual([at, plot]);
+        expect([at, plot.length > 0, /NaN|Infinity/.test(html)]).toEqual([at, true, false]);
+        plot.forEach(([, value], i) => expect([at, widths[i]! > 0]).toEqual([at, value > 0]));
+        const drawn = widths.reduce((n, w) => n + w, 0);
+        expect([at, drawn]).toEqual([at, expect.closeTo(plot.some(([, v]) => v > 0) ? 100 : 0, 6)]);
+        // Nobody is left out, and nobody is counted twice.
+        const others = Number(html.match(/>Outros (\d+)</)?.[1] ?? 0);
+        expect([at, plot.filter(([key]) => key !== "outros").length + others]).toEqual([at, total]);
+        checked++;
+      }
+    }
+    expect(checked).toBeGreaterThan(3000);
+  }, 120_000);
 
   test("a share below the decimal shown is said to be small, not zero", () => {
     expect([0, 0.0004, 0.0005, 1 / 364, null].map(formatShare)).toEqual(["0%", "<\u00a00,1%", "0,1%", "0,3%", "—"]);

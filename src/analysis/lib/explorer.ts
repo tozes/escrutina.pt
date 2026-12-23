@@ -101,11 +101,9 @@ export interface Part extends Amount {
 export interface ShareRow extends OpenRow {
   key: string;
   value: number;
-  /** Part of the sum of the positive parts, 0 to 1; null without a bar or when that sum is zero. */
+  /** Part of the sum of the rows above zero, 0 to 1; null for a net of zero or less. */
   share: number | null;
   rest: boolean;
-  /** False for a net of zero or less: in the table and the file, not in the drawing. */
-  drawn: boolean;
 }
 
 export const SHARE_ITEMS = 5;
@@ -115,10 +113,9 @@ const REST_KEY = "outros";
  * The largest parts by value and the others together. The selection does not
  * follow the measure: the same names answer both questions.
  *
- * Corrections can leave a part at zero or below. Such a part has no share and
- * no bar: it keeps its own row with its net value, the label of the others
- * counts it, and the shares are of the sum of the positive parts. Every row
- * together still closes the published total, to the cent.
+ * Corrections can leave a part at zero or below. It keeps its own row with its
+ * net value and no share: shares are of the sum of the rows above zero. The
+ * others get a row only when their joint net is above zero.
  */
 export function shareRows(
   parts: readonly Part[],
@@ -132,9 +129,6 @@ export function shareRows(
   const known = [...parts]
     .sort((a, b) => b.valueEUR - a.valueEUR || a.name.localeCompare(b.name, "pt") || (a.nif < b.nif ? -1 : 1))
     .map((part, i) => ({ ...part, value: amount(part, measure), top: i < SHARE_ITEMS }));
-  const positive = known.filter((p) => p.value > 0);
-  const shown = positive.filter((p) => p.top);
-  const below = known.filter((p) => p.value <= 0);
 
   // Parts that were not given are known only by their number and joint net.
   const unknown = whole.distinct - known.length;
@@ -143,27 +137,22 @@ export function shareRows(
   if (unknown === 0 && net !== 0) throw new Error("gráfico: as partes não fecham o total");
   if (measure === "contratos" && net < 0) throw new Error("gráfico: as partes passam o total");
 
-  const total = sum([...positive.map((p) => p.value), Math.max(net, 0)]);
-  const row = (key: string, name: string, nif: string | null, value: number, drawn: boolean, href?: string): ShareRow => {
-    const share = drawn && total > 0 ? value / total : null;
+  const listed = [...known.filter((p) => p.top && p.value > 0), ...known.filter((p) => p.value <= 0)];
+  const others = sum([amount(whole, measure), -sum(listed.map((p) => p.value))]);
+  const total = sum([...listed.map((p) => p.value), others].filter((v) => v > 0));
+  const row = (key: string, name: string, nif: string | null, value: number, href?: string): ShareRow => {
+    const share = value > 0 ? value / total : null;
     return {
       key,
       value,
       share,
       rest: key === REST_KEY,
-      drawn,
       cells: { [noun.key]: name, nif, [MEASURES[measure].column]: value, parte: share },
       ...(href && { hrefs: { [noun.key]: href } }),
     };
   };
-  const rows = [...shown, ...below].map((p) => row(p.nif, p.name, p.nif, p.value, p.value > 0, p.href));
-  if (net < 0) rows.push(row(`${REST_KEY}-saldo`, `${noun.rest(unknown)}, valor líquido conjunto`, null, net, false));
-  const others = whole.distinct - shown.length;
-  if (others > 0) {
-    const barless = below.length + (net < 0 ? unknown : 0);
-    const label = noun.rest(others) + (barless ? ` (${barless} sem barra: valor líquido nulo ou negativo)` : "");
-    rows.push(row(REST_KEY, label, null, sum([total, -sum(shown.map((p) => p.value))]), true));
-  }
+  const rows = listed.map((p) => row(p.nif, p.name, p.nif, p.value, p.href));
+  if (others > 0) rows.push(row(REST_KEY, noun.rest(whole.distinct - listed.length), null, others));
 
   return {
     columns: [

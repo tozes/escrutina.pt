@@ -13,12 +13,12 @@ const { title, subject } = Astro.props;
 const views = Astro.props.views.map((view, i) => ({
   measure: view.measure,
   hidden: i > 0,
-  bars: view.rows.filter((row) => row.drawn).map((row) => {
+  bars: view.rows.map((row) => {
     const name = String(row.cells[view.columns[0]!.key]);
     const part = formatShare(row.share);
     const total =
       view.measure === "valor" ? formatExactEUR(row.value) : `${formatCount(row.value)} ${row.value === 1 ? "contrato" : "contratos"}`;
-    return { ...row, name, part, href: Object.values(row.hrefs ?? {})[0], tip: `${name} · ${total} · ${part}` };
+    return { ...row, name, part, total, href: Object.values(row.hrefs ?? {})[0], tip: `${name} · ${total} · ${part}` };
   }),
 }));
 ---
@@ -38,7 +38,7 @@ const views = Astro.props.views.map((view, i) => ({
           <ul>
             {bars.map((b) => (
               <li data-marca={b.key} data-valor={b.value} data-tip={b.tip}>
-                <span class="g-nome">{b.href ? <a href={b.href}>{b.name}</a> : b.name}</span>
+                <span class="g-nome">{b.href ? <a href={b.href}>{b.name}</a> : b.name}{b.share == null && ` · ${b.total}`}</span>
                 {/* SVG, because a box would be snapped to whole pixels: 1/364 and 2/364 would look alike. */}
                 <svg class="g-calha" width="100%" height="10" aria-hidden="true">
                   <rect class:list={["g-barra", b.rest ? "g-segundo" : "g-serie"]} width={`${(b.share ?? 0) * 100}%`} height="10" />
@@ -48,6 +48,7 @@ const views = Astro.props.views.map((view, i) => ({
             ))}
           </ul>
         </div>
+        {bars.every((b) => b.share == null) && <p class="g-frase">Nenhum valor acima de zero: não há partes a comparar.</p>}
       </div>
     ))
   }

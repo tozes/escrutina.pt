@@ -100,7 +100,7 @@ describe("chart rows: corrections below zero", () => {
     valueEUR: yearly.reduce((n, y) => n + y.valueEUR, 0),
     distinct: corrected.activity.distinctBuyers,
   };
-  const summary = (rows: ReturnType<typeof shareRows>["rows"]) => rows.map((r) => [r.key, r.value, r.share, r.drawn]);
+  const summary = (rows: ReturnType<typeof shareRows>["rows"]) => rows.map((r) => [r.key, r.value, r.share]);
 
   test("published entity 504134353: a year keeps its net value", () => {
     const { rows } = yearRows(yearly, [2012, 2026], "valor", stamp.until);
@@ -109,37 +109,39 @@ describe("chart rows: corrections below zero", () => {
     expect(yearRows(yearly, [2012, 2026], "contratos", stamp.until).rows.find((r) => r.key === "2015")!.value).toBe(1);
   });
 
-  test("published entity 504134353: shares are of the positive buyers, the other is listed and counted", () => {
+  test("published entity 504134353: shares are of the positive buyers, the other keeps its row", () => {
     const { rows } = shareRows(corrected.activity.topBuyers, net, "valor", noun);
     expect(summary(rows)).toEqual([
-      ["505120151", 180000, 180000 / 228375, true],
-      ["600078299", 48375, 48375 / 228375, true],
-      ["501157280", -190488.5, null, false],
-      ["outros", 0, 0, true],
+      ["505120151", 180000, 180000 / 228375],
+      ["600078299", 48375, 48375 / 228375],
+      ["501157280", -190488.5, null],
     ]);
-    expect(rows.at(-1)!.cells.adjudicante).toBe("Outros 1 (1 sem barra: valor líquido nulo ou negativo)");
     expect(rows.reduce((n, r) => n + r.value, 0)).toBe(net.valueEUR);
     expect(chartCsv({ ...text, ...shareRows(corrected.activity.topBuyers, net, "valor", noun) }, stamp)).toContain(",501157280,-190488.5,,");
     // Its contracts are still contracts: by count, every buyer has a bar.
     expect(summary(shareRows(corrected.activity.topBuyers, net, "contratos", noun).rows))
-      .toEqual([["505120151", 5, 5 / 11, true], ["600078299", 1, 1 / 11, true], ["501157280", 5, 5 / 11, true]]);
+      .toEqual([["505120151", 5, 5 / 11], ["600078299", 1, 1 / 11], ["501157280", 5, 5 / 11]]);
   });
 
   test("an entity with nothing above zero has no shares", () => {
     const parts = [part("500000001", "A", 1, -5), part("500000002", "B", 1, -0.5), part("500000003", "C", 1, 0)];
     const { rows } = shareRows(parts, { count: 3, valueEUR: -5.5, distinct: 3 }, "valor", noun);
     expect(summary(rows)).toEqual([
-      ["500000003", 0, null, false], ["500000002", -0.5, null, false], ["500000001", -5, null, false], ["outros", 0, null, true],
+      ["500000003", 0, null], ["500000002", -0.5, null], ["500000001", -5, null],
     ]);
   });
 
-  test("a part below the first five is listed too, and those not given keep their joint net", () => {
+  test("the others are those not listed, and get a row only with a joint net above zero", () => {
     const parts = [60, 50, 40, 30, 20, 10, -1].map((v, i) => part(`50000000${i}`, `N${i}`, 1, v));
-    const { rows } = shareRows(parts, { count: 9, valueEUR: 205, distinct: 9 }, "valor", noun);
-    expect(summary(rows).slice(5)).toEqual([["500000006", -1, null, false], ["outros-saldo", -4, null, false], ["outros", 10, 10 / 210, true]]);
-    expect(rows.at(-1)!.cells.adjudicante).toBe("Outros 4 (3 sem barra: valor líquido nulo ou negativo)");
-    expect(rows.reduce((n, r) => n + (r.share ?? 0), 0)).toBeCloseTo(1, 9);
-    expect(rows.reduce((n, r) => n + r.value, 0)).toBe(205);
+    const rest = (distinct: number, valueEUR: number) => shareRows(parts, { count: distinct, valueEUR, distinct }, "valor", noun).rows.slice(5);
+    const below = ["500000006", -1, null];
+    // The sixth alone; with two not given that add 5, lose 4, cancel it or pass it.
+    expect(summary(rest(7, 209))).toEqual([below, ["outros", 10, 10 / 210]]);
+    expect(summary(rest(9, 214))).toEqual([below, ["outros", 15, 15 / 215]]);
+    expect(summary(rest(9, 205))).toEqual([below, ["outros", 6, 6 / 206]]);
+    expect(rest(7, 209).at(-1)!.cells.adjudicante).toBe("Outros 1");
+    expect(rest(9, 205).at(-1)!.cells.adjudicante).toBe("Outros 3");
+    for (const valueEUR of [199, 190]) expect(summary(rest(9, valueEUR))).toEqual([below]);
   });
 });
 
