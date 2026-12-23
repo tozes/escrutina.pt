@@ -68,6 +68,11 @@ export function formatCount(n: number | null | undefined): string {
   return new Intl.NumberFormat("pt-PT").format(n);
 }
 
+/** "do 1 contrato", "dos 364 contratos". */
+export function ofContracts(n: number): string {
+  return n === 1 ? "do 1 contrato" : `dos ${formatCount(n)} contratos`;
+}
+
 export function formatPct(fraction: number | null | undefined): string {
   if (fraction == null || !isFinite(fraction)) return "—";
   return new Intl.NumberFormat("pt-PT", {

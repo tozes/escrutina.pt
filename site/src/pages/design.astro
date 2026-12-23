@@ -30,7 +30,7 @@ import {
 } from "../../../src/analysis/lib/person-guard";
 import { adjudicantesWithPages, getEmpresaRollup, getPoliticoRollup, getSiteStats } from "../lib/data";
 import { ICONS, type IconName } from "../lib/icons";
-import { baseContractUrl, formatCount } from "../lib/ui";
+import { baseContractUrl, formatCount, ofContracts } from "../lib/ui";
 
 const HOLDER = 5204;
 const ENTITY = "501082522";
@@ -76,22 +76,29 @@ const contracts = site.feeds.recentTrackedContracts.slice(0, 6).map((c: any) => 
   hrefs: { id: baseContractUrl(c.contractId), supplier: `/empresas/${c.companyNif}/` },
 }));
 
-const supplied = entity.activity.perYear.map((y: any) => ({ year: y.year, ...y.supplier }));
-const whole = {
-  count: supplied.reduce((sum: number, y: any) => sum + y.count, 0),
-  valueEUR: supplied.reduce((sum: number, y: any) => sum + y.valueEUR, 0),
-  distinct: entity.activity.distinctBuyers,
-};
 const buyersWithPages = adjudicantesWithPages();
-const buyers = entity.activity.topBuyers.map((b: any) => ({
-  ...b,
-  href: buyersWithPages.has(b.nif) ? `/adjudicantes/${b.nif}/` : undefined,
-}));
-const chart = { subject: `${entity.canonicalName} (NIF ${ENTITY})`, stamp: baseStamp, file: `entidade-${ENTITY}` };
-const inUnit = {
-  valor: `Soma do preço contratual, em euros, dos ${formatCount(whole.count)} contratos`,
-  contratos: `Número de contratos, num total de ${formatCount(whole.count)},`,
-};
+/** What the charts of an organisation say of it as a supplier. */
+function supplierOf(nif: string) {
+  const rollup = getEmpresaRollup(nif);
+  if (!rollup) throw new Error(`galeria: entidade ${nif} em falta`);
+  const { canonicalName: name, activity } = rollup;
+  const supplied = activity.perYear.map((y: any) => ({ year: y.year, ...y.supplier }));
+  const whole = {
+    count: supplied.reduce((sum: number, y: any) => sum + y.count, 0),
+    valueEUR: supplied.reduce((sum: number, y: any) => sum + y.valueEUR, 0),
+    distinct: activity.distinctBuyers,
+  };
+  const buyers = activity.topBuyers.map((b: any) => ({
+    ...b,
+    href: buyersWithPages.has(b.nif) ? `/adjudicantes/${b.nif}/` : undefined,
+  }));
+  const inUnit = {
+    valor: `Soma do preço contratual, em euros, ${ofContracts(whole.count)}`,
+    contratos: `Número de contratos, num total de ${formatCount(whole.count)},`,
+  };
+  return { name, supplied, whole, buyers, inUnit, chart: { subject: `${name} (NIF ${nif})`, stamp: baseStamp, file: `entidade-${nif}` } };
+}
+const { supplied, inUnit, chart } = supplierOf(ENTITY);
 const MEASURE_ORDER: Measure[] = ["valor", "contratos"];
 const years = {
   ...chart,
@@ -111,38 +118,52 @@ const years = {
     ] as const,
   })),
 };
-const shares = {
-  ...chart,
-  id: "adj",
-  title: "Adjudicantes",
-  extent: `os ${SHARE_ITEMS} com maior valor e os restantes`,
-  unit: "um adjudicante, ou os restantes em conjunto",
-  views: MEASURE_ORDER.map((measure) => ({
-    measure,
-    ...shareRows(buyers, whole, measure, {
-      key: "adjudicante",
-      label: "Adjudicante",
-      rest: (n) => (n === 1 ? "Outro adjudicante" : `Outros ${formatCount(n)} adjudicantes`),
-    }),
-    sentence:
-      `${inUnit[measure]} em que a entidade ${entity.canonicalName} é fornecedora, por adjudicante.` +
-      (measure === "contratos" ? " Os adjudicantes são os mesmos: a escolha é feita pelo valor." : ""),
-    filter: `Os ${SHARE_ITEMS} adjudicantes com maior valor, um a um; os restantes numa só linha.`,
-    order: "Do maior valor para o menor; os restantes no fim",
-    legend: [
-      { mark: "serie", label: measure === "valor" ? "parte do valor" : "parte dos contratos" },
-      { mark: "segundo", label: "restantes, em conjunto" },
-    ] as const,
-  })),
-};
+/** The words follow the rows: the others are named only when they have a line. */
+function buyerShares(nif: string, id: string) {
+  const { name, whole, buyers, inUnit, chart } = supplierOf(nif);
+  const everyone = whole.distinct <= SHARE_ITEMS;
+  return {
+    ...chart,
+    id,
+    title: "Adjudicantes",
+    extent: everyone ? (whole.distinct === 1 ? "um só adjudicante" : `todos os ${whole.distinct}`) : `os ${SHARE_ITEMS} com maior valor e os restantes`,
+    unit: everyone ? "um adjudicante" : "um adjudicante, ou os restantes em conjunto",
+    views: MEASURE_ORDER.map((measure) => ({
+      measure,
+      ...shareRows(buyers, whole, measure, {
+        key: "adjudicante",
+        label: "Adjudicante",
+        rest: (n) => (n === 1 ? "Outro adjudicante" : `Outros ${formatCount(n)} adjudicantes`),
+      }),
+      sentence:
+        `${inUnit[measure]} em que a entidade ${name} é fornecedora, por adjudicante.` +
+        (measure === "contratos" && !everyone ? " Os adjudicantes são os mesmos: a escolha é feita pelo valor." : ""),
+      filter: everyone
+        ? "Nenhum. Todos os adjudicantes, um a um."
+        : `Os ${SHARE_ITEMS} adjudicantes com maior valor, um a um; os restantes numa só linha.`,
+      order: `Do maior valor para o menor${everyone ? "" : "; os restantes no fim"}`,
+    })),
+  };
+}
+const shares = buyerShares(ENTITY, "adj");
 /** The same charts when only the count is asked: one view, so no switch. */
 const countOnly = <V extends { measure: Measure }>(views: V[]) => views.filter((v) => v.measure === "contratos");
 const yearCounts = { ...years, id: "anos-contagem", views: countOnly(years.views) };
 const shareCounts = { ...shares, id: "adj-contagem", views: countOnly(shares.views) };
+/** Published entities at the edges of the rules. */
+const EDGES = [
+  ["511025971", "Um só adjudicante, a zero euros"],
+  ["504134353", "Um adjudicante com valor negativo"],
+  ["500851875", "O sexto adjudicante, a zero euros"],
+] as const;
+const edges = EDGES.map(([nif, title]) => ({ title, chart: buyerShares(nif, `adj-${nif}`) }));
+const lastEdge = edges.at(-1)!.chart;
+const edgeCounts = { ...lastEdge, id: `${lastEdge.id}-contagem`, views: countOnly(lastEdge.views) };
 const PATTERNS = [
   { mark: "serie", label: "Série: contratos da entidade" },
   { mark: "parcial", label: "Barra vazia: ano ou mês incompleto" },
   { mark: "segundo", label: "Segundo tom: restantes, em conjunto" },
+  { mark: "vazia", label: "Calha sem barra: zero ou menos" },
   { mark: "cargo", label: "Faixa com contorno contínuo: cargo público" },
   { mark: "ligacao", label: "Riscas com contorno tracejado: ligação declarada" },
   { mark: "riscas", label: "Riscas: consulta prévia" },
@@ -372,6 +393,31 @@ const PALETTE = [
           <h4 class="ds-titulo">Só com contagens</h4>
           <YearBars {...yearCounts} group={suffix} />
           <ShareBars {...shareCounts} group={suffix} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="casos-limite">
+    <h2>Casos-limite</h2>
+    <p class="texto">
+      Entidades publicadas com poucos adjudicantes, ou com um adjudicante cujo valor líquido é zero ou negativo.
+      Mostram-se os {SHARE_ITEMS} adjudicantes com maior valor, os mesmos nas duas medidas;
+      havendo mais, os restantes ficam numa só linha. Uma linha a zero ou menos fica sem barra e sem percentagem:
+      as partes são da soma das linhas acima de zero.
+    </p>
+    <div class="amostras">
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          {edges.map(({ title, chart }) => (
+            <>
+              <h4 class="ds-titulo">{title}</h4>
+              <ShareBars {...chart} group={suffix} />
+            </>
+          ))}
+          <h4 class="ds-titulo">O mesmo, só com contagens</h4>
+          <ShareBars {...edgeCounts} group={suffix} />
         </div>
       ))}
     </div>

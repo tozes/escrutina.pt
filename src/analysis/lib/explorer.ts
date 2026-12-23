@@ -110,25 +110,26 @@ export const SHARE_ITEMS = 5;
 const REST_KEY = "outros";
 
 /**
- * The largest parts by value and the others together. The selection does not
- * follow the measure: the same names answer both questions.
+ * The largest parts by value, whatever their sign, and all the others in one
+ * row. The selection does not follow the measure: the same names answer both
+ * questions.
  *
- * Corrections can leave a part at zero or below. It keeps its own row with its
- * net value and no share: shares are of the sum of the rows above zero. The
- * others get a row only when their joint net is above zero.
+ * Corrections can leave a row, or the others together, at zero or below. It
+ * keeps its net value and has no share: shares are of the sum of the rows above
+ * zero.
  */
 export function shareRows(
   parts: readonly Part[],
   whole: Amount & { distinct: number },
   measure: Measure,
   noun: { key: string; label: string; rest: (n: number) => string },
-): { columns: OpenColumn[]; rows: ShareRow[] } {
+): { columns: OpenColumn[]; rows: ShareRow[]; legend: { mark: Mark; label: string }[] } {
   // Money is summed in cents.
   const unit = measure === "valor" ? 100 : 1;
   const sum = (values: readonly number[]) => values.reduce((n, v) => n + Math.round(v * unit), 0) / unit;
   const known = [...parts]
     .sort((a, b) => b.valueEUR - a.valueEUR || a.name.localeCompare(b.name, "pt") || (a.nif < b.nif ? -1 : 1))
-    .map((part, i) => ({ ...part, value: amount(part, measure), top: i < SHARE_ITEMS }));
+    .map((part) => ({ ...part, value: amount(part, measure) }));
 
   // Parts that were not given are known only by their number and joint net.
   const unknown = whole.distinct - known.length;
@@ -137,7 +138,8 @@ export function shareRows(
   if (unknown === 0 && net !== 0) throw new Error("gráfico: as partes não fecham o total");
   if (measure === "contratos" && net < 0) throw new Error("gráfico: as partes passam o total");
 
-  const listed = [...known.filter((p) => p.top && p.value > 0), ...known.filter((p) => p.value <= 0)];
+  const listed = known.slice(0, SHARE_ITEMS);
+  const unlisted = whole.distinct - listed.length;
   const others = sum([amount(whole, measure), -sum(listed.map((p) => p.value))]);
   const total = sum([...listed.map((p) => p.value), others].filter((v) => v > 0));
   const row = (key: string, name: string, nif: string | null, value: number, href?: string): ShareRow => {
@@ -152,7 +154,7 @@ export function shareRows(
     };
   };
   const rows = listed.map((p) => row(p.nif, p.name, p.nif, p.value, p.href));
-  if (others > 0) rows.push(row(REST_KEY, noun.rest(whole.distinct - listed.length), null, others));
+  if (unlisted > 0) rows.push(row(REST_KEY, noun.rest(unlisted), null, others));
 
   return {
     columns: [
@@ -162,13 +164,23 @@ export function shareRows(
       { key: "parte", label: measure === "valor" ? "Parte do valor" : "Parte dos contratos", type: "share" },
     ],
     rows,
+    legend: shareLegend(rows, measure),
   };
+}
+
+/** Only what these rows draw. */
+function shareLegend(rows: readonly ShareRow[], measure: Measure): { mark: Mark; label: string }[] {
+  const legend: { mark: Mark; label: string }[] = [];
+  if (rows.some((r) => !r.rest && r.value > 0)) legend.push({ mark: "serie", label: measure === "valor" ? "parte do valor" : "parte dos contratos" });
+  if (rows.some((r) => r.rest)) legend.push({ mark: "segundo", label: "restantes, em conjunto" });
+  if (rows.some((r) => r.value <= 0)) legend.push({ mark: "vazia", label: "sem barra: zero ou menos" });
+  return legend;
 }
 
 /* ──────────── Frame ──────────── */
 
 /** Every way a mark may be drawn. There is no colour to choose. */
-export const MARKS = ["serie", "parcial", "segundo", "cargo", "ligacao", "riscas", "pontos", "referencia"] as const;
+export const MARKS = ["serie", "parcial", "segundo", "vazia", "cargo", "ligacao", "riscas", "pontos", "referencia"] as const;
 export type Mark = (typeof MARKS)[number];
 
 interface ViewText {

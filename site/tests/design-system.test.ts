@@ -11,7 +11,7 @@ import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import corrected from "../../datasets/rollups/empresas/504134353.json";
 import { shareRows, yearRows, type Part } from "../../src/analysis/lib/explorer";
 import { field } from "../../src/analysis/lib/person-guard";
-import { formatExactEUR, formatShare } from "../src/lib/ui";
+import { formatExactEUR, formatShare, ofContracts } from "../src/lib/ui";
 
 const SRC = join(import.meta.dir, "../src");
 const stamp = { sources: ["EpT", "BASE"], date: "2026-12-16", until: "2026-12-05" };
@@ -172,7 +172,7 @@ describe("design system: charts", () => {
     ["512073821", [["600012662", 191.55], ["600085902", 0], ["600087018", 0]], [100, 0, 0]],
     ["511025971", [["671001310", 0]], [0]],
     ["504134353", [["505120151", 180000], ["600078299", 48375], ["501157280", -190488.5]], [(180000 / 228375) * 100, (48375 / 228375) * 100, 0]],
-    ["500851875", [["600037100", 75000], ["500051070", 75000], ["503148768", 35603.89], ["501621288", 32624.02], ["501617582", 6000], ["509540716", 0]], null],
+    ["500851875", [["600037100", 75000], ["500051070", 75000], ["503148768", 35603.89], ["501621288", 32624.02], ["501617582", 6000], ["outros", 0]], null],
   ] as const)("shares of published entity %s: a buyer at zero or below is drawn, tabled and exported once", async (nif, rows, widths) => {
     const read = await readShares(nif, "valor");
     expect(read.plot).toEqual(rows as any);
@@ -181,7 +181,7 @@ describe("design system: charts", () => {
     if (widths) expect(read.widths).toEqual(widths.map((w) => expect.closeTo(w, 9)));
     rows.forEach(([key, value], i) => {
       if (value > 0) return;
-      const { name } = read.buyers.find((b) => b.nif === key)!;
+      const name = key === "outros" ? "Outros 1" : read.buyers.find((b) => b.nif === key)!.name;
       expect(read.tips[i]).toBe(`${name} · ${formatExactEUR(value)} · —`);
       expect(read.html).toContain(`<span class="g-nome">${name} · ${formatExactEUR(value)}</span>`);
       expect(read.widths[i]).toBe(0);
@@ -189,11 +189,24 @@ describe("design system: charts", () => {
     expect(read.html.includes("Nenhum valor acima de zero")).toBe(nif === "511025971");
   });
 
-  test("shares of every published entity: drawing, table and file have the same rows", async () => {
+  test.each([
+    ["500851875", ["600037100", "500051070", "503148768", "501621288", "501617582", "outros"]],
+    ["503122165", ["509822932", "501510150", "503767336", "501626123", "509822940", "outros"]],
+    ["511025971", ["671001310"]],
+    ["504134353", ["505120151", "600078299", "501157280"]],
+  ])("shares of published entity %s name the same buyers in both measures", async (nif, keys) => {
+    for (const measure of measures) {
+      const { plot, table, csv } = await readShares(nif, measure);
+      for (const rows of [plot, table, csv]) expect(rows.map(([key]) => key)).toEqual(keys);
+    }
+  });
+
+  test("shares of every published entity: drawing, table and file have the same rows, and both measures the same names", async () => {
     let checked = 0;
     for (const file of readdirSync(ENTITIES)) {
       const nif = file.replace(".json", "");
       if (!activityOf(nif).buyers.length) continue;
+      const named: string[][] = [];
       for (const measure of measures) {
         const { html, plot, table, csv, widths, total } = await readShares(nif, measure);
         const at = `${nif} ${measure}`;
@@ -206,11 +219,21 @@ describe("design system: charts", () => {
         // Nobody is left out, and nobody is counted twice.
         const others = Number(html.match(/>Outros (\d+)</)?.[1] ?? 0);
         expect([at, plot.filter(([key]) => key !== "outros").length + others]).toEqual([at, total]);
+        expect([at, plot.length]).toEqual([at, Math.min(total, 6)]);
+        named.push(plot.map(([key]) => key));
         checked++;
       }
+      expect([nif, named[1]]).toEqual([nif, named[0]]);
     }
     expect(checked).toBeGreaterThan(3000);
   }, 120_000);
+
+  test("counts agree in number", async () => {
+    expect([0, 1, 2, 12345].map(ofContracts)).toEqual(["dos 0 contratos", "do 1 contrato", "dos 2 contratos", "dos 12\u00a0345 contratos"]);
+    const { html } = await readShares("511025971", "valor");
+    expect(html).toMatch(/<strong[^>]*>1 linha<\/strong>, é um ano/);
+    expect(await render("ShareBars", shares)).toMatch(/<strong[^>]*>6 linhas<\/strong>, cada uma é um ano/);
+  });
 
   test("a share below the decimal shown is said to be small, not zero", () => {
     expect([0, 0.0004, 0.0005, 1 / 364, null].map(formatShare)).toEqual(["0%", "<\u00a00,1%", "0,1%", "0,3%", "—"]);

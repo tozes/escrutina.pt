@@ -131,17 +131,43 @@ describe("chart rows: corrections below zero", () => {
     ]);
   });
 
-  test("the others are those not listed, and get a row only with a joint net above zero", () => {
+  test("the others keep one row with their joint net, whatever its sign", () => {
     const parts = [60, 50, 40, 30, 20, 10, -1].map((v, i) => part(`50000000${i}`, `N${i}`, 1, v));
-    const rest = (distinct: number, valueEUR: number) => shareRows(parts, { count: distinct, valueEUR, distinct }, "valor", noun).rows.slice(5);
-    const below = ["500000006", -1, null];
-    // The sixth alone; with two not given that add 5, lose 4, cancel it or pass it.
-    expect(summary(rest(7, 209))).toEqual([below, ["outros", 10, 10 / 210]]);
-    expect(summary(rest(9, 214))).toEqual([below, ["outros", 15, 15 / 215]]);
-    expect(summary(rest(9, 205))).toEqual([below, ["outros", 6, 6 / 206]]);
-    expect(rest(7, 209).at(-1)!.cells.adjudicante).toBe("Outros 1");
-    expect(rest(9, 205).at(-1)!.cells.adjudicante).toBe("Outros 3");
-    for (const valueEUR of [199, 190]) expect(summary(rest(9, valueEUR))).toEqual([below]);
+    const rest = (distinct: number, valueEUR: number) => {
+      const { rows } = shareRows(parts, { count: distinct, valueEUR, distinct }, "valor", noun);
+      expect(rows.slice(0, 5).map((r) => r.key)).toEqual(parts.slice(0, 5).map((p) => p.nif));
+      return rows.slice(5).map((r) => [r.cells.adjudicante, r.value, r.share]);
+    };
+    // The sixth and the negative one; with two not given that add 5, lose 4, cancel them or pass them.
+    expect(rest(7, 209)).toEqual([["Outros 2", 9, 9 / 209]]);
+    expect(rest(9, 214)).toEqual([["Outros 4", 14, 14 / 214]]);
+    expect(rest(9, 205)).toEqual([["Outros 4", 5, 5 / 205]]);
+    expect(rest(9, 200)).toEqual([["Outros 4", 0, null]]);
+    expect(rest(9, 190)).toEqual([["Outros 4", -10, null]]);
+  });
+
+  test("13 buyers, 10 given, 2 above zero: five and the other 8, in both measures", () => {
+    const parts = Array.from({ length: 10 }, (_, i) => part(`50000000${i}`, `N${i}`, 1, i < 2 ? 100 : 0));
+    const five = parts.slice(0, 5).map((p) => p.nif);
+    for (const measure of ["valor", "contratos"] as const) {
+      const { rows } = shareRows(parts, { count: 13, valueEUR: 200, distinct: 13 }, measure, noun);
+      expect(rows.map((r) => r.key)).toEqual([...five, "outros"]);
+      expect(rows[5]).toMatchObject(measure === "valor" ? { value: 0, share: null } : { value: 8, share: 8 / 13 });
+      expect(rows[5]!.cells.adjudicante).toBe("Outros 8");
+    }
+  });
+
+  test("the legend names only what the rows draw", () => {
+    const labels = (values: number[], distinct: number, valueEUR: number, measure: "valor" | "contratos" = "valor") =>
+      shareRows(values.map((v, i) => part(`50000000${i}`, `N${i}`, 1, v)), { count: distinct, valueEUR, distinct }, measure, noun)
+        .legend.map((l) => l.label);
+    const [own, rest, none] = ["parte do valor", "restantes, em conjunto", "sem barra: zero ou menos"] as const;
+    expect(labels([5, 4], 2, 9)).toEqual([own]);
+    expect(labels([5, 4], 3, 10)).toEqual([own, rest]);
+    expect(labels([5, -4], 2, 1)).toEqual([own, none]);
+    expect(labels([5, 4], 3, 9)).toEqual([own, rest, none]);
+    expect(labels([0], 1, 0)).toEqual([none]);
+    expect(labels([0], 1, 0, "contratos")).toEqual(["parte dos contratos"]);
   });
 });
 

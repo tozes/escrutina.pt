@@ -20,6 +20,8 @@ const box = { x: 0.75, y: 0.75, width: 20.5, height: 10.5 };
           {mark === "serie" && <rect class="g-serie" x="5" y="0" width="12" height="12" />}
           {mark === "parcial" && <rect class="g-contorno" x="5.75" y="0.75" width="10.5" height="10.5" />}
           {mark === "segundo" && <rect class="g-segundo" x="5" y="0" width="12" height="12" />}
+          {/* The empty rail of ShareBars. */}
+          {mark === "vazia" && <rect class="g-faixa" x="0.75" y="2.75" width="20.5" height="6.5" />}
           {mark === "cargo" && <rect class="g-faixa" {...box} />}
           {mark === "referencia" && <line class="g-referencia" x1="0" y1="6" x2="22" y2="6" />}
           {(mark === "ligacao" || mark === "riscas" || mark === "pontos") && (

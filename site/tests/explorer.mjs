@@ -1048,6 +1048,79 @@ async function checkTipAfterFocus(size) {
   await s.context.close();
 }
 
+/** Published entities at the edges of the share rules, worked out here from their files. */
+const EDGES = ["511025971", "504134353", "500851875"].map((nif) => {
+  const { activity } = JSON.parse(readFileSync(join(ROOT, `datasets/rollups/empresas/${nif}.json`), "utf8"));
+  const five = activity.topBuyers.toSorted((a, b) => b.valueEUR - a.valueEUR || a.name.localeCompare(b.name, "pt")).slice(0, 5);
+  const others = activity.distinctBuyers - five.length;
+  const rows = (key) => {
+    const whole = cents(activity.perYear.reduce((sum, y) => sum + y.supplier[key], 0));
+    return [...five.map((b) => [b.nif, b[key]]), ...(others ? [["outros", cents(whole - five.reduce((sum, b) => sum + b[key], 0))]] : [])];
+  };
+  return { nif, others, contracts: activity.perYear.reduce((sum, y) => sum + y.supplier.count, 0), rows };
+});
+
+async function checkEdgeCases(size, theme) {
+  const s = await session(size, theme, { permissions: ["clipboard-read", "clipboard-write"] });
+  const { page, label } = s;
+  await s.open("/design/");
+  const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  for (const [suffix] of EXAMPLES) {
+    const charts = [...EDGES.map((e) => ({ ...e, id: `g-adj-${e.nif}-${suffix}`, measures: MEASURES })),
+      { ...EDGES[2], id: `g-adj-${EDGES[2].nif}-contagem-${suffix}`, measures: MEASURES.slice(1) }];
+    for (const { nif, id, others, contracts, rows, measures } of charts) {
+      const named = [];
+      check(`${label} ${id}: seletor`, (await page.locator(`#${id} [data-escolhe-medida]`).count()) === (measures.length > 1 ? 2 : 0));
+      for (const [measure, key, column] of measures) {
+        const at = `${label} ${id} ${measure}`;
+        const wanted = rows(key);
+        if (measures.length > 1) await page.locator(`#${id} [data-escolhe-medida=${measure}]`).click();
+        if (!(await page.locator(`#${id} details`).evaluate((e) => e.open))) await page.locator(`#${id} summary`).click();
+        await page.waitForFunction((wantedId) => new URL(location.href).searchParams.getAll("gt").includes(wantedId), id);
+        const now = await marksIn(page, id);
+        const pairs = (all) => all.map((r) => [r.nif || "outros", Number(r[column])]);
+        named.push(now.marks.map((m) => m.key));
+        check(`${at}: marcas = dados publicados`, same(now.marks.map((m) => [m.key, m.value]), wanted), now.marks);
+        check(`${at}: tabela = marcas`, same(pairs(now.table), wanted), now.table);
+        const positive = wanted.reduce((sum, [, v]) => sum + Math.max(v, 0), 0);
+        check(`${at}: barras em proporção, nenhuma a zero ou menos`, now.marks.every((m) =>
+          Math.abs(m.size - (m.value > 0 ? m.value / positive : 0)) < 0.0002), now.marks);
+        check(`${at}: a dica diz o que a tabela mostra`, now.marks.every((m, i) =>
+          [now.shown[i][0], now.shown[i][2], now.shown[i][3]].every((cell) => m.tip.includes(cell))), [now.marks, now.shown]);
+        const legend = [
+          wanted.some(([k, v]) => k !== "outros" && v > 0) && (measure === "valor" ? "parte do valor" : "parte dos contratos"),
+          others > 0 && "restantes, em conjunto",
+          wanted.some(([, v]) => v <= 0) && "sem barra: zero ou menos",
+        ].filter(Boolean);
+        check(`${at}: legenda só do que há`, same(now.legend, legend), now.legend);
+
+        await page.locator(`#${id} [data-exportar]:visible`).click();
+        const dialog = page.locator(`#${id} dialog`);
+        const words = `${await page.locator(`#${id} figcaption`).innerText()} ${await dialog.innerText()}`;
+        check(`${at}: restantes só quando os há`, words.includes("restantes") === others > 0, words);
+        check(`${at}: linhas no singular e no plural`, words.includes(wanted.length === 1 ? "1 linha, é um" : `${wanted.length} linhas, cada uma é um`), words);
+        check(`${at}: contratos no singular e no plural`, !/\b1 contratos/.test(words) &&
+          (measure !== "valor" || words.includes(contracts === 1 ? "do 1 contrato " : `dos ${contracts} contratos `)), words);
+        const file = await download(page, () => dialog.getByRole("button", { name: "Descarregar CSV" }).click());
+        check(`${at}: CSV = marcas`, file.name.includes(nif) && same(pairs(parseCsv(file.bytes.toString("utf8"))), wanted), file.name);
+        await dialog.getByRole("button", { name: "Voltar ao gráfico" }).click();
+        await page.locator(`#${id} [data-copiar-ligacao]`).click();
+        await page.locator(`#${id}`).getByRole("button", { name: "Ligação copiada" }).waitFor();
+        const link = new URL(await page.evaluate(() => navigator.clipboard.readText()));
+        check(`${at}: ligação`, link.hash === `#${id}` && link.searchParams.getAll("gt").includes(id), link.href);
+        await page.locator(`#${id}`).getByRole("button", { name: "Copiar ligação" }).waitFor();
+      }
+      check(`${label} ${id}: os mesmos nomes nas medidas`, named.every((keys) => same(keys, named[0])), named);
+    }
+    const contrast = await page.evaluate(contrastReport);
+    check(`${label} casos-limite ${suffix}: contraste`, contrast.low.length === 0, contrast.low);
+    const overflow = await page.evaluate(overflowReport);
+    check(`${label} casos-limite ${suffix}: nada sai do ecrã`, overflow.page <= 0 && overflow.out.length === 0, overflow);
+  }
+  await page.locator("#casos-limite").screenshot({ path: join(CAPTURES, `casos-limite-${size}-${theme}.png`) });
+  await s.context.close();
+}
+
 /** A chart that asks one question has no switch, and nothing else missing. */
 async function checkSingleMeasure(size) {
   const s = await session(size, "dark");
@@ -1090,11 +1163,11 @@ async function checkSingleMeasure(size) {
 async function checkChartAddress(size) {
   const s = await session(size, "light", { permissions: ["clipboard-read", "clipboard-write"] });
   const { page, label } = s;
-  const pressed = () => page.locator("[data-escolhe-medida][aria-pressed=true]").evaluateAll((all) => all.map((e) => e.dataset.escolheMedida).join());
+  const pressed = () => page.locator("#graficos [data-escolhe-medida][aria-pressed=true]").evaluateAll((all) => all.map((e) => e.dataset.escolheMedida).join());
   const tables = () => page.locator("details[open]").evaluateAll((all) => all.map((e) => e.closest("figure").id).join());
   const until = (probe, value) => page.waitForFunction(([kind, wanted]) => {
     const all = kind === "gt" ? [...document.querySelectorAll("details[open]")].map((e) => e.closest("figure").id)
-      : [...document.querySelectorAll("[data-escolhe-medida][aria-pressed=true]")].map((e) => e.dataset.escolheMedida);
+      : [...document.querySelectorAll("#graficos [data-escolhe-medida][aria-pressed=true]")].map((e) => e.dataset.escolheMedida);
     return all.join() === wanted;
   }, [probe, value], { timeout: 3000 }).catch(() => {});
   const VALUE = "valor,valor,valor,valor";
@@ -1279,6 +1352,7 @@ try {
       await checkHomonyms(size, theme);
       await checkLateRead(size, theme);
       await checkChartRows(size, theme);
+      await checkEdgeCases(size, theme);
     }
     await checkLegacyRoutes(size);
     await checkTheme(size);

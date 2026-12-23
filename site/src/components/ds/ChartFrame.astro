@@ -70,7 +70,7 @@ const table = (v: (typeof views)[number]) =>
           {v.measure && <div><dt>Medida</dt><dd>{MEASURES[v.measure as Measure].label}</dd></div>}
           <div><dt>Filtros</dt><dd>{v.filter}</dd></div>
           <div><dt>Ordem</dt><dd>{v.order}</dd></div>
-          <div><dt>Linhas</dt><dd><strong>{v.count}</strong>, cada uma é {unit}</dd></div>
+          <div><dt>Linhas</dt><dd><strong>{v.count}</strong>, {v.rows.length > 1 && "cada uma "}é {unit}</dd></div>
           <div><dt>Colunas</dt><dd>{v.columns.map((c) => c.label).join(", ")}, fonte e datas</dd></div>
           <div><dt>Ficheiro</dt><dd class="mono">{v.file}.csv</dd></div>
         </dl>
