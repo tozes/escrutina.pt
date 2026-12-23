@@ -6,15 +6,21 @@
  */
 import Base from "../layouts/Base.astro";
 import DataTable from "../components/ds/DataTable.astro";
+import ChartLegend from "../components/ds/ChartLegend.astro";
 import Disclaimer from "../components/ds/Disclaimer.astro";
 import FilterChip from "../components/ds/FilterChip.astro";
+import Icon from "../components/ds/Icon.astro";
 import IdPill from "../components/ds/IdPill.astro";
 import LinkKindTag from "../components/ds/LinkKindTag.astro";
+import Logo from "../components/ds/Logo.astro";
 import Note from "../components/ds/Note.astro";
+import ShareBars from "../components/ds/ShareBars.astro";
 import SourceStamp from "../components/ds/SourceStamp.astro";
 import StatPanel from "../components/ds/StatPanel.astro";
 import Tabs from "../components/ds/Tabs.astro";
 import TypeBadge from "../components/ds/TypeBadge.astro";
+import YearBars from "../components/ds/YearBars.astro";
+import { SHARE_ITEMS, shareRows, yearRows, type Measure } from "../../../src/analysis/lib/explorer";
 import {
   field,
   linkLabel,
@@ -22,7 +28,8 @@ import {
   type ProtectedRow,
   type Stamp,
 } from "../../../src/analysis/lib/person-guard";
-import { getEmpresaRollup, getPoliticoRollup, getSiteStats } from "../lib/data";
+import { adjudicantesWithPages, getEmpresaRollup, getPoliticoRollup, getSiteStats } from "../lib/data";
+import { ICONS, type IconName } from "../lib/icons";
 import { baseContractUrl, formatCount } from "../lib/ui";
 
 const HOLDER = 5204;
@@ -68,6 +75,76 @@ const contracts = site.feeds.recentTrackedContracts.slice(0, 6).map((c: any) => 
   },
   hrefs: { id: baseContractUrl(c.contractId), supplier: `/empresas/${c.companyNif}/` },
 }));
+
+const supplied = entity.activity.perYear.map((y: any) => ({ year: y.year, ...y.supplier }));
+const whole = {
+  count: supplied.reduce((sum: number, y: any) => sum + y.count, 0),
+  valueEUR: supplied.reduce((sum: number, y: any) => sum + y.valueEUR, 0),
+  distinct: entity.activity.distinctBuyers,
+};
+const buyersWithPages = adjudicantesWithPages();
+const buyers = entity.activity.topBuyers.map((b: any) => ({
+  ...b,
+  href: buyersWithPages.has(b.nif) ? `/adjudicantes/${b.nif}/` : undefined,
+}));
+const chart = { subject: `${entity.canonicalName} (NIF ${ENTITY})`, stamp: baseStamp, file: `entidade-${ENTITY}` };
+const inUnit = {
+  valor: `Soma do preço contratual, em euros, dos ${formatCount(whole.count)} contratos`,
+  contratos: `Número de contratos, num total de ${formatCount(whole.count)},`,
+};
+const MEASURE_ORDER: Measure[] = ["valor", "contratos"];
+const years = {
+  ...chart,
+  id: "anos",
+  title: "Contratos por ano",
+  extent: `${firstYear}–${lastYear}`,
+  unit: "um ano de assinatura",
+  views: MEASURE_ORDER.map((measure) => ({
+    measure,
+    ...yearRows(supplied, [firstYear, lastYear], measure, site.corpus.lastContractDate),
+    sentence: `${inUnit[measure]} em que a entidade ${entity.canonicalName} é fornecedora, por ano de assinatura.`,
+    filter: "Nenhum. Todos os anos do período, também os que não têm contratos.",
+    order: "Do ano mais antigo para o mais recente",
+    legend: [
+      { mark: "serie", label: measure === "valor" ? "preço contratual no ano" : "contratos no ano" },
+      { mark: "parcial", label: `${lastYear}: ano incompleto` },
+    ] as const,
+  })),
+};
+const shares = {
+  ...chart,
+  id: "adj",
+  title: "Adjudicantes",
+  extent: `os ${SHARE_ITEMS} com maior valor e os restantes`,
+  unit: "um adjudicante, ou os restantes em conjunto",
+  views: MEASURE_ORDER.map((measure) => ({
+    measure,
+    ...shareRows(buyers, whole, measure, {
+      key: "adjudicante",
+      label: "Adjudicante",
+      rest: (n) => (n === 1 ? "Outro adjudicante" : `Outros ${formatCount(n)} adjudicantes`),
+    }),
+    sentence:
+      `${inUnit[measure]} em que a entidade ${entity.canonicalName} é fornecedora, por adjudicante.` +
+      (measure === "contratos" ? " Os adjudicantes são os mesmos: a escolha é feita pelo valor." : ""),
+    filter: `Os ${SHARE_ITEMS} adjudicantes com maior valor, um a um; os restantes numa só linha.`,
+    order: "Do maior valor para o menor; os restantes no fim",
+    legend: [
+      { mark: "serie", label: measure === "valor" ? "parte do valor" : "parte dos contratos" },
+      { mark: "segundo", label: "restantes, em conjunto" },
+    ] as const,
+  })),
+};
+const PATTERNS = [
+  { mark: "serie", label: "Série: contratos da entidade" },
+  { mark: "parcial", label: "Barra vazia: ano ou mês incompleto" },
+  { mark: "segundo", label: "Segundo tom: restantes, em conjunto" },
+  { mark: "cargo", label: "Faixa com contorno contínuo: cargo público" },
+  { mark: "ligacao", label: "Riscas com contorno tracejado: ligação declarada" },
+  { mark: "riscas", label: "Riscas: consulta prévia" },
+  { mark: "pontos", label: "Pontos: outros procedimentos" },
+  { mark: "referencia", label: "Traço interrompido: referência" },
+] as const;
 
 const THEMES = [
   ["dark", "escuro", "Tema escuro"],
@@ -140,6 +217,8 @@ const PALETTE = [
           <p style="margin: 16px 0 0; font: 24px var(--slab);">Declarações e contratos</p>
           <p style="margin: 4px 0;">Texto corrido, com um termo pesquisado: <mark class="ds-termo">orquestra</mark>.</p>
           <p class="mono" style="margin: 0;">0123456789 · 2012–2026</p>
+          <p style="margin: 16px 0 4px;"><Logo /></p>
+          <p class="amostra-linha">{(Object.keys(ICONS) as IconName[]).map((icon) => <Icon name={icon} />)}</p>
         </div>
       ))}
     </div>
@@ -264,6 +343,44 @@ const PALETTE = [
               />
             </section>
           </Tabs>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="graficos">
+    <h2>Gráficos</h2>
+    <p class="texto">
+      Cada gráfico diz de quem são os números, em que unidade, de que fonte e até que data. As barras, a dica,
+      a tabela e o ficheiro têm as mesmas linhas. A medida vale para todos os gráficos do mesmo exemplo e fica
+      no endereço.
+    </p>
+    <p class="texto">
+      Passe o rato ou toque no gráfico para ler um valor. No teclado, o gráfico é uma só paragem: as setas
+      percorrem as barras, Home e End vão aos extremos e Escape fecha.
+    </p>
+    <div class="amostras">
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <YearBars {...years} group={suffix} />
+          <ShareBars {...shares} group={suffix} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="padroes">
+    <h2>Padrões</h2>
+    <p class="texto">
+      Os gráficos usam tinta, cinzentos e padrões. O que muda de sentido muda de desenho, nunca só de tom, e
+      o amarelo só marca o valor que está a ser lido.
+    </p>
+    <div class="amostras">
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <div class="ds-cartao"><ChartLegend id={`padroes-${suffix}`} items={PATTERNS} /></div>
         </div>
       ))}
     </div>

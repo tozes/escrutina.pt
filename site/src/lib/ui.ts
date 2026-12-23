@@ -76,6 +76,11 @@ export function formatPct(fraction: number | null | undefined): string {
   }).format(fraction);
 }
 
+/** One decimal; a part too small for it is said to be small, not zero. */
+export function formatShare(share: number | null | undefined): string {
+  return share != null && share > 0 && share < 0.0005 ? `<\u00a0${formatPct(0.001)}` : formatPct(share);
+}
+
 export { baseContractUrl, baseEntitySearchUrl } from "../../../src/analysis/lib/base-links.ts";
 
 const MONTHS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];

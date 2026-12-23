@@ -18,6 +18,10 @@ over the committed datasets and findings. Live at https://escrutina.pt
   spacing; `ds.css` styles the shell and controls; `globals.css` holds the page
   bodies not yet migrated. Dark first; light theme via `data-theme`. Fonts are
   self-hosted in `public/fonts/` (OFL).
+- **Charts** (`ds/ChartFrame`, `YearBars`, `ShareBars`): rows come from
+  `../src/analysis/lib/explorer.ts`; marks, tip, table and CSV render those same
+  rows. `scripts/charts.ts` keeps the measure (`?med=`) and the open table
+  (`?gt=<chart id>`) in the address; `scripts/chart-image.ts` draws SVG and PNG.
 - **No money next to a person**: ds components take a `scope`; `person`, `case`
   and `declaration` only accept the typed fields of
   `../src/analysis/lib/person-guard.ts`.

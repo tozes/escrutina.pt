@@ -1,0 +1,20 @@
+---
+/** One measure for every chart of its group. The choice lives in ?med=. */
+import { MEASURES, type Measure } from "../../../../src/analysis/lib/explorer";
+
+interface Props {
+  measures: readonly Measure[];
+}
+
+const { measures } = Astro.props;
+---
+
+<div class="ds-chips g-medida" role="group" aria-label="Medida">
+  {
+    measures.map((measure, i) => (
+      <button type="button" class="ds-chip" aria-pressed={i === 0 ? "true" : "false"} data-escolhe-medida={measure}>
+        {MEASURES[measure].label}
+      </button>
+    ))
+  }
+</div>

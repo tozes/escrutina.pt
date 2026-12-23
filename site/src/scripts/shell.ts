@@ -1,3 +1,4 @@
+import { mountCharts } from "./charts";
 import { mountControls } from "./controls";
 import { mountMenu } from "./menu";
 import { mountOmnibox } from "./omnibox";
@@ -9,3 +10,4 @@ mountTheme(get<HTMLButtonElement>(".tema"));
 mountMenu(get<HTMLButtonElement>(".menu-botao"), get(".nav"));
 mountOmnibox(get("[data-pesquisa]"));
 mountControls();
+mountCharts();

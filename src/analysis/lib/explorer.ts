@@ -1,0 +1,266 @@
+/**
+ * Chart rows of the explorer. One function per chart returns the rows; the
+ * marks, the tip, the table and the CSV are renderings of those same rows.
+ * Ratios stay unrounded: rounding belongs to the text shown, never to a mark.
+ */
+import {
+  isDataDate,
+  isProtected,
+  SOURCES,
+  stampProblem,
+  tableProblem,
+  textProblem,
+  type OpenColumn,
+  type OpenRow,
+  type ProtectedField,
+  type ProtectedRow,
+  type ProtectedScope,
+  type Stamp,
+} from "./person-guard.ts";
+
+/** Order is the order of the switch; the first is the default. */
+export const MEASURES = {
+  valor: { label: "Valor (€)", column: "valor_eur" },
+  contratos: { label: "Contratos", column: "contratos" },
+} as const;
+export type Measure = keyof typeof MEASURES;
+
+const amountColumn = (measure: Measure): OpenColumn =>
+  measure === "valor"
+    ? { key: "valor_eur", label: "Valor (€)", type: "eur" }
+    : { key: "contratos", label: "Contratos", type: "count" };
+
+/** Contracts of an organisation: how many, and their summed price. */
+export interface Amount {
+  count: number;
+  valueEUR: number;
+}
+
+function amount(source: Amount, measure: Measure): number {
+  const { count, valueEUR } = source;
+  if (!Number.isSafeInteger(count) || count < 0) throw new Error("gráfico: contagem inválida");
+  if (!Number.isFinite(valueEUR) || valueEUR < 0) throw new Error("gráfico: valor inválido");
+  return measure === "valor" ? valueEUR : count;
+}
+
+/* ──────────── Years ──────────── */
+
+export interface YearRow extends OpenRow {
+  key: string;
+  value: number;
+  /** The data stops before the end of this year. */
+  partial: boolean;
+}
+
+/** One row per year of the range; a year without contracts is a zero. */
+export function yearRows(
+  series: readonly (Amount & { year: number })[],
+  [from, to]: readonly [number, number],
+  measure: Measure,
+  until: string,
+): { columns: OpenColumn[]; rows: YearRow[] } {
+  if (!Number.isInteger(from) || !Number.isInteger(to) || from > to) throw new Error("gráfico: anos inválidos");
+  if (!isDataDate(until) || until.length !== 10) throw new Error("gráfico: data dos dados inválida");
+  const byYear = new Map(series.map((s) => [s.year, s]));
+  if (byYear.size !== series.length) throw new Error("gráfico: ano repetido");
+  if (series.some(({ year }) => !(year >= from && year <= to))) throw new Error("gráfico: ano fora do intervalo");
+
+  const rows = Array.from({ length: to - from + 1 }, (_, i) => {
+    const year = from + i;
+    const value = amount(byYear.get(year) ?? { count: 0, valueEUR: 0 }, measure);
+    const partial = until < `${year}-12-31`;
+    return {
+      key: String(year),
+      value,
+      partial,
+      cells: {
+        ano: String(year),
+        [MEASURES[measure].column]: value,
+        periodo: partial ? "incompleto" : "completo",
+      },
+    };
+  });
+  return {
+    columns: [
+      { key: "ano", label: "Ano", type: "date" },
+      amountColumn(measure),
+      { key: "periodo", label: "Período", type: "text" },
+    ],
+    rows,
+  };
+}
+
+/* ──────────── Shares of a whole ──────────── */
+
+export interface Part extends Amount {
+  nif: string;
+  name: string;
+  href?: string;
+}
+
+export interface ShareRow extends OpenRow {
+  key: string;
+  value: number;
+  /** Part of the whole, 0 to 1; null when the whole is zero. */
+  share: number | null;
+  rest: boolean;
+}
+
+export const SHARE_ITEMS = 5;
+const REST_KEY = "outros";
+
+/** Sums money in cents, so that the remainder closes the total exactly. */
+function remainder(total: number, shown: readonly number[], measure: Measure): number {
+  const unit = measure === "valor" ? 100 : 1;
+  const left = shown.reduce((sum, v) => sum - Math.round(v * unit), Math.round(total * unit));
+  if (left < 0) throw new Error("gráfico: as partes passam o total");
+  return left / unit;
+}
+
+/**
+ * The largest parts by value and the others together, against the whole. The
+ * selection does not follow the measure: the same names answer both questions.
+ */
+export function shareRows(
+  parts: readonly Part[],
+  whole: Amount & { distinct: number },
+  measure: Measure,
+  noun: { key: string; label: string; rest: (n: number) => string },
+): { columns: OpenColumn[]; rows: ShareRow[] } {
+  const total = amount(whole, measure);
+  const top = [...parts]
+    .sort((a, b) => b.valueEUR - a.valueEUR || a.name.localeCompare(b.name, "pt") || (a.nif < b.nif ? -1 : 1))
+    .slice(0, SHARE_ITEMS);
+  const others = whole.distinct - top.length;
+  if (!Number.isSafeInteger(others) || others < 0) throw new Error("gráfico: total de nomes inválido");
+
+  const row = (key: string, name: string, nif: string | null, value: number, href?: string): ShareRow => {
+    const share = total > 0 ? value / total : null;
+    return {
+      key,
+      value,
+      share,
+      rest: key === REST_KEY,
+      cells: { [noun.key]: name, nif, [MEASURES[measure].column]: value, parte: share },
+      ...(href && { hrefs: { [noun.key]: href } }),
+    };
+  };
+  const rows = top.map((p) => row(p.nif, p.name, p.nif, amount(p, measure), p.href));
+  const left = remainder(total, rows.map((r) => r.value), measure);
+  if (others > 0) rows.push(row(REST_KEY, noun.rest(others), null, left));
+  else if (left > 0) throw new Error("gráfico: as partes não fecham o total");
+
+  return {
+    columns: [
+      { key: noun.key, label: noun.label, type: "text" },
+      { key: "nif", label: "NIF", type: "identifier" },
+      amountColumn(measure),
+      { key: "parte", label: measure === "valor" ? "Parte do valor" : "Parte dos contratos", type: "share" },
+    ],
+    rows,
+  };
+}
+
+/* ──────────── Frame ──────────── */
+
+/** Every way a mark may be drawn. There is no colour to choose. */
+export const MARKS = ["serie", "parcial", "segundo", "cargo", "ligacao", "riscas", "pontos", "referencia"] as const;
+export type Mark = (typeof MARKS)[number];
+
+interface ViewText {
+  /** Absent when the chart answers a single question. */
+  measure?: Measure;
+  /** Whose figures these are, and their unit. */
+  sentence: string;
+  /** What the rows include and leave out, said before the download. */
+  filter: string;
+  order: string;
+  legend: readonly { mark: Mark; label: string }[];
+}
+
+export type ChartProps = {
+  /** Short name: "anos" becomes #g-anos. */
+  id: string;
+  /** Separates independent copies on one page, in ids and in the address. */
+  group?: string;
+  title: string;
+  /** Period or selection, in brackets beside the title. */
+  extent: string;
+  subject: string;
+  stamp: Stamp;
+  /** Start of the name of every file. */
+  file: string;
+  /** What one row is, e.g. "um ano de assinatura". */
+  unit: string;
+} & (
+  | { scope: "organisation"; views: readonly (ViewText & { columns: readonly OpenColumn[]; rows: readonly (OpenRow & { key: string })[] })[] }
+  | { scope: ProtectedScope; views: readonly (ViewText & { columns: readonly ProtectedField[]; rows: readonly (ProtectedRow & { key: string })[] })[] }
+);
+export type ChartView = ChartProps["views"][number];
+
+const blank = (text: unknown) => typeof text !== "string" || !text.trim();
+const repeated = (values: readonly unknown[]) => new Set(values).size !== values.length;
+
+function viewProblem(view: ChartView): string | null {
+  if ([view.sentence, view.filter, view.order].some(blank)) return "texto em falta";
+  if (!view.legend?.length || view.legend.some((l) => blank(l.label) || !MARKS.includes(l.mark))) return "legenda inválida";
+  if (!view.columns?.length || repeated(view.columns.map((c) => c.key))) return "colunas inválidas";
+  if (!view.rows?.length) return "sem linhas";
+  return view.rows.some((r) => blank(r.key)) || repeated(view.rows.map((r) => r.key)) ? "linhas sem chave própria" : null;
+}
+
+/** What a person's chart says, checked by the same guard as its table. */
+function protectedProblem(chart: ChartProps): string | null {
+  const texts = [chart.title, chart.extent, chart.subject, chart.unit];
+  for (const view of chart.views) {
+    if (view.measure) return "medida num gráfico com pessoas";
+    texts.push(view.sentence, view.filter, view.order, ...view.legend.map((l) => l.label));
+    const rows = view.rows.map(({ cells, hrefs }) => ({ cells, ...(hrefs && { hrefs }) }));
+    const problem = tableProblem({ caption: chart.title, empty: chart.title, columns: view.columns, rows });
+    if (problem) return problem;
+  }
+  // An extent may be nothing but years.
+  return texts.map((t) => (/^\d{4}–\d{4}$/.test(t) ? null : textProblem(t))).find(Boolean) ?? null;
+}
+
+export function chartProblem(chart: ChartProps): string | null {
+  const stamp = stampProblem(chart.stamp);
+  if (stamp) return stamp;
+  if ([chart.title, chart.extent, chart.subject, chart.unit].some(blank)) return "texto em falta";
+  if (![chart.id, chart.file, chart.group ?? "x"].every((name) => /^[a-z0-9]+(-[a-z0-9]+)*$/.test(name))) return "nome inválido";
+  if (!chart.views?.length) return "sem linhas";
+  const measures = chart.views.map((v) => v.measure);
+  if (repeated(measures) || (measures.length > 1 && !measures.every((m) => m && Object.hasOwn(MEASURES, m)))) return "medidas inválidas";
+  for (const view of chart.views) {
+    const problem = viewProblem(view);
+    if (problem) return problem;
+  }
+  return isProtected(chart.scope) ? protectedProblem(chart) : null;
+}
+
+export function assertChart(chart: ChartProps): void {
+  const problem = chartProblem(chart);
+  if (problem) throw new Error(`design system: ChartFrame recusado (${problem})`);
+}
+
+/* ──────────── File ──────────── */
+
+/** Quoted when needed; text a spreadsheet would run as a formula is disarmed. */
+function csvField(value: unknown): string {
+  if (value == null) return "";
+  if (typeof value === "number") return String(value);
+  const flat = Array.isArray(value) ? value.flat(Infinity).join(" ") : String(value);
+  const text = /^[=+\-@\t\r]/.test(flat) ? `'${flat}` : flat;
+  return /[",\r\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
+}
+
+/** The rows drawn, in their order; each one carries its source and dates. */
+export function chartCsv(view: ChartView, stamp: Stamp): string {
+  const keys = view.columns.map((c) => c.key);
+  const origin = [stamp.sources.map((s) => SOURCES[s]).join(" · "), stamp.date, stamp.until];
+  const lines = [
+    [...keys, "fonte", "data_dos_dados", "contratos_ate"],
+    ...view.rows.map((r) => [...keys.map((k) => (r.cells as Record<string, unknown>)[k]), ...origin]),
+  ];
+  return lines.map((line) => line.map(csvField).join(",") + "\r\n").join("");
+}

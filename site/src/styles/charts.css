@@ -1,0 +1,104 @@
+/* Charts. Data is ink, grey and pattern; the accent only marks the value being
+   read (ring and year) and never paints a mark. */
+
+.g { position: relative; }
+.g [hidden] { display: none !important; }
+.g-topo { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e2) var(--e3); margin-bottom: var(--e2); }
+.g-topo .ds-titulo { margin: 0; }
+.g-ambito { margin: 0; font: var(--t-legenda)/1.5 var(--mono); letter-spacing: -0.02em; color: var(--tinta2); }
+.g-ambito::before { content: "["; }
+.g-ambito::after { content: "]"; }
+.g-medida { margin: 0 0 0 auto; }
+html:not([data-js]) .g-medida { display: none; }
+.g-frase { max-width: 72ch; margin: 0 0 var(--e3); font-size: var(--t-pequeno); }
+.g-corpo { container-type: inline-size; }
+
+/* ─── Marks ─── */
+
+.g-svg { display: block; overflow: visible; touch-action: pan-y; }
+.g-svg text { font: 12px var(--mono); letter-spacing: -0.02em; fill: var(--tinta2); }
+.g-eixo { stroke: var(--gs); }
+.g-serie { fill: var(--g1); }
+.g-segundo { fill: var(--g2); }
+.g-parcial { fill: var(--sup); stroke: var(--g1); stroke-width: 3; }
+.g-contorno { fill: var(--sup); stroke: var(--g1); stroke-width: 1.5; }
+.g-tracejado { stroke: var(--g1); stroke-width: 1.25; stroke-dasharray: 3 2; }
+.g-faixa { fill: var(--g3); stroke: var(--gs); stroke-width: 1.25; }
+.g-referencia { stroke: var(--g2); stroke-width: 2; stroke-dasharray: 4 3; }
+.g-fundo { fill: var(--sup); }
+.g-risca { stroke: var(--g1); stroke-width: 1.25; }
+.g-ponto { fill: var(--g1); }
+@container (max-width: 460px) {
+  .g-ano[data-alterno] { display: none; }
+}
+
+.g-partes ul { margin: 0; padding: 0; list-style: none; }
+.g-partes li {
+  display: grid; grid-template-columns: minmax(0, 1fr) 62px; gap: 0 var(--e3); align-items: center;
+  padding: var(--e1) 0 var(--e2); font-size: var(--t-pequeno);
+}
+.g-nome { grid-column: 1 / -1; padding: var(--e1) 0; overflow-wrap: break-word; }
+.g-nome a { display: inline-block; min-width: var(--alvo); padding: 12px 0; margin: -4px 0; }
+.g-calha { display: block; width: calc(100% - 2px); margin: 1px; background: var(--g3); box-shadow: 0 0 0 1px var(--gs); }
+.g-parte { text-align: right; font: var(--t-legenda) var(--mono); letter-spacing: -0.02em; white-space: nowrap; }
+
+/* ─── The value being read ─── */
+
+.g-anel { fill: none; stroke: var(--accent); stroke-width: 2.5; }
+.g-anel-tinta { fill: none; stroke: var(--tinta); }
+.g-ano-fundo { fill: var(--accent); }
+.g-svg .g-ano-lido { fill: var(--accent-ink); font-weight: 500; }
+li[data-lida] .g-calha { box-shadow: 0 0 0 1px var(--tinta), 0 0 0 3.5px var(--accent); }
+.g-dica {
+  position: fixed; z-index: 50; top: 0; left: 0; width: max-content; max-width: min(320px, calc(100vw - 16px)); padding: 6px 10px;
+  background: var(--tinta); color: var(--papel); font: var(--t-legenda)/1.4 var(--sans);
+  overflow-wrap: break-word; pointer-events: none;
+}
+.g-dica[hidden] { display: none; }
+
+/* ─── Legend, table, tools ─── */
+
+.g-legenda {
+  display: flex; flex-wrap: wrap; gap: var(--e1) 18px; margin: var(--e3) 0; padding: 0;
+  list-style: none; font-size: var(--t-legenda); color: var(--tinta2);
+}
+.g-legenda li { display: inline-flex; align-items: center; gap: 6px; }
+.g-legenda svg { flex: none; }
+
+.g-tabela { margin-top: var(--e3); border-top: 1px solid var(--regua); }
+.g-tabela summary {
+  display: flex; align-items: center; gap: 6px; width: max-content; max-width: 100%;
+  min-height: var(--alvo); color: var(--tinta); font-size: var(--t-pequeno); cursor: pointer; list-style: none;
+}
+.g-tabela summary::-webkit-details-marker { display: none; }
+.g-tabela summary::before { content: "+"; width: 10px; font-family: var(--mono); }
+.g-tabela[open] summary::before { content: "\2212"; }
+/* Same table, but it scrolls in its box instead of turning into cards. */
+.g-tabela .ds-tabela { container-type: normal; margin: 0 0 var(--e2); }
+.g-tabela .ds-tabela-corpo { max-height: 380px; overflow: auto; }
+.g-tabela td { max-width: 28ch; }
+
+.g-accoes { display: none; flex-wrap: wrap; gap: 0 18px; }
+[data-js] .g-accoes { display: flex; }
+.g-accao {
+  min-height: var(--alvo); min-width: var(--alvo); padding: 0; border: 0; background: none; color: var(--lig);
+  font: var(--t-pequeno) var(--sans); text-decoration: underline; text-decoration-color: var(--regua2);
+  text-underline-offset: 3px; cursor: pointer;
+}
+.g-accao:hover { text-decoration-color: currentColor; }
+.g-ligacao { display: block; font-size: var(--t-legenda); color: var(--tinta2); }
+.g-ligacao input {
+  display: block; width: 100%; height: var(--alvo); padding: 0 var(--e3);
+  border: 1px solid var(--regua2); background: var(--sup); color: var(--tinta); font: var(--t-pequeno) var(--mono);
+}
+
+.g-exportar {
+  width: min(560px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: 20px;
+  border: 1px solid var(--regua2); background: var(--sup); color: var(--tinta);
+}
+.g-exportar::backdrop { background: var(--papel); opacity: 0.8; }
+.g-exportar dl { margin: 0 0 var(--e3); font-size: var(--t-pequeno); }
+.g-exportar dl > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--e3); padding: 6px 0; border-bottom: 1px solid var(--regua); }
+.g-exportar dt { color: var(--tinta2); }
+.g-exportar dd { margin: 0; overflow-wrap: anywhere; }
+.g-exportar .g-accoes { gap: var(--e2); margin-top: var(--e4); }

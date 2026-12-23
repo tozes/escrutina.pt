@@ -1,4 +1,5 @@
 /** Behaviour of the ds components. Each instance only touches its own elements. */
+import { announce } from "./announce";
 
 const collator = new Intl.Collator("pt", { numeric: true });
 
@@ -13,11 +14,6 @@ function selectIdentifier(button: HTMLElement): void {
 }
 
 function mountCopy(): void {
-  const live = document.createElement("p");
-  live.className = "sr-only";
-  live.setAttribute("role", "status");
-  document.body.append(live);
-
   document.addEventListener("click", async (event) => {
     const button = (event.target as Element).closest<HTMLElement>("[data-copiar]");
     if (!button) return;
@@ -25,14 +21,14 @@ function mountCopy(): void {
     try {
       await navigator.clipboard.writeText(value);
       button.dataset.copiado = "";
-      live.textContent = `Copiado: ${value}`;
+      announce(`Copiado: ${value}`);
       setTimeout(() => {
         delete button.dataset.copiado;
-        live.textContent = "";
+        announce("");
       }, FEEDBACK_MS);
     } catch {
       selectIdentifier(button);
-      live.textContent = "Não foi possível copiar. O identificador ficou selecionado.";
+      announce("Não foi possível copiar. O identificador ficou selecionado.");
     }
   });
 }

@@ -5,7 +5,7 @@
  *
  *   CHROME=/path/to/chrome node site/tests/explorer.mjs
  */
-import { createReadStream, existsSync, mkdirSync, readFileSync, statSync } from "node:fs";
+import { createReadStream, existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { createServer } from "node:http";
 import { extname, join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -25,6 +25,8 @@ const LEGACY = [
   "/empresas/", "/empresas/501082522/", "/adjudicantes/", "/adjudicantes/501442600/", "/findings/",
 ];
 const DELIVERED = ["/design/", "/about/"];
+const ENTITY = JSON.parse(readFileSync(join(ROOT, "datasets/rollups/empresas/501082522.json"), "utf8"));
+const STATS = JSON.parse(readFileSync(join(ROOT, "datasets/rollups/stats.json"), "utf8"));
 const INDEX = JSON.parse(readFileSync(join(ROOT, "datasets/rollups/search-index.json"), "utf8"));
 
 let passed = 0;
@@ -85,7 +87,8 @@ function contrastReport() {
     seen.add(element);
     const style = getComputedStyle(element);
     const under = backdrop(element);
-    const [x, y] = [luminance(over(rgba(style.color), under)), luminance(under)];
+    const ink = element instanceof SVGElement ? style.fill : style.color;
+    const [x, y] = [luminance(over(rgba(ink), under)), luminance(under)];
     const ratio = (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
     const size = parseFloat(style.fontSize);
     const large = size >= 24 || (size >= 18.66 && Number(style.fontWeight) >= 700);
@@ -762,11 +765,412 @@ async function checkGallery(size) {
   await s.context.close();
 }
 
+/* ──────────── Charts ──────────── */
+
+const EXAMPLES = [["escuro", "dark"], ["claro", "light"]];
+const MEASURES = [["valor", "valueEUR", "valor_eur"], ["contratos", "count", "contratos"]];
+const ACCENT = "rgb(255, 224, 102)";
+const DATES = [STATS.generatedAt.slice(0, 10), STATS.corpus.lastContractDate];
+const LAST_YEAR = String(STATS.corpus.contractYears[1]);
+const MONTHS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+const inWords = ([year, month, day]) => `${Number(day)}\u00a0${MONTHS[month - 1]}\u00a0${year}`;
+const [DATED, UNTIL] = DATES.map((d) => inWords(d.split("-")));
+const cents = (n) => Math.round(n * 100) / 100;
+const total = (key) => cents(ENTITY.activity.perYear.reduce((sum, y) => sum + y.supplier[key], 0));
+
+/** What each chart must say, worked out here from the published file. */
+function expectedMarks(chart, key) {
+  if (chart === "anos") return ENTITY.activity.perYear.map((y) => [String(y.year), y.supplier[key]]);
+  const top = ENTITY.activity.topBuyers.slice(0, 5).map((b) => [b.nif, b[key]]);
+  return [...top, ["outros", cents(total(key) - top.reduce((sum, [, v]) => sum + v, 0))]];
+}
+
+function parseCsv(text) {
+  const rows = [[]];
+  for (const [, quoted, plain, end] of text.matchAll(/(?:"((?:[^"]|"")*)"|([^",\r\n]*))(,|\r\n)/g)) {
+    rows.at(-1).push(quoted?.replaceAll('""', '"') ?? plain);
+    if (end !== ",") rows.push([]);
+  }
+  const [head, ...lines] = rows.slice(0, -1);
+  return lines.map((line) => Object.fromEntries(line.map((v, i) => [head[i], v])));
+}
+
+async function download(page, action) {
+  const [file] = await Promise.all([page.waitForEvent("download"), action()]);
+  return { name: file.suggestedFilename(), bytes: readFileSync(await file.path()) };
+}
+
+const plotIn = (page, id) => page.locator(`#${id} [data-medida]:not([hidden]) [data-grafico]`);
+
+const marksIn = (page, id) => page.locator(`#${id}`).evaluate((figure) => {
+  const seen = (selector) => [...figure.querySelectorAll(selector)].filter((e) => !e.closest("[hidden]"));
+  return {
+    marks: seen("[data-marca]").map((m) => {
+      const bar = m.querySelector(".g-barra");
+      return {
+        key: m.dataset.marca, value: Number(m.dataset.valor), tip: m.dataset.tip,
+        size: bar ? bar.getBoundingClientRect().width / bar.parentElement.getBoundingClientRect().width : m.getBBox().height,
+      };
+    }),
+    table: seen("tbody tr").map((row) => Object.fromEntries([...row.cells].map((c) => [c.dataset.coluna, c.dataset.valor]))),
+    shown: seen("tbody tr").map((row) => [...row.cells].map((c) => c.innerText.trim())),
+    button: seen("[data-exportar]").map((b) => b.textContent).join(),
+    sentence: seen(".g-frase").map((p) => p.textContent).join(),
+    legend: seen(".g-legenda li").map((l) => l.textContent.trim()),
+    source: figure.querySelector(".ds-fonte").textContent,
+    pressed: figure.querySelector("[data-escolhe-medida][aria-pressed=true]").dataset.escolheMedida,
+  };
+});
+
+/** Painted colours of marks, axes and legend against what is behind them. */
+function markColours(id) {
+  const figure = document.getElementById(id);
+  const luminance = (color) => {
+    const [r, g, b] = color.match(/[\d.]+/g).map((c) => ((c /= 255) <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  };
+  const ratio = (a, b) => {
+    const [x, y] = [luminance(a), luminance(b)];
+    return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
+  };
+  const card = getComputedStyle(figure).backgroundColor;
+  const signs = { ".g-serie": "fill", ".g-segundo": "fill", ".g-parcial": "stroke", ".g-contorno": "stroke", ".g-eixo": "stroke" };
+  const all = Object.entries(signs).flatMap(([selector, property]) => [...figure.querySelectorAll(selector)]
+    .filter((e) => !e.closest("[hidden]")).map((e) => [selector, getComputedStyle(e)[property], e]));
+  const low = all.flatMap(([selector, color, e]) => {
+    const behind = e.matches(".g-barra") ? [getComputedStyle(e.parentElement).backgroundColor] : [card];
+    return behind.map((b) => ratio(color, b)).filter((r) => r < 3).map((r) => [selector, +r.toFixed(2)]);
+  });
+  const painted = [...figure.querySelectorAll(".g-corpo *, .g-legenda *")].flatMap((e) => {
+    const style = getComputedStyle(e);
+    return [style.fill, style.stroke, style.color, style.backgroundColor];
+  });
+  return { count: all.length, low, painted };
+}
+
+async function checkChartRows(size, theme) {
+  const s = await session(size, theme);
+  const { page, label } = s;
+  await s.open("/design/");
+  for (const [suffix, own] of EXAMPLES) {
+    for (const [measure, key, column] of MEASURES) {
+      await page.locator(`#g-anos-${suffix} [data-escolhe-medida=${measure}]`).click();
+      for (const chart of ["anos", "adj"]) {
+        const id = `g-${chart}-${suffix}`;
+        const at = `${label} ${id} ${measure}`;
+        const wanted = expectedMarks(chart, key);
+        await page.locator(`#${id} summary`).click();
+        await page.locator(`#${id} tbody tr:visible`).first().waitFor();
+        const now = await marksIn(page, id);
+        const pairs = (rows, name) => rows.map((r) => [chart === "anos" ? r.ano : r.nif || "outros", Number(r[name])]);
+        const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+        check(`${at}: medida partilhada pelos gráficos do exemplo`, now.pressed === measure);
+        check(`${at}: marcas = dados publicados`, same(now.marks.map((m) => [m.key, m.value]), wanted), now.marks);
+        check(`${at}: tabela = marcas`, same(pairs(now.table, column), wanted), now.table);
+        check(`${at}: a dica diz o que a tabela mostra`, now.marks.every((m, i) => {
+          const [name, ...cells] = now.shown[i];
+          return m.tip.startsWith(name) && m.tip.includes(cells[chart === "anos" ? 0 : 1]) && (chart === "anos" || m.tip.endsWith(cells[2]));
+        }), [now.marks[0], now.shown[0]]);
+
+        await page.locator(`#${id} [data-exportar]:visible`).click();
+        const dialog = page.locator(`#${id} dialog`);
+        const scope = await dialog.innerText();
+        check(`${at}: âmbito antes de descarregar`, [`${wanted.length} linhas`, "Filtros", "Ordem", "BASE", DATED, measure === "valor" ? "Valor (€)" : "Contratos"]
+          .every((part) => scope.includes(part)), scope);
+        const box = await dialog.boundingBox();
+        check(`${at}: âmbito dentro do ecrã`, box.x >= 0 && box.x + box.width <= SIZES[size].width && box.y >= 0 && box.y + box.height <= SIZES[size].height, box);
+        const file = await download(page, () => dialog.getByRole("button", { name: "Descarregar CSV" }).click());
+        const rows = parseCsv(file.bytes.toString("utf8"));
+        check(`${at}: CSV = marcas`, same(pairs(rows, column), wanted), rows);
+        check(`${at}: CSV com fonte e datas`, file.name.includes(measure) && rows.every((r) =>
+          r.fonte === "Portal BASE" && r.data_dos_dados === DATES[0] && r.contratos_ate === DATES[1]), file.name);
+        const address = page.url();
+        await dialog.getByRole("button", { name: "Voltar ao gráfico" }).click();
+        check(`${at}: voltar mantém a vista`, page.url() === address && !(await dialog.isVisible()) &&
+          (await page.locator(`#${id} [data-exportar]:visible`).evaluate((e) => e === document.activeElement)));
+        check(`${at}: o botão conta as linhas`, now.button === `Exportar CSV · ${wanted.length} linhas`, now.button);
+        check(`${at}: frase com unidade, fonte e data`, now.sentence.includes("Universidade Católica Portuguesa") &&
+          now.sentence.includes(measure === "valor" ? "em euros" : "Número de contratos") && ["BASE", DATED, UNTIL].every((part) => now.source.includes(part)) && now.legend.length === 2, now);
+
+        const max = Math.max(...wanted.map(([, v]) => v));
+        const whole = total(key);
+        const tallest = Math.max(...now.marks.map((m) => m.size));
+        check(`${at}: tamanhos em proporção`, now.marks.every((m) =>
+          Math.abs(m.size - (chart === "anos" ? (m.value / max) * tallest : m.value / whole)) < (chart === "anos" ? 0.05 : 0.0002)), now.marks);
+        if (chart === "adj" && measure === "contratos") {
+          const [one, two] = now.marks.toSorted((x, y) => x.value - y.value).filter((m, i, all) => i === 0 || m.value !== all[0].value);
+          check(`${at}: ${one.value}/${whole} e ${two.value}/${whole} distinguem-se`, Math.abs(two.size / one.size - two.value / one.value) < 0.1, [one, two]);
+          const [first, second] = await Promise.all([one, two].map((m) => plotIn(page, id).locator(`[data-marca="${m.key}"] .g-calha`).screenshot()));
+          check(`${at}: ${one.value}/${whole} e ${two.value}/${whole} pintam-se diferentes`, !first.equals(second));
+        }
+        const colours = await page.evaluate(markColours, id);
+        check(`${at}: marcas e contornos a 3:1`, colours.count >= 6 && colours.low.length === 0, colours.low);
+        check(`${at}: nenhuma marca com o marcador`, colours.painted.length > 40 && !colours.painted.includes(ACCENT));
+      }
+    }
+    const contrast = await page.evaluate(contrastReport);
+    check(`${label} ${suffix}: contraste com tabelas abertas`, contrast.low.length === 0, contrast.low);
+    const targets = await page.evaluate(targetReport, ".g a, .g button, .g summary");
+    check(`${label} ${suffix}: alvos com tabelas abertas`, targets.count > 40 && targets.small.length === 0, targets);
+    const overflow = await page.evaluate(overflowReport);
+    check(`${label} ${suffix}: nada sai do ecrã com tabelas abertas`, overflow.page <= 0 && overflow.out.length === 0, overflow);
+    check(`${label} ${suffix}: tema do exemplo`, (await page.locator(`#g-anos-${suffix}`).evaluate((e) => e.closest("[data-theme]").dataset.theme)) === own);
+  }
+  await page.locator("#graficos").screenshot({ path: join(CAPTURES, `graficos-${size}-${theme}.png`) });
+  await s.context.close();
+}
+
+const tipState = (page) => page.evaluate(() => {
+  const tip = document.querySelector("[data-dica]");
+  const box = tip.getBoundingClientRect();
+  const ring = document.querySelector(".g-anel");
+  const read = document.querySelector("[data-lida]");
+  return {
+    tips: document.querySelectorAll("[data-dica]").length, role: tip.getAttribute("role"), visible: !tip.hidden && box.width > 0, text: tip.textContent,
+    inside: box.left >= 0 && box.right <= innerWidth && box.top >= 0 && box.bottom <= innerHeight,
+    background: getComputedStyle(tip).backgroundColor,
+    figure: read?.closest("figure").id, key: read?.dataset.marca, fill: read && getComputedStyle(read).fill,
+    ring: ring && getComputedStyle(ring).stroke,
+    ink: ring && getComputedStyle(document.querySelector(".g-anel-tinta")).stroke,
+    year: document.querySelector(".g-ano-lido")?.textContent,
+    yearBack: ring && getComputedStyle(document.querySelector(".g-ano-fundo")).fill,
+    layers: document.querySelectorAll(".g-lido").length,
+  };
+});
+
+async function checkTip(size) {
+  const s = await session(size, "dark");
+  const { page, label } = s;
+  await s.open("/design/?gt=g-anos-claro");
+  for (const [suffix, ink] of [["escuro", "rgb(237, 237, 234)"], ["claro", "rgb(21, 21, 22)"]]) {
+    const id = `g-anos-${suffix}`;
+    const at = `${label} dica ${suffix}`;
+    const plot = plotIn(page, id);
+    const { marks } = await marksIn(page, id);
+    // Focus arrives by keyboard, from the control just before the drawing.
+    await page.locator(`#${id} [data-escolhe-medida=contratos]`).focus();
+    await page.keyboard.press("Tab");
+    check(`${at}: o gráfico é a paragem seguinte`, await plot.evaluate((e) => e === document.activeElement));
+    let tip = await tipState(page);
+    check(`${at}: o foco mostra a dica`, tip.visible && tip.inside && tip.text === marks[0].tip && tip.tips === 1 && tip.role === "status", tip);
+    await page.keyboard.press("ArrowRight");
+    check(`${at}: seta para a direita`, (await tipState(page)).key === "2013");
+    await page.keyboard.press("ArrowLeft");
+    await page.keyboard.press("ArrowLeft");
+    check(`${at}: seta para a esquerda para no início`, (await tipState(page)).key === "2012");
+    await page.keyboard.press("ArrowRight");
+    tip = await tipState(page);
+    check(`${at}: anel do marcador com fio de tinta, ano marcado, barra intacta`, tip.ring === ACCENT && tip.ink === ink &&
+      tip.yearBack === ACCENT && tip.year === "2013" && tip.fill === ink && tip.layers === 1, tip);
+    check(`${at}: cores do seu exemplo`, tip.background === ink && tip.figure === id, tip);
+    await page.keyboard.press("End");
+    tip = await tipState(page);
+    const lastRow = await page.locator(`#g-anos-claro tbody tr:visible`).last().locator("td").allInnerTexts();
+    check(`${at}: End dá o último ano, como a última linha`, tip.key === LAST_YEAR && tip.inside && tip.text.includes(lastRow[0].trim()) &&
+      tip.text.includes(lastRow[1].trim()) && tip.text.includes("incompleto"), [tip, lastRow]);
+    await page.screenshot({ path: join(CAPTURES, `dica-${size}-${suffix}.png`) });
+    await page.keyboard.press("Home");
+    check(`${at}: Home volta ao primeiro`, (await tipState(page)).key === "2012");
+    await page.keyboard.press("Escape");
+    tip = await tipState(page);
+    check(`${at}: Escape fecha`, !tip.visible && tip.layers === 0 && tip.key === undefined, tip);
+
+    const spot = await plot.evaluate((svg) => {
+      const bar = svg.querySelector("[data-marca='2023']").getBoundingClientRect();
+      return { x: bar.x + bar.width / 2, y: svg.getBoundingClientRect().y + 40 };
+    });
+    if (size === "phone") await page.touchscreen.tap(spot.x, spot.y);
+    else await page.mouse.move(spot.x, spot.y);
+    tip = await tipState(page);
+    check(`${at}: basta a coluna do ano`, tip.visible && tip.inside && tip.key === "2023" && tip.text === marks[11].tip, tip);
+    if (size === "phone") await page.touchscreen.tap(5, spot.y);
+    else await page.mouse.move(2, spot.y);
+    check(`${at}: fora do gráfico, fecha`, !(await tipState(page)).visible);
+
+    const shares = plotIn(page, `g-adj-${suffix}`);
+    await page.locator(`#g-adj-${suffix} [data-escolhe-medida=contratos]`).focus();
+    await page.keyboard.press("Tab");
+    await page.keyboard.press("End");
+    tip = await tipState(page);
+    check(`${at}: barras horizontais pelo teclado`, tip.visible && tip.inside && tip.key === "outros" && tip.text.startsWith(`Outros ${ENTITY.activity.distinctBuyers - 5}`), tip);
+    const halo = await shares.locator("[data-lida] .g-calha").evaluate((e) => [getComputedStyle(e).boxShadow, getComputedStyle(e.firstElementChild).fill]);
+    check(`${at}: anel à volta da barra, sem a pintar`, halo[0].includes(ACCENT) && halo[1] !== ACCENT, halo);
+    await page.keyboard.press("Escape");
+  }
+  await s.context.close();
+}
+
+async function checkChartAddress(size) {
+  const s = await session(size, "light", { permissions: ["clipboard-read", "clipboard-write"] });
+  const { page, label } = s;
+  const pressed = () => page.locator("[data-escolhe-medida][aria-pressed=true]").evaluateAll((all) => all.map((e) => e.dataset.escolheMedida).join());
+  const tables = () => page.locator("details[open]").evaluateAll((all) => all.map((e) => e.closest("figure").id).join());
+  const until = (probe, value) => page.waitForFunction(([kind, wanted]) => {
+    const all = kind === "gt" ? [...document.querySelectorAll("details[open]")].map((e) => e.closest("figure").id)
+      : [...document.querySelectorAll("[data-escolhe-medida][aria-pressed=true]")].map((e) => e.dataset.escolheMedida);
+    return all.join() === wanted;
+  }, [probe, value], { timeout: 3000 }).catch(() => {});
+  const VALUE = "valor,valor,valor,valor";
+  const DARK_COUNT = "contratos,contratos,valor,valor";
+
+  await s.open("/design/?theme=dark");
+  check(`${label} medida: valor primeiro`, (await pressed()) === VALUE && (await tables()) === "");
+  await page.locator("#g-adj-escuro [data-escolhe-medida=contratos]").click();
+  check(`${label} medida: só o seu exemplo muda`, (await pressed()) === DARK_COUNT, await pressed());
+  check(`${label} medida: no endereço`, new URL(page.url()).searchParams.get("med-escuro") === "contratos", page.url());
+  await page.locator("#g-anos-escuro summary").click();
+  await until("gt", "g-anos-escuro");
+  await page.waitForFunction(() => location.search.includes("gt=g-anos-escuro"));
+  await page.locator("#g-anos-claro summary").click();
+  await page.waitForFunction(() => location.search.includes("gt=g-anos-claro"));
+  check(`${label} tabela: cada exemplo tem a sua`, (await tables()) === "g-anos-escuro,g-anos-claro", await tables());
+  await page.locator("#g-adj-claro summary").click();
+  await page.waitForFunction(() => location.search.includes("gt=g-adj-claro"));
+  await until("gt", "g-anos-escuro,g-adj-claro");
+  check(`${label} tabela: uma de cada vez no exemplo`, (await tables()) === "g-anos-escuro,g-adj-claro", await tables());
+  await page.reload();
+  check(`${label} endereço: recarregar mantém medida e tabelas`, (await pressed()) === DARK_COUNT && (await tables()) === "g-anos-escuro,g-adj-claro");
+
+  await page.locator("#g-anos-escuro [data-copiar-ligacao]").click();
+  await page.getByRole("button", { name: "Ligação copiada" }).waitFor();
+  const link = new URL(await page.evaluate(() => navigator.clipboard.readText()));
+  check(`${label} ligação: vista e gráfico, sem tema`, link.hash === "#g-anos-escuro" && link.searchParams.get("med-escuro") === "contratos" &&
+    link.searchParams.getAll("gt").includes("g-anos-escuro") && !link.searchParams.has("theme"), link.href);
+
+  const other = await session(size, null);
+  await other.page.goto(link.href, { waitUntil: "load" });
+  await other.page.waitForTimeout(300);
+  const landed = await other.page.evaluate(() => {
+    const figure = document.getElementById("g-anos-escuro");
+    return {
+      top: figure.getBoundingClientRect().top - document.querySelector(".topo").getBoundingClientRect().bottom,
+      open: figure.querySelector("details").open,
+      measure: figure.querySelector("[aria-pressed=true]").dataset.escolheMedida,
+      theme: document.documentElement.dataset.theme,
+    };
+  });
+  check(`${label} ligação: reabre no gráfico, no tema de quem abre`,
+    landed.top >= -1 && landed.top < 60 && landed.open && landed.measure === "contratos" && landed.theme === "dark", landed);
+  await other.context.close();
+
+  await page.locator("#g-anos-escuro summary").click();
+  await page.waitForFunction(() => !location.search.includes("g-anos-escuro"));
+  const closed = new URL(page.url()).searchParams;
+  check(`${label} tabela: fechar limpa só o seu estado`, closed.getAll("gt").join() === "g-adj-claro" && closed.get("med-escuro") === "contratos", page.url());
+
+  await s.open("/design/");
+  await page.locator("#g-anos-claro [data-escolhe-medida=contratos]").click();
+  await page.locator("#tab-contratos-escuro").click();
+  await page.goBack();
+  check(`${label} recuar: desfaz o separador, mantém a medida`, (await pressed()) === "valor,valor,contratos,contratos" &&
+    (await page.locator("#entidades-escuro").isVisible()));
+  await page.goBack();
+  check(`${label} recuar: desfaz a medida`, (await pressed()) === VALUE && new URL(page.url()).search === "");
+  await page.goForward();
+  await page.goForward();
+  check(`${label} avançar: repõe medida e separador`, (await pressed()) === "valor,valor,contratos,contratos" &&
+    (await page.locator("#contratos-escuro").isVisible()));
+  await s.open("/design/?med-claro=libras&gt=nada");
+  check(`${label} endereço: estado desconhecido volta ao início`, (await pressed()) === VALUE && (await tables()) === "");
+
+  await page.evaluate(() => (navigator.clipboard.writeText = () => Promise.reject(new Error("recusado"))));
+  await page.locator("#g-adj-claro [data-copiar-ligacao]").click();
+  const manual = page.locator("#g-adj-claro .g-ligacao input");
+  await manual.waitFor();
+  check(`${label} ligação: sem confirmação falsa, texto selecionado`, (await manual.inputValue()).endsWith("#g-adj-claro") &&
+    (await manual.evaluate((e) => e.selectionEnd - e.selectionStart === e.value.length)) &&
+    (await page.getByRole("button", { name: "Ligação copiada" }).count()) === 0);
+  await s.context.close();
+}
+
+async function checkChartImages(size) {
+  const s = await session(size, "dark");
+  const { page, label } = s;
+  await s.open("/design/");
+  const card = { escuro: "rgb(16, 16, 18)", claro: "rgb(255, 255, 255)" };
+  for (const [suffix] of EXAMPLES) {
+    for (const [measure, key] of MEASURES) {
+      const most = Math.max(...ENTITY.activity.perYear.map((y) => y.supplier[key]));
+      const peak = `máx. ${most.toLocaleString("pt-PT")}`;
+      const id = `g-anos-${suffix}`;
+      const at = `${label} imagem ${suffix} ${measure}`;
+      await page.locator(`#${id} [data-escolhe-medida=${measure}]`).click();
+      await plotIn(page, id).focus();
+      await page.keyboard.press("End");
+      const file = await download(page, () => page.locator(`#${id} [data-imagem=svg]`).click());
+      const svg = file.bytes.toString("utf8");
+      check(`${at}: SVG sem nada por resolver`, file.name.endsWith(`${measure}-${DATES[0]}.svg`) &&
+        !/var\(|<script|<image|<foreignObject|\son\w+=|class=|https?:(?!\/\/www\.w3\.org\/2000\/svg")/.test(svg) &&
+        (svg.match(/url\(data:font\/woff2/g) ?? []).length === 2 && !/url\((?!data:|['"]?#)/.test(svg), svg.replace(/base64,[^)]+/g, "").slice(0, 600));
+      check(`${at}: SVG sem o anel de leitura`, !/#ffe066|255, 224, 102/i.test(svg));
+
+      // Drawn alone, offline, by a browser that has never seen the site.
+      const context = await browser.newContext({ offline: true, viewport: { width: 1000, height: 700 } });
+      const alone = await context.newPage();
+      await alone.setContent(`<body style="margin:0">${svg}</body>`);
+      await alone.evaluate(() => document.fonts.ready);
+      const drawn = await alone.evaluate(() => {
+        const root = document.querySelector("svg");
+        const frame = root.getBoundingClientRect();
+        const texts = [...root.querySelectorAll("text")].filter((t) => getComputedStyle(t).display !== "none");
+        return {
+          text: texts.map((t) => t.textContent).join(" "),
+          cut: texts.filter((t) => {
+            const box = t.getBoundingClientRect();
+            return box.left < frame.left || box.right > frame.right || box.top < frame.top || box.bottom > frame.bottom;
+          }).map((t) => t.textContent),
+          background: getComputedStyle(root.querySelector("rect")).fill,
+          bars: [...root.querySelectorAll("svg rect[clip-path], svg rect:not([clip-path])")].length,
+          broken: [...root.querySelectorAll("*")].flatMap((e) => ["fill", "clip-path"].map((a) => e.getAttribute(a)))
+            .filter((v) => v?.startsWith("url(")).filter((v) => !root.querySelector(v.match(/#[^'")]+/)[0])),
+        };
+      });
+      const says = ["Contratos por ano", "Universidade Católica Portuguesa", STATS.corpus.contractYears.join("–"), measure === "valor" ? "Valor (€)" : "· Contratos", peak,
+        `${LAST_YEAR}: ano incompleto`, "BASE", DATED, UNTIL, "escrutina.pt"];
+      check(`${at}: título, medida, legenda e fonte`, says.every((part) => drawn.text.includes(part)), says.filter((part) => !drawn.text.includes(part)));
+      check(`${at}: nada cortado nem por ligar`, drawn.cut.length === 0 && drawn.broken.length === 0 && drawn.bars >= 15 && drawn.background === card[suffix], drawn);
+      const cdp = await context.newCDPSession(alone);
+      await cdp.send("DOM.enable");
+      await cdp.send("CSS.enable");
+      const { root } = await cdp.send("DOM.getDocument");
+      const { nodeIds } = await cdp.send("DOM.querySelectorAll", { nodeId: root.nodeId, selector: "text" });
+      const fonts = (await Promise.all(nodeIds.map((nodeId) => cdp.send("CSS.getPlatformFontsForNode", { nodeId })))).flatMap((r) => r.fonts);
+      check(`${at}: letras do sítio sem rede`, fonts.length > 5 && fonts.every((f) => f.isCustomFont), fonts);
+
+      const png = await download(page, () => page.locator(`#${id} [data-imagem=png]`).click());
+      writeFileSync(join(CAPTURES, `${png.name.replace(".png", "")}-${size}-${suffix}.png`), png.bytes);
+      const pixels = await alone.evaluate(async (data) => {
+        const image = new Image();
+        image.src = `data:image/png;base64,${data}`;
+        await image.decode();
+        const canvas = document.createElement("canvas");
+        [canvas.width, canvas.height] = [image.width, image.height];
+        const context = canvas.getContext("2d");
+        context.drawImage(image, 0, 0);
+        const { data: rgba } = context.getImageData(0, 0, image.width, image.height);
+        let marked = 0;
+        for (let i = 0; i < rgba.length; i += 4) if (Math.abs(rgba[i] - rgba[0]) > 120) marked++;
+        const { width, height } = document.querySelector("svg").getBoundingClientRect();
+        return { scale: [image.width / width, image.height / height], corner: [...rgba.slice(0, 3)].join(", "), marked: marked / (rgba.length / 4) };
+      }, png.bytes.toString("base64"));
+      check(`${at}: PNG do mesmo desenho`, pixels.scale.every((n) => n === 2) && card[suffix] === `rgb(${pixels.corner})` && pixels.marked > 0.05, pixels);
+      await context.close();
+    }
+  }
+  await s.context.close();
+}
+
 /** Tabs and tables of the page bodies that keep their own markup for now. */
 async function checkLegacyControls() {
   const s = await session("desktop", "dark");
   const { page } = s;
   await s.open("/empresas/501082522/");
+  const old = page.locator("svg [data-tip]").first();
+  await old.hover();
+  const tip = await tipState(page);
+  check("ficha: a dica serve os gráficos antigos", tip.visible && tip.inside && tip.text === (await old.getAttribute("data-tip")), tip);
+  await page.mouse.move(2, 2);
+  check("ficha: a dica fecha fora do gráfico", !(await tipState(page)).visible);
   const ids = await page.locator("[role=tab]").evaluateAll((all) => all.map((e) => e.getAttribute("aria-controls")));
   await page.goto(`${origin}/empresas/501082522/#${ids[1]}`);
   check("ficha: #separador antigo abre o painel", (await page.locator("[role=tabpanel]:not([hidden])").getAttribute("id")) === ids[1]);
@@ -787,12 +1191,16 @@ try {
       for (const path of DELIVERED) await checkSurface(size, theme, path);
       await checkHomonyms(size, theme);
       await checkLateRead(size, theme);
+      await checkChartRows(size, theme);
     }
     await checkLegacyRoutes(size);
     await checkTheme(size);
     await checkAnchors(size);
     await checkKeyboard(size);
     await checkGallery(size);
+    await checkTip(size);
+    await checkChartAddress(size);
+    await checkChartImages(size);
   }
   for (const theme of THEMES) {
     await checkPhoneMenu(theme);

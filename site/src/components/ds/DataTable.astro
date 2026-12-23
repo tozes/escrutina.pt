@@ -10,7 +10,7 @@ import {
   type LinkLabel,
   type SafeText,
 } from "../../../../src/analysis/lib/person-guard";
-import { formatCount, formatDataDate, formatExactEUR } from "../../lib/ui";
+import { formatCount, formatDataDate, formatExactEUR, formatShare } from "../../lib/ui";
 import LinkKindTag from "./LinkKindTag.astro";
 import SourceStamp from "./SourceStamp.astro";
 
@@ -27,13 +27,14 @@ function format(type: string, value: Value): string {
   if (value == null) return "—";
   if (type === "count") return formatCount(value as number);
   if (type === "eur") return formatExactEUR(value as number);
+  if (type === "share") return formatShare(value as number);
   if (type === "date") return formatDataDate(value as string);
   return plain(value);
 }
 
 const columns = Astro.props.columns.map((c) => {
   const type = "kind" in c ? c.kind : c.type;
-  return { key: c.key, label: c.label, type, numeric: type === "count" || type === "eur" };
+  return { key: c.key, label: c.label, type, numeric: ["count", "eur", "share"].includes(type) };
 });
 const rows = Astro.props.rows.map((row) => {
   const cells = row.cells as Record<string, Value>;

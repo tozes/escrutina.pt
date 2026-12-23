@@ -2,6 +2,7 @@
    Everything the design system owns lives in ds.css. */
 @import "./tokens.css";
 @import "./ds.css";
+@import "./charts.css";
 
 /* Names the unmigrated bodies still use, all pointing at tokens.css. Each
    redesign increment removes its bodies; this block goes with the last one. */
@@ -953,25 +954,8 @@ a.feed-row { border-bottom: 1px solid var(--border); }
   color: var(--fg-muted);
 }
 
-.viz-tip {
-  position: fixed;
-  z-index: 50;
-  max-width: 340px;
-  padding: 0.4rem 0.65rem;
-  background: var(--bg-inset);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--raio);
-  box-shadow: var(--shadow-md);
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  line-height: 1.45;
-  color: var(--fg);
-  pointer-events: none;
-}
-.viz-tip[hidden] { display: none; }
-
 svg [data-tip] { cursor: default; }
-svg [data-tip]:hover { filter: brightness(1.2); }
+svg:not(.g-svg) [data-tip]:hover { filter: brightness(1.2); }
 a[data-tip] svg, svg a[data-tip] { cursor: pointer; }
 
 /* ─── Keystroke ──────────────────────────────────────────── */

@@ -1,0 +1,40 @@
+---
+/** What each mark means. Marks differ by tone, pattern and outline, never by colour. */
+import type { Mark } from "../../../../src/analysis/lib/explorer";
+import Patterns from "./Patterns.astro";
+
+interface Props {
+  id: string;
+  items: readonly { mark: Mark; label: string }[];
+}
+
+const { id, items } = Astro.props;
+const box = { x: 0.75, y: 0.75, width: 20.5, height: 10.5 };
+---
+
+<ul class="g-legenda">
+  {
+    items.map(({ mark, label }) => (
+      <li>
+        <svg width="22" height="12" aria-hidden="true">
+          {mark === "serie" && <rect class="g-serie" x="5" y="0" width="12" height="12" />}
+          {mark === "parcial" && <rect class="g-contorno" x="5.75" y="0.75" width="10.5" height="10.5" />}
+          {mark === "segundo" && <rect class="g-segundo" x="5" y="0" width="12" height="12" />}
+          {mark === "cargo" && <rect class="g-faixa" {...box} />}
+          {mark === "referencia" && <line class="g-referencia" x1="0" y1="6" x2="22" y2="6" />}
+          {(mark === "ligacao" || mark === "riscas" || mark === "pontos") && (
+            <>
+              <Patterns id={`${id}-${mark}`} />
+              <rect
+                class={mark === "ligacao" ? "g-tracejado" : "g-contorno"}
+                style={`fill: url(#${id}-${mark}-${mark === "pontos" ? "pontos" : "riscas"})`}
+                {...box}
+              />
+            </>
+          )}
+        </svg>
+        <span>{label}</span>
+      </li>
+    ))
+  }
+</ul>

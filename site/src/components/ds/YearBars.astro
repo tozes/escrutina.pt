@@ -1,0 +1,92 @@
+---
+/**
+ * Contracts per year, one bar each. Horizontal positions are percentages, so
+ * the drawing follows its box while the text keeps its size.
+ */
+import type { ChartProps, YearRow } from "../../../../src/analysis/lib/explorer";
+import { formatCount, formatExactEUR } from "../../lib/ui";
+import ChartFrame from "./ChartFrame.astro";
+
+type Organisation = Extract<ChartProps, { scope: "organisation" }>;
+type Props = Omit<Organisation, "scope" | "views"> & {
+  views: readonly (Organisation["views"][number] & { rows: readonly YearRow[] })[];
+};
+
+const { id, group = "", title, subject } = Astro.props;
+const HEIGHT = 196;
+const TOP = 24;
+const BASE = 172;
+const EDGE = 1.5;
+
+const views = Astro.props.views.map((view, i) => {
+  const show = (n: number) =>
+    view.measure === "valor" ? formatExactEUR(n) : `${formatCount(n)} ${n === 1 ? "contrato" : "contratos"}`;
+  const max = Math.max(...view.rows.map((r) => r.value));
+  const step = (100 - 2 * EDGE) / view.rows.length;
+  const last = view.rows.length - 1;
+  const bars = view.rows.map((row, at) => {
+    const height = max > 0 ? (row.value / max) * (BASE - TOP) : 0;
+    return {
+      ...row,
+      // Counted back from the latest year, which always keeps its label.
+      alternate: (last - at) % 2 === 1,
+      centre: `${EDGE + (at + 0.5) * step}%`,
+      box: { x: `${EDGE + (at + 0.12) * step}%`, y: BASE - height, width: `${0.76 * step}%`, height },
+      tip: `${row.key} · ${show(row.value)}${row.partial ? " · ano incompleto" : ""}`,
+    };
+  });
+  return {
+    measure: view.measure, hidden: i > 0, max: show(max), bars,
+    clip: ["g", id, group, view.measure, "corte"].filter(Boolean).join("-"),
+  };
+});
+---
+
+<ChartFrame {...Astro.props} scope="organisation">
+  {
+    views.map(({ measure, hidden, max, bars, clip }) => (
+      <div data-medida={measure} hidden={hidden}>
+        <svg
+          class="g-svg"
+          width="100%"
+          height={HEIGHT}
+          role="group"
+          aria-roledescription="gráfico"
+          aria-label={`${title}: ${subject}. Setas para percorrer os anos.`}
+          tabindex="0"
+          data-grafico
+        >
+          <defs>
+            {bars.filter((b) => b.partial).map((b) => <clipPath id={`${clip}-${b.key}`}><rect {...b.box} /></clipPath>)}
+          </defs>
+          <line class="g-eixo" x1="0" x2="100%" y1={TOP - 0.5} y2={TOP - 0.5} />
+          <text x="0" y={TOP - 8}>máx. {max} por ano</text>
+          <line class="g-eixo" x1="0" x2="100%" y1={BASE + 0.5} y2={BASE + 0.5} />
+          {bars.map((b) => (
+            <text
+              class="g-ano"
+              x={b.centre}
+              y={HEIGHT - 6}
+              text-anchor="middle"
+              data-ano={b.key}
+              data-alterno={b.alternate ? "" : undefined}
+            >{b.key}</text>
+          ))}
+          {/* The outline is clipped to the bar, so its box is the true height. */}
+          {bars.map((b) => (
+            <rect
+              class={b.partial ? "g-parcial" : "g-serie"}
+              {...b.box}
+              clip-path={b.partial ? `url(#${clip}-${b.key})` : undefined}
+              role="img"
+              aria-label={b.tip}
+              data-marca={b.key}
+              data-valor={b.value}
+              data-tip={b.tip}
+            />
+          ))}
+        </svg>
+      </div>
+    ))
+  }
+</ChartFrame>

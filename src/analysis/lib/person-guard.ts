@@ -343,7 +343,7 @@ export type StatPanelProps = { stamp: Stamp } & (
 export interface OpenColumn {
   key: string;
   label: string;
-  type: "text" | "count" | "eur" | "date" | "identifier";
+  type: "text" | "count" | "eur" | "share" | "date" | "identifier";
 }
 
 export interface OpenRow {
@@ -367,7 +367,7 @@ export interface NoteProps {
   text: SafeText;
 }
 
-function isProtected(scope: unknown): boolean {
+export function isProtected(scope: unknown): boolean {
   if (scope === "organisation") return false;
   if ((PROTECTED_SCOPES as readonly unknown[]).includes(scope)) return true;
   throw new Error("design system: âmbito desconhecido");
