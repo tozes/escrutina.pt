@@ -1,6 +1,6 @@
 ---
 /** List-page table over search-index adjudicante tuples. */
-import HashPill from "./HashPill.astro";
+import IdPill from "./ds/IdPill.astro";
 import { formatCompactEUR, formatCount } from "../lib/ui";
 
 interface Props {
@@ -31,7 +31,7 @@ const { rows, startRank } = Astro.props;
             <td>
               <a class="cell-main" href={`/adjudicantes/${nif}`}>{name}</a>
             </td>
-            <td><HashPill value={nif} href={`/adjudicantes/${nif}`} copy={false} /></td>
+            <td><IdPill value={nif} href={`/adjudicantes/${nif}`} copy={false} /></td>
             <td class="num">{formatCount(companyCount)}</td>
             <td class="num">{valueEUR > 0 ? formatCompactEUR(valueEUR) : "—"}</td>
           </tr>

@@ -1,0 +1,36 @@
+---
+/** The one search box of a page. Behaviour: scripts/omnibox.ts. */
+import Icon from "./Icon.astro";
+---
+
+<div class="pesquisa" role="search" data-pesquisa>
+  <svg class="pesquisa-lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+    <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path>
+  </svg>
+  <input
+    id="pesquisa"
+    type="text"
+    role="combobox"
+    aria-label="Pesquisar titulares, entidades e adjudicantes"
+    aria-autocomplete="list"
+    aria-expanded="false"
+    aria-controls="pesquisa-lista"
+    placeholder="Nome, NIF ou n.º de contrato"
+    autocomplete="off"
+    autocapitalize="off"
+    spellcheck="false"
+    enterkeyhint="search"
+  />
+  <button type="button" class="pesquisa-botao" aria-label="Mostrar resultados" title="Mostrar resultados">
+    <Icon name="pesquisa" />
+  </button>
+  <div class="pesquisa-painel" hidden>
+    <div class="pesquisa-lista" id="pesquisa-lista" role="listbox" aria-label="Resultados"></div>
+    <div class="pesquisa-aviso" hidden>
+      <p></p>
+      <button type="button" class="botao">Tentar de novo</button>
+    </div>
+    <p class="ds-fonte" hidden></p>
+  </div>
+  <p class="sr-only" role="status"></p>
+</div>

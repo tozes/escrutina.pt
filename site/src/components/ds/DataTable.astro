@@ -1,0 +1,113 @@
+---
+/**
+ * Sortable table; its rows become cards when the box is narrow. Sorting and
+ * filtering read data-valor, never the formatted text. Explicit roles keep the
+ * table semantics that display: block would drop.
+ */
+import {
+  assertDataTable,
+  type DataTableProps,
+  type LinkLabel,
+  type SafeText,
+} from "../../../../src/analysis/lib/person-guard";
+import { formatCount, formatDataDate, formatExactEUR } from "../../lib/ui";
+import LinkKindTag from "./LinkKindTag.astro";
+import SourceStamp from "./SourceStamp.astro";
+
+type Props = DataTableProps;
+type Value = string | number | SafeText | null | undefined;
+
+assertDataTable(Astro.props);
+const { id, caption, empty, stamp } = Astro.props;
+
+const plain = (text: Value): string =>
+  text == null ? "" : typeof text === "object" ? text.map(plain).join(" ") : String(text);
+
+function format(type: string, value: Value): string {
+  if (value == null) return "—";
+  if (type === "count") return formatCount(value as number);
+  if (type === "eur") return formatExactEUR(value as number);
+  if (type === "date") return formatDataDate(value as string);
+  return plain(value);
+}
+
+const columns = Astro.props.columns.map((c) => {
+  const type = "kind" in c ? c.kind : c.type;
+  return { key: c.key, label: c.label, type, numeric: type === "count" || type === "eur" };
+});
+const rows = Astro.props.rows.map((row) => {
+  const cells = row.cells as Record<string, Value>;
+  const hrefs = (row.hrefs ?? {}) as Record<string, string | undefined>;
+  return columns.map((column) => {
+    const value = cells[column.key];
+    return { column, value, href: hrefs[column.key], text: format(column.type, value) };
+  });
+});
+---
+
+<div class="ds-tabela" id={id} data-tabela>
+  <div class="ds-tabela-corpo">
+    <table role="table" aria-labelledby={`${id}-titulo`}>
+      <caption><span class="ds-titulo" id={`${id}-titulo`}>{caption}</span></caption>
+      <thead role="rowgroup">
+        <tr role="row">
+          {
+            columns.map((c) => (
+              <th
+                role="columnheader"
+                scope="col"
+                aria-sort="none"
+                data-coluna={c.key}
+                data-num={c.numeric ? "" : undefined}
+                data-primeira={c.numeric || c.type === "date" ? "descending" : "ascending"}
+              >
+                <button type="button" class="ds-ordenar" data-ordenar>
+                  {c.label}
+                  <svg viewBox="0 0 9 13" aria-hidden="true">
+                    <path class="sobe" d="M4.5 0 9 5H0z" />
+                    <path class="desce" d="M4.5 13 0 8h9z" />
+                  </svg>
+                </button>
+              </th>
+            ))
+          }
+        </tr>
+      </thead>
+      <tbody role="rowgroup">
+        {
+          rows.map((cells) => (
+            <tr role="row">
+              {cells.map(({ column, value, href, text }) => (
+                <td
+                  role="cell"
+                  data-coluna={column.key}
+                  data-rotulo={column.label}
+                  data-valor={plain(value)}
+                  data-num={column.numeric ? "" : undefined}
+                  data-mono={column.type === "identifier" ? "" : undefined}
+                >
+                  {href ? (
+                    <a
+                      href={href}
+                      rel={href.startsWith("/") ? undefined : "external noopener"}
+                      target={href.startsWith("/") ? undefined : "_blank"}
+                    >{text}</a>
+                  ) : column.type === "link" && value != null ? (
+                    <LinkKindTag label={value as LinkLabel} />
+                  ) : (
+                    <span>{text}</span>
+                  )}
+                </td>
+              ))}
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+  <p class="ds-vazio" data-vazio hidden={rows.length > 0}>{empty}</p>
+  <div class="ds-tabela-pe">
+    <p role="status" data-estado>{formatCount(rows.length)} {rows.length === 1 ? "linha" : "linhas"}</p>
+    <SourceStamp {...stamp} />
+  </div>
+</div>

@@ -1,0 +1,35 @@
+---
+/**
+ * Counted tabs. Panels go in the slot as <section role="tabpanel" id="<tab id>"
+ * aria-labelledby="tab-<id>">, each with an <h3 class="tabs-title"> shown only
+ * without JavaScript. The open tab lives in ?<param>=, so a page may hold
+ * several sets; #<tab id> from older links still opens its panel.
+ */
+import { formatCount } from "../../lib/ui";
+
+interface Props {
+  tabs: { id: string; label: string; count?: number }[];
+  label?: string;
+  param?: string;
+}
+
+const { tabs, label = "Secções", param = "tab" } = Astro.props;
+---
+
+<div class="tab-panels" data-tabs={param}>
+  <div class="ds-tabs" role="tablist" aria-label={label}>
+    {
+      tabs.map((t, i) => (
+        <button
+          type="button"
+          role="tab"
+          id={`tab-${t.id}`}
+          aria-controls={t.id}
+          aria-selected={i === 0 ? "true" : "false"}
+          tabindex={i === 0 ? 0 : -1}
+        >{t.label}{t.count != null && <span class="ds-conta">{formatCount(t.count)}</span>}</button>
+      ))
+    }
+  </div>
+  <slot />
+</div>

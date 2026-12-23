@@ -1,0 +1,11 @@
+---
+/** Note beside a figure. Under a protected scope its text is checked. */
+import { assertNote, type NoteProps, type SafeText } from "../../../../src/analysis/lib/person-guard";
+
+type Props = NoteProps;
+
+assertNote(Astro.props);
+const lines = (text: SafeText): string[] => (typeof text === "string" ? [text] : text.flatMap(lines));
+---
+
+<div class="ds-nota" role="note">{lines(Astro.props.text).map((line) => <p>{line}</p>)}</div>

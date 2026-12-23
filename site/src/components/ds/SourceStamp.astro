@@ -1,0 +1,13 @@
+---
+/** [source · data date]: sits next to every figure. */
+import { SOURCES, stampProblem, type Stamp } from "../../../../src/analysis/lib/person-guard";
+import { formatDataDate } from "../../lib/ui";
+
+type Props = Stamp;
+
+const { sources, date, until } = Astro.props;
+const problem = stampProblem(Astro.props);
+if (problem) throw new Error(`design system: SourceStamp recusado (${problem})`);
+---
+
+<p class="ds-fonte">{sources.map((s) => <><abbr title={SOURCES[s]}>{s}</abbr>{" · "}</>)}dados de <time datetime={date}>{formatDataDate(date)}</time>{until && <>{" · contratos até "}<time datetime={until}>{formatDataDate(until)}</time></>}</p>

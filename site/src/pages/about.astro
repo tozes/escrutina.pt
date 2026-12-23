@@ -1,181 +1,189 @@
 ---
 import Base from "../layouts/Base.astro";
-import { getCorpusStats } from "../lib/data";
+import Disclaimer from "../components/ds/Disclaimer.astro";
+import Icon from "../components/ds/Icon.astro";
+import StatPanel from "../components/ds/StatPanel.astro";
+import { contractPeriod, getCorpusStats, getSiteStats } from "../lib/data";
+import { formatCount } from "../lib/ui";
 
-const stats = getCorpusStats();
+const corpus = getCorpusStats();
+const site = getSiteStats();
+if (!site) throw new Error("datasets/rollups/stats.json em falta");
+
+const SECTIONS = [
+  ["o-que-faz", "O que este projeto faz"],
+  ["o-que-nao-faz", "O que este projeto não faz"],
+  ["dados", "Dados e datas"],
+  ["fontes", "Fontes primárias"],
+  ["metodo", "Método, passo a passo"],
+  ["ligacoes", "Tipos de ligação"],
+  ["limitacoes", "Limitações conhecidas"],
+  ["posicao-legal", "Posição legal"],
+] as const;
+
+const SOURCES = [
+  ["https://entidadetransparencia.pt/", "Entidade para a Transparência", "declarações únicas de rendimentos, património e interesses"],
+  ["https://www.base.gov.pt/", "Portal BASE", "contratos públicos desde 2012"],
+  ["https://dados.gov.pt/", "dados.gov.pt", "ficheiros anuais de contratos publicados pelo IMPIC"],
+  ["https://www.parlamento.pt/", "Assembleia da República", "dados abertos de atividade dos deputados"],
+] as const;
 ---
 
-<Base title="Sobre" description="Metodologia, fontes e posição legal do projeto escrutina.pt." wide={true}>
-  <section data-reveal>
-    <p class="eyebrow">Metodologia</p>
-    <h1>Sobre</h1>
-    <p class="lede">
-      escrutina.pt é uma base de dados independente que cruza fontes
-      públicas oficiais do Estado português, para tornar explorável
-      aquilo que já é público mas vive disperso e pouco escrutinado.
-    </p>
-  </section>
-
-  <h2 data-reveal>O que este projeto faz</h2>
-
-  <p>
-    Existem em Portugal duas fontes públicas que raramente são lidas uma
-    contra a outra:
-  </p>
-
-  <ol>
-    <li>
-      <strong>Entidade para a Transparência (EpT)</strong> — plataforma
-      eletrónica onde todos os titulares de cargos políticos e altos cargos
-      públicos declaram, ao abrigo da Lei n.º 52/2019, a sua identidade,
-      interesses, participações sociais, património imobiliário e cargos
-      exercidos. Aberta ao público, mas consulta titular a titular, sem
-      exportação em massa.
-    </li>
-    <li>
-      <strong>Portal BASE (IMPIC)</strong> — todos os contratos públicos
-      adjudicados em Portugal desde 2012, com NIFs de adjudicantes e
-      adjudicatários, valores, tipos de procedimento.
-    </li>
-  </ol>
-
-  <p>
-    Isoladamente, nenhuma das duas é informativa sobre conflitos. <strong>Ligadas</strong>,
-    permitem a pergunta: <em>quando um titular declarou interesse numa empresa,
-    o que é que essa empresa aparece a fazer nos contratos públicos?</em>
-  </p>
-
-  <h2 data-reveal>O que este projeto não faz</h2>
-
-  <ul>
-    <li>
-      <strong>Não acusa.</strong> Cada caso é descritivo e factual: o titular
-      declarou X, o Estado pagou ao X o montante Y pelo procedimento Z.
-    </li>
-    <li>
-      <strong>Não substitui o jornalismo.</strong> Um caso é material de
-      triagem; verificar, contextualizar, perguntar continua a ser trabalho
-      humano.
-    </li>
-    <li>
-      <strong>Não se pronuncia sobre o que é ou não legal.</strong> Cita o
-      registo público; a avaliação legal compete à Procuradoria-Geral da
-      República, ao Tribunal de Contas e à própria Entidade para a
-      Transparência.
-    </li>
-  </ul>
-
-  <h2 data-reveal>Corpus atual</h2>
-  <div class="bento">
-    <div class="card" data-reveal>
-      <div class="stat">{stats.politicos.toLocaleString("pt-PT")}</div>
-      <div class="stat-label">Titulares · EpT</div>
-    </div>
-    <div class="card" data-reveal>
-      <div class="stat">{stats.contractRowCount.toLocaleString("pt-PT")}</div>
-      <div class="stat-label">Contratos · {stats.contractYears[0]}–{stats.contractYears.at(-1)}</div>
-    </div>
-    <div class="card" data-reveal>
-      <div class="stat">{stats.parlamentoDeputyRecords.toLocaleString("pt-PT")}</div>
-      <div class="stat-label">Registos parlamentares · {stats.parlamentoLegislatures} legislaturas</div>
-    </div>
-    <div class="card" data-reveal>
-      <div class="stat">{stats.findings}</div>
-      <div class="stat-label">Casos · {stats.findingsWithParliamentary} c/ atividade parlamentar</div>
+<Base title="Metodologia" description="Metodologia, fontes, datas dos dados e posição legal do projeto escrutina.pt.">
+  <div class="capa ink" slot="capa">
+    <div class="envolve">
+      <p class="sobretitulo">Metodologia</p>
+      <h1>Como o escrutina.pt lê os registos públicos</h1>
+      <p>
+        Uma base de dados independente que põe lado a lado duas fontes oficiais:
+        as declarações de interesses e os contratos públicos.
+      </p>
     </div>
   </div>
 
-  <h2 data-reveal>Fontes primárias</h2>
-  <ul>
-    <li>
-      <a href="https://entidadetransparencia.pt/" rel="external noopener" target="_blank">
-        Entidade para a Transparência
-      </a> — declarações únicas de rendimentos, património e interesses
-    </li>
-    <li>
-      <a href="https://www.base.gov.pt/" rel="external noopener" target="_blank">Portal BASE</a>,
-      via <a href="https://dados.gov.pt/" rel="external noopener" target="_blank">dados.gov.pt</a> —
-      contratos públicos desde 2012
-    </li>
-    <li>
-      <a href="https://www.parlamento.pt/" rel="external noopener" target="_blank">Assembleia da República</a> — dados abertos de atividade dos deputados
-    </li>
-  </ul>
+  <nav class="ds-cartao" aria-labelledby="indice-titulo">
+    <h2 class="ds-titulo" id="indice-titulo">Nesta página</h2>
+    <ul class="indice">
+      {SECTIONS.map(([id, title]) => <li><a class="ligacao" href={`#${id}`}>{title}</a></li>)}
+    </ul>
+  </nav>
 
-  <h2 data-reveal>Metodologia resumida</h2>
+  <Disclaimer />
 
-  <ol>
-    <li>
-      Extrai-se o esquema de formulário da Plataforma Eletrónica da EpT
-      (JSON pública) e decodifica-se cada declaração em campos legíveis.
-    </li>
-    <li>
-      Descarregam-se os ficheiros anuais de contratos do Portal BASE e
-      normalizam-se para registos canónicos.
-    </li>
-    <li>
-      Cruza-se, por NIF, os interesses declarados com adjudicatários de
-      contratos, identificando pares (titular × empresa declarada).
-    </li>
-    <li>
-      Para titulares que também são deputados, anexa-se a sua atividade
-      parlamentar (iniciativas patrocinadas, intervenções, comissões).
-    </li>
-    <li>
-      Cada caso é construído manualmente a partir dos cruzamentos
-      automáticos, com texto revisto para manter uma posição puramente
-      descritiva.
-    </li>
-  </ol>
+  <div class="texto">
+    <h2 id="o-que-faz">O que este projeto faz</h2>
+    <p>Em Portugal, duas fontes públicas descrevem factos diferentes sobre as mesmas entidades:</p>
+    <ul>
+      <li>
+        <strong>Entidade para a Transparência (EpT).</strong> Os titulares de cargos políticos e altos
+        cargos públicos declaram aqui, ao abrigo da Lei n.º 52/2019, interesses, participações sociais e
+        cargos exercidos. A consulta é feita titular a titular.
+      </li>
+      <li>
+        <strong>Portal BASE (IMPIC).</strong> Reúne os contratos públicos desde 2012, com o NIF de quem
+        adjudica e de quem fornece, o valor e o tipo de procedimento.
+      </li>
+    </ul>
+    <p>
+      O escrutina.pt liga as duas pelo NIF da entidade. Uma declaração é o que o titular disse; um contrato
+      é o que um organismo público assinou. São linhas diferentes, de fontes diferentes.
+    </p>
 
-  <h2 data-reveal>Limitações conhecidas</h2>
+    <h2 id="o-que-nao-faz">O que este projeto não faz</h2>
+    <ul>
+      <li><strong>Não acusa.</strong> Cada página descreve o que está registado e indica onde.</li>
+      <li>
+        <strong>Não substitui o jornalismo.</strong> Verificar, contextualizar e perguntar continua a ser
+        trabalho humano.
+      </li>
+      <li>
+        <strong>Não se pronuncia sobre legalidade.</strong> Cita o registo público; a avaliação legal compete
+        à Procuradoria-Geral da República, ao Tribunal de Contas e à própria Entidade para a Transparência.
+      </li>
+    </ul>
 
-  <ul>
-    <li>
-      <strong>O que não está na EpT não está aqui.</strong> ~4.300 titulares
-      registados não têm declarações pós-2024 na plataforma eletrónica; os
-      seus registos em papel permanecem no Tribunal Constitucional.
-    </li>
-    <li>
-      <strong>Declarado ≠ real.</strong> O cruzamento depende do que o
-      titular declarou. Participações não declaradas não são captadas.
-    </li>
-    <li>
-      <strong>Sem IES em massa.</strong> O registo comercial individual
-      (IES) não é exportável em bulk; não é possível validar a titularidade
-      real contra declarações de forma automática.
-    </li>
-    <li>
-      <strong>Votação nominal é rara.</strong> As votações em plenário são
-      maioritariamente por grupo parlamentar. Saber se um deputado concreto
-      votou a favor de uma lei só é possível nos poucos casos de votação
-      nominal.
-    </li>
-    <li>
-      <strong>Correspondência por nome.</strong> Nomes comuns produzem
-      ambiguidades; o projeto assinala e deixa em aberto em vez de escolher
-      arbitrariamente.
-    </li>
-  </ul>
+    <h2 id="dados">Dados e datas</h2>
+    <p>
+      As fichas e as listas são geradas a partir da mesma extração, com a data indicada aqui. O último ano
+      está incompleto: só inclui contratos até à data mais recente indicada.
+    </p>
+  </div>
+  <StatPanel
+    scope="organisation"
+    stamp={{
+      sources: ["EpT", "BASE", "Parlamento"],
+      date: site.generatedAt.slice(0, 10),
+      until: site.corpus.lastContractDate,
+    }}
+    items={[
+      { label: "Titulares", value: formatCount(site.corpus.politicos), note: "na EpT" },
+      { label: "Contratos públicos", value: formatCount(site.corpus.contracts), note: contractPeriod() },
+      { label: "Entidades declaradas", value: formatCount(site.corpus.companiesTracked), note: "com NIF" },
+      {
+        label: "Registos parlamentares",
+        value: formatCount(corpus.parlamentoDeputyRecords),
+        note: `${corpus.parlamentoLegislatures} legislaturas`,
+      },
+      { label: "Casos publicados", value: formatCount(corpus.findings) },
+    ]}
+  />
 
-  <h2 data-reveal>Posição legal</h2>
+  <div class="texto">
+    <h2 id="fontes">Fontes primárias</h2>
+    <ul>
+      {SOURCES.map(([href, name, what]) => (
+        <li>
+          <a class="ligacao" href={href} rel="external noopener" target="_blank">{name} <Icon name="externa" /></a>
+          <br />{what}
+        </li>
+      ))}
+    </ul>
 
-  <p>
-    Todos os factos apresentados neste site são retirados de fontes
-    públicas oficiais, sem autenticação requerida. Cada afirmação carrega
-    a proveniência — URL da fonte e momento de consulta. A linguagem é
-    descritiva ("declarou X", "foi adjudicatária de Y"); o site não
-    formula juízos sobre a legalidade ou moralidade do que regista.
-  </p>
+    <h2 id="metodo">Método, passo a passo</h2>
+    <ol>
+      <li>
+        Extrai-se o esquema de formulário da Plataforma Eletrónica da EpT e converte-se cada declaração em
+        campos legíveis.
+      </li>
+      <li>Os ficheiros anuais de contratos do Portal BASE são normalizados para um só formato.</li>
+      <li>Cruzam-se, por NIF, as entidades declaradas com as entidades que constam dos contratos.</li>
+      <li>
+        Para titulares que também são deputados, junta-se a atividade parlamentar: iniciativas,
+        intervenções e comissões.
+      </li>
+      <li>
+        Cada caso é construído manualmente a partir destes registos, com texto revisto para se manter
+        descritivo.
+      </li>
+    </ol>
 
-  <p>
-    É honrada a cláusula de oposição prevista na Lei n.º 52/2019: campos
-    objeto do direito de oposição pelos titulares são excluídos na
-    ingestão e não aparecem publicados aqui.
-  </p>
+    <h2 id="ligacoes">Tipos de ligação</h2>
+    <p>
+      Cada par de titular e entidade recebe um de três nomes, por classificação automática do que foi
+      declarado. Os nomes descrevem a ligação e apresentam-se todos da mesma forma.
+    </p>
+    <ul>
+      <li><strong>Participação social.</strong> O titular declarou uma participação social na entidade.</li>
+      <li>
+        <strong>Gestão.</strong> A função declarada contém palavras como administrador, gerente, presidente
+        ou diretor.
+      </li>
+      <li><strong>Atividade.</strong> Outra ligação: emprego, docência, colaboração ou apoio.</li>
+    </ul>
 
-  <p>
-    Correções, contestações ou pedidos de rectificação podem ser enviados
-    através das ligações apresentadas em cada ficha.
-  </p>
+    <h2 id="limitacoes">Limitações conhecidas</h2>
+    <ul>
+      <li>
+        <strong>O que não está na EpT não está aqui.</strong> Há titulares registados sem declarações na
+        plataforma eletrónica; os seus registos em papel permanecem no Tribunal Constitucional.
+      </li>
+      <li>
+        <strong>O cruzamento depende do que foi declarado.</strong> Participações não declaradas não são
+        captadas, e o registo comercial (IES) não pode ser exportado em massa para as confirmar.
+      </li>
+      <li>
+        <strong>A votação nominal é rara.</strong> As votações em plenário são maioritariamente por grupo
+        parlamentar.
+      </li>
+      <li>
+        <strong>Há nomes iguais.</strong> O número de titular na EpT distingue registos com o mesmo nome; o
+        projeto assinala a ambiguidade em vez de escolher.
+      </li>
+    </ul>
+
+    <h2 id="posicao-legal">Posição legal</h2>
+    <p>
+      Todos os factos apresentados são retirados de fontes públicas oficiais, sem autenticação requerida. A
+      linguagem é descritiva («declarou X», «foi adjudicatária de Y»); o site não formula juízos sobre a
+      legalidade ou moralidade do que regista.
+    </p>
+    <p>
+      É honrada a cláusula de oposição prevista na Lei n.º 52/2019: campos objeto do direito de oposição
+      pelos titulares são excluídos na ingestão e não aparecem publicados aqui.
+    </p>
+    <p>
+      Correções, contestações ou pedidos de retificação podem ser enviados através das ligações apresentadas
+      em cada ficha.
+    </p>
+  </div>
 </Base>

@@ -22,7 +22,6 @@ const totalContracts = findings.reduce((a, f) => a + f.supplierCount, 0);
 <Base
   title="Casos"
   description="Casos documentados de sobreposição entre interesses declarados e contratos públicos."
-  wide={true}
 >
   <section data-reveal>
     <p class="eyebrow">Registo</p>
@@ -58,9 +57,10 @@ const totalContracts = findings.reduce((a, f) => a + f.supplierCount, 0);
     <div class="toolbar" id="findings-toolbar">
       <div class="toolbar-row">
         <input
-          type="search"
+          type="text"
           id="findings-search"
-          placeholder="Procurar titular, empresa, NIF ou manchete…"
+          aria-label="Filtrar os casos desta página"
+          placeholder="Filtrar por titular, empresa, NIF ou manchete…"
           class="search"
           autocomplete="off"
         />

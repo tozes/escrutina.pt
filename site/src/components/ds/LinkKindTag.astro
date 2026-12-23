@@ -1,0 +1,12 @@
+---
+/** Declared-link class by name. The three classes look the same: none ranks above another. */
+import type { LinkLabel } from "../../../../src/analysis/lib/person-guard";
+
+interface Props {
+  label: LinkLabel;
+}
+
+const { label } = Astro.props;
+---
+
+<span class="ds-lig">{label}</span>

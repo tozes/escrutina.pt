@@ -1,0 +1,38 @@
+---
+/** [identifier] with a button that copies the identifier alone. */
+import Icon from "./Icon.astro";
+
+interface Props {
+  value: string | number;
+  /** Text shown instead of the bare value, e.g. "NIF 501082522". */
+  label?: string;
+  href?: string;
+  external?: boolean;
+  copy?: boolean;
+}
+
+const { value, label = String(Astro.props.value), href, external = false, copy = true } = Astro.props;
+---
+
+<span class="ds-id">
+  {
+    href ? (
+      <a
+        class="ds-id-valor"
+        href={href}
+        rel={external ? "external noopener" : undefined}
+        target={external ? "_blank" : undefined}
+      >{label}{external && <Icon name="externa" />}</a>
+    ) : (
+      <span class="ds-id-valor">{label}</span>
+    )
+  }
+  {
+    copy && (
+      <button type="button" class="ds-copiar" data-copiar={String(value)} aria-label={`Copiar ${label}`} title="Copiar">
+        <Icon name="copiar" />
+        <Icon name="visto" />
+      </button>
+    )
+  }
+</span>

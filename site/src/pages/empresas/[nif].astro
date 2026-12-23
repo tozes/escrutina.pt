@@ -1,10 +1,9 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Badge from "../../components/Badge.astro";
-import HashPill from "../../components/HashPill.astro";
+import IdPill from "../../components/ds/IdPill.astro";
 import StatPanel from "../../components/StatPanel.astro";
-import Tabs from "../../components/Tabs.astro";
-import TableSort from "../../components/TableSort.astro";
+import Tabs from "../../components/ds/Tabs.astro";
 import Sparkline from "../../components/viz/Sparkline.astro";
 import ProcMix from "../../components/viz/ProcMix.astro";
 import TopBuyersBars from "../../components/viz/TopBuyersBars.astro";
@@ -97,7 +96,7 @@ const description =
   `${formatEUR(supplierEUR)}, ligada a ${politicians.length} titular${politicians.length === 1 ? "" : "es"} de cargos políticos.`;
 ---
 
-<Base title={name} description={description} wide={true}>
+<Base title={name} description={description}>
   <a href="/empresas" class="backlink">empresas / {nif}</a>
 
   <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap; margin-bottom:0.5rem;">
@@ -113,8 +112,8 @@ const description =
     </p>
   )}
   <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem;">
-    <HashPill value={nif} label={`NIF ${nif}`} />
-    <HashPill
+    <IdPill value={nif} label={`NIF ${nif}`} />
+    <IdPill
       value={nif}
       label="Portal BASE"
       href={baseEntitySearchUrl(nif)}
@@ -201,7 +200,7 @@ const description =
                 <tr data-data={c.date ?? ""} data-valor={c.valueEUR ?? 0}>
                   <td class="mono tiny">{formatDate(c.date)}</td>
                   <td>
-                    <HashPill
+                    <IdPill
                       value={c.id}
                       href={baseContractUrl(c.id)}
                       external
@@ -284,7 +283,7 @@ const description =
                 <tr data-data={c.date ?? ""} data-valor={c.valueEUR ?? 0}>
                   <td class="mono tiny">{formatDate(c.date)}</td>
                   <td>
-                    <HashPill value={c.id} href={baseContractUrl(c.id)} external copy={false} />
+                    <IdPill value={c.id} href={baseContractUrl(c.id)} external copy={false} />
                   </td>
                   <td>
                     <Badge
@@ -339,7 +338,7 @@ const description =
                 <tr data-data={c.date ?? ""} data-valor={c.valueEUR ?? 0}>
                   <td class="mono tiny">{formatDate(c.date)}</td>
                   <td>
-                    <HashPill value={c.id} href={baseContractUrl(c.id)} external copy={false} />
+                    <IdPill value={c.id} href={baseContractUrl(c.id)} external copy={false} />
                   </td>
                   <td>
                     <Badge
@@ -557,5 +556,4 @@ const description =
     )}
   </Tabs>
 
-  <TableSort />
 </Base>

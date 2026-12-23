@@ -1,7 +1,7 @@
 ---
 /** List-page table over search-index company tuples. */
 import Badge from "./Badge.astro";
-import HashPill from "./HashPill.astro";
+import IdPill from "./ds/IdPill.astro";
 import Sparkline from "./viz/Sparkline.astro";
 import { getEmpresaRollup } from "../lib/data";
 import { formatCompactEUR, formatCount, tierVariant } from "../lib/ui";
@@ -46,7 +46,7 @@ function seriesFor(nif: string): [number, number, number][] {
               <td>
                 <a class="cell-main" href={`/empresas/${nif}`}>{name}</a>
               </td>
-              <td><HashPill value={nif} href={`/empresas/${nif}`} copy={false} /></td>
+              <td><IdPill value={nif} href={`/empresas/${nif}`} copy={false} /></td>
               <td>
                 {tier ? (
                   <Badge variant={tierVariant(tier)} label={`tier ${tier}`} />

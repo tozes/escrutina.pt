@@ -1,7 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
 import Badge from "../components/Badge.astro";
-import Omnibox from "../components/Omnibox.astro";
 import StatPanel from "../components/StatPanel.astro";
 import ClusterCards from "../components/viz/ClusterCards.astro";
 import PairStrip from "../components/viz/PairStrip.astro";
@@ -52,7 +51,6 @@ const maxValue = allFindings.reduce(
 <Base
   title="escrutina.pt"
   description="Explorador de referências cruzadas entre as declarações de titulares de cargos políticos e os contratos públicos adjudicados desde 2012."
-  wide={true}
 >
   <section class="hero" data-reveal>
     <p class="eyebrow with-dot">
@@ -77,9 +75,6 @@ const maxValue = allFindings.reduce(
       empresa ou um NIF — cada página é datada, nomeada e auditável.
     </p>
 
-    <div style="max-width: 640px; margin: 1.5rem 0 0.75rem;">
-      <Omnibox big id="omnibox-hero" placeholder="Pesquisar político, empresa ou NIF…" />
-    </div>
     <p class="tiny muted" style="margin-bottom: 0;">
       Prima <kbd>/</kbd> em qualquer página para pesquisar.
     </p>

@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Badge from "../../components/Badge.astro";
-import HashPill from "../../components/HashPill.astro";
+import IdPill from "../../components/ds/IdPill.astro";
 import StatPanel from "../../components/StatPanel.astro";
 import {
   listFindings,
@@ -59,7 +59,7 @@ if (!f) throw new Error(`Finding not found: ${findingId}`);
               <a href={`/empresas/${f.company.nif}`}>
                 {f.company.declaredNames[0] ?? f.company.nif}
               </a>
-              <HashPill value={f.company.nif} href={`/empresas/${f.company.nif}`} />
+              <IdPill value={f.company.nif} href={`/empresas/${f.company.nif}`} />
             </dd>
           </div>
         </dl>
@@ -197,7 +197,7 @@ if (!f) throw new Error(`Finding not found: ${findingId}`);
                     {nc.annotation}
                   </p>
                   <p class="tiny" style="margin: 0.6rem 0 0;">
-                    <HashPill
+                    <IdPill
                       value={contract.contractId}
                       label={`ficha BASE #${contract.contractId}`}
                       href={contract.baseUrl}

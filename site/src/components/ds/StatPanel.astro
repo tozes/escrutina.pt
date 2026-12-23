@@ -1,0 +1,46 @@
+---
+/** Labelled figures with their source. A protected scope only takes typed facts. */
+import {
+  assertStatPanel,
+  type ProtectedFact,
+  type SafeText,
+  type StatPanelProps,
+} from "../../../../src/analysis/lib/person-guard";
+import { formatCount, formatDataDate } from "../../lib/ui";
+import SourceStamp from "./SourceStamp.astro";
+
+type Props = StatPanelProps;
+
+assertStatPanel(Astro.props);
+const plain = (text: SafeText): string => (typeof text === "string" ? text : text.map(plain).join(" "));
+
+function show(fact: ProtectedFact) {
+  const value =
+    fact.kind === "count"
+      ? formatCount(fact.value)
+      : fact.kind === "date"
+        ? formatDataDate(fact.value)
+        : plain(fact.value);
+  const period = fact.kind === "count" && fact.period ? `${fact.period.from}–${fact.period.to}` : "";
+  const note = [period, fact.note && plain(fact.note)].filter(Boolean).join(" · ");
+  return { label: fact.label, value, note };
+}
+
+const { stamp } = Astro.props;
+const items = Astro.props.scope === "organisation" ? Astro.props.items : Astro.props.items.map(show);
+---
+
+<div class="ds-stats">
+  <dl>
+    {
+      items.map((it) => (
+        <div>
+          <dt>{it.label}</dt>
+          <dd class="ds-valor">{it.value}</dd>
+          {it.note && <dd>{it.note}</dd>}
+        </div>
+      ))
+    }
+  </dl>
+  <SourceStamp {...stamp} />
+</div>

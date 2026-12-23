@@ -1,0 +1,271 @@
+---
+/**
+ * Working gallery of the design system: production components, published data,
+ * both themes at once. Unlisted. Every id and every URL parameter carries the
+ * theme, so the two specimens never share state.
+ */
+import Base from "../layouts/Base.astro";
+import DataTable from "../components/ds/DataTable.astro";
+import Disclaimer from "../components/ds/Disclaimer.astro";
+import FilterChip from "../components/ds/FilterChip.astro";
+import IdPill from "../components/ds/IdPill.astro";
+import LinkKindTag from "../components/ds/LinkKindTag.astro";
+import Note from "../components/ds/Note.astro";
+import SourceStamp from "../components/ds/SourceStamp.astro";
+import StatPanel from "../components/ds/StatPanel.astro";
+import Tabs from "../components/ds/Tabs.astro";
+import TypeBadge from "../components/ds/TypeBadge.astro";
+import {
+  field,
+  linkLabel,
+  type ProtectedFact,
+  type ProtectedRow,
+  type Stamp,
+} from "../../../src/analysis/lib/person-guard";
+import { getEmpresaRollup, getPoliticoRollup, getSiteStats } from "../lib/data";
+import { baseContractUrl, formatCount } from "../lib/ui";
+
+const HOLDER = 5204;
+const ENTITY = "501082522";
+
+const site = getSiteStats();
+const holder = getPoliticoRollup(HOLDER);
+const entity = getEmpresaRollup(ENTITY);
+if (!site || !holder || !entity) throw new Error("galeria: dados publicados em falta");
+
+const stamp: Stamp = {
+  sources: ["EpT", "BASE"],
+  date: site.generatedAt.slice(0, 10),
+  until: site.corpus.lastContractDate,
+};
+const baseStamp: Stamp = { ...stamp, sources: ["BASE"] };
+
+const suppliers = holder.companies.filter((c: any) => c.exposure?.contractCount > 0);
+const [firstYear, lastYear] = site.corpus.contractYears;
+const holderFacts: ProtectedFact[] = [
+  { ...field("entities"), value: holder.companies.length },
+  { ...field("suppliers"), value: suppliers.length, period: { from: firstYear, to: lastYear } },
+  { ...field("declarations"), value: holder.declarationCount },
+];
+const holderRows: ProtectedRow[] = holder.companies.map((c: any) => ({
+  cells: {
+    entity: c.displayName,
+    link: linkLabel(c.tier),
+    contracts: c.exposure?.contractCount ?? 0,
+  },
+  hrefs: { entity: `/empresas/${c.nif}/` },
+}));
+const linkCounts = new Map<string, number>();
+for (const { cells } of holderRows) linkCounts.set(cells.link!, (linkCounts.get(cells.link!) ?? 0) + 1);
+
+const contracts = site.feeds.recentTrackedContracts.slice(0, 6).map((c: any) => ({
+  cells: {
+    id: String(c.contractId),
+    date: c.date,
+    buyer: c.buyerName,
+    supplier: c.companyName,
+    value: c.valueEUR,
+  },
+  hrefs: { id: baseContractUrl(c.contractId), supplier: `/empresas/${c.companyNif}/` },
+}));
+
+const THEMES = [
+  ["dark", "escuro", "Tema escuro"],
+  ["light", "claro", "Tema claro"],
+] as const;
+const PALETTE = [
+  ["papel", "Papel"],
+  ["sup", "Superfície"],
+  ["tinta", "Tinta"],
+  ["tinta2", "Tinta suave"],
+  ["regua", "Régua"],
+  ["regua2", "Régua forte"],
+  ["g1", "Série"],
+  ["g2", "Segundo tom"],
+  ["g3", "Faixa"],
+  ["gs", "Contorno"],
+  ["accent", "Marcador"],
+] as const;
+---
+
+<Base title="Sistema de design" description="Componentes e regras do escrutina.pt, com dados publicados." unlisted>
+  <div class="capa ink" slot="capa">
+    <div class="envolve">
+      <p class="sobretitulo">Sistema de design</p>
+      <h1>Uma só gramática para todas as páginas</h1>
+      <p>
+        Os componentes do sítio, com dados publicados, nos dois temas ao mesmo tempo. Cada exemplo funciona
+        sozinho.
+      </p>
+    </div>
+  </div>
+
+  <section id="regras">
+    <h2>Regras</h2>
+    <ul class="texto">
+      <li><strong>Proveniência.</strong> Cada número tem ao lado a fonte e a data dos dados.</li>
+      <li><strong>Pessoas.</strong> Junto de um titular há contagens, datas e nomes. Nunca dinheiro.</li>
+      <li>
+        <strong>Neutralidade.</strong> Os três tipos de ligação têm nome e desenham-se da mesma maneira.
+        Nenhuma cor diz «bom» ou «mau».
+      </li>
+      <li>
+        <strong>Marcador.</strong> O amarelo serve o foco, o termo que o leitor pesquisou e o valor
+        apontado num gráfico. Nunca o nome de uma pessoa, nem o logótipo.
+      </li>
+      <li><strong>Seleção.</strong> O filtro escolhido inverte tinta e papel; o separador aberto leva um traço a tinta.</li>
+      <li>
+        <strong>Contraste.</strong> Texto a 4,5:1 ou mais (3:1 se for grande) e contornos a 3:1. A faixa
+        dos gráficos leva sempre contorno.
+      </li>
+      <li><strong>Parênteses retos.</strong> Marcam o que o escrutina.pt acrescenta: títulos, identificadores e datas.</li>
+    </ul>
+  </section>
+
+  <section id="cor-e-letra">
+    <h2>Cor e letra</h2>
+    <p class="texto">
+      Arvo nos títulos, IBM Plex Sans no texto e IBM Plex Mono nos identificadores. As três são servidas por
+      este sítio, com licença aberta (OFL).
+    </p>
+    <div class="amostras">
+      {THEMES.map(([theme, , name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <ul class="paleta">
+            {PALETTE.map(([token, label]) => (
+              <li><span style={`background: var(--${token});`}></span>{label}</li>
+            ))}
+          </ul>
+          <p style="margin: 16px 0 0; font: 24px var(--slab);">Declarações e contratos</p>
+          <p style="margin: 4px 0;">Texto corrido, com um termo pesquisado: <mark class="ds-termo">orquestra</mark>.</p>
+          <p class="mono" style="margin: 0;">0123456789 · 2012–2026</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="identidade">
+    <h2>Identidade de um registo</h2>
+    <p class="texto">Tipo, identificador e tipo de ligação. O botão copia só o identificador.</p>
+    <div class="amostras">
+      {THEMES.map(([theme, , name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <div class="amostra-linha">
+            <TypeBadge type="titular" />
+            <IdPill value={HOLDER} label={`EpT ${HOLDER}`} href={holder.eptUrl} external />
+          </div>
+          <div class="amostra-linha">
+            <TypeBadge type="entidade" />
+            <IdPill value={ENTITY} label={`NIF ${ENTITY}`} />
+          </div>
+          <div class="amostra-linha">
+            <TypeBadge type="adjudicante" />
+            <TypeBadge type="contrato" />
+            <TypeBadge type="declaracao" />
+            <TypeBadge type="caso" />
+          </div>
+          <div class="amostra-linha">
+            {["A", "B", "C", null].map((code) => <LinkKindTag label={linkLabel(code)} />)}
+          </div>
+          <SourceStamp {...stamp} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="numeros">
+    <h2>Números com fonte</h2>
+    <p class="texto">
+      Junto de um titular só entram contagens com tipo. O valor dos contratos aparece apenas junto da
+      entidade que os assinou.
+    </p>
+    <div class="amostras">
+      {THEMES.map(([theme, , name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <h4 class="ds-titulo">{holder.name}</h4>
+          <StatPanel scope="person" stamp={stamp} items={holderFacts} />
+          <Note scope="person" text="Os contratos são das entidades declaradas; nenhum é do titular." />
+          <h4 class="ds-titulo">{entity.canonicalName}</h4>
+          <StatPanel
+            scope="organisation"
+            stamp={baseStamp}
+            items={[
+              { label: "Contratos como fornecedora", value: formatCount(entity.lifetime.supplierCount) },
+              { label: "Contratos como adjudicante", value: formatCount(entity.lifetime.buyerCount) },
+            ]}
+          />
+          <Disclaimer />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="tabelas">
+    <h2>Separadores, filtros e tabelas</h2>
+    <p class="texto">
+      Cada coluna ordena a tabela, e o separador aberto fica no endereço. Num ecrã estreito, cada linha
+      passa a cartão.
+    </p>
+    <div class="amostras" data-larga>
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <Tabs
+            label={`Exemplo, ${name.toLowerCase()}`}
+            param={`tab-${suffix}`}
+            tabs={[
+              { id: `entidades-${suffix}`, label: "Entidades declaradas", count: holderRows.length },
+              { id: `contratos-${suffix}`, label: "Contratos recentes", count: contracts.length },
+            ]}
+          >
+            <section role="tabpanel" id={`entidades-${suffix}`} aria-labelledby={`tab-entidades-${suffix}`}>
+              <h3 class="tabs-title">Entidades declaradas</h3>
+              <div class="ds-chips" role="group" aria-label="Filtrar por tipo de ligação">
+                <FilterChip label="Todas" table={`tabela-entidades-${suffix}`} column="link" count={holderRows.length} />
+                {(["A", "B", "C"] as const).map((code) => (
+                  <FilterChip
+                    label={linkLabel(code)}
+                    table={`tabela-entidades-${suffix}`}
+                    column="link"
+                    value={linkLabel(code)}
+                    count={linkCounts.get(linkLabel(code)) ?? 0}
+                  />
+                ))}
+              </div>
+              <DataTable
+                id={`tabela-entidades-${suffix}`}
+                scope="person"
+                caption={`Entidades declaradas por ${holder.name}`}
+                empty="Nenhuma entidade com este tipo de ligação."
+                stamp={stamp}
+                columns={[field("entity"), field("link"), field("contracts")]}
+                rows={holderRows}
+              />
+            </section>
+            <section role="tabpanel" id={`contratos-${suffix}`} aria-labelledby={`tab-contratos-${suffix}`}>
+              <h3 class="tabs-title">Contratos recentes</h3>
+              <DataTable
+                id={`tabela-contratos-${suffix}`}
+                scope="organisation"
+                caption="Contratos recentes com entidades declaradas"
+                empty="Sem contratos."
+                stamp={baseStamp}
+                columns={[
+                  { key: "id", label: "Contrato BASE", type: "identifier" },
+                  { key: "date", label: "Assinatura", type: "date" },
+                  { key: "buyer", label: "Adjudicante", type: "text" },
+                  { key: "supplier", label: "Fornecedora", type: "text" },
+                  { key: "value", label: "Preço contratual", type: "eur" },
+                ]}
+                rows={contracts}
+              />
+            </section>
+          </Tabs>
+        </div>
+      ))}
+    </div>
+  </section>
+</Base>

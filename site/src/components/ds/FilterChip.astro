@@ -1,0 +1,25 @@
+---
+/** Filters one column of a DataTable. Chips for the same column exclude each other. */
+import { formatCount } from "../../lib/ui";
+
+interface Props {
+  label: string;
+  /** id of the DataTable, and the column it filters. */
+  table: string;
+  column: string;
+  /** Exact cell value to keep; empty keeps every row. */
+  value?: string;
+  count: number;
+}
+
+const { label, table, column, value = "", count } = Astro.props;
+---
+
+<button
+  type="button"
+  class="ds-chip"
+  aria-pressed={value === "" ? "true" : "false"}
+  aria-controls={table}
+  data-filtro={value}
+  data-filtro-coluna={column}
+>{label}<span class="ds-conta">{formatCount(count)}</span></button>

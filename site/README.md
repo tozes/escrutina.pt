@@ -10,13 +10,17 @@ over the committed datasets and findings. Live at https://escrutina.pt
 - **Zero database.** All pages pre-render at build time from
   `../datasets/rollups/` (built by `bun run rollups` at the repo root),
   `../datasets/`, and `../findings/`.
-- **Omnibox search**: `/` focuses it anywhere; lazily fetches
-  `/search-index.json` (~13k entities) and matches by name (accent-
-  insensitive) or NIF prefix. Unindexed NIFs / contract ids fall back to
-  base.gov.pt deep links.
-- **No CSS framework.** Single `src/styles/globals.css` — dark-first
-  explorer design system (Geist Mono data voice; Instrument Serif survives
-  only in finding narratives). Light theme via `data-theme`.
+- **One search box** (`components/ds/Omnibox.astro`): `/` focuses it anywhere;
+  lazily fetches `/search-index.json` and matches by name (accent-insensitive)
+  or NIF prefix. Unindexed NIFs / contract ids fall back to base.gov.pt links.
+- **Design system** in `src/components/ds/`, shown live at `/design/`
+  (unlisted). `src/styles/tokens.css` is the only source of colour, type and
+  spacing; `ds.css` styles the shell and controls; `globals.css` holds the page
+  bodies not yet migrated. Dark first; light theme via `data-theme`. Fonts are
+  self-hosted in `public/fonts/` (OFL).
+- **No money next to a person**: ds components take a `scope`; `person`, `case`
+  and `declaration` only accept the typed fields of
+  `../src/analysis/lib/person-guard.ts`.
 - **Signal-first ranking**: lists and feeds order by declared-link tier
   (A = participação social, B = cargo dirigente, C = emprego/apoio) before
   EUR, so magnitude never appears without signal strength.
@@ -50,6 +54,8 @@ into `dist/.prerender/chunks/` at build time, breaking relative paths.)
 /politicos/<holderId>          person: declared companies, exposure, tabs
 /empresas                      ranked directory (+ /empresas/pagina/<n>)
 /empresas/<nif>                company: contracts, per-year, linked politicians
+/about                         methodology
+/design                        design-system gallery (unlisted, noindex)
 /search-index.json             omnibox index
 /og/<findingId>.png            per-finding social cards (entities use default)
 ```
@@ -60,6 +66,9 @@ into `dist/.prerender/chunks/` at build time, breaking relative paths.)
 bun run dev     # http://localhost:4321/
 bun run build   # → dist/  (~15s, ~13.4k static pages, ~540 MB)
 bun run preview # serve dist/
+
+# From the repo root, after a build: browser checks, captures in build/explorer/
+CHROME=/path/to/chrome node site/tests/explorer.mjs
 ```
 
 If entity pages are missing, regenerate the rollups first:

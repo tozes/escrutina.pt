@@ -1,5 +1,8 @@
 ---
-/** Etherscan-style "Overview" grid: label / big mono value / context note. */
+/**
+ * Figures of the page bodies not yet on ds/StatPanel, which asks for a source
+ * and a scope. Drawn with the same styles; goes with the last of those bodies.
+ */
 interface Item {
   label: string;
   value: string;
@@ -14,14 +17,16 @@ interface Props {
 const { items, columns = 3 } = Astro.props;
 ---
 
-<dl class:list={["overview", columns !== 3 && `cols-${columns}`]}>
-  {
-    items.map((it) => (
-      <div class="ov-item">
-        <dt class="ov-label">{it.label}</dt>
-        <dd class="ov-value">{it.value}</dd>
-        {it.note && <dd class="ov-note">{it.note}</dd>}
-      </div>
-    ))
-  }
-</dl>
+<div class="ds-stats">
+  <dl style={`grid-template-columns: repeat(auto-fit, minmax(max(150px, ${Math.floor(80 / columns)}%), 1fr))`}>
+    {
+      items.map((it) => (
+        <div>
+          <dt>{it.label}</dt>
+          <dd class="ds-valor">{it.value}</dd>
+          {it.note && <dd>{it.note}</dd>}
+        </div>
+      ))
+    }
+  </dl>
+</div>

@@ -76,10 +76,27 @@ export function formatPct(fraction: number | null | undefined): string {
   }).format(fraction);
 }
 
-export function baseContractUrl(contractId: number | string): string {
-  return `https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=${contractId}`;
+export { baseContractUrl, baseEntitySearchUrl } from "../../../src/analysis/lib/base-links.ts";
+
+const MONTHS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+
+/** "2026-12-05" → "5 dez 2026"; also accepts YYYY-MM and YYYY. */
+export function formatDataDate(date: string): string {
+  const [year, month, day] = date.split("-");
+  return [day && Number(day), month && MONTHS[Number(month) - 1], year]
+    .filter(Boolean)
+    .join("\u00a0");
 }
 
-export function baseEntitySearchUrl(nif: string): string {
-  return `https://www.base.gov.pt/Base4/pt/pesquisa/?type=entidades&texto=${encodeURIComponent(nif)}`;
+/** Whole euros, or cents when there are any. */
+export function formatExactEUR(n: number): string {
+  return new Intl.NumberFormat("pt-PT", {
+    style: "currency",
+    currency: "EUR",
+    minimumFractionDigits: Number.isInteger(n) ? 0 : 2,
+  }).format(n);
 }
+
+export const DISCLAIMER =
+  "Uma ligação declarada e um contrato da mesma entidade podem coexistir sem qualquer irregularidade: " +
+  "a coincidência não constitui, por si, indício de ilegalidade.";

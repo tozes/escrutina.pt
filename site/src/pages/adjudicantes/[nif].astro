@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Badge from "../../components/Badge.astro";
-import HashPill from "../../components/HashPill.astro";
+import IdPill from "../../components/ds/IdPill.astro";
 import StatPanel from "../../components/StatPanel.astro";
 import Sparkline from "../../components/viz/Sparkline.astro";
 import { getSearchIndex, getAdjudicanteRollup, formatEUR, contractPeriod } from "../../lib/data";
@@ -33,7 +33,7 @@ const description =
   `${companies.length} empresas declaradas por titulares de cargos políticos.`;
 ---
 
-<Base title={a.name} description={description} wide={true}>
+<Base title={a.name} description={description}>
   <a href="/adjudicantes" class="backlink">adjudicantes / {nif}</a>
 
   <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem;">
@@ -41,8 +41,8 @@ const description =
   </div>
   <h1 style="margin-bottom:0.5rem;">{a.name}</h1>
   <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem;">
-    <HashPill value={nif} label={`NIF ${nif}`} />
-    <HashPill
+    <IdPill value={nif} label={`NIF ${nif}`} />
+    <IdPill
       value={nif}
       label="Portal BASE"
       href={baseEntitySearchUrl(nif)}

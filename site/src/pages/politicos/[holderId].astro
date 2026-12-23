@@ -1,10 +1,9 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Badge from "../../components/Badge.astro";
-import HashPill from "../../components/HashPill.astro";
+import IdPill from "../../components/ds/IdPill.astro";
 import StatPanel from "../../components/StatPanel.astro";
-import Tabs from "../../components/Tabs.astro";
-import TableSort from "../../components/TableSort.astro";
+import Tabs from "../../components/ds/Tabs.astro";
 import OverlapChart from "../../components/viz/OverlapChart.astro";
 import {
   getSearchIndex,
@@ -149,7 +148,7 @@ const description =
   `${companies.length === 1 ? "" : "s"}, exposição de ${formatEUR(p.totals?.totalExposureEUR ?? 0)} em contratos públicos.`;
 ---
 
-<Base title={p.name} description={description} wide={true}>
+<Base title={p.name} description={description}>
   <a href="/politicos" class="backlink">políticos / {holderId}</a>
 
   <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem;">
@@ -176,7 +175,7 @@ const description =
     </p>
   )}
   {p.eptUrl && (
-    <HashPill
+    <IdPill
       value={`titular ${holderId}`}
       label="declarações na EpT"
       href={p.eptUrl}
@@ -253,7 +252,7 @@ const description =
                         .join(" · ")}
                     </span>
                   </td>
-                  <td><HashPill value={c.nif} href={`/empresas/${c.nif}`} /></td>
+                  <td><IdPill value={c.nif} href={`/empresas/${c.nif}`} /></td>
                   <td>
                     {c.tier && <Badge variant={tierVariant(c.tier)} label={`tier ${c.tier}`} />}
                     {c.viaSpouse && (
@@ -467,5 +466,4 @@ const description =
     </section>
   </Tabs>
 
-  <TableSort />
 </Base>

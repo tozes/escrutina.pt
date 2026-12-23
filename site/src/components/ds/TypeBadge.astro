@@ -1,0 +1,21 @@
+---
+/** What kind of record this is: drawn alike for every kind. */
+import Icon from "./Icon.astro";
+
+const LABELS = {
+  titular: "Titular",
+  entidade: "Entidade",
+  adjudicante: "Adjudicante",
+  contrato: "Contrato",
+  declaracao: "Declaração",
+  caso: "Caso",
+} as const;
+
+interface Props {
+  type: keyof typeof LABELS;
+}
+
+const { type } = Astro.props;
+---
+
+<span class="ds-tipo"><Icon name={type} /><span>{LABELS[type]}</span></span>

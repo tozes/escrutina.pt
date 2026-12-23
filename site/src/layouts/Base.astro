@@ -1,25 +1,27 @@
 ---
 import "../styles/globals.css";
-import Omnibox from "../components/Omnibox.astro";
+import Icon from "../components/ds/Icon.astro";
+import Logo from "../components/ds/Logo.astro";
+import Omnibox from "../components/ds/Omnibox.astro";
+import SourceStamp from "../components/ds/SourceStamp.astro";
 import VizTip from "../components/viz/VizTip.astro";
-import { getCorpusStats, listFindings } from "../lib/data";
+import { getSiteStats } from "../lib/data";
+import { DISCLAIMER } from "../lib/ui";
 
 interface Props {
   title: string;
   description?: string;
-  wide?: boolean;
-  narrow?: boolean;
   ogImage?: string; // pathname like "/og/foo.png"; resolved against Astro.site
+  /** Reachable by address only: kept out of search engines. */
+  unlisted?: boolean;
 }
 
 const {
   title,
   description,
-  wide = false,
-  narrow = false,
   ogImage = "/og/default.png",
+  unlisted = false,
 } = Astro.props;
-const bodyClass = wide ? "wide" : narrow ? "narrow" : "";
 
 const siteOrigin = Astro.site ?? new URL("https://escrutina.pt");
 const absoluteOg = new URL(ogImage, siteOrigin).toString();
@@ -41,9 +43,15 @@ function truncateDescription(
 }
 const metaDescription = truncateDescription(description);
 
-const stats = getCorpusStats();
-const findingsCount = listFindings().length;
-const nf = new Intl.NumberFormat("pt-PT");
+const NAV = [
+  ["Titulares", "/politicos/"],
+  ["Entidades", "/empresas/"],
+  ["Adjudicantes", "/adjudicantes/"],
+  ["Casos", "/findings/"],
+  ["Metodologia", "/about/"],
+] as const;
+
+const stats = getSiteStats();
 ---
 
 <!doctype html>
@@ -53,10 +61,11 @@ const nf = new Intl.NumberFormat("pt-PT");
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="generator" content={Astro.generator} />
     <title>{fullTitle}</title>
+    {unlisted && <meta name="robots" content="noindex" />}
     {metaDescription && <meta name="description" content={metaDescription} />}
 
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
-    <link rel="alternate icon" href="/favicon.ico?v=3" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4" />
+    <link rel="alternate icon" href="/favicon.ico?v=4" />
 
     {/* Open Graph / Twitter */}
     <meta property="og:site_name" content="escrutina.pt" />
@@ -74,99 +83,76 @@ const nf = new Intl.NumberFormat("pt-PT");
     {metaDescription && <meta name="twitter:description" content={metaDescription} />}
     <meta name="twitter:image" content={absoluteOg} />
 
-    {/* Resolve theme before first paint to prevent flash */}
+    {/* Before first paint: the saved theme, or dark. */}
     <script is:inline>
       (function () {
+        var theme = "dark";
         try {
-          var saved = localStorage.getItem("theme");
-          if (saved === "light" || saved === "dark") {
-            document.documentElement.setAttribute("data-theme", saved);
-          }
+          if (localStorage.getItem("theme") === "light") theme = "light";
         } catch (e) { /* storage blocked */ }
+        document.documentElement.setAttribute("data-theme", theme);
+        document.documentElement.setAttribute("data-js", "");
       })();
     </script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
-    />
+    {["arvo-400", "ibm-plex-sans-400-600", "ibm-plex-mono-400"].map((font) => (
+      <link rel="preload" href={`/fonts/${font}.woff2`} as="font" type="font/woff2" crossorigin />
+    ))}
   </head>
-  <body class={bodyClass}>
-    <header class="site">
-      <div class="inner">
-        <a href="/" class="brand plain">
-          <span class="live-dot" aria-hidden="true"></span>
-          escrutina.pt
-        </a>
-        <div class="header-search">
-          <Omnibox primary id="omnibox-header" />
-        </div>
-        <nav>
-          <a href="/findings">Casos</a>
-          <a href="/politicos">Políticos</a>
-          <a href="/empresas">Empresas</a>
-          <a href="/adjudicantes">Adjudicantes</a>
-          <a href="/about">Sobre</a>
-          <button
-            type="button"
-            id="theme-toggle"
-            class="theme-toggle"
-            aria-label="Alternar tema"
-            title="Alternar tema"
-          >
-            <svg class="icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"></circle>
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-            </svg>
-            <svg class="icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
+  <body>
+    <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+    <header class="topo ink">
+      <div class="envolve topo-linha">
+        <a class="logo" href="/" aria-label="escrutina.pt, início"><Logo /></a>
+        <button type="button" class="botao-icone menu-botao" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+          <Icon name="menu" /><Icon name="fechar" />
+        </button>
+        <Omnibox />
+        <nav class="nav" id="menu" aria-label="Principal">
+          {NAV.map(([label, href]) => (
+            <a href={href} aria-current={Astro.url.pathname.startsWith(href) ? "page" : undefined}>{label}</a>
+          ))}
+          <button type="button" class="botao-icone tema">
+            <Icon name="tema" /><span class="tema-texto">Mudar de tema</span>
           </button>
         </nav>
       </div>
     </header>
 
-    <main>
-      <slot />
+    <main id="conteudo" tabindex="-1">
+      <slot name="capa" />
+      <div class="envolve pagina">
+        <slot />
+      </div>
     </main>
 
     <VizTip />
 
-    <footer class="site">
-      <div class="footer-freshness">
-        <span class="live-dot" aria-hidden="true"></span>
-        {stats.asOf && (
-          <>
-            <span>dados atualizados a {stats.asOf}</span>
-            <span class="sep">·</span>
-          </>
+    <footer class="rodape ink">
+      <div class="envolve">
+        <p style="color: var(--tinta);">{DISCLAIMER}</p>
+        <p>
+          escrutina.pt é um projeto independente. Não é um serviço do Estado nem está ligado a qualquer partido.
+        </p>
+        <ul>
+          <li><a class="ligacao" href="/about/">Metodologia</a></li>
+          <li><a class="ligacao" href="https://entidadetransparencia.pt/" rel="external noopener" target="_blank">Entidade para a Transparência <Icon name="externa" /></a></li>
+          <li><a class="ligacao" href="https://www.base.gov.pt/" rel="external noopener" target="_blank">Portal BASE <Icon name="externa" /></a></li>
+          <li><a class="ligacao" href="https://www.parlamento.pt/" rel="external noopener" target="_blank">Assembleia da República <Icon name="externa" /></a></li>
+        </ul>
+        {stats && (
+          <SourceStamp
+            sources={["EpT", "BASE"]}
+            date={stats.generatedAt.slice(0, 10)}
+            until={stats.corpus.lastContractDate}
+          />
         )}
-        <span>{nf.format(stats.politicos)} titulares</span>
-        <span class="sep">·</span>
-        <span>{nf.format(stats.contractRowCount)} contratos</span>
-        <span class="sep">·</span>
-        <span>{nf.format(findingsCount)} casos</span>
-      </div>
-      <div class="inner">
-        <p class="small" style="margin: 0 0 0.75rem; color: var(--fg-muted); max-width:58ch;">
-          Base de dados de referências cruzadas entre declarações públicas de
-          titulares de cargos políticos (EpT) e contratos públicos
-          (Portal BASE). Todos os factos apresentados estão sustentados em
-          fontes oficiais identificadas em cada página.
-        </p>
-        <p class="tiny" style="margin:0; letter-spacing:0.04em; color: var(--fg-subtle); font-family: var(--font-mono);">
-          <a href="/about">metodologia</a>
-          &nbsp;·&nbsp;
-          <a href="https://entidadetransparencia.pt/" rel="external noopener" target="_blank">ept</a>
-          &nbsp;·&nbsp;
-          <a href="https://www.base.gov.pt/" rel="external noopener" target="_blank">base.gov.pt</a>
-          &nbsp;·&nbsp;
-          <a href="https://www.parlamento.pt/" rel="external noopener" target="_blank">parlamento</a>
-        </p>
       </div>
     </footer>
+
+    <script>
+      import "../scripts/shell";
+    </script>
 
     <script is:inline>
       (function () {
@@ -193,28 +179,6 @@ const nf = new Intl.NumberFormat("pt-PT");
             el.style.setProperty("--reveal-index", String(i % 4));
             observer.observe(el);
           });
-      })();
-    </script>
-
-    <script is:inline>
-      (function () {
-        var btn = document.getElementById("theme-toggle");
-        if (!btn) return;
-
-        function currentTheme() {
-          var attr = document.documentElement.getAttribute("data-theme");
-          if (attr === "light" || attr === "dark") return attr;
-          return window.matchMedia &&
-            window.matchMedia("(prefers-color-scheme: light)").matches
-            ? "light"
-            : "dark";
-        }
-
-        btn.addEventListener("click", function () {
-          var next = currentTheme() === "dark" ? "light" : "dark";
-          document.documentElement.setAttribute("data-theme", next);
-          try { localStorage.setItem("theme", next); } catch (e) {}
-        });
       })();
     </script>
   </body>
