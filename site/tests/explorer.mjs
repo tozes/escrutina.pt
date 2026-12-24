@@ -1442,7 +1442,7 @@ async function checkTitular(size, theme, id) {
       const links = now.marks.filter((m) => m.lane === "ligacao");
       check(`${at}: três declarações em texto, nenhuma barra`, links.length === 3 && links.every((m) => !m.bar && m.text.includes("sem datas declaradas")), links);
     }
-    if (id === 5262) check(`${at}: junta o sobreposto e guarda o intervalo`, offices.join(";") === "2023-09-15,2024-03-26;2024-05-01,", offices);
+    if (id === 5262) check(`${at}: junta o sobreposto e guarda o intervalo`, offices.join(";") === "2023-09-15,2024-03-26;2024-05-01,2025-06-02", offices);
     if (id === 3162) {
       const repeated = now.marks.filter((m) => /\|\d+$/.test(m.key));
       check(`${at}: a linha repetida mantém-se`, repeated.length > 0, repeated.length);
@@ -1475,20 +1475,24 @@ async function checkTitular(size, theme, id) {
   await s.context.close();
 }
 
-/** Offices declared with different ends: [role, start, end or none, how many]. */
-const OFFICE_ENDS = {
-  6750: ["Vogal Executivo", "2024-07-11", "", 4],
-  5343: ["Deputado", "2024-03-26", "", 1],
-  4964: ["Deputado", "2024-04-02", "2024-06-06", 1],
-  3610: ["Vogal", "2025-11-11", "2026-04-30", 1],
-};
+/** Offices declared with different ends: [holder, role, start, end or none, how many]. */
+const OFFICE_ENDS = [
+  [6750, "Vogal Executivo", "2024-07-11", "", 4],
+  [5343, "Deputado", "2024-03-26", "", 1],
+  [4964, "Deputado", "2024-04-02", "2024-06-06", 1],
+  [3610, "Vogal", "2025-11-11", "2026-04-30", 1],
+  [5262, "Deputado", "2024-05-01", "2025-06-02", 1],
+  [5322, "Deputado", "2024-03-27", "2025-03-25", 1],
+  [5670, "Secretária de Estado Adjunta e da Justiça", "2024-04-05", "2025-06-05", 1],
+  [7189, "Vereador", "2021-10-01", "2025-10-31", 1],
+  [7189, "Vereador", "2025-11-01", "", 1],
+];
 
 /** Header, chart, tip, table of the chart, its file and Cargos give an office the same end. */
-async function checkOfficeEnds(size, id) {
+async function checkOfficeEnds(size, [id, role, start, end, count]) {
   const s = await session(size, "light");
   const { page } = s;
-  const at = `${s.label} titular ${id}: fim do cargo`;
-  const [role, start, end, count] = OFFICE_ENDS[id];
+  const at = `${s.label} titular ${id}: fim do cargo de ${start}`;
   await s.open(`/politicos/${id}/`);
   await page.locator("#tab-cargos").click();
   const listed = await page.locator("#tabela-cargos tbody tr").evaluateAll((all) => all.map((row) =>
@@ -1719,7 +1723,7 @@ try {
     await checkPartialIndex(size);
     await checkSnapshotDate(size);
     await checkTitularControls(size);
-    for (const id of Object.keys(OFFICE_ENDS)) await checkOfficeEnds(size, Number(id));
+    for (const office of OFFICE_ENDS) await checkOfficeEnds(size, office);
     await checkCaseOmissions(size);
     await checkNoPersonMoney(size);
   }

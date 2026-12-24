@@ -43,8 +43,8 @@ const isReversed = (s: { start: string | null; end: string | null }) => s.start 
 
 /** A span as one declaration gives it. */
 type DeclaredSpan = OfficeSpan & { year: number; nature: string };
-/** A span with the latest end that a cessation declaration gives it. */
-type SettledSpan = OfficeSpan & { ceased: string | null };
+/** A span with the year of the declaration that decides its end, and whether that is a cessation. */
+type SettledSpan = OfficeSpan & { year: number; ceased: boolean };
 
 const REPLACES = new Set(["Replace", "Substituição"]);
 
@@ -57,13 +57,13 @@ const ofNewestYear = (spans: readonly DeclaredSpan[]): DeclaredSpan[] => {
   return spans.filter((s) => s.year === year);
 };
 
-/** The end that cessation declarations give: «Cessação» before «Final», then the newest year. */
-function ceasedEnd(spans: readonly DeclaredSpan[]): string | null {
+/** The cessation declarations that give the end: «Cessação» before «Final», then the newest year. */
+function cessations(spans: readonly DeclaredSpan[]): DeclaredSpan[] {
   for (const nature of ["Cessação", "Final"]) {
     const ending = spans.filter((s) => s.nature === nature && s.end !== null);
-    if (ending.length) return latestEnd(ofNewestYear(ending));
+    if (ending.length) return ofNewestYear(ending);
   }
-  return null;
+  return [];
 }
 
 /**
@@ -73,21 +73,27 @@ function ceasedEnd(spans: readonly DeclaredSpan[]): string | null {
  */
 function settle(spans: readonly DeclaredSpan[]): SettledSpan {
   const { role, body, start } = spans[0]!;
-  const ceased = ceasedEnd(spans);
+  const ending = cessations(spans);
   const newest = ofNewestYear(spans);
   const replacing = newest.filter((s) => REPLACES.has(s.nature));
-  return { role, body, start, ceased, end: ceased ?? latestEnd(replacing.length ? replacing : newest) };
+  const deciding = [ending, replacing, newest].find((some) => some.length)!;
+  return { role, body, start, end: latestEnd(deciding), year: deciding[0]!.year, ceased: ending.length > 0 };
 }
 
 const reaches = (last: OfficeSpan, next: OfficeSpan): boolean =>
   next.start !== null && last.start !== null && (last.end === null || next.start <= last.end);
 
-/** Two spans that meet end as the later one does, unless a cessation ends the earlier one after that. */
-function join(last: SettledSpan, next: SettledSpan): SettledSpan {
-  const ceased = last.ceased !== null && (next.ceased === null || last.ceased > next.ceased) ? last.ceased : next.ceased;
-  const end = next.end !== null && ceased !== null && ceased > next.end ? ceased : next.end;
-  return { ...last, end, ceased };
+/** Which of two spans that touch gives the end of both; `next` starts later. */
+function decides(last: SettledSpan, next: SettledSpan): SettledSpan {
+  // A handover or a new term, not an overlap.
+  if (next.start === last.end) return next;
+  if (last.ceased && next.ceased) return last.end! > next.end! ? last : next;
+  if (last.year !== next.year) return last.year > next.year ? last : next;
+  return last.ceased ? last : next;
 }
+
+/** Two spans that touch, as one from the earlier start. */
+const join = (last: SettledSpan, next: SettledSpan): SettledSpan => ({ ...decides(last, next), start: last.start });
 
 /** Spans of one office in one body: overlapping ones become one, a gap stays a gap. */
 function mergeSpans(spans: readonly DeclaredSpan[]): OfficeSpan[] {

@@ -68,15 +68,73 @@ describe("chart rows: overlap", () => {
     expect(inAnyOrder(same("2024-06-06", 2024), same(null, 2024, "ReElection"))).toEqual([["2020-01-01", "2024-06-06"]]);
   });
 
-  test("joined spans end as the later one, unless a cessation ends the earlier one after it", () => {
-    const first = (endDate: string | null, natureTypeLabel = "Inicial") => office("2020-01-01", endDate, { natureTypeLabel });
-    const second = office("2020-06-01", "2021-01-01");
-    expect(inAnyOrder(first("2023-01-01"), second)).toEqual([["2020-01-01", "2021-01-01"]]);
-    expect(inAnyOrder(first("2023-01-01", "Cessação"), second)).toEqual([["2020-01-01", "2023-01-01"]]);
-    expect(inAnyOrder(first("2020-07-01", "Cessação"), second)).toEqual([["2020-01-01", "2021-01-01"]]);
-    expect(inAnyOrder(first("2023-01-01", "Cessação"), office("2020-06-01", null))).toEqual([["2020-01-01", null]]);
-    // The cessation still counts after a span in between without an end.
-    expect(inAnyOrder(first("2023-01-01", "Final"), office("2020-06-01", null), office("2020-09-01", "2021-01-01"))).toEqual([["2020-01-01", "2023-01-01"]]);
+  const first = (endDate: string | null, year: number, natureTypeLabel = "Inicial") => office("2020-01-01", endDate, { year, natureTypeLabel });
+  const second = (endDate: string | null, year: number, natureTypeLabel = "Inicial") => office("2020-06-01", endDate, { year, natureTypeLabel });
+
+  test("a span that starts on the day the earlier one ends gives its own end", () => {
+    for (const nature of ["Inicial", "Cessação"]) {
+      expect(inAnyOrder(first("2020-06-01", 2026, nature), second(null, 2025))).toEqual([["2020-01-01", null]]);
+      expect(inAnyOrder(first("2020-06-01", 2026, nature), second("2021-01-01", 2025))).toEqual([["2020-01-01", "2021-01-01"]]);
+    }
+  });
+
+  test("overlap of two cessations: the later end, whatever their years", () => {
+    expect(inAnyOrder(first("2023-01-01", 2024, "Cessação"), second("2021-01-01", 2025, "Cessação"))).toEqual([["2020-01-01", "2023-01-01"]]);
+    expect(inAnyOrder(first("2021-01-01", 2025, "Final"), second("2023-01-01", 2024, "Cessação"))).toEqual([["2020-01-01", "2023-01-01"]]);
+  });
+
+  test("other overlaps: the end declared in the newer year, blank included", () => {
+    expect(inAnyOrder(first("2023-01-01", 2025, "Cessação"), second(null, 2024))).toEqual([["2020-01-01", "2023-01-01"]]);
+    expect(inAnyOrder(first("2023-01-01", 2024, "Cessação"), second(null, 2025))).toEqual([["2020-01-01", null]]);
+    expect(inAnyOrder(first("2023-01-01", 2026), second("2020-06-01", 2025, "Cessação"))).toEqual([["2020-01-01", "2023-01-01"]]);
+    expect(inAnyOrder(first(null, 2025), second("2021-01-01", 2024))).toEqual([["2020-01-01", null]]);
+    expect(inAnyOrder(first(null, 2024), second("2021-01-01", 2025))).toEqual([["2020-01-01", "2021-01-01"]]);
+    // A ceased span counts from its cessation, not from a later replacement without an end.
+    expect(inAnyOrder(first("2023-01-01", 2024, "Cessação"), first(null, 2026, "Replace"), second(null, 2025))).toEqual([["2020-01-01", null]]);
+  });
+
+  test("overlap in the same year: the cessation, or else the later start", () => {
+    expect(inAnyOrder(first("2023-01-01", 2024, "Cessação"), second(null, 2024))).toEqual([["2020-01-01", "2023-01-01"]]);
+    expect(inAnyOrder(first(null, 2024), second("2021-01-01", 2024, "Cessação"))).toEqual([["2020-01-01", "2021-01-01"]]);
+    expect(inAnyOrder(first("2023-01-01", 2024), second("2021-01-01", 2024))).toEqual([["2020-01-01", "2021-01-01"]]);
+    expect(inAnyOrder(first("2023-01-01", 2024), second(null, 2024))).toEqual([["2020-01-01", null]]);
+  });
+
+  test("a joined span keeps the end, year and cessation that decided it for the next one", () => {
+    const third = (endDate: string | null, year: number, natureTypeLabel = "Inicial") => office("2020-09-01", endDate, { year, natureTypeLabel });
+    expect(inAnyOrder(first("2023-01-01", 2026, "Cessação"), second(null, 2024), third(null, 2025))).toEqual([["2020-01-01", "2023-01-01"]]);
+    expect(inAnyOrder(first("2023-01-01", 2024, "Cessação"), second(null, 2025), third("2021-01-01", 2024, "Cessação"))).toEqual([["2020-01-01", null]]);
+    expect(inAnyOrder(first("2020-08-01", 2026, "Cessação"), second(null, 2024), third(null, 2025))).toEqual([["2020-01-01", "2020-08-01"], ["2020-09-01", null]]);
+  });
+
+  test.each<[number, string, [string, string | null][]]>([
+    // Vogal in two bodies, from the same day.
+    [2121, "Vogal", [["2024-09-16", null], ["2024-09-16", "2026-07-27"]]],
+    [4934, "Vogal", [["2024-06-25", "2025-03-18"]]],
+    [5262, "Deputado", [["2023-09-15", "2024-03-26"], ["2024-05-01", "2025-06-02"]]],
+    [5299, "Deputado", [["2019-10-25", "2025-06-02"]]],
+    [5322, "Deputado", [["2024-03-27", "2025-03-25"]]],
+    [5670, "Secretária de Estado Adjunta e da Justiça", [["2024-04-05", "2025-06-05"]]],
+    [5800, "Chefe de Gabinete", [["2024-04-09", "2025-06-05"]]],
+    [5837, "Deputado", [["2024-03-26", "2025-06-02"]]],
+    [6281, "Presidente", [["2023-10-17", "2026-03-06"]]],
+    [6292, "Chefe de Gabinete", [["2024-04-02", "2025-06-04"]]],
+    [6465, "Deputado", [["2024-06-24", "2026-04-21"]]],
+    [6914, "Vogal", [["2023-09-01", "2026-09-09"]]],
+    [7189, "Vereador", [["2021-10-01", "2025-10-31"], ["2025-11-01", null]]],
+    [7761, "Vereadora", [["2021-10-16", "2025-01-14"]]],
+    // Unchanged: new terms stay open, and two cessations give the later end.
+    [3592, "Presidente da Câmara Municipal", [["2024-07-15", null]]],
+    [4103, "Presidente da Câmara Municipal", [["2021-10-16", null]]],
+    [5950, "Membro", [["2023-06-18", null]]],
+    [5626, "Deputado", [["2024-03-26", null]]],
+    [5919, "Deputado", [["2024-03-26", null]]],
+    [4963, "Secretário de Estado dos Negócios Estrangeiros e Cooperação", [["2020-12-15", "2024-04-01"]]],
+  ])("published joined office of EpT %p, %s", (id, role, wanted) => {
+    const { offices } = load(id);
+    for (const declared of [offices, [...offices].reverse()]) {
+      expect(officeSpans(declared).filter((s) => s.role === role).map((s) => [s.start, s.end])).toEqual(wanted);
+    }
   });
 
   test.each([
@@ -97,10 +155,10 @@ describe("chart rows: overlap", () => {
     }
   });
 
-  test("an office without an end takes that of a span that starts in it", () => {
+  test("an office without an end takes that of a newer declaration that starts in it", () => {
     const open = office("2020-01-01", null, { year: 2022 });
     expect(spans(open, office("2020-06-01", "2023-01-01", { year: 2023 }))).toEqual([["2020-01-01", "2023-01-01"]]);
-    expect(spans(open, office("2020-06-01", "2021-01-01", { year: 2021 }))).toEqual([["2020-01-01", "2021-01-01"]]);
+    expect(spans(open, office("2020-06-01", "2021-01-01", { year: 2021 }))).toEqual([["2020-01-01", null]]);
     expect(spans(open, office("2020-06-01", "2023-01-01", { year: 2023 }), office("2024-01-01", null, { year: 2024 })))
       .toEqual([["2020-01-01", "2023-01-01"], ["2024-01-01", null]]);
   });
@@ -112,7 +170,7 @@ describe("chart rows: overlap", () => {
   });
 
   test("published offices with overlaps and with a gap", () => {
-    expect(officeSpans(load(5262).offices).map((s) => [s.start, s.end])).toEqual([["2023-09-15", "2024-03-26"], ["2024-05-01", null]]);
+    expect(officeSpans(load(5262).offices).map((s) => [s.start, s.end])).toEqual([["2023-09-15", "2024-03-26"], ["2024-05-01", "2025-06-02"]]);
     expect(officeSpans(load(2052).offices).map((s) => [s.start, s.end])).toEqual([["2022-08-01", "2025-05-31"], ["2025-09-29", null]]);
   });
 
