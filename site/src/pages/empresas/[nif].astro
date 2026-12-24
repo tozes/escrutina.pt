@@ -1,38 +1,39 @@
 ---
 import Base from "../../layouts/Base.astro";
-import Badge from "../../components/Badge.astro";
-import IdPill from "../../components/ds/IdPill.astro";
-import StatPanel from "../../components/StatPanel.astro";
-import Tabs from "../../components/ds/Tabs.astro";
 import CaseCards from "../../components/CaseCards.astro";
 import DataTable from "../../components/ds/DataTable.astro";
 import Disclaimer from "../../components/ds/Disclaimer.astro";
+import DiscountBars from "../../components/ds/DiscountBars.astro";
+import Icon from "../../components/ds/Icon.astro";
+import IdPill from "../../components/ds/IdPill.astro";
+import Note from "../../components/ds/Note.astro";
+import ProcedureMix from "../../components/ds/ProcedureMix.astro";
+import ShareBars from "../../components/ds/ShareBars.astro";
+import StatPanel from "../../components/ds/StatPanel.astro";
+import Tabs from "../../components/ds/Tabs.astro";
+import TypeBadge from "../../components/ds/TypeBadge.astro";
+import YearBars from "../../components/ds/YearBars.astro";
+import {
+  buyersChart,
+  buyerTable,
+  contractTable,
+  discountChart,
+  listScope,
+  procedureChart,
+  procedureTypes,
+  publicNif,
+  sumAmounts,
+  suppliedTotal,
+  yearsChart,
+  yearTable,
+  type EntityActivity,
+} from "../../../../src/analysis/lib/entity";
+import type { Amount } from "../../../../src/analysis/lib/explorer";
 import { linkKind, SPOUSE } from "../../../../src/analysis/lib/overlap";
 import { field, linkLabel } from "../../../../src/analysis/lib/person-guard";
-import { isPersonalNif, type LinkedHolder } from "../../../../src/analysis/lib/publication";
-import Sparkline from "../../components/viz/Sparkline.astro";
-import ProcMix from "../../components/viz/ProcMix.astro";
-import TopBuyersBars from "../../components/viz/TopBuyersBars.astro";
-import DiscountHist from "../../components/viz/DiscountHist.astro";
-import {
-  getSearchIndex,
-  getEmpresaRollup,
-  getFindingsForCompany,
-  dataStamp,
-  getSiteStats,
-  adjudicantesWithPages,
-  formatEUR,
-  formatDate,
-} from "../../lib/data";
-import {
-  badgeForProcedure,
-  shortProcedure,
-  formatCompactEUR,
-  formatCount,
-  formatPct,
-  baseContractUrl,
-  baseEntitySearchUrl,
-} from "../../lib/ui";
+import type { LinkedHolder } from "../../../../src/analysis/lib/publication";
+import { adjudicantesWithPages, dataStamp, getEmpresaRollup, getFindingsForCompany, getSearchIndex, getSiteStats } from "../../lib/data";
+import { baseEntitySearchUrl, contracts, formatCompactEUR, formatCount, formatExactEUR } from "../../lib/ui";
 
 export async function getStaticPaths() {
   return getSearchIndex().e.map(([nif]) => ({ params: { nif: String(nif) } }));
@@ -40,369 +41,137 @@ export async function getStaticPaths() {
 
 const nif = String(Astro.params.nif);
 const e = getEmpresaRollup(nif);
-if (!e) throw new Error(`rollup em falta para a empresa ${nif}`);
+if (!e) throw new Error(`rollup em falta para a entidade ${nif}`);
 
-const findings = getFindingsForCompany(nif);
-const activity = e.activity ?? {};
-const perYear = (activity.perYear ?? []) as any[];
-const supplierTop = (activity.supplierTop ?? []) as any[];
-const buyerTop = (activity.buyerTop ?? []) as any[];
-const competitorTop = (activity.competitorTop ?? []) as any[];
-/** A sole trader's number is personal and is not shown. */
-const shownNif = isPersonalNif(nif) ? null : nif;
+const { corpus, viz } = getSiteStats();
+const axis = corpus.contractYears;
+const stamp = dataStamp("BASE");
+const eptStamp = { sources: ["EpT"] as const, date: stamp.date };
+const pages = adjudicantesWithPages();
+const cases = getFindingsForCompany(nif);
+
+const name: string = e.canonicalName ?? e.declaredNames[0] ?? "Entidade sem nome publicado";
+const otherNames: string[] = e.declaredNames.filter((n: string) => n !== name);
+const shownNif = publicNif(nif);
 const holders = (e.politicians as LinkedHolder[]).toSorted((a, b) => a.name.localeCompare(b.name, "pt") || a.holderId - b.holderId);
 
-const supplierCount =
-  perYear.reduce((a, y) => a + (y.supplier?.count ?? 0), 0);
-const supplierEUR =
-  perYear.reduce((a, y) => a + (y.supplier?.valueEUR ?? 0), 0);
-const buyerCount = perYear.reduce((a, y) => a + (y.buyer?.count ?? 0), 0);
-const buyerEUR = perYear.reduce((a, y) => a + (y.buyer?.valueEUR ?? 0), 0);
-const years = perYear.map((y) => y.year).filter((y) => y != null);
-const yearRange = years.length
-  ? [Math.min(...years), Math.max(...years)]
-  : null;
+const { activity, lifetime } = e;
+const perYear: EntityActivity["perYear"] = activity.perYear;
+const supplied = suppliedTotal(activity);
+const bought = sumAmounts(perYear.map((y) => y.buyer));
+const competed = perYear.reduce((n, y) => n + y.competitorCount, 0);
+const suppliedYears = perYear.filter((y) => y.supplier.count > 0).map((y) => y.year);
+const isSupplier = supplied.count > 0;
 
-const byProc = Object.entries(activity.byProcedureType ?? {}) as [string, any][];
-const supplierSeries = perYear
-  .filter((y) => (y.supplier?.count ?? 0) > 0)
-  .map((y) => [y.year, y.supplier.count, y.supplier.valueEUR ?? 0]) as [number, number, number][];
-const vizStats = getSiteStats().viz;
-const discountHistogram = activity.discounts?.histogram ?? null;
-const buyerPages = adjudicantesWithPages();
-const ajusteDireto = byProc
-  .filter(([k]) => k.toLowerCase().includes("ajuste direto"))
-  .reduce(
-    (a, [, v]) => ({ count: a.count + v.count, valueEUR: a.valueEUR + v.valueEUR }),
-    { count: 0, valueEUR: 0 },
-  );
+const subject = { nif, name, stamp, activity };
+const discounts = isSupplier ? discountChart(subject, viz.discountBucketBounds, viz.discountBaseline) : null;
+const types = procedureTypes(activity.byProcedureType);
+const listedBuyers = sumAmounts(activity.topBuyers);
 
-const name = e.canonicalName ?? e.declaredNames?.[0] ?? "Entidade sem nome publicado";
+const contractScope = (shown: number, rest: Amount) => {
+  const value = formatExactEUR(rest.valueEUR);
+  return listScope(shown, shown + rest.count, ["contrato", "contratos", "de maior valor"], { one: `tem o valor de ${value}`, many: `somam ${value}` });
+};
+const buyerScope = () => {
+  const count = supplied.count - listedBuyers.count;
+  const rest = `${contracts(count)} e ${formatExactEUR(sumAmounts([supplied, { count: 0, valueEUR: -listedBuyers.valueEUR }]).valueEUR)}`;
+  return listScope(activity.topBuyers.length, activity.distinctBuyers, ["adjudicante", "adjudicantes", "com maior valor"], {
+    one: `tem ${rest}`,
+    many: `têm, em conjunto, ${rest}`,
+  });
+};
+
+const { amendedContractCount, amendmentDeltaEUR } = activity.amendments;
+const stats = [
+  ...(isSupplier
+    ? [
+        {
+          label: "Contratos como fornecedora",
+          value: formatCount(supplied.count),
+          note: [...new Set([suppliedYears[0], suppliedYears.at(-1)])].join("–"),
+        },
+        { label: "Valor desses contratos", value: formatCompactEUR(supplied.valueEUR), note: `${formatExactEUR(supplied.valueEUR)}, soma do preço contratual` },
+        { label: "Adjudicantes", value: formatCount(activity.distinctBuyers), note: "que contrataram a entidade" },
+      ]
+    : []),
+  ...(bought.count > 0 ? [{ label: "Contratos como adjudicante", value: formatCount(bought.count), note: formatExactEUR(bought.valueEUR) }] : []),
+  ...(lifetime?.supplierCount > 0
+    ? [
+        {
+          label: "Ficha no Portal BASE, como fornecedora",
+          value: formatCount(lifetime.supplierCount),
+          note: `${formatExactEUR(lifetime.supplierTotalEUR)}. É outra contagem, feita pelo Portal BASE: pode não coincidir com a dos contratos lidos por este sítio.`,
+        },
+      ]
+    : []),
+];
 
 const tabs = [
-  ...(supplierTop.length || supplierCount
-    ? [{ id: "fornecedor", label: "Contratos (fornecedor)", count: supplierCount }]
-    : []),
-  ...(buyerTop.length || buyerCount
-    ? [{ id: "adjudicante", label: "Como adjudicante", count: buyerCount }]
-    : []),
-  ...(competitorTop.length
-    ? [{ id: "concorrente", label: "Concorrente", count: competitorTop.length }]
-    : []),
+  ...(isSupplier ? [{ id: "fornecedor", label: "Contratos como fornecedora", count: supplied.count }] : []),
+  { id: "politicos", label: "Declarada por", count: holders.length },
+  ...(isSupplier ? [{ id: "adjudicantes", label: "Adjudicantes", count: activity.distinctBuyers }] : []),
   ...(perYear.length ? [{ id: "por-ano", label: "Por ano" }] : []),
-  { id: "politicos", label: "Titulares", count: holders.length },
-  { id: "procedimentos", label: "Procedimentos & modificações" },
-  ...(findings.length ? [{ id: "casos", label: "Casos", count: findings.length }] : []),
+  ...(isSupplier ? [{ id: "procedimentos", label: "Procedimentos", count: types.rows.length }] : []),
+  ...(bought.count ? [{ id: "adjudicante", label: "Contratos como adjudicante", count: bought.count }] : []),
+  ...(competed ? [{ id: "concorrente", label: "Como concorrente", count: competed }] : []),
+  ...(cases.length ? [{ id: "casos", label: "Casos", count: cases.length }] : []),
 ];
 
 const description =
-  `${name}${shownNif ? ` (NIF ${nif})` : ""}: ${formatCount(supplierCount)} contratos públicos como fornecedor, ${formatEUR(supplierEUR)}.`;
+  `${name}${shownNif ? ` (NIF ${shownNif})` : ""}: ` +
+  `${isSupplier ? `${formatCount(supplied.count)} ${supplied.count === 1 ? "contrato público" : "contratos públicos"} como fornecedora` : "sem contratos públicos como fornecedora"}, ` +
+  `declarada por ${formatCount(holders.length)} ${holders.length === 1 ? "titular" : "titulares"} de cargos políticos.`;
 ---
 
 <Base title={name} description={description}>
-  <a href="/empresas" class="backlink">empresas{shownNif && ` / ${nif}`}</a>
-
-  <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap; margin-bottom:0.5rem;">
-    <Badge variant="purple" label="empresa" />
-    {e.country?.code && e.country.code !== "PT" && (
-      <Badge variant="neutral" label={e.country.name ?? e.country.code} />
-    )}
-  </div>
-  <h1 style="margin-bottom:0.35rem;">{name}</h1>
-  {e.declaredNames?.length > 1 && (
-    <p class="muted tiny" style="margin-bottom:0.75rem;">
-      também declarada como: {e.declaredNames.slice(1).join(" · ")}
+  <a href="/empresas/" class="ligacao">Entidades</a>
+  <p style="margin: 0;"><TypeBadge type="entidade" /></p>
+  <h1 style="margin-bottom: 0.35rem;">{name}</h1>
+  {shownNif && (
+    <p style="margin: 0 0 var(--e4);">
+      <IdPill value={shownNif} label={`NIF ${shownNif}`} />
+      <a class="ligacao" href={baseEntitySearchUrl(shownNif)} rel="external noopener" target="_blank">Portal BASE <Icon name="externa" /></a>
     </p>
   )}
-  {shownNif && <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem;">
-    <IdPill value={nif} label={`NIF ${nif}`} />
-    <IdPill
-      value={nif}
-      label="Portal BASE"
-      href={baseEntitySearchUrl(nif)}
-      external
-      copy={false}
-    />
-  </div>}
 
-  <StatPanel
-    items={[
-      {
-        label: "Fornecedor do Estado",
-        value: formatEUR(supplierEUR),
-        note: `${formatCount(supplierCount)} contratos${yearRange ? ` · ${yearRange[0]}–${yearRange[1]}` : ""}${
-          e.lifetime
-            ? ` · registo BASE completo: ${formatCount(e.lifetime.supplierCount)} / ${formatCompactEUR(e.lifetime.supplierTotalEUR)}`
-            : ""
-        }`,
-      },
-      {
-        label: "Ajuste direto",
-        value: formatCompactEUR(ajusteDireto.valueEUR),
-        note: `${formatCount(ajusteDireto.count)} contratos · ${
-          supplierEUR > 0 ? formatPct(ajusteDireto.valueEUR / supplierEUR) : "—"
-        } do valor como fornecedor`,
-      },
-      {
-        label: "Adjudicantes distintos",
-        value: formatCount(activity.distinctBuyers ?? 0),
-        note:
-          buyerCount > 0
-            ? `também adjudicante: ${formatCount(buyerCount)} contratos / ${formatCompactEUR(buyerEUR)}`
-            : undefined,
-      },
-    ]}
-  />
-
-  {(supplierSeries.length > 0 || byProc.length > 0) && (
-    <div class="viz-strip">
-      {supplierSeries.length > 0 && (
-        <div class="viz-card">
-          <p class="viz-title">Atividade anual · fornecedor</p>
-          <Sparkline series={supplierSeries} width={320} height={64} />
-        </div>
-      )}
-      {byProc.length > 0 && (
-        <div class="viz-card">
-          <p class="viz-title">Procedimentos · % do valor</p>
-          <ProcMix byProcedureType={activity.byProcedureType} width={300} uid={`pm-${nif}`} />
-        </div>
-      )}
-      {(activity.topBuyers ?? []).length > 0 && (
-        <div class="viz-card">
-          <p class="viz-title">Concentração de adjudicantes</p>
-          <TopBuyersBars buyers={activity.topBuyers} totalValueEUR={supplierEUR} />
-        </div>
-      )}
+  {isSupplier ? (
+    <div class="g-tira">
+      <YearBars {...yearsChart(subject, axis, corpus.lastContractDate)} />
+      <ProcedureMix {...procedureChart(subject)} />
+      <ShareBars {...buyersChart(subject, pages)} />
     </div>
+  ) : (
+    <Note scope="organisation" text={`Não há contratos desta entidade como fornecedora entre os que este sítio leu no Portal BASE (${axis.join("–")}).`} />
   )}
 
+  {stats.length > 0 && <StatPanel scope="organisation" stamp={stamp} items={stats} />}
+
+  <h2>Contratos e declarações</h2>
+  <div class="ds-limitada">
   <Tabs tabs={tabs}>
-    {(supplierTop.length || supplierCount) ? (
+    {isSupplier && (
       <section role="tabpanel" id="fornecedor" aria-labelledby="tab-fornecedor">
-        <h3 class="tabs-title">Contratos como fornecedor</h3>
-        <div class="table-wrap">
-          <table class="data" data-sortable data-page-size="25">
-            <thead>
-              <tr>
-                <th data-sort-key="data">
-                  <button type="button" class="sort-btn">Data</button>
-                </th>
-                <th>Contrato</th>
-                <th>Procedimento</th>
-                <th>Adjudicante</th>
-                <th>Objeto</th>
-                <th class="num" data-sort-key="valor" data-sort-num>
-                  <button type="button" class="sort-btn">Valor</button>
-                </th>
-                <th class="num">Desconto</th>
-              </tr>
-            </thead>
-            <tbody>
-              {supplierTop.map((c) => (
-                <tr data-data={c.date ?? ""} data-valor={c.valueEUR ?? 0}>
-                  <td class="mono tiny">{formatDate(c.date)}</td>
-                  <td>
-                    <IdPill
-                      value={c.id}
-                      href={baseContractUrl(c.id)}
-                      external
-                      copy={false}
-                    />
-                  </td>
-                  <td>
-                    <Badge
-                      variant={badgeForProcedure(c.procedureType)}
-                      label={shortProcedure(c.procedureType)}
-                      title={c.procedureType}
-                    />
-                  </td>
-                  <td>
-                    {c.otherPartyNif && buyerPages.has(c.otherPartyNif) ? (
-                      <a class="cell-main" href={`/adjudicantes/${c.otherPartyNif}`}>
-                        {c.otherPartyName ?? c.otherPartyNif}
-                      </a>
-                    ) : (
-                      <span class="cell-main">{c.otherPartyName ?? "—"}</span>
-                    )}
-                    {c.otherPartyNif && !isPersonalNif(c.otherPartyNif) && <span class="cell-sub mono">{c.otherPartyNif}</span>}
-                  </td>
-                  <td><span class="cell-sub" style="max-width:36ch;">{c.object ?? ""}</span></td>
-                  <td class="num">
-                    {formatEUR(c.valueEUR)}
-                    {c.valueAmendedEUR != null && c.valueAmendedEUR !== c.valueEUR && (
-                      <span class="cell-sub" title="valor após modificações contratuais">
-                        → {formatEUR(c.valueAmendedEUR)}
-                      </span>
-                    )}
-                  </td>
-                  <td class="num mono tiny">
-                    {c.discountPct != null ? formatPct(c.discountPct) : "—"}
-                  </td>
-                </tr>
-              ))}
-              {activity.supplierNotShown?.count > 0 && (
-                <tr class="row-rest">
-                  <td colspan="5">
-                    + {formatCount(activity.supplierNotShown.count)} contratos de
-                    menor valor não listados
-                  </td>
-                  <td class="num">{formatCompactEUR(activity.supplierNotShown.valueEUR)}</td>
-                  <td></td>
-                </tr>
-              )}
-            </tbody>
-          </table>
-        </div>
-        <p class="tiny muted" style="margin-top:0.75rem;">
-          Listados os {formatCount(supplierTop.length)} contratos de maior
-          valor; os agregados (totais, por ano, por procedimento) cobrem a
-          totalidade. Cada contrato liga à ficha oficial no Portal BASE.
-        </p>
-      </section>
-    ) : null}
-
-    {(buyerTop.length || buyerCount) ? (
-      <section role="tabpanel" id="adjudicante" aria-labelledby="tab-adjudicante">
-        <h3 class="tabs-title">Como adjudicante</h3>
-        <div class="table-wrap">
-          <table class="data" data-sortable data-page-size="25">
-            <thead>
-              <tr>
-                <th data-sort-key="data">
-                  <button type="button" class="sort-btn">Data</button>
-                </th>
-                <th>Contrato</th>
-                <th>Procedimento</th>
-                <th>Fornecedor</th>
-                <th>Objeto</th>
-                <th class="num" data-sort-key="valor" data-sort-num>
-                  <button type="button" class="sort-btn">Valor</button>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {buyerTop.map((c) => (
-                <tr data-data={c.date ?? ""} data-valor={c.valueEUR ?? 0}>
-                  <td class="mono tiny">{formatDate(c.date)}</td>
-                  <td>
-                    <IdPill value={c.id} href={baseContractUrl(c.id)} external copy={false} />
-                  </td>
-                  <td>
-                    <Badge
-                      variant={badgeForProcedure(c.procedureType)}
-                      label={shortProcedure(c.procedureType)}
-                      title={c.procedureType}
-                    />
-                  </td>
-                  <td>
-                    <span class="cell-main">{c.otherPartyName ?? "—"}</span>
-                    {c.otherPartyNif && !isPersonalNif(c.otherPartyNif) && <span class="cell-sub mono">{c.otherPartyNif}</span>}
-                  </td>
-                  <td><span class="cell-sub" style="max-width:36ch;">{c.object ?? ""}</span></td>
-                  <td class="num">{formatEUR(c.valueEUR)}</td>
-                </tr>
-              ))}
-              {activity.buyerNotShown?.count > 0 && (
-                <tr class="row-rest">
-                  <td colspan="5">
-                    + {formatCount(activity.buyerNotShown.count)} contratos não listados
-                  </td>
-                  <td class="num">{formatCompactEUR(activity.buyerNotShown.valueEUR)}</td>
-                </tr>
-              )}
-            </tbody>
-          </table>
-        </div>
-      </section>
-    ) : null}
-
-    {competitorTop.length > 0 && (
-      <section role="tabpanel" id="concorrente" aria-labelledby="tab-concorrente">
-        <h3 class="tabs-title">Como concorrente (propostas não vencedoras)</h3>
-        <div class="table-wrap">
-          <table class="data" data-sortable data-page-size="25">
-            <thead>
-              <tr>
-                <th data-sort-key="data">
-                  <button type="button" class="sort-btn">Data</button>
-                </th>
-                <th>Contrato</th>
-                <th>Procedimento</th>
-                <th>Adjudicante</th>
-                <th>Objeto</th>
-                <th class="num" data-sort-key="valor" data-sort-num>
-                  <button type="button" class="sort-btn">Valor adjudicado</button>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {competitorTop.map((c) => (
-                <tr data-data={c.date ?? ""} data-valor={c.valueEUR ?? 0}>
-                  <td class="mono tiny">{formatDate(c.date)}</td>
-                  <td>
-                    <IdPill value={c.id} href={baseContractUrl(c.id)} external copy={false} />
-                  </td>
-                  <td>
-                    <Badge
-                      variant={badgeForProcedure(c.procedureType)}
-                      label={shortProcedure(c.procedureType)}
-                      title={c.procedureType}
-                    />
-                  </td>
-                  <td>
-                    <span class="cell-main">{c.otherPartyName ?? "—"}</span>
-                  </td>
-                  <td><span class="cell-sub" style="max-width:36ch;">{c.object ?? ""}</span></td>
-                  <td class="num">{formatEUR(c.valueEUR)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
-    )}
-
-    {perYear.length > 0 && (
-      <section role="tabpanel" id="por-ano" aria-labelledby="tab-por-ano">
-        <h3 class="tabs-title">Atividade por ano</h3>
-        <div class="table-wrap">
-          <table class="data">
-            <thead>
-              <tr>
-                <th>Ano</th>
-                <th class="num">Contratos (fornecedor)</th>
-                <th class="num">Valor (fornecedor)</th>
-                <th class="num">Contratos (adjudicante)</th>
-                <th class="num">Valor (adjudicante)</th>
-                <th class="num">Concorrente</th>
-              </tr>
-            </thead>
-            <tbody>
-              {perYear.map((y) => (
-                <tr>
-                  <td class="mono">{y.year}</td>
-                  <td class="num">{formatCount(y.supplier?.count ?? 0)}</td>
-                  <td class="num">{y.supplier?.valueEUR ? formatEUR(y.supplier.valueEUR) : "—"}</td>
-                  <td class="num">{formatCount(y.buyer?.count ?? 0)}</td>
-                  <td class="num">{y.buyer?.valueEUR ? formatEUR(y.buyer.valueEUR) : "—"}</td>
-                  <td class="num">{formatCount(y.competitorCount ?? 0)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <h3 class="tabs-title">Contratos como fornecedora</h3>
+        <DataTable
+          id="tabela-fornecedora"
+          scope="organisation"
+          caption="Contratos como fornecedora"
+          empty="Sem contratos."
+          stamp={stamp}
+          {...contractTable(activity.supplierTop, "Adjudicante", pages)}
+        />
+        <Note scope="organisation" text={contractScope(activity.supplierTop.length, activity.supplierNotShown)} />
       </section>
     )}
 
     <section role="tabpanel" id="politicos" aria-labelledby="tab-politicos">
-      <h3 class="tabs-title">Titulares</h3>
+      <h3 class="tabs-title">Declarada por</h3>
       <DataTable
         id="tabela-titulares"
         scope="person"
         caption="Titulares que declararam esta entidade"
         empty="Nenhum titular declarou esta entidade."
-        stamp={{ sources: ["EpT"], date: dataStamp("EpT").date }}
+        stamp={eptStamp}
         columns={[field("holder"), field("holderId"), field("link"), field("detail")]}
         rows={holders.map((h) => ({
           cells: {
@@ -418,90 +187,116 @@ const description =
           hrefs: { holder: `/politicos/${h.holderId}/` },
         }))}
       />
-      <p class="tiny muted">
-        O tipo de ligação é atribuído automaticamente a partir do texto declarado. Os contratos são da entidade; nenhum é dos titulares.
-      </p>
+      <Note
+        scope="person"
+        text="O tipo de ligação é atribuído automaticamente a partir do texto declarado. Os contratos são da entidade; nenhum é dos titulares."
+      />
+      {otherNames.length > 0 && (
+        <Note scope="organisation" text={`${otherNames.length === 1 ? "Outro nome declarado" : "Outros nomes declarados"} para esta entidade: ${otherNames.join(" · ")}.`} />
+      )}
       <Disclaimer />
     </section>
 
-    <section role="tabpanel" id="procedimentos" aria-labelledby="tab-procedimentos">
-      <h3 class="tabs-title">Procedimentos & modificações</h3>
-      {byProc.length > 0 && (
-        <div class="table-wrap">
-          <table class="data">
-            <thead>
-              <tr>
-                <th>Tipo de procedimento</th>
-                <th class="num">Contratos</th>
-                <th class="num">Valor</th>
-                <th class="num">% do valor</th>
-              </tr>
-            </thead>
-            <tbody>
-              {byProc
-                .sort((a, b) => (b[1].valueEUR ?? 0) - (a[1].valueEUR ?? 0))
-                .map(([proc, v]) => (
-                  <tr>
-                    <td>
-                      <Badge
-                        variant={badgeForProcedure(proc)}
-                        label={shortProcedure(proc)}
-                        title={proc}
-                      />
-                    </td>
-                    <td class="num">{formatCount(v.count)}</td>
-                    <td class="num">{formatEUR(v.valueEUR)}</td>
-                    <td class="num mono tiny">
-                      {supplierEUR > 0 ? formatPct(v.valueEUR / supplierEUR) : "—"}
-                    </td>
-                  </tr>
-                ))}
-            </tbody>
-          </table>
-        </div>
-      )}
-      {discountHistogram && vizStats?.discountBaseline && (
-        <div class="viz-card" style="margin-bottom:1rem;">
-          <p class="viz-title">Desconto face ao preço-base · distribuição</p>
-          <DiscountHist
-            histogram={discountHistogram}
-            baseline={vizStats.discountBaseline}
-          />
-          <p class="tiny muted" style="margin:0.6rem 0 0;">
-            A linha tracejada mostra a distribuição de todas as entidades
-            declaradas com anúncio publicado.
-          </p>
-        </div>
-      )}
-      <StatPanel
-        columns={2}
-        items={[
-          {
-            label: "Modificações contratuais",
-            value: formatCount(activity.amendments?.amendedContractCount ?? 0),
-            note:
-              activity.amendments?.amendmentDeltaEUR
-                ? `desvio acumulado: ${formatEUR(activity.amendments.amendmentDeltaEUR)}`
-                : "sem desvios registados",
-          },
-          {
-            label: "Desconto médio vs. preço-base",
-            value:
-              activity.discounts?.meanDiscountPct != null
-                ? formatPct(activity.discounts.meanDiscountPct)
-                : "—",
-            note: `${formatCount(activity.discounts?.withAnuncioCount ?? 0)} contratos com anúncio prévio publicado`,
-          },
-        ]}
-      />
-    </section>
+    {isSupplier && (
+      <section role="tabpanel" id="adjudicantes" aria-labelledby="tab-adjudicantes">
+        <h3 class="tabs-title">Adjudicantes</h3>
+        <DataTable
+          id="tabela-adjudicantes"
+          scope="organisation"
+          caption="Adjudicantes que contrataram a entidade"
+          empty="Sem adjudicantes."
+          stamp={stamp}
+          {...buyerTable(activity, pages)}
+        />
+        <Note scope="organisation" text={buyerScope()} />
+      </section>
+    )}
 
-    {findings.length > 0 && (
+    {perYear.length > 0 && (
+      <section role="tabpanel" id="por-ano" aria-labelledby="tab-por-ano">
+        <h3 class="tabs-title">Por ano</h3>
+        <DataTable id="tabela-anos" scope="organisation" caption="Contratos por ano e papel" empty="Sem contratos." stamp={stamp} {...yearTable(activity)} />
+        <Note
+          scope="organisation"
+          text={[
+            "O ano é aquele em que o Portal BASE regista o contrato, mesmo quando falta a data de assinatura. Só aparecem os anos com contratos.",
+            ...(competed ? ["Como concorrente: contratos a que a entidade concorreu e que foram adjudicados a outra."] : []),
+          ]}
+        />
+      </section>
+    )}
+
+    {isSupplier && (
+      <section role="tabpanel" id="procedimentos" aria-labelledby="tab-procedimentos">
+        <h3 class="tabs-title">Procedimentos</h3>
+        <DataTable
+          id="tabela-procedimentos"
+          scope="organisation"
+          caption="Contratos como fornecedora, por tipo de procedimento"
+          empty="Sem contratos."
+          stamp={stamp}
+          columns={types.columns}
+          rows={types.rows}
+        />
+        <Note
+          scope="organisation"
+          text={
+            `Tipos de procedimento com os nomes que têm no Portal BASE. O procedimento é escolhido pelo adjudicante.${types.note}`
+          }
+        />
+        {discounts && <DiscountBars {...discounts} />}
+        {amendedContractCount > 0 && (
+          <StatPanel
+            scope="organisation"
+            stamp={stamp}
+            items={[
+              { label: "Contratos com modificações", value: formatCount(amendedContractCount), note: "registadas no Portal BASE" },
+              { label: "Variação do preço", value: formatCompactEUR(amendmentDeltaEUR), note: `${formatExactEUR(amendmentDeltaEUR)}, soma das diferenças para o preço contratual` },
+            ]}
+          />
+        )}
+      </section>
+    )}
+
+    {bought.count > 0 && (
+      <section role="tabpanel" id="adjudicante" aria-labelledby="tab-adjudicante">
+        <h3 class="tabs-title">Contratos como adjudicante</h3>
+        <DataTable
+          id="tabela-adjudicante"
+          scope="organisation"
+          caption="Contratos como adjudicante"
+          empty="Sem contratos."
+          stamp={stamp}
+          {...contractTable(activity.buyerTop, "Fornecedora", pages)}
+        />
+        <Note scope="organisation" text={contractScope(activity.buyerTop.length, activity.buyerNotShown)} />
+      </section>
+    )}
+
+    {competed > 0 && (
+      <section role="tabpanel" id="concorrente" aria-labelledby="tab-concorrente">
+        <h3 class="tabs-title">Como concorrente</h3>
+        <DataTable
+          id="tabela-concorrente"
+          scope="organisation"
+          caption="Contratos a que concorreu, adjudicados a outra entidade"
+          empty="Sem contratos."
+          stamp={stamp}
+          {...contractTable(activity.competitorTop, "Adjudicante", pages)}
+        />
+        <Note
+          scope="organisation"
+          text={listScope(activity.competitorTop.length, competed, ["contrato", "contratos", "de maior valor"], { one: "não está listado", many: "não estão listados" })}
+        />
+      </section>
+    )}
+
+    {cases.length > 0 && (
       <section role="tabpanel" id="casos" aria-labelledby="tab-casos">
         <h3 class="tabs-title">Casos</h3>
-        <CaseCards cases={findings} />
+        <CaseCards cases={cases} />
       </section>
     )}
   </Tabs>
-
+  </div>
 </Base>

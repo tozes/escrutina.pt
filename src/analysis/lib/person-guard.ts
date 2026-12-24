@@ -385,11 +385,11 @@ export type StatPanelProps = { stamp: Stamp } & (
 export interface OpenColumn {
   key: string;
   label: string;
-  type: "text" | "count" | "eur" | "share" | "date" | "identifier";
+  type: "text" | "count" | "eur" | "share" | "date" | "identifier" | "link" | "series";
 }
 
 export interface OpenRow {
-  cells: Record<string, string | number | null>;
+  cells: Record<string, string | number | YearCounts | null>;
   hrefs?: Record<string, string>;
 }
 

@@ -5,15 +5,6 @@
 
 export type BadgeVariant = "ok" | "warn" | "danger" | "info" | "purple" | "neutral";
 
-/** Procedure type → badge variant. Ajuste direto is the flag channel. */
-export function badgeForProcedure(procedureType: string | null | undefined): BadgeVariant {
-  const t = (procedureType ?? "").toLowerCase();
-  if (t.includes("ajuste direto")) return "danger";
-  if (t.includes("consulta prévia") || t.includes("consulta previa")) return "warn";
-  if (t.includes("concurso")) return "ok";
-  return "neutral";
-}
-
 /** Compact label for tight table cells. */
 export function shortProcedure(procedureType: string | null | undefined): string {
   const t = procedureType ?? "—";
@@ -43,11 +34,6 @@ export function formatCount(n: number | null | undefined): string {
   return new Intl.NumberFormat("pt-PT").format(n);
 }
 
-/** "do 1 contrato", "dos 364 contratos". */
-export function ofContracts(n: number): string {
-  return n === 1 ? "do 1 contrato" : `dos ${formatCount(n)} contratos`;
-}
-
 export function formatPct(fraction: number | null | undefined): string {
   if (fraction == null || !isFinite(fraction)) return "—";
   return new Intl.NumberFormat("pt-PT", {
@@ -62,6 +48,7 @@ export function formatShare(share: number | null | undefined): string {
 }
 
 export { baseContractUrl, baseEntitySearchUrl } from "../../../src/analysis/lib/base-links.ts";
+export { contracts, ofContracts } from "../../../src/analysis/lib/words.ts";
 
 const MONTHS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
 

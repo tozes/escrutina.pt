@@ -702,28 +702,6 @@ table.data tr[hidden] { display: none; }
 .striped tbody tr:nth-child(even) { background: var(--row-stripe); }
 .striped tbody tr:hover { background: var(--row-hover); }
 
-.sort-btn {
-  background: none;
-  border: 0;
-  padding: 0;
-  font: inherit;
-  color: inherit;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-  letter-spacing: inherit;
-  text-transform: inherit;
-}
-.sort-btn::after {
-  content: "↕";
-  font-size: 0.85em;
-  opacity: 0.5;
-}
-th[aria-sort="descending"] .sort-btn::after { content: "↓"; opacity: 1; }
-th[aria-sort="ascending"] .sort-btn::after { content: "↑"; opacity: 1; }
-th[aria-sort] .sort-btn { color: var(--fg); }
-
 .table-pager {
   display: flex;
   align-items: center;
@@ -736,28 +714,6 @@ th[aria-sort] .sort-btn { color: var(--fg); }
   color: var(--fg-muted);
 }
 .table-pager .pager-btns { display: flex; gap: 0.4rem; }
-.table-pager button {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  padding: 0.3rem 0.7rem;
-  border-radius: var(--raio);
-  border: 1px solid var(--border);
-  background: var(--bg-elev);
-  color: var(--fg-muted);
-  cursor: pointer;
-}
-.table-pager button:hover:not(:disabled) {
-  color: var(--fg);
-  border-color: var(--border-strong);
-}
-.table-pager button:disabled { color: var(--fg-subtle); cursor: default; }
-
-/* Remainder row: "N contratos não listados" */
-tr.row-rest td {
-  color: var(--fg-muted);
-  font-style: italic;
-  background: var(--bg-inset);
-}
 
 /* ─── Feed (latest-blocks idiom) ─────────────────────────── */
 
@@ -844,12 +800,6 @@ a.feed-row { border-bottom: 1px solid var(--border); }
 
 /* ─── Viz ────────────────────────────────────────────────── */
 
-.viz-strip {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1rem;
-  margin: 0 0 2rem;
-}
 .viz-card {
   background: var(--bg-elev);
   border: 1px solid var(--border);
@@ -882,11 +832,6 @@ a.feed-row { border-bottom: 1px solid var(--border); }
   width: 10px; height: 10px;
   border-radius: var(--raio);
 }
-.viz-swatch-dash {
-  width: 14px; height: 0;
-  border-top: 2px dashed var(--fg-muted);
-  border-radius: var(--raio);
-}
 .viz-swatch-line {
   width: 12px; height: 0;
   border-top: 2px dashed;
@@ -896,34 +841,6 @@ a.feed-row { border-bottom: 1px solid var(--border); }
   background: var(--info);
   border-radius: 50%;
 }
-
-.buyer-bars { display: flex; flex-direction: column; gap: 0.45rem; }
-.buyer-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(60px, 1fr) auto;
-  gap: 0.6rem;
-  align-items: center;
-}
-.buyer-name {
-  font-size: 0.78rem;
-  color: var(--fg-body);
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-.buyer-track {
-  height: 8px;
-  background: var(--bg-soft);
-  border-radius: var(--raio);
-  overflow: hidden;
-}
-.buyer-fill {
-  display: block;
-  height: 100%;
-  background: var(--info);
-  border-radius: inherit;
-}
-.buyer-pct { color: var(--fg-muted); }
 
 .overlap-chart { margin: 1.25rem 0; }
 .overlap-chart + .overlap-chart { border-top: 1px solid var(--border); padding-top: 1.25rem; }

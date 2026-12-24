@@ -1,74 +1,67 @@
 ---
-/** List-page table over search-index company tuples. */
-import IdPill from "./ds/IdPill.astro";
-import LinkKindTag from "./ds/LinkKindTag.astro";
-import Sparkline from "./viz/Sparkline.astro";
-import { getEmpresaRollup } from "../lib/data";
-import { linkLabel } from "../../../src/analysis/lib/person-guard";
-import { isPersonalNif } from "../../../src/analysis/lib/publication";
-import { formatCompactEUR, formatCount } from "../lib/ui";
+/** Entities of one index page, in the order of the index, and the way to the other pages. */
+import { publicNif, suppliedTotal, supplierSeries } from "../../../src/analysis/lib/entity";
+import { linkLabel, type OpenColumn, type OpenRow } from "../../../src/analysis/lib/person-guard";
+import type { SearchIndex } from "../../../src/analysis/lib/publication";
+import { dataStamp, getEmpresaRollup, getSiteStats } from "../lib/data";
+import { formatCount } from "../lib/ui";
+import DataTable from "./ds/DataTable.astro";
+import Note from "./ds/Note.astro";
 
 interface Props {
-  /** [nif, name, corpus supplier EUR, holders, link class] */
-  rows: [string, string, number, number, string | null][];
-  startRank: number;
+  rows: SearchIndex["e"];
+  page: number;
+  lastPage: number;
 }
 
-const { rows, startRank } = Astro.props;
+const { page, lastPage } = Astro.props;
+const axis = getSiteStats().corpus.contractYears;
 
-// One small rollup read per row (build-time) feeds the activity sparkline.
-function seriesFor(nif: string): [number, number, number][] {
-  const r = getEmpresaRollup(nif);
-  return ((r?.activity?.perYear ?? []) as any[])
-    .filter((y) => (y.supplier?.count ?? 0) > 0)
-    .map((y) => [y.year, y.supplier.count, y.supplier.valueEUR ?? 0]);
-}
+const columns: OpenColumn[] = [
+  { key: "entidade", label: "Entidade", type: "text" },
+  { key: "nif", label: "NIF", type: "identifier" },
+  { key: "ligacao", label: "Tipo de ligação", type: "link" },
+  { key: "titulares", label: "Titulares", type: "count" },
+  { key: "contratos", label: "Contratos", type: "count" },
+  { key: "por_ano", label: "Contratos por ano", type: "series" },
+  { key: "valor_eur", label: "Valor dos contratos", type: "eur" },
+];
+const rows: OpenRow[] = Astro.props.rows.map(([nif, name, , holders, link]) => {
+  const { activity } = getEmpresaRollup(nif);
+  const { count, valueEUR } = suppliedTotal(activity);
+  return {
+    cells: {
+      entidade: name,
+      nif: publicNif(nif),
+      ligacao: linkLabel(link),
+      titulares: holders,
+      contratos: count,
+      por_ano: supplierSeries(activity, axis),
+      valor_eur: count > 0 ? valueEUR : null,
+    },
+    hrefs: { entidade: `/empresas/${nif}/` },
+  };
+});
+const address = (n: number) => (n === 1 ? "/empresas/" : `/empresas/pagina/${n}/`);
 ---
 
-<div class="table-wrap">
-  <table class="data">
-    <thead>
-      <tr>
-        <th class="num">#</th>
-        <th>Empresa</th>
-        <th>NIF</th>
-        <th>Tipo de ligação</th>
-        <th>Atividade</th>
-        <th class="num">Titulares</th>
-        <th class="num">Valor (fornecedor)</th>
-      </tr>
-    </thead>
-    <tbody>
-      {
-        rows.map(([nif, name, valueEUR, politicianCount, tier], i) => {
-          const series = valueEUR > 0 ? seriesFor(nif) : [];
-          return (
-            <tr>
-              <td class="num mono tiny">{startRank + i}</td>
-              <td>
-                <a class="cell-main" href={`/empresas/${nif}`}>{name}</a>
-              </td>
-              <td>{isPersonalNif(nif) ? <span class="muted tiny">—</span> : <IdPill value={nif} href={`/empresas/${nif}`} copy={false} />}</td>
-              <td>
-                {tier ? (
-                  <LinkKindTag label={linkLabel(tier)} />
-                ) : (
-                  <span class="muted tiny">—</span>
-                )}
-              </td>
-              <td>
-                {series.length > 0 ? (
-                  <Sparkline series={series} width={96} height={22} labels={false} />
-                ) : (
-                  <span class="muted tiny">—</span>
-                )}
-              </td>
-              <td class="num">{formatCount(politicianCount)}</td>
-              <td class="num">{valueEUR > 0 ? formatCompactEUR(valueEUR) : "—"}</td>
-            </tr>
-          );
-        })
-      }
-    </tbody>
-  </table>
-</div>
+<DataTable
+  id="entidades"
+  scope="organisation"
+  caption="Entidades declaradas"
+  empty="Sem entidades."
+  stamp={dataStamp("EpT", "BASE")}
+  columns={columns}
+  rows={rows}
+/>
+<Note
+  scope="organisation"
+  text="Contratos em que a entidade é fornecedora, por ano de registo no Portal BASE. O tipo de ligação é atribuído automaticamente a partir do texto declarado."
+/>
+{lastPage > 1 && (
+  <nav class="amostra-linha" aria-label="Paginação">
+    {page > 1 && <a class="ligacao" rel="prev" href={address(page - 1)}>Página anterior</a>}
+    <span class="mono">Página {formatCount(page)} de {formatCount(lastPage)}</span>
+    {page < lastPage && <a class="ligacao" rel="next" href={address(page + 1)}>Página seguinte</a>}
+  </nav>
+)}

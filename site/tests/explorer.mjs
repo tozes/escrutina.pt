@@ -28,6 +28,9 @@ const DELIVERED = ["/design/", "/about/"];
 const ENTITY = JSON.parse(readFileSync(join(ROOT, "datasets/rollups/empresas/501082522.json"), "utf8"));
 const STATS = JSON.parse(readFileSync(join(ROOT, "datasets/rollups/stats.json"), "utf8"));
 const INDEX = JSON.parse(readFileSync(join(ROOT, "datasets/rollups/search-index.json"), "utf8"));
+const VIEW_DIR = join(ROOT, "site/tests/views");
+const VIEWS = await Promise.all((existsSync(VIEW_DIR) ? readdirSync(VIEW_DIR) : []).filter((f) => f.endsWith(".mjs")).sort().map((f) => import(join(VIEW_DIR, f))));
+const VIEW_ROUTES = VIEWS.flatMap((v) => v.routes);
 
 let passed = 0;
 const failures = [];
@@ -204,7 +207,7 @@ async function checkSurface(size, theme, path) {
 
 async function checkLegacyRoutes(size) {
   const s = await session(size, "light");
-  for (const path of LEGACY) {
+  for (const path of LEGACY.filter((p) => !VIEW_ROUTES.includes(p))) {
     const response = await s.open(path);
     const at = `${s.label} ${path}`;
     check(`${at}: responde 200`, response.status() === 200, response.status());
@@ -1688,35 +1691,33 @@ async function checkPreviews() {
   await s.context.close();
 }
 
-/** Tabs and tables of the page bodies that keep their own markup for now. */
+/** Bare [data-tip] marks of the page bodies that keep their own markup for now. */
 async function checkLegacyControls() {
+  const path = "/adjudicantes/501442600/";
+  if (VIEW_ROUTES.includes(path)) return;
   const s = await session("desktop", "dark");
   const { page } = s;
-  await s.open("/empresas/501082522/");
+  await s.open(path);
   const old = page.locator("svg [data-tip]").first();
   await old.hover();
   const tip = await tipState(page);
   check("ficha: a dica serve os gráficos antigos", tip.visible && tip.inside && tip.text === (await old.getAttribute("data-tip")), tip);
   await page.mouse.move(2, 2);
   check("ficha: a dica fecha fora do gráfico", !(await tipState(page)).visible);
-  const ids = await page.locator("[role=tab]").evaluateAll((all) => all.map((e) => e.getAttribute("aria-controls")));
-  await page.goto(`${origin}/empresas/501082522/#${ids[1]}`);
-  check("ficha: #separador antigo abre o painel", (await page.locator("[role=tabpanel]:not([hidden])").getAttribute("id")) === ids[1]);
-  await page.locator("[role=tab]").first().click();
-  const table = page.locator("[role=tabpanel]:not([hidden]) table[data-sortable]");
-  check("ficha: 25 linhas por página", (await table.locator("tbody tr:visible:not(.row-rest)").count()) === 25);
-  await table.locator("th[data-sort-key=valor] button").click();
-  const values = await table.locator("tbody tr:visible:not(.row-rest)").evaluateAll((all) => all.map((e) => Number(e.dataset.valor)));
-  check("ficha: ordena por valor", values.every((v, i) => i === 0 || v <= values[i - 1]) && values[0] > 0, values.slice(0, 5));
-  await page.getByRole("button", { name: "seguinte" }).first().click();
-  check("ficha: página seguinte", (await page.locator(".pager-range").first().innerText()).startsWith("26–"));
   await s.context.close();
 }
+
+/** What the views in tests/views/ share with this runner. */
+const kit = {
+  ROOT, DIST, CAPTURES, SIZES, THEMES, ENTITY, STATS, INDEX, EXAMPLES, MEASURES, ACCENT, DATES, DATED, UNTIL, LAST_YEAR, AXIS,
+  origin, browser, check, session, themeOf, combobox, inWords, cents, parseCsv, download, plotIn, marksIn, tipState, holderFile, suppliersOf, lisbon,
+  contrastReport, targetReport, overflowReport, markColours,
+};
 
 try {
   for (const size of Object.keys(SIZES)) {
     for (const theme of THEMES) {
-      for (const path of DELIVERED) await checkSurface(size, theme, path);
+      for (const path of [...DELIVERED, ...VIEW_ROUTES]) await checkSurface(size, theme, path);
       await checkHomonyms(size, theme);
       await checkLateRead(size, theme);
       await checkChartRows(size, theme);
@@ -1751,6 +1752,7 @@ try {
   await checkBackNavigation();
   await checkPreviews();
   await checkLegacyControls();
+  for (const view of VIEWS) await view.default(kit);
 } catch (error) {
   check("execução completa", false, String(error?.stack ?? error));
 } finally {

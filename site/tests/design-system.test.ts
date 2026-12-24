@@ -9,6 +9,7 @@ import { join } from "node:path";
 import { transform } from "@astrojs/compiler";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import corrected from "../../datasets/rollups/empresas/504134353.json";
+import { discountChart, procedureChart } from "../../src/analysis/lib/entity";
 import { shareRows, yearRows, type Part } from "../../src/analysis/lib/explorer";
 import { overlapEntities } from "../../src/analysis/lib/overlap";
 import { field } from "../../src/analysis/lib/person-guard";
@@ -228,6 +229,36 @@ describe("design system: charts", () => {
     }
     expect(checked).toBeGreaterThan(3000);
   }, 120_000);
+
+  const entity = (nif: string) => {
+    const { canonicalName: name, activity } = JSON.parse(readFileSync(join(ENTITIES, `${nif}.json`), "utf8"));
+    return { nif, name, stamp: { ...stamp, sources: ["BASE" as const] }, activity };
+  };
+
+  test("procedures: patterns and ink, no warning; the legend writes part and contracts; no bar at zero or below", async () => {
+    const html = await render("ProcedureMix", procedureChart(entity("501082522")));
+    const parts = [...html.matchAll(/<rect class="g-segmento([^"]*)"(?: style="([^"]*)")? x="([\d.]+)%" y="0" width="([\d.]+)%"[^>]*data-marca="([^"]+)"/g)];
+    expect(parts.map((m) => [m[5], m[1]!.trim(), m[2]?.replace(/#g-proc-\w+-/, "#")]).slice(0, 4)).toEqual([
+      ["ajuste-direto", "g-segundo", undefined], ["consulta-previa", "", "fill: url(#riscas)"], ["concurso", "g-serie", undefined], ["outros", "", "fill: url(#pontos)"],
+    ]);
+    expect(Number(parts[3]![3]) + Number(parts[3]![4])).toBeCloseTo(100, 9);
+    expect(html).toContain("<span>Ajuste direto: 59,5% · 285 contratos</span>");
+    const corrected = await render("ProcedureMix", procedureChart(entity("504134353")));
+    expect(corrected).toContain("<span>Concurso: -240\u00a0000\u00a0€, sem barra · 1 contrato</span>");
+    expect(corrected).toMatch(/x="100%" y="0" width="0%"[^>]*data-marca="concurso" data-valor="-240000"/);
+    const zero = await render("ProcedureMix", procedureChart(entity("511025971")));
+    expect(zero).toContain("Nenhum valor acima de zero");
+    for (const each of [html, corrected, zero]) expect(each).not.toMatch(/NaN|Infinity|width="-/);
+  });
+
+  test("discounts: counts and parts beside a reference that is not a mark, never euros", async () => {
+    const props = discountChart(entity("500032335"), [0, 0.02, 0.05, 0.1, 0.2, 0.4], [52, 3158, 1010, 1157, 1837, 2028, 6273])!;
+    const html = await render("DiscountBars", props);
+    expect([...html.matchAll(/data-marca="d\d" data-valor="(\d+)"/g)].map((m) => Number(m[1]))).toEqual([0, 0, 0, 0, 0, 1, 0]);
+    expect(html.match(/data-referencia=/g)).toHaveLength(7);
+    expect(html).toContain('data-tip="20–40% · 1 contrato · 100% · referência: 2028 contratos, 13,1%"');
+    expect(html).not.toMatch(/€|data-escolhe-medida|NaN/);
+  });
 
   test("counts agree in number", async () => {
     expect([0, 1, 2, 12345].map(ofContracts)).toEqual(["dos 0 contratos", "do 1 contrato", "dos 2 contratos", "dos 12\u00a0345 contratos"]);

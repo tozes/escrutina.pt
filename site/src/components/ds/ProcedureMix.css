@@ -1,0 +1,3 @@
+/* Parts side by side: the ink outline tells one from the next. */
+.g-segmento { stroke: var(--g1); stroke-width: 3; }
+.g:has(.g-mistura) .g-legenda { flex-direction: column; }

@@ -1,0 +1,78 @@
+---
+/**
+ * Procedure groups as one bar, in a fixed order. They differ by tone and
+ * pattern, and the legend writes the part and the number of contracts of each.
+ */
+import { PROCEDURE_GROUPS, type EntityChart, type ProcedureRow } from "../../../../src/analysis/lib/entity";
+import { contracts, formatExactEUR, formatShare } from "../../lib/ui";
+import ChartFrame from "./ChartFrame.astro";
+import Patterns from "./Patterns.astro";
+import "./ProcedureMix.css";
+
+type Props = EntityChart<ProcedureRow>;
+
+const { id, group = "", title, subject } = Astro.props;
+const HEIGHT = 26;
+const PATTERNED: readonly string[] = ["riscas", "pontos"];
+
+const views = Astro.props.views.map((view, i) => {
+  const uid = ["g", id, group, view.measure].filter(Boolean).join("-");
+  let from = 0;
+  const parts = view.rows.map((row) => {
+    const { label, mark } = PROCEDURE_GROUPS[row.key];
+    const count = contracts(row.count);
+    const part = formatShare(row.share);
+    const amounts = view.measure === "valor" ? [formatExactEUR(row.value), part, count] : [count, part];
+    const box = { x: `${from}%`, y: 0, width: `${(row.share ?? 0) * 100}%`, height: HEIGHT };
+    from += (row.share ?? 0) * 100;
+    return {
+      ...row,
+      box,
+      clip: `${uid}-corte-${row.key}`,
+      tone: PATTERNED.includes(mark) ? "" : `g-${mark}`,
+      fill: PATTERNED.includes(mark) ? `fill: url(#${uid}-${mark})` : undefined,
+      tip: [label, ...amounts].join(" · "),
+      written: `${label}: ${row.share === null ? `${formatExactEUR(row.value)}, sem barra` : part} · ${count}`,
+    };
+  });
+  return { ...view, uid, hidden: i > 0, parts, legend: view.legend.map((l, at) => ({ ...l, label: parts[at]!.written })) };
+});
+---
+
+<ChartFrame {...Astro.props} views={views} scope="organisation">
+  {
+    views.map(({ measure, hidden, uid, parts }) => (
+      <div data-medida={measure} hidden={hidden}>
+        <svg
+          class="g-svg g-mistura"
+          width="100%"
+          height={HEIGHT}
+          role="group"
+          aria-roledescription="gráfico"
+          aria-label={`${title}: ${subject}. Setas para percorrer os grupos.`}
+          tabindex="0"
+          data-grafico
+        >
+          <Patterns id={uid} />
+          <defs>{parts.map((p) => <clipPath id={p.clip}><rect {...p.box} /></clipPath>)}</defs>
+          {parts.every((p) => p.share === null) && <rect class="g-faixa" width="100%" height={HEIGHT} />}
+          {/* The outline is clipped to its part, so a small part is not drawn larger. */}
+          {parts.map((p) => (
+            <rect
+              class:list={["g-segmento", p.tone]}
+              style={p.fill}
+              {...p.box}
+              clip-path={`url(#${p.clip})`}
+              role="img"
+              aria-label={p.tip}
+              data-marca={p.key}
+              data-valor={p.value}
+              data-tip={p.tip}
+            />
+          ))}
+        </svg>
+        {parts.every((p) => p.share === null) && <p class="g-frase">Nenhum valor acima de zero: não há partes a comparar.</p>}
+      </div>
+    ))
+  }
+</ChartFrame>

@@ -1,0 +1,61 @@
+---
+/**
+ * Contracts of an entity by discount band, as parts of its own sample, with the
+ * same distribution over all declared entities as a dashed reference.
+ */
+import type { DiscountRow, EntityChart } from "../../../../src/analysis/lib/entity";
+import { contracts, formatShare } from "../../lib/ui";
+import ChartFrame from "./ChartFrame.astro";
+
+type Props = EntityChart<DiscountRow>;
+
+const { title, subject, views } = Astro.props;
+const HEIGHT = 192;
+const TOP = 40;
+const BASE = 168;
+const { rows } = views[0]!;
+const max = Math.max(...rows.flatMap((r) => [r.share, r.reference]));
+const step = 100 / rows.length;
+const bars = rows.map((row, at) => {
+  const height = (row.share / max) * (BASE - TOP);
+  const reference = BASE - (row.reference / max) * (BASE - TOP);
+  const band = String(row.cells.desconto);
+  return {
+    ...row,
+    band,
+    reference,
+    centre: `${(at + 0.5) * step}%`,
+    from: `${(at + 0.06) * step}%`,
+    to: `${(at + 0.94) * step}%`,
+    box: { x: `${(at + 0.14) * step}%`, y: BASE - height, width: `${0.72 * step}%`, height },
+    above: Math.min(BASE - height, reference) - 6,
+    tip:
+      `${band} · ${contracts(row.value)} · ${formatShare(row.share)} · ` +
+      `referência: ${contracts(Number(row.cells.contratos_referencia))}, ${formatShare(row.reference)}`,
+  };
+});
+---
+
+<ChartFrame {...Astro.props} scope="organisation">
+  <svg
+    class="g-svg"
+    width="100%"
+    height={HEIGHT}
+    role="group"
+    aria-roledescription="gráfico"
+    aria-label={`${title}: ${subject}. Setas para percorrer os escalões.`}
+    tabindex="0"
+    data-grafico
+  >
+    <text x="0" y="12">desconto, em %</text>
+    <line class="g-eixo" x1="0" x2="100%" y1={BASE + 0.5} y2={BASE + 0.5} />
+    {bars.map((b) => <text x={b.centre} y={HEIGHT - 6} text-anchor="middle" data-ano={b.key}>{b.band.replace("% ou mais", "+").replace("%", "")}</text>)}
+    {bars.map((b) => b.value > 0 && <text x={b.centre} y={b.above} text-anchor="middle">{formatShare(b.share)}</text>)}
+    {
+      bars.map((b) => (
+        <rect class="g-serie" {...b.box} role="img" aria-label={b.tip} data-marca={b.key} data-valor={b.value} data-tip={b.tip} />
+      ))
+    }
+    {bars.map((b) => <line class="g-referencia" x1={b.from} x2={b.to} y1={b.reference} y2={b.reference} data-referencia={b.key} />)}
+  </svg>
+</ChartFrame>

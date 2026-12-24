@@ -4,39 +4,18 @@ import EmpresasTable from "../../../components/EmpresasTable.astro";
 import { getSearchIndex } from "../../../lib/data";
 
 export async function getStaticPaths({ paginate }: { paginate: any }) {
-  const all = getSearchIndex().e;
-  // Page 1 lives at /empresas.
-  return paginate(all, { pageSize: 100 }).slice(1);
+  // Page 1 lives at /empresas/.
+  return paginate(getSearchIndex().e, { pageSize: 100 }).slice(1);
 }
 
 const { page } = Astro.props;
-const prevHref = page.currentPage === 2 ? "/empresas" : page.url.prev;
 ---
 
 <Base
-  title={`Empresas — página ${page.currentPage}`}
-  description="Empresas e entidades declaradas por titulares de cargos políticos, com o respetivo histórico de contratos públicos."
+  title={`Entidades, página ${page.currentPage}`}
+  description="Entidades declaradas por titulares de cargos políticos, com os contratos públicos em que são fornecedoras no Portal BASE."
 >
-  <p class="eyebrow">Índice · entidades declaradas</p>
-  <h1>Empresas</h1>
+  <h1>Entidades</h1>
 
-  <EmpresasTable rows={page.data} startRank={page.start + 1} />
-
-  <nav class="table-pager" aria-label="Paginação">
-    <span>
-      página {page.currentPage} de {page.lastPage.toLocaleString("pt-PT")}
-    </span>
-    <span class="pager-btns">
-      {prevHref && (
-        <a class="btn btn-ghost" style="padding:0.3rem 0.7rem; font-size:0.72rem;" href={prevHref}>
-          ← anterior
-        </a>
-      )}
-      {page.url.next && (
-        <a class="btn btn-ghost" style="padding:0.3rem 0.7rem; font-size:0.72rem;" href={page.url.next}>
-          seguinte →
-        </a>
-      )}
-    </span>
-  </nav>
+  <EmpresasTable rows={page.data} page={page.currentPage} lastPage={page.lastPage} />
 </Base>

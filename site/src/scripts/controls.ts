@@ -201,59 +201,9 @@ function mountFilters(): void {
   restore();
 }
 
-/** Hand-written tables of the bodies not yet on DataTable: sorting and pages. */
-function mountLegacyTable(table: HTMLTableElement): void {
-  const body = table.tBodies[0];
-  if (!body) return;
-  const isRest = (row: HTMLTableRowElement) => row.classList.contains("row-rest");
-  const original = [...body.rows].filter((row) => !isRest(row));
-  const rest = [...body.rows].filter(isRest);
-  const size = Number(table.dataset.pageSize) || original.length;
-  const pages = Math.ceil(original.length / size);
-  let rows = original;
-  let page = 0;
-
-  const pager = document.createElement("div");
-  pager.className = "table-pager";
-  pager.innerHTML =
-    '<span class="pager-range"></span><span class="pager-btns">' +
-    '<button type="button">anterior</button><button type="button">seguinte</button></span>';
-  const [previous, next] = pager.querySelectorAll("button");
-
-  function render(): void {
-    rows.forEach((row, i) => (row.hidden = Math.floor(i / size) !== page));
-    body!.append(...rows, ...rest);
-    const end = Math.min((page + 1) * size, rows.length);
-    pager.firstElementChild!.textContent = `${page * size + 1}–${end} de ${rows.length}`;
-    previous!.disabled = page === 0;
-    next!.disabled = page >= pages - 1;
-  }
-  function turn(by: number): void {
-    page += by;
-    render();
-  }
-  previous!.addEventListener("click", () => turn(-1));
-  next!.addEventListener("click", () => turn(1));
-  if (pages > 1) table.closest(".table-wrap")!.after(pager);
-
-  mountSort(
-    table,
-    [...table.querySelectorAll<HTMLTableCellElement>("th[data-sort-key]")],
-    (row, header) => row.getAttribute(`data-${header.dataset.sortKey}`) ?? "",
-    () => "descending",
-    (sort) => {
-      rows = sort(original);
-      page = 0;
-      render();
-    },
-  );
-  render();
-}
-
 export function mountControls(): void {
   mountCopy();
   document.querySelectorAll<HTMLElement>("[data-tabs]").forEach(mountTabs);
   document.querySelectorAll<HTMLElement>("[data-tabela]").forEach(mountDataTable);
   mountFilters();
-  document.querySelectorAll<HTMLTableElement>("table[data-sortable]").forEach(mountLegacyTable);
 }

@@ -7,6 +7,7 @@
 import Base from "../layouts/Base.astro";
 import DataTable from "../components/ds/DataTable.astro";
 import ChartLegend from "../components/ds/ChartLegend.astro";
+import DiscountBars from "../components/ds/DiscountBars.astro";
 import Disclaimer from "../components/ds/Disclaimer.astro";
 import FilterChip from "../components/ds/FilterChip.astro";
 import Icon from "../components/ds/Icon.astro";
@@ -15,13 +16,24 @@ import LinkKindTag from "../components/ds/LinkKindTag.astro";
 import Logo from "../components/ds/Logo.astro";
 import Note from "../components/ds/Note.astro";
 import OverlapChart from "../components/ds/OverlapChart.astro";
+import ProcedureMix from "../components/ds/ProcedureMix.astro";
 import ShareBars from "../components/ds/ShareBars.astro";
 import SourceStamp from "../components/ds/SourceStamp.astro";
 import StatPanel from "../components/ds/StatPanel.astro";
 import Tabs from "../components/ds/Tabs.astro";
 import TypeBadge from "../components/ds/TypeBadge.astro";
 import YearBars from "../components/ds/YearBars.astro";
-import { SHARE_ITEMS, shareRows, yearRows, type Measure } from "../../../src/analysis/lib/explorer";
+import {
+  buyersChart,
+  discountChart,
+  procedureChart,
+  sumAmounts,
+  suppliedTotal,
+  supplierSeries,
+  yearsChart,
+  type EntityActivity,
+} from "../../../src/analysis/lib/entity";
+import { SHARE_ITEMS, type Measure } from "../../../src/analysis/lib/explorer";
 import { overlapEntities, yearCounts as countsByYear } from "../../../src/analysis/lib/overlap";
 import {
   field,
@@ -32,7 +44,7 @@ import {
 } from "../../../src/analysis/lib/person-guard";
 import { adjudicantesWithPages, dataStamp, getEmpresaRollup, getPoliticoRollup, getSiteStats } from "../lib/data";
 import { ICONS, type IconName } from "../lib/icons";
-import { baseContractUrl, formatCount, ofContracts } from "../lib/ui";
+import { baseContractUrl, formatCount } from "../lib/ui";
 
 const HOLDER = 5204;
 const ENTITY = "501082522";
@@ -76,78 +88,17 @@ const contracts = site.feeds.recentTrackedContracts.slice(0, 6).map((c) => ({
 }));
 
 const buyersWithPages = adjudicantesWithPages();
-/** What the charts of an organisation say of it as a supplier. */
-function supplierOf(nif: string) {
+/** A published entity, for the same charts as its own page. */
+function entityOf(nif: string) {
   const rollup = getEmpresaRollup(nif);
   if (!rollup) throw new Error(`galeria: entidade ${nif} em falta`);
-  const { canonicalName: name, activity } = rollup;
-  const supplied = activity.perYear.map((y: any) => ({ year: y.year, ...y.supplier }));
-  const whole = {
-    count: supplied.reduce((sum: number, y: any) => sum + y.count, 0),
-    valueEUR: supplied.reduce((sum: number, y: any) => sum + y.valueEUR, 0),
-    distinct: activity.distinctBuyers,
-  };
-  const buyers = activity.topBuyers.map((b: any) => ({
-    ...b,
-    href: buyersWithPages.has(b.nif) ? `/adjudicantes/${b.nif}/` : undefined,
-  }));
-  const inUnit = {
-    valor: `Soma do preço contratual, em euros, ${ofContracts(whole.count)}`,
-    contratos: `Número de contratos, num total de ${formatCount(whole.count)},`,
-  };
-  return { name, supplied, whole, buyers, inUnit, chart: { subject: `${name} (NIF ${nif})`, stamp: baseStamp, file: `entidade-${nif}` } };
+  return { nif, name: rollup.canonicalName as string, stamp: baseStamp, activity: rollup.activity as EntityActivity };
 }
-const { supplied, inUnit, chart } = supplierOf(ENTITY);
-const MEASURE_ORDER: Measure[] = ["valor", "contratos"];
-const years = {
-  ...chart,
-  id: "anos",
-  title: "Contratos por ano",
-  extent: `${firstYear}–${lastYear}`,
-  unit: "um ano de assinatura",
-  views: MEASURE_ORDER.map((measure) => ({
-    measure,
-    ...yearRows(supplied, [firstYear, lastYear], measure, site.corpus.lastContractDate),
-    sentence: `${inUnit[measure]} em que a entidade ${entity.canonicalName} é fornecedora, por ano de assinatura.`,
-    filter: "Nenhum. Todos os anos do período, também os que não têm contratos.",
-    order: "Do ano mais antigo para o mais recente",
-    legend: [
-      { mark: "serie", label: measure === "valor" ? "preço contratual no ano" : "contratos no ano" },
-      { mark: "parcial", label: `${lastYear}: ano incompleto` },
-    ] as const,
-  })),
-};
-/** The words follow the rows: the others are named only when they have a line. */
-function buyerShares(nif: string, id: string) {
-  const { name, whole, buyers, inUnit, chart } = supplierOf(nif);
-  const everyone = whole.distinct <= SHARE_ITEMS;
-  const others = whole.distinct - SHARE_ITEMS === 1 ? "o restante" : "os restantes";
-  return {
-    ...chart,
-    id,
-    title: "Adjudicantes",
-    extent: everyone ? (whole.distinct === 1 ? "um só adjudicante" : `todos os ${whole.distinct}`) : `os ${SHARE_ITEMS} com maior valor e ${others}`,
-    unit: everyone ? "um adjudicante" : others === "o restante" ? "um adjudicante" : "um adjudicante, ou os restantes em conjunto",
-    views: MEASURE_ORDER.map((measure) => ({
-      measure,
-      ...shareRows(buyers, whole, measure, {
-        key: "adjudicante",
-        label: "Adjudicante",
-        rest: (n) => (n === 1 ? "Outro adjudicante" : `Outros ${formatCount(n)} adjudicantes`),
-      }),
-      sentence:
-        `${inUnit[measure]} em que a entidade ${name} é fornecedora, por adjudicante.` +
-        (measure === "contratos" && !everyone ? " Os adjudicantes são os mesmos: a escolha é feita pelo valor." : ""),
-      filter: everyone
-        ? "Nenhum. Todos os adjudicantes, um a um."
-        : `Os ${SHARE_ITEMS} adjudicantes com maior valor, um a um; ${others} ${others === "o restante" ? "na última" : "numa só"} linha.`,
-      order: `Do maior valor para o menor${everyone ? "" : `; ${others} no fim`}`,
-    })),
-  };
-}
-const shares = buyerShares(ENTITY, "adj");
+const discountsOf = (nif: string) => discountChart(entityOf(nif), site.viz.discountBucketBounds, site.viz.discountBaseline)!;
+const years = yearsChart(entityOf(ENTITY), site.corpus.contractYears, site.corpus.lastContractDate);
+const shares = buyersChart(entityOf(ENTITY), buyersWithPages);
 /** The same charts when only the count is asked: one view, so no switch. */
-const countOnly = <V extends { measure: Measure }>(views: V[]) => views.filter((v) => v.measure === "contratos");
+const countOnly = <V extends { measure?: Measure }>(views: V[]) => views.filter((v) => v.measure === "contratos");
 const yearCounts = { ...years, id: "anos-contagem", views: countOnly(years.views) };
 const shareCounts = { ...shares, id: "adj-contagem", views: countOnly(shares.views) };
 /** Published entities at the edges of the rules. */
@@ -156,9 +107,27 @@ const EDGES = [
   ["504134353", "Um adjudicante com valor negativo"],
   ["500851875", "O sexto adjudicante, a zero euros"],
 ] as const;
-const edges = EDGES.map(([nif, title]) => ({ title, chart: buyerShares(nif, `adj-${nif}`) }));
+const edges = EDGES.map(([nif, title]) => ({ title, chart: { ...buyersChart(entityOf(nif), buyersWithPages), id: `adj-${nif}` } }));
 const lastEdge = edges.at(-1)!.chart;
 const edgeCounts = { ...lastEdge, id: `${lastEdge.id}-contagem`, views: countOnly(lastEdge.views) };
+/** Procedures and discounts of published entities, the ordinary one first. */
+const PROCEDURES = [
+  [ENTITY, "Quatro grupos"],
+  ["504134353", "Um grupo com valor negativo"],
+  ["511025971", "Um só contrato, a zero euros"],
+] as const;
+const procedures = PROCEDURES.map(([nif, title]) => ({ title, chart: { ...procedureChart(entityOf(nif)), id: `proc-${nif}` } }));
+const DISCOUNTS = [
+  [ENTITY, "Dezasseis contratos"],
+  ["500032335", "Um só contrato"],
+] as const;
+const discounts = DISCOUNTS.map(([nif, title]) => ({ title, chart: { ...discountsOf(nif), id: `desc-${nif}` } }));
+/** Entity lists: contracts at zero euros still have their year; none at all has no series. */
+const LISTED = [ENTITY, "511025971", "500122261"];
+const listed = LISTED.map((nif) => {
+  const { name, activity } = entityOf(nif);
+  return { cells: { entidade: name, por_ano: supplierSeries(activity, site.corpus.contractYears) }, hrefs: { entidade: `/empresas/${nif}/` } };
+});
 const PATTERNS = [
   { mark: "serie", label: "Série: contratos da entidade" },
   { mark: "parcial", label: "Barra vazia: ano ou mês incompleto" },
@@ -297,8 +266,8 @@ const PALETTE = [
             scope="organisation"
             stamp={baseStamp}
             items={[
-              { label: "Contratos como fornecedora", value: formatCount(entity.lifetime.supplierCount) },
-              { label: "Contratos como adjudicante", value: formatCount(entity.lifetime.buyerCount) },
+              { label: "Contratos como fornecedora", value: formatCount(suppliedTotal(entity.activity).count) },
+              { label: "Contratos como adjudicante", value: formatCount(sumAmounts(entity.activity.perYear.map((y: any) => y.buyer)).count) },
             ]}
           />
           <Disclaimer />
@@ -442,6 +411,46 @@ const PALETTE = [
           ))}
           <h4 class="ds-titulo">O mesmo, só com contagens</h4>
           <ShareBars {...edgeCounts} group={suffix} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="procedimentos">
+    <h2>Procedimentos e descontos</h2>
+    <p class="texto">
+      Os tipos de procedimento juntam-se em quatro grupos, sempre pela mesma ordem, e a legenda diz a parte e o
+      número de contratos de cada um. O desconto compara o preço contratual com o preço base do anúncio: conta
+      contratos, por isso não tem medida em euros, e só existe quando há anúncio.
+    </p>
+    <div class="amostras">
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          {procedures.map(({ title, chart }) => (
+            <>
+              <h4 class="ds-titulo">{title}</h4>
+              <ProcedureMix {...chart} group={suffix} />
+            </>
+          ))}
+          {discounts.map(({ title, chart }) => (
+            <>
+              <h4 class="ds-titulo">{title}</h4>
+              <DiscountBars {...chart} group={suffix} />
+            </>
+          ))}
+          <DataTable
+            id={`tabela-series-${suffix}`}
+            scope="organisation"
+            caption="Contratos por ano numa lista"
+            empty="Sem entidades."
+            stamp={baseStamp}
+            columns={[
+              { key: "entidade", label: "Entidade", type: "text" },
+              { key: "por_ano", label: "Contratos por ano", type: "series" },
+            ]}
+            rows={listed}
+          />
         </div>
       ))}
     </div>

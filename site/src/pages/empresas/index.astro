@@ -2,35 +2,21 @@
 import Base from "../../layouts/Base.astro";
 import EmpresasTable from "../../components/EmpresasTable.astro";
 import { getSearchIndex } from "../../lib/data";
+import { formatCount } from "../../lib/ui";
 
 const PAGE_SIZE = 100;
 const all = getSearchIndex().e;
-const rows = all.slice(0, PAGE_SIZE);
-const totalPages = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
 ---
 
 <Base
-  title="Empresas"
-  description="Empresas e entidades declaradas por titulares de cargos políticos, com o respetivo histórico de contratos públicos no Portal BASE."
+  title="Entidades"
+  description="Entidades declaradas por titulares de cargos políticos, com os contratos públicos em que são fornecedoras no Portal BASE."
 >
-  <p class="eyebrow">Índice · entidades declaradas</p>
-  <h1>Empresas</h1>
-  <p class="deck">
-    {all.length.toLocaleString("pt-PT")} entidades com NIF declarado por
-    titulares de cargos políticos nas declarações EpT, ordenadas pelo valor dos
-    contratos em que são fornecedoras. Pesquise por nome ou NIF.
+  <h1>Entidades</h1>
+  <p class="texto">
+    {formatCount(all.length)} entidades com NIF nas declarações de titulares de cargos políticos, por valor dos
+    contratos em que são fornecedoras. Use a pesquisa para encontrar uma entidade pelo nome ou pelo NIF.
   </p>
 
-  <EmpresasTable rows={rows} startRank={1} />
-
-  {totalPages > 1 && (
-    <nav class="table-pager" aria-label="Paginação">
-      <span>página 1 de {totalPages.toLocaleString("pt-PT")}</span>
-      <span class="pager-btns">
-        <a class="btn btn-ghost" style="padding:0.3rem 0.7rem; font-size:0.72rem;" href="/empresas/pagina/2">
-          seguinte →
-        </a>
-      </span>
-    </nav>
-  )}
+  <EmpresasTable rows={all.slice(0, PAGE_SIZE)} page={1} lastPage={Math.ceil(all.length / PAGE_SIZE)} />
 </Base>

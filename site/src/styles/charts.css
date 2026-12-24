@@ -12,6 +12,8 @@
 html:not([data-js]) .g-medida { display: none; }
 .g-frase { max-width: 72ch; margin: 0 0 var(--e3); font-size: var(--t-pequeno); }
 .g-corpo { container-type: inline-size; }
+/* Charts of one profile, side by side while each keeps a readable width. */
+.g-tira { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 0 var(--e4); }
 
 /* ─── Marks ─── */
 
