@@ -1486,7 +1486,16 @@ const OFFICE_ENDS = [
   [5670, "Secretária de Estado Adjunta e da Justiça", "2024-04-05", "2025-06-05", 1],
   [7189, "Vereador", "2021-10-01", "2025-10-31", 1],
   [7189, "Vereador", "2025-11-01", "", 1],
+  // Also declared with an end before the start, which is not shown.
+  [1853, "Chefe de Gabinete", "2024-03-04", "", 1],
+  [5113, "Deputado", "2024-03-26", "2025-06-02", 1],
+  [5116, "Deputado", "2024-03-26", "", 1],
+  [4151, "Deputado", "2024-03-26", "2024-06-24", 1],
+  // Declared only with an end before the start: kept, and marked.
+  [4151, "Deputado(a) ao Parlamento Europeu", "2024-07-15", "2024-06-24", 1],
+  [21, "Presidente", "2024-02-09", "2024-02-08", 1],
 ];
+const REVERSED = "fim declarado antes do início";
 
 /** Header, chart, tip, table of the chart, its file and Cargos give an office the same end. */
 async function checkOfficeEnds(size, [id, role, start, end, count]) {
@@ -1496,24 +1505,29 @@ async function checkOfficeEnds(size, [id, role, start, end, count]) {
   await s.open(`/politicos/${id}/`);
   await page.locator("#tab-cargos").click();
   const listed = await page.locator("#tabela-cargos tbody tr").evaluateAll((all) => all.map((row) =>
-    ["office", "startDate", "endDate"].map((c) => row.querySelector(`[data-coluna=${c}]`).dataset.valor ?? "")));
-  const ends = listed.filter(([office, day]) => office === role && day === start).map((row) => row[2]);
-  check(`${at}, em Cargos`, ends.length === count && ends.every((e) => e === end), listed);
-  // The header names the office that starts last, the first line of Cargos.
+    ["office", "startDate", "endDate", "note"].map((c) => row.querySelector(`[data-coluna=${c}]`)?.dataset.valor ?? "")));
+  const note = end && end < start ? REVERSED : "";
+  const own = listed.filter(([office, day]) => office === role && day === start);
+  check(`${at}, em Cargos`, own.length === count && own.every((row) => row[2] === end && row[3] === note), listed);
+  const overflow = await page.evaluate(overflowReport);
+  check(`${at}: nada sai do ecrã`, overflow.page <= 0 && overflow.out.length === 0, overflow);
+  await page.screenshot({ path: join(CAPTURES, `cargos-${id}-${size}.png`), fullPage: true });
+  // The header names the office that starts last: the first line of Cargos without the mark, if there is one.
   const header = (await page.locator("main h1 + p").textContent()).trim();
-  const [latest, from, to] = listed[0].map((cell, i) => (i && cell ? inWords(cell.split("-")) : cell));
-  check(`${at}, no cabeçalho`, header.startsWith(`${latest} · `) && header.endsWith(to ? `${from} a ${to}` : `desde ${from}, sem data de fim declarada`), [header, listed[0]]);
+  const named = listed.find((row) => !row[3]) ?? listed[0];
+  const [latest, from, to] = named.slice(0, 3).map((cell, i) => (i && cell ? inWords(cell.split("-")) : cell));
+  check(`${at}, no cabeçalho`, header.startsWith(`${latest} · `) && header.endsWith(to ? `${from} a ${to}${named[3] && ` · ${named[3]}`}` : `desde ${from}, sem data de fim declarada`), [header, named]);
   if (suppliersOf(holderFile(id)).length > 0) {
     await page.locator("#g-sob summary").click();
     const { marks, table, panels } = await overlapIn(page);
     const rows = table.map((row, i) => ({ ...row, mark: marks[i] })).filter((r) => r.lane === LANES.cargo && r.detail.startsWith(`${role} · `) && r.startDate === start);
-    check(`${at}, na tabela do gráfico`, rows.length === count * panels.length && rows.every((r) => r.endDate === end), rows);
-    check(`${at}, na barra e na dica`, rows.every(({ mark }) => mark.closed === !!end && Math.abs(mark.bar.to - (end ? placeOf(end, 1) : 1)) < 0.003 &&
+    check(`${at}, na tabela do gráfico`, rows.length === count * panels.length && rows.every((r) => r.endDate === end && r.detail.includes(REVERSED) === !!note), rows);
+    check(`${at}, na barra e na dica`, rows.every(({ mark }) => note ? !mark.bar && mark.tip.includes(note) && mark.text.includes(note) : mark.closed === !!end && Math.abs(mark.bar.to - (end ? placeOf(end, 1) : 1)) < 0.003 &&
       (end ? mark.tip.includes(inWords(end.split("-"))) : mark.tip.includes("sem data de fim"))), rows.map((r) => r.mark));
     await page.locator("#g-sob [data-exportar]:visible").click();
     const got = await download(page, () => page.locator("#g-sob dialog").getByRole("button", { name: "Descarregar CSV" }).click());
     const saved = parseCsv(got.bytes.toString("utf8")).filter((r) => r.lane === LANES.cargo && r.detail.startsWith(`${role} · `) && r.startDate === start);
-    check(`${at}, no ficheiro`, saved.length === rows.length && saved.every((r) => r.endDate === end), saved);
+    check(`${at}, no ficheiro`, saved.length === rows.length && saved.every((r) => r.endDate === end && r.detail.includes(REVERSED) === !!note), saved);
   }
   await s.context.close();
 }

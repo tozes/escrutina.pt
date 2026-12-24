@@ -4,7 +4,7 @@ import { join } from "node:path";
 import stats from "../../../datasets/rollups/stats.json";
 import { chartCsv, chartProblem, type ChartProps } from "./explorer.ts";
 import {
-  declaredDay, holderTables, labelLines, officeSpans, OVERLAP_COLUMNS, overlapEntities, overlapRows, overlapViews, yearCounts,
+  declaredDay, holderTables, isReversed, labelLines, latestOffice, officeSpans, OVERLAP_COLUMNS, overlapEntities, overlapRows, overlapViews, yearCounts,
 } from "./overlap.ts";
 import { field, tableProblem } from "./person-guard.ts";
 import type { DeclaredLinkOut, HolderCompany, HolderRollup, OfficeOut } from "./publication.ts";
@@ -169,6 +169,118 @@ describe("chart rows: overlap", () => {
       .toEqual([["2020-01-01", "2021-01-01"], ["2020-06-01", "2020-05-31"]]);
   });
 
+  test("same start: an end before it gives way to a usable or blank one, whatever its type and year", () => {
+    for (const nature of ["Inicial", "Replace", "Final", "Cessação"]) {
+      for (const year of [2023, 2024, 2025]) {
+        expect(inAnyOrder(same("2019-12-31", year, nature), same(null, 2024))).toEqual([["2020-01-01", null]]);
+        expect(inAnyOrder(same("2019-12-31", year, nature), same("2021-01-01", 2024))).toEqual([["2020-01-01", "2021-01-01"]]);
+      }
+    }
+    // An end on the day of the start is usable.
+    expect(inAnyOrder(same("2019-12-31", 2025, "Cessação"), same("2020-01-01", 2024))).toEqual([["2020-01-01", "2020-01-01"]]);
+    // The usable ones still follow the type and year rule among themselves.
+    expect(inAnyOrder(same("2019-12-31", 2026, "Cessação"), same("2021-01-01", 2024, "Cessação"), same(null, 2025, "Replace"))).toEqual([["2020-01-01", "2021-01-01"]]);
+  });
+
+  test("a usable declaration joins other starts as if the impossible one were not there", () => {
+    expect(inAnyOrder(first("2019-12-31", 2026, "Cessação"), first("2021-01-01", 2024), second("2022-01-01", 2025))).toEqual([["2020-01-01", "2022-01-01"]]);
+    expect(inAnyOrder(first("2021-01-01", 2024), second("2020-05-31", 2026, "Cessação"), second("2022-01-01", 2025))).toEqual([["2020-01-01", "2022-01-01"]]);
+  });
+
+  test("only impossible ends for a start: one line, chosen by type and year, never joined", () => {
+    expect(inAnyOrder(same("2019-12-31", 2024, "Cessação"), same("2019-12-30", 2025))).toEqual([["2020-01-01", "2019-12-31"]]);
+    expect(inAnyOrder(same("2019-12-31", 2024), same("2019-12-30", 2025))).toEqual([["2020-01-01", "2019-12-30"]]);
+    expect(inAnyOrder(same("2019-12-31", 2024), same("2019-12-30", 2024, "Replace"))).toEqual([["2020-01-01", "2019-12-30"]]);
+    const third = office("2020-09-01", "2023-01-01", { year: 2025 });
+    expect(inAnyOrder(first(null, 2024), second("2020-05-31", 2026), third)).toEqual([["2020-01-01", "2023-01-01"], ["2020-06-01", "2020-05-31"]]);
+    // The same start in another body is another office.
+    expect(inAnyOrder(same("2019-12-31", 2024), office("2020-01-01", null, { entity: "Câmara" }))).toEqual([["2020-01-01", null], ["2020-01-01", "2019-12-31"]]);
+  });
+
+  const NOTE = "fim declarado antes do início";
+
+  test("an impossible period is marked in Cargos and in the chart, and has no bar", () => {
+    const offices = [office("2020-01-01", "2019-12-31"), office("2021-01-01", null, { role: "Presidente" })];
+    for (const declared of [offices, [...offices].reverse()]) {
+      const h = holder([company("500000001", [[2024, 1]])], declared);
+      const tables = holderTables(h, AXIS);
+      expect(tables.offices.map((r) => [r.cells.office, r.cells.note])).toEqual([["Presidente", undefined], ["Vogal", NOTE]]);
+      expect(tables.officeColumns.map((c) => c.key)).toEqual(["office", "body", "startDate", "endDate", "note"]);
+      expect(marks(h).filter((m) => m.lane === "cargo").map((m) => [m.detail, m.interval === null])).toEqual([[`Vogal · Junta · ${NOTE}`, true], ["Presidente · Junta · sem data de fim", false]]);
+      const [row] = overlapRows(overlapEntities(h, AXIS, UNTIL), h.eptUrl);
+      expect(row!.cells).toMatchObject({ detail: `Vogal · Junta · ${NOTE}`, startDate: "2020-01-01", endDate: "2019-12-31" });
+    }
+    expect(holderTables(holder([], [office("2020-01-01", null)]), AXIS).officeColumns.map((c) => c.key)).toEqual(["office", "body", "startDate", "endDate"]);
+  });
+
+  test("the header office starts last; an impossible period only when there is no other office", () => {
+    const latest = (...offices: OfficeOut[]) => {
+      const found = [offices, [...offices].reverse()].map((declared) => latestOffice(declared)).map((s) => s && [s.role, s.start, s.end]);
+      expect(found[1]).toEqual(found[0]);
+      return found[0];
+    };
+    const impossible = office("2024-01-01", "2023-12-31");
+    expect(latest(impossible, office("2020-01-01", "2021-01-01", { role: "Presidente" }))).toEqual(["Presidente", "2020-01-01", "2021-01-01"]);
+    expect(latest(impossible, office(null, null, { role: "Presidente" }))).toEqual(["Presidente", null, null]);
+    expect(latest(impossible, office("2022-01-01", "2021-12-31", { role: "Presidente" }))).toEqual(["Vogal", "2024-01-01", "2023-12-31"]);
+    // Not the one still running.
+    expect(latest(office("2020-01-01", null, { role: "Presidente" }), office("2022-01-01", "2023-01-01"))).toEqual(["Vogal", "2022-01-01", "2023-01-01"]);
+    expect(latest()).toBeUndefined();
+  });
+
+  test.each<[number, string, (string | null)[]]>([
+    // Also declared with an impossible end, which is not shown. EpT 1108: the other body declares only that.
+    [1108, "2024-06-06", ["2024-06-05", "2025-04-14"]],
+    [1853, "2024-03-04", [null]],
+    [4944, "2024-02-01", [null]],
+    [5113, "2024-03-26", ["2025-06-02"]],
+    [5116, "2024-03-26", [null]],
+    [5170, "2024-03-26", ["2024-06-13"]],
+    [5182, "2024-03-26", ["2025-07-02"]],
+    [5201, "2024-04-06", [null]],
+    [5244, "2024-03-26", ["2025-06-03"]],
+    [5289, "2024-03-26", [null]],
+    [5291, "2024-03-26", ["2025-06-03"]],
+    [5292, "2024-03-26", ["2025-06-02"]],
+    [5293, "2024-03-26", [null]],
+    [5296, "2024-03-26", [null]],
+    [6429, "2024-10-08", ["2025-03-31"]],
+    [6584, "2024-07-26", ["2025-10-07"]],
+    // Declared only with an impossible end: kept, not joined to another start.
+    [21, "2024-02-09", ["2024-02-08"]],
+    [1765, "2024-02-02", ["2023-12-23"]],
+    [5108, "2024-03-26", ["2024-03-25"]],
+    [5130, "2024-03-26", ["2024-03-25"]],
+    [5354, "2024-03-26", ["2024-03-25"]],
+  ])("published impossible ends of EpT %p from %p: %p", (id, start, ends) => {
+    const { offices } = load(id);
+    for (const declared of [offices, [...offices].reverse()]) {
+      expect(officeSpans(declared).filter((s) => s.start === start).map((s) => s.end).sort()).toEqual(ends);
+    }
+  });
+
+  test.each<[number, string, string, string | null]>([
+    [1853, "Chefe de Gabinete", "2024-03-04", null],
+    [5113, "Deputado", "2024-03-26", "2025-06-02"],
+    [4151, "Deputado", "2024-03-26", "2024-06-24"],
+    [5110, "Chefe de Gabinete", "2024-04-02", "2025-06-04"],
+    [21, "Presidente", "2024-02-09", "2024-02-08"],
+  ])("published header of EpT %p: %s, %p to %p", (id, role, start, end) => {
+    expect(latestOffice(load(id).offices)).toMatchObject({ role, start, end });
+  });
+
+  test("every published titular: one line per office and start, in any order, and no avoidable impossible header", () => {
+    for (const file of readdirSync(DIR)) {
+      const { holderId, offices } = load(file.slice(0, -5));
+      const found = officeSpans(offices);
+      const starts = found.map((s) => JSON.stringify([s.role, s.body, s.start]));
+      expect([holderId, starts.length]).toEqual([holderId, new Set(starts).size]);
+      expect([holderId, officeSpans([...offices].reverse())]).toEqual([holderId, found]);
+      const latest = latestOffice(offices);
+      expect([holderId, !!latest && isReversed(latest)]).toEqual([holderId, found.length > 0 && found.every(isReversed)]);
+    }
+  }, 60_000);
+
   test("published offices with overlaps and with a gap", () => {
     expect(officeSpans(load(5262).offices).map((s) => [s.start, s.end])).toEqual([["2023-09-15", "2024-03-26"], ["2024-05-01", "2025-06-02"]]);
     expect(officeSpans(load(2052).offices).map((s) => [s.start, s.end])).toEqual([["2022-08-01", "2025-05-31"], ["2025-09-29", null]]);
@@ -243,7 +355,7 @@ describe("chart rows: overlap", () => {
       const problems = [
         tableProblem({ caption: "C", empty: "E", columns: (["entity", "link", "detail", "startDate", "endDate", "declarationId", "contracts"] as const).map(field), rows: tables.links }),
         tableProblem({ caption: "C", empty: "E", columns: (["entity", "nif", "link", "contracts", "yearly"] as const).map(field), rows: tables.entities }),
-        tableProblem({ caption: "C", empty: "E", columns: (["office", "body", "startDate", "endDate"] as const).map(field), rows: tables.offices }),
+        tableProblem({ caption: "C", empty: "E", columns: tables.officeColumns, rows: tables.offices }),
       ];
       expect([h.holderId, problems]).toEqual([h.holderId, [null, null, null]]);
       if (!entities.length) continue;

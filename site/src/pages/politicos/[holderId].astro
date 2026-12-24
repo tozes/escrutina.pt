@@ -11,7 +11,7 @@ import SourceStamp from "../../components/ds/SourceStamp.astro";
 import StatPanel from "../../components/ds/StatPanel.astro";
 import Tabs from "../../components/ds/Tabs.astro";
 import TypeBadge from "../../components/ds/TypeBadge.astro";
-import { holderTables, officeSpans, overlapEntities } from "../../../../src/analysis/lib/overlap";
+import { holderTables, isReversed, latestOffice, overlapEntities, REVERSED_NOTE } from "../../../../src/analysis/lib/overlap";
 import { field, LINK_LABELS } from "../../../../src/analysis/lib/person-guard";
 import { dataStamp, getFindingsForPolitico, getPoliticoRollup, getSearchIndex, getSiteStats } from "../../lib/data";
 import { formatDataDate } from "../../lib/ui";
@@ -47,9 +47,9 @@ const { linkedCompanies, companiesWithContracts } = holder.totals;
 const cases = getFindingsForPolitico(holderId);
 const parliament = holder.parliamentary;
 
-const latest = officeSpans(holder.offices).at(-1);
+const latest = latestOffice(holder.offices);
 const latestDates = latest?.start &&
-  (latest.end ? `${formatDataDate(latest.start)} a ${formatDataDate(latest.end)}` : `desde ${formatDataDate(latest.start)}, sem data de fim declarada`);
+  (latest.end ? `${formatDataDate(latest.start)} a ${formatDataDate(latest.end)}${isReversed(latest) ? ` · ${REVERSED_NOTE}` : ""}` : `desde ${formatDataDate(latest.start)}, sem data de fim declarada`);
 
 const TABLES = "tabela-ligacoes tabela-entidades tabela-contratos";
 const having = (label: string) => holder.companies.filter((c) => LINK_LABELS[c.tier] === label).length;
@@ -204,7 +204,7 @@ const description = `${holder.name}: ${declared}, ${companiesWithContracts} com 
         caption="Cargos declarados"
         empty="Sem cargos nas declarações lidas."
         stamp={eptStamp}
-        columns={[field("office"), field("body"), field("startDate"), field("endDate")]}
+        columns={tables.officeColumns}
         rows={tables.offices}
       />
       <Note scope="person" text="Períodos sobrepostos do mesmo cargo no mesmo organismo aparecem numa só linha. Um intervalo entre dois mandatos mantém-se." />

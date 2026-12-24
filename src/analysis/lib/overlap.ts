@@ -39,7 +39,9 @@ export interface OfficeSpan {
   end: string | null;
 }
 
-const isReversed = (s: { start: string | null; end: string | null }) => s.start !== null && s.end !== null && s.end < s.start;
+export const isReversed = (s: { start: string | null; end: string | null }) => s.start !== null && s.end !== null && s.end < s.start;
+
+export const REVERSED_NOTE = "fim declarado antes do início";
 
 /** A span as one declaration gives it. */
 type DeclaredSpan = OfficeSpan & { year: number; nature: string };
@@ -95,36 +97,45 @@ function decides(last: SettledSpan, next: SettledSpan): SettledSpan {
 /** Two spans that touch, as one from the earlier start. */
 const join = (last: SettledSpan, next: SettledSpan): SettledSpan => ({ ...decides(last, next), start: last.start });
 
-/** Spans of one office in one body: overlapping ones become one, a gap stays a gap. */
+/**
+ * Spans of one office in one body: overlapping ones become one, a gap stays a gap. An end before
+ * its start counts only where nothing else was declared for that start, and is never joined.
+ */
 function mergeSpans(spans: readonly DeclaredSpan[]): OfficeSpan[] {
   const byStart = new Map<string, DeclaredSpan[]>();
   for (const span of spans) byStart.set(span.start ?? "", [...(byStart.get(span.start ?? "") ?? []), span]);
   const merged: SettledSpan[] = [];
+  const reversed: SettledSpan[] = [];
   for (const [, declared] of [...byStart].sort(([a], [b]) => (a < b ? -1 : 1))) {
-    const next = settle(declared);
+    const usable = declared.filter((s) => !isReversed(s));
+    if (!usable.length) {
+      reversed.push(settle(declared));
+      continue;
+    }
+    const next = settle(usable);
     const last = merged.at(-1);
     if (last && reaches(last, next)) merged[merged.length - 1] = join(last, next);
     else merged.push(next);
   }
-  return merged.map(({ role, body, start, end }) => ({ role, body, start, end }));
+  return [...merged, ...reversed].map(({ role, body, start, end }) => ({ role, body, start, end }));
 }
 
 export function officeSpans(offices: readonly OfficeOut[]): OfficeSpan[] {
   const groups = new Map<string, DeclaredSpan[]>();
-  const reversed = new Map<string, OfficeSpan>();
   for (const o of offices) {
     const span = { role: o.role, body: o.entity, start: declaredDay(o.startDate), end: declaredDay(o.endDate), year: o.year, nature: o.natureTypeLabel };
-    // An end before its start is shown as declared and never joined to another.
-    if (isReversed(span)) {
-      reversed.set(JSON.stringify([span.role, span.body, span.start, span.end]), span);
-      continue;
-    }
     const key = JSON.stringify([o.role, o.entity]);
     groups.set(key, [...(groups.get(key) ?? []), span]);
   }
-  return [...[...groups.values()].flatMap(mergeSpans), ...reversed.values()].sort(
+  return [...groups.values()].flatMap(mergeSpans).sort(
     (a, b) => (a.start ?? "").localeCompare(b.start ?? "") || a.role.localeCompare(b.role, "pt") || a.body.localeCompare(b.body, "pt"),
   );
+}
+
+/** The office that starts last; one with an end before its start only when there is no other. */
+export function latestOffice(offices: readonly OfficeOut[]): OfficeSpan | undefined {
+  const spans = officeSpans(offices);
+  return spans.filter((s) => !isReversed(s)).at(-1) ?? spans.at(-1);
 }
 
 /* ──────────── Declared links ──────────── */
@@ -151,7 +162,7 @@ export function linkText(l: DeclaredLinkOut): string {
 function dateNote({ start, end }: { start: string | null; end: string | null }): string {
   if (!start) return " · sem datas declaradas";
   if (!end) return " · sem data de fim";
-  return end < start ? " · fim declarado antes do início" : "";
+  return isReversed({ start, end }) ? ` · ${REVERSED_NOTE}` : "";
 }
 
 /* ──────────── Overlap ──────────── */
@@ -358,6 +369,7 @@ export function holderTables(holder: Holder, axis: readonly [number, number]) {
   const companies = [...holder.companies].sort(byContracts);
   const own = (c: HolderCompany) => ({ entity: c.displayName, link: linkLabel(c.tier), contracts: c.exposure?.contractCount ?? 0 });
   const hrefs = (c: HolderCompany) => ({ entity: entityHref(c.nif) });
+  const offices = officeSpans(holder.offices).reverse();
   return {
     links: companies.flatMap((c) =>
       c.links.map((l): ProtectedRow => {
@@ -382,8 +394,10 @@ export function holderTables(holder: Holder, axis: readonly [number, number]) {
         cells: { ...own(c), year: String(year), contracts: count },
         hrefs: hrefs(c),
       }))),
-    offices: officeSpans(holder.offices)
-      .reverse()
-      .map((s): ProtectedRow => ({ cells: { office: s.role, body: s.body, startDate: s.start, endDate: s.end } })),
+    offices: offices.map((s): ProtectedRow => ({
+      cells: { office: s.role, body: s.body, startDate: s.start, endDate: s.end, ...(isReversed(s) && { note: REVERSED_NOTE }) },
+    })),
+    /** «Nota» only where a period needs one. */
+    officeColumns: [field("office"), field("body"), field("startDate"), field("endDate"), ...(offices.some(isReversed) ? [field("note")] : [])],
   };
 }
