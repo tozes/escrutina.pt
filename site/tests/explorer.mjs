@@ -1475,6 +1475,64 @@ async function checkTitular(size, theme, id) {
   await s.context.close();
 }
 
+/** Offices declared with different ends: [role, start, end or none, how many]. */
+const OFFICE_ENDS = {
+  6750: ["Vogal Executivo", "2024-07-11", "", 4],
+  5343: ["Deputado", "2024-03-26", "", 1],
+  4964: ["Deputado", "2024-04-02", "2024-06-06", 1],
+  3610: ["Vogal", "2025-11-11", "2026-04-30", 1],
+};
+
+/** Header, chart, tip, table of the chart, its file and Cargos give an office the same end. */
+async function checkOfficeEnds(size, id) {
+  const s = await session(size, "light");
+  const { page } = s;
+  const at = `${s.label} titular ${id}: fim do cargo`;
+  const [role, start, end, count] = OFFICE_ENDS[id];
+  await s.open(`/politicos/${id}/`);
+  await page.locator("#tab-cargos").click();
+  const listed = await page.locator("#tabela-cargos tbody tr").evaluateAll((all) => all.map((row) =>
+    ["office", "startDate", "endDate"].map((c) => row.querySelector(`[data-coluna=${c}]`).dataset.valor ?? "")));
+  const ends = listed.filter(([office, day]) => office === role && day === start).map((row) => row[2]);
+  check(`${at}, em Cargos`, ends.length === count && ends.every((e) => e === end), listed);
+  // The header names the office that starts last, the first line of Cargos.
+  const header = (await page.locator("main h1 + p").textContent()).trim();
+  const [latest, from, to] = listed[0].map((cell, i) => (i && cell ? inWords(cell.split("-")) : cell));
+  check(`${at}, no cabeçalho`, header.startsWith(`${latest} · `) && header.endsWith(to ? `${from} a ${to}` : `desde ${from}, sem data de fim declarada`), [header, listed[0]]);
+  if (suppliersOf(holderFile(id)).length > 0) {
+    await page.locator("#g-sob summary").click();
+    const { marks, table, panels } = await overlapIn(page);
+    const rows = table.map((row, i) => ({ ...row, mark: marks[i] })).filter((r) => r.lane === LANES.cargo && r.detail.startsWith(`${role} · `) && r.startDate === start);
+    check(`${at}, na tabela do gráfico`, rows.length === count * panels.length && rows.every((r) => r.endDate === end), rows);
+    check(`${at}, na barra e na dica`, rows.every(({ mark }) => mark.closed === !!end && Math.abs(mark.bar.to - (end ? placeOf(end, 1) : 1)) < 0.003 &&
+      (end ? mark.tip.includes(inWords(end.split("-"))) : mark.tip.includes("sem data de fim"))), rows.map((r) => r.mark));
+    await page.locator("#g-sob [data-exportar]:visible").click();
+    const got = await download(page, () => page.locator("#g-sob dialog").getByRole("button", { name: "Descarregar CSV" }).click());
+    const saved = parseCsv(got.bytes.toString("utf8")).filter((r) => r.lane === LANES.cargo && r.detail.startsWith(`${role} · `) && r.startDate === start);
+    check(`${at}, no ficheiro`, saved.length === rows.length && saved.every((r) => r.endDate === end), saved);
+  }
+  await s.context.close();
+}
+
+/** A case says what it leaves out, and marks it where it was. */
+async function checkCaseOmissions(size) {
+  const s = await session(size, "dark");
+  for (const [id, questions, cut] of [
+    ["2026-04-celia-marques-odraude", true, "Este enquadramento"],
+    ["2026-04-rodrigues-pinheiro-territorio-xxi", false, "O objeto destes contratos"],
+  ]) {
+    await s.open(`/findings/${id}/`);
+    const at = `${s.label} caso ${id}`;
+    const notice = await s.page.locator("#omissoes").innerText();
+    check(`${at}: o aviso diz o que falta`, ["montantes ou preços", "juízo", "algumas datas"].every((t) => notice.includes(t)) && notice.includes("algumas perguntas") === questions, notice);
+    const paragraphs = await s.page.locator(".narrative p").allInnerTexts();
+    check(`${at}: um parágrafo omitido deixa marca`, paragraphs.filter((p) => p === "[…]").length === 2, paragraphs);
+    check(`${at}: nenhuma frase perde o que refere`, !paragraphs.some((p) => p.includes(cut)), paragraphs);
+    await s.page.screenshot({ path: join(CAPTURES, `caso-${id}-${size}.png`), fullPage: true });
+  }
+  await s.context.close();
+}
+
 async function checkTitularControls(size) {
   const s = await session(size, "dark", { permissions: ["clipboard-read", "clipboard-write"] });
   const { page } = s;
@@ -1661,6 +1719,8 @@ try {
     await checkPartialIndex(size);
     await checkSnapshotDate(size);
     await checkTitularControls(size);
+    for (const id of Object.keys(OFFICE_ENDS)) await checkOfficeEnds(size, Number(id));
+    await checkCaseOmissions(size);
     await checkNoPersonMoney(size);
   }
   for (const theme of THEMES) {

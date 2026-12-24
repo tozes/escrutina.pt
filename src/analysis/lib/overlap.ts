@@ -41,39 +41,73 @@ export interface OfficeSpan {
 
 const isReversed = (s: { start: string | null; end: string | null }) => s.start !== null && s.end !== null && s.end < s.start;
 
-/** A span and the year of the declaration it comes from. */
-type DeclaredSpan = OfficeSpan & { year: number };
+/** A span as one declaration gives it. */
+type DeclaredSpan = OfficeSpan & { year: number; nature: string };
+/** A span with the latest end that a cessation declaration gives it. */
+type SettledSpan = OfficeSpan & { ceased: string | null };
 
-const reaches = (last: DeclaredSpan, next: DeclaredSpan): boolean =>
+const REPLACES = new Set(["Replace", "Substituição"]);
+
+/** The latest declared end; null only when none is declared. */
+const latestEnd = (spans: readonly DeclaredSpan[]): string | null =>
+  spans.reduce<string | null>((end, s) => (s.end !== null && (end === null || s.end > end) ? s.end : end), null);
+
+const ofNewestYear = (spans: readonly DeclaredSpan[]): DeclaredSpan[] => {
+  const year = Math.max(...spans.map((s) => s.year));
+  return spans.filter((s) => s.year === year);
+};
+
+/** The end that cessation declarations give: «Cessação» before «Final», then the newest year. */
+function ceasedEnd(spans: readonly DeclaredSpan[]): string | null {
+  for (const nature of ["Cessação", "Final"]) {
+    const ending = spans.filter((s) => s.nature === nature && s.end !== null);
+    if (ending.length) return latestEnd(ofNewestYear(ending));
+  }
+  return null;
+}
+
+/**
+ * One office declared several times with the same start. A cessation ends it, even if a later
+ * replacement leaves the end blank; without one the newest year decides, blank included, and in
+ * that year a replacement counts before what it replaces.
+ */
+function settle(spans: readonly DeclaredSpan[]): SettledSpan {
+  const { role, body, start } = spans[0]!;
+  const ceased = ceasedEnd(spans);
+  const newest = ofNewestYear(spans);
+  const replacing = newest.filter((s) => REPLACES.has(s.nature));
+  return { role, body, start, ceased, end: ceased ?? latestEnd(replacing.length ? replacing : newest) };
+}
+
+const reaches = (last: OfficeSpan, next: OfficeSpan): boolean =>
   next.start !== null && last.start !== null && (last.end === null || next.start <= last.end);
 
-/** The end of two spans that meet. One without an end takes the one a later declaration gives it. */
-function joinedEnd(last: DeclaredSpan, next: DeclaredSpan): string | null {
-  if (last.end === null) return next.year > last.year ? next.end : null;
-  return next.end === null || next.end > last.end ? next.end : last.end;
+/** Two spans that meet end as the later one does, unless a cessation ends the earlier one after that. */
+function join(last: SettledSpan, next: SettledSpan): SettledSpan {
+  const ceased = last.ceased !== null && (next.ceased === null || last.ceased > next.ceased) ? last.ceased : next.ceased;
+  const end = next.end !== null && ceased !== null && ceased > next.end ? ceased : next.end;
+  return { ...last, end, ceased };
 }
 
 /** Spans of one office in one body: overlapping ones become one, a gap stays a gap. */
-function mergeSpans(spans: readonly DeclaredSpan[]): DeclaredSpan[] {
-  const ends = new Map<string, string>();
-  for (const { start, end } of spans) if (start && end && end > (ends.get(start) ?? "")) ends.set(start, end);
-  const merged: DeclaredSpan[] = [];
-  const byStart = [...spans].sort((a, b) => ((a.start ?? "") < (b.start ?? "") ? -1 : 1));
-  for (const span of byStart) {
-    // Declared again with its end once the office was over: that end is the known one.
-    const next = { ...span, end: span.end ?? ends.get(span.start ?? "") ?? null };
+function mergeSpans(spans: readonly DeclaredSpan[]): OfficeSpan[] {
+  const byStart = new Map<string, DeclaredSpan[]>();
+  for (const span of spans) byStart.set(span.start ?? "", [...(byStart.get(span.start ?? "") ?? []), span]);
+  const merged: SettledSpan[] = [];
+  for (const [, declared] of [...byStart].sort(([a], [b]) => (a < b ? -1 : 1))) {
+    const next = settle(declared);
     const last = merged.at(-1);
-    if (last && reaches(last, next)) Object.assign(last, { end: joinedEnd(last, next), year: Math.max(last.year, next.year) });
+    if (last && reaches(last, next)) merged[merged.length - 1] = join(last, next);
     else merged.push(next);
   }
-  return merged;
+  return merged.map(({ role, body, start, end }) => ({ role, body, start, end }));
 }
 
 export function officeSpans(offices: readonly OfficeOut[]): OfficeSpan[] {
   const groups = new Map<string, DeclaredSpan[]>();
   const reversed = new Map<string, OfficeSpan>();
   for (const o of offices) {
-    const span = { role: o.role, body: o.entity, start: declaredDay(o.startDate), end: declaredDay(o.endDate), year: o.year };
+    const span = { role: o.role, body: o.entity, start: declaredDay(o.startDate), end: declaredDay(o.endDate), year: o.year, nature: o.natureTypeLabel };
     // An end before its start is shown as declared and never joined to another.
     if (isReversed(span)) {
       reversed.set(JSON.stringify([span.role, span.body, span.start, span.end]), span);

@@ -2,15 +2,18 @@
  * What the site says of a published case: names, dates, counts and the parts of
  * the reviewed text that do not speak of money. The source file is not changed.
  *
- * A passage about money or that asks for a judgement is left out whole and
- * marked «[…]». What stays is the reviewer's own wording, never a rewrite.
+ * A passage about money or that asks for scrutiny is left out whole and marked
+ * «[…]», with the sentences that only make sense after it. What stays is the
+ * reviewer's own wording, never a rewrite.
  */
 import { hasCurrencyMarker, normalizeText } from "./person-guard.ts";
 
 export const OMITTED = "[…]";
 
-// Prices compared or discussed without a currency sign, and calls for scrutiny.
-const LEFT_OUT = /\b(?:valor(?:es)?|pre[çc]os?|montantes?|volume|dobro|te[ct]*to|custos?|or[çc]ament\p{L}*|limiar|maior(?:es)?)\b|merece/u;
+// Amounts and prices discussed without a currency sign, and calls for scrutiny.
+const LEFT_OUT = /\b(?:valor(?:es)?(?! mobili)|pre[çc]os?|montantes?|dobro|tec?tos?|custos?)\b|% do volume\b|\bmerece/u;
+// «Este enquadramento…», «O objeto destes contratos…»: opens on what the sentence before said.
+const REFERS_BACK = /^(?:[^\s,;:]+ ){0,3}(?:[nd]?(?:est|ess|aquel)[ea]s?|[nd]?(?:isto|isso|aquilo)|tal|tais)\b/u;
 
 export const isSafePassage = (text: string): boolean => !hasCurrencyMarker(text) && !LEFT_OUT.test(normalizeText(text));
 
@@ -22,8 +25,9 @@ export function safeText(text: string | null | undefined): string | null {
   const kept: string[] = [];
   for (const sentence of (text ?? "").split(SENTENCE_END)) {
     if (!sentence.trim()) continue;
-    if (isSafePassage(sentence)) kept.push(sentence.trim());
-    else if (kept.at(-1) !== OMITTED) kept.push(OMITTED);
+    const afterCut = kept.at(-1) === OMITTED;
+    if (isSafePassage(sentence) && !(afterCut && REFERS_BACK.test(normalizeText(sentence.trim())))) kept.push(sentence.trim());
+    else if (!afterCut) kept.push(OMITTED);
   }
   return kept.some((s) => s !== OMITTED) ? kept.join(" ") : null;
 }
@@ -112,17 +116,30 @@ export function caseSummary(f: CaseSource): CaseSummary {
 export interface CaseText {
   narrative: string[];
   timeline: { date: string; kind: string | null; event: string }[];
-  notes: { contract: Omit<CitedContract, "buyerNif">; text: string | null }[];
+  notes: { contract: Omit<CitedContract, "buyerNif">; text: string }[];
   questions: string[];
-  /** Passages, dates or questions left out. */
-  omitted: boolean;
+  /** What the notice has to own up to. Only passages leave a mark. */
+  omitted: { passages: boolean; dates: boolean; questions: boolean };
 }
 
-/** The reviewed text around the summary. Lists lose the items that cannot be shown. */
+/** What the page says of the reviewed text that is not shown; null when all of it is. */
+export function omissionNotice({ passages, dates, questions }: CaseText["omitted"]): string | null {
+  if (!passages && !dates && !questions) return null;
+  const items = [dates && "algumas datas da cronologia", questions && "algumas perguntas"].filter(Boolean).join(" e ");
+  return [
+    "Excertos do texto revisto.",
+    "Ficam de fora as passagens sobre montantes ou preços, porque este sítio não junta valores em dinheiro a uma pessoa,",
+    "as que fazem um juízo ou pedem escrutínio, e as frases que dependem delas.",
+    passages && `No texto, «${OMITTED}» marca cada corte.`,
+    items && `Também foram omitidas, sem marca, ${items}.`,
+  ].filter(Boolean).join(" ");
+}
+
+/** The reviewed text around the summary. A paragraph left out whole leaves its mark; lists lose the items. */
 export function caseText(f: CaseSource): CaseText {
-  const { narrative: written = "", timeline: dated = [], whatToVerify = [], notableContracts = [] } = f.editorial ?? {};
+  const { lede, narrative: written = "", timeline: dated = [], whatToVerify = [], notableContracts = [] } = f.editorial ?? {};
   const paragraphs = written.split("\n\n").filter((p) => p.trim());
-  const narrative = paragraphs.flatMap((p) => safeText(p) ?? []);
+  const narrative = paragraphs.map((p) => safeText(p) ?? OMITTED);
   const timeline = dated.filter((t) => isSafePassage(t.event));
   const questions = whatToVerify.filter(isSafePassage);
   const notes = notableContracts.flatMap(({ contractId, annotation }) => {
@@ -131,7 +148,7 @@ export function caseText(f: CaseSource): CaseText {
     const { signingDate, procedureType, buyerName, object } = cited;
     return [{
       contract: { contractId, signingDate, procedureType, buyerName, object: object && isSafePassage(object) ? object : null },
-      text: safeText(annotation),
+      text: safeText(annotation) ?? OMITTED,
     }];
   });
   return {
@@ -139,9 +156,10 @@ export function caseText(f: CaseSource): CaseText {
     timeline: timeline.map(({ date, kind, event }) => ({ date, kind: kind ?? null, event })),
     notes,
     questions,
-    omitted:
-      narrative.length < paragraphs.length || narrative.some((p) => p.includes(OMITTED)) ||
-      timeline.length < dated.length || questions.length < whatToVerify.length ||
-      notes.some((n) => n.text === null || n.text.includes(OMITTED)),
+    omitted: {
+      passages: [lede ? (safeText(lede) ?? OMITTED) : "", ...narrative, ...notes.map((n) => n.text)].some((t) => t.includes(OMITTED)),
+      dates: timeline.length < dated.length,
+      questions: questions.length < whatToVerify.length,
+    },
   };
 }
