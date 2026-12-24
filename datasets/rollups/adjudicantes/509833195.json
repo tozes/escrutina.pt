@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509833195",
   "name": "Centro de Biotecnologia Agrícola e Agro-Alimentar do Alentejo - CEBAL",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "506340473",
         "name": "Biocant - Associação de Transferência de Tecnologia",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2554,
-            "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 35754.15
       },
@@ -49,20 +43,6 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 26755.31
       },
@@ -70,7 +50,14 @@
         "nif": "501201920",
         "name": "Universidade de Évora",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 22500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501201920",
+        "holders": [
           {
             "holderId": 2115,
             "name": "António João Coelho de Sousa"
@@ -99,9 +86,33 @@
             "holderId": 12416,
             "name": "Tiago Fernandes Teotónio Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22500
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
+      },
+      {
+        "nif": "506340473",
+        "holders": [
+          {
+            "holderId": 2554,
+            "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 /**
- * Charts: which measure and table are open (always read from the address), the
+ * Charts: which measure, part and table are open (always read from the address), the
  * tip, and the tools. The rows, marks and files were prepared at build time.
  */
 import { announce } from "./announce";
@@ -24,10 +24,57 @@ function measureOf(figure: HTMLElement): string {
   return all.find((m) => m === wanted) ?? all[0] ?? "";
 }
 
+/* ──────────── Parts of a long chart ──────────── */
+
+const narrow = matchMedia("(max-width: 760px)");
+const partParam = (figure: HTMLElement) => [figure.dataset.partes, figure.dataset.grupo].filter(Boolean).join("-");
+const partsOf = (figure: HTMLElement) => [...figure.querySelectorAll<HTMLElement>("figcaption [data-parte]")].map((e) => e.dataset.parte!);
+/** The first part on a phone, the second on a wider window. */
+const usualPart = (figure: HTMLElement) => partsOf(figure)[narrow.matches ? 0 : 1] ?? "";
+
+function partOf(figure: HTMLElement): string {
+  const wanted = new URL(location.href).searchParams.get(partParam(figure));
+  return partsOf(figure).find((p) => p === wanted) ?? usualPart(figure);
+}
+
+const viewOf = (figure: HTMLElement) => (figure.dataset.partes ? partOf(figure) : measureOf(figure));
+
+/** A chart in parts has the lines of its last part, and how many each one takes. */
+type Files = Record<string, { name: string; csv?: string; rows?: number; lines?: string[] }>;
+const filesOf = (figure: HTMLElement) => JSON.parse(figure.querySelector("[data-ficheiros]")!.textContent!) as Files;
+
+/** Published order of the rows, kept from before any sorting. */
+const rowsOf = new WeakMap<HTMLElement, HTMLTableRowElement[]>();
+
+function showPart(figure: HTMLElement): void {
+  const part = partOf(figure);
+  const last = partsOf(figure).at(-1)!;
+  for (const view of figure.querySelectorAll<HTMLElement>("[data-parte]")) view.hidden = view.dataset.parte !== part;
+  const rows = filesOf(figure)[part]!.rows!;
+  const all = rowsOf.get(figure) ?? [...figure.querySelectorAll<HTMLTableRowElement>("tbody tr")];
+  rowsOf.set(figure, all);
+  all.forEach((row, i) => (row.hidden = i >= rows));
+  figure.querySelector("[data-estado]")!.textContent = `${rows.toLocaleString("pt-PT")} linhas`;
+  for (const panel of figure.querySelectorAll<HTMLElement>("[data-painel]")) {
+    panel.hidden = part !== last && Number(panel.dataset.painel) >= Number(part);
+  }
+  const [more, less] = figure.querySelectorAll<HTMLElement>("[data-mostra-parte]");
+  more!.hidden = part === last;
+  less!.hidden = part !== last || usualPart(figure) === last;
+  figure.dataset.pronta = "";
+}
+
+function choosePart(figure: HTMLElement, part: string): void {
+  go((params) => (part ? params.set(partParam(figure), part) : params.delete(partParam(figure))));
+  // The button that was pressed is gone; its place goes to the other one.
+  figure.querySelector<HTMLElement>("[data-mostra-parte]:not([hidden])")?.focus();
+}
+
 function restore(): void {
   hideTip();
   const open = new URL(location.href).searchParams.getAll("gt");
   for (const figure of figures()) {
+    if (figure.dataset.partes) showPart(figure);
     const measure = measureOf(figure);
     for (const part of figure.querySelectorAll<HTMLElement>("[data-medida]")) part.hidden = part.dataset.medida !== measure;
     for (const button of figure.querySelectorAll<HTMLElement>("[data-escolhe-medida]")) {
@@ -66,6 +113,8 @@ function showTable(figure: HTMLElement, open: boolean): void {
 function shareUrl(figure: HTMLElement): string {
   const url = new URL(location.href);
   for (const name of [...url.searchParams.keys()]) if (!SHARED.test(name)) url.searchParams.delete(name);
+  // Said even when it is the usual one: another window may have another usual part.
+  if (figure.dataset.partes) url.searchParams.set(partParam(figure), partOf(figure));
   url.hash = figure.id;
   return url.href;
 }
@@ -105,7 +154,8 @@ function highlight(mark: Element): void {
   svg.append(layer);
   frame("g-anel", mark.getBBox(), 2.75);
   frame("g-anel-tinta", mark.getBBox(), 1);
-  const year = svg.querySelector(`[data-ano="${mark.getAttribute("data-marca")}"]`);
+  const key = mark.getAttribute("data-do-ano") ?? mark.getAttribute("data-marca")!;
+  const year = svg.querySelector(`[data-ano="${CSS.escape(key)}"]`);
   if (!year) return;
   const label = year.cloneNode(true) as SVGTextElement;
   label.setAttribute("class", "g-ano-lido");
@@ -242,8 +292,9 @@ async function copyLink(figure: HTMLElement, button: HTMLElement): Promise<void>
 }
 
 function mountTools(figure: HTMLElement): void {
-  const files = JSON.parse(figure.querySelector("[data-ficheiros]")!.textContent!) as Record<string, { name: string; csv: string }>;
-  const file = () => files[measureOf(figure)]!;
+  const files = filesOf(figure);
+  const file = () => files[viewOf(figure)]!;
+  const csv = () => file().csv ?? files[partsOf(figure).at(-1)!]!.lines!.slice(0, file().rows! + 1).join("");
   const dialog = figure.querySelector("dialog")!;
 
   async function image(button: HTMLElement, type: string): Promise<void> {
@@ -257,14 +308,15 @@ function mountTools(figure: HTMLElement): void {
   figure.addEventListener("click", (event) => {
     const button = (event.target as Element).closest<HTMLElement>("button");
     if (!button) return;
-    const { escolheMedida, imagem } = button.dataset;
+    const { escolheMedida, imagem, mostraParte } = button.dataset;
     if (escolheMedida) chooseMeasure(figure, escolheMedida);
+    else if (mostraParte !== undefined) choosePart(figure, mostraParte);
     else if (imagem) void image(button, imagem);
     else if (button.matches("[data-exportar]")) dialog.showModal();
     else if (button.matches("[data-voltar]")) dialog.close();
     else if (button.matches("[data-copiar-ligacao]")) void copyLink(figure, button);
     else if (button.matches("[data-descarregar]")) {
-      save(new Blob([file().csv], { type: "text/csv;charset=utf-8" }), `${file().name}.csv`);
+      save(new Blob([csv()], { type: "text/csv;charset=utf-8" }), `${file().name}.csv`);
     }
   });
   const details = figure.querySelector("details")!;
@@ -285,6 +337,7 @@ export function mountCharts(): void {
   if (!figures().length) return;
   figures().forEach(mountTools);
   window.addEventListener("popstate", restore);
+  narrow.addEventListener("change", restore);
   restore();
   void followAnchor();
 }

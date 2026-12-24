@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600083748",
   "name": "Vice-Presidência do Governo Regional",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "512022798",
         "name": "José de Simas Moniz & Filhos, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2235,
-            "name": "António José Pacheco Dutra"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 508173.95
       },
@@ -84,7 +78,49 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 483291
+      },
+      {
+        "nif": "501559094",
+        "name": "Universidade Nova de Lisboa - Reitoria",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 179171
+      },
+      {
+        "nif": "512046468",
+        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 58600
+      },
+      {
+        "nif": "512017050",
+        "name": "Universidade dos Açores",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 47500
+      },
+      {
+        "nif": "512012032",
+        "name": "Empresa de Electricidade dos Açores, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 31362.77
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 20000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -97,15 +133,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 483291
+        ]
       },
       {
         "nif": "501559094",
-        "name": "Universidade Nova de Lisboa - Reitoria",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -226,53 +258,24 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 179171
+        ]
       },
       {
-        "nif": "512046468",
-        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "504344285",
+        "holders": [
           {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 58600
-      },
-      {
-        "nif": "512017050",
-        "name": "Universidade dos Açores",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7646,
-            "name": "Rute Isabel Rodrigues Dias Gregório"
-          },
-          {
-            "holderId": 11786,
-            "name": "Carlos Filipe da Silva Ferreira Farinha"
-          },
-          {
-            "holderId": 12234,
-            "name": "Susana Maria Goulart Pereira da Costa"
-          },
-          {
-            "holderId": 12392,
-            "name": "Artur José Freire Gil"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 47500
+        ]
       },
       {
         "nif": "512012032",
-        "name": "Empresa de Electricidade dos Açores, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -297,26 +300,46 @@
             "holderId": 9874,
             "name": "Luís Gabriel Madruga Magalhães"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 31362.77
+        ]
       },
       {
-        "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "512017050",
+        "holders": [
           {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
+            "holderId": 7646,
+            "name": "Rute Isabel Rodrigues Dias Gregório"
           },
           {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+            "holderId": 11786,
+            "name": "Carlos Filipe da Silva Ferreira Farinha"
+          },
+          {
+            "holderId": 12234,
+            "name": "Susana Maria Goulart Pereira da Costa"
+          },
+          {
+            "holderId": 12392,
+            "name": "Artur José Freire Gil"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20000
+        ]
+      },
+      {
+        "nif": "512022798",
+        "holders": [
+          {
+            "holderId": 2235,
+            "name": "António José Pacheco Dutra"
+          }
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
       }
     ]
   }

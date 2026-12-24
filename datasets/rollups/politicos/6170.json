@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6170,
   "name": "Pedro Bartolomeu Santos Matos Perestrelo Pinto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6170/declaracoes",
@@ -28,24 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "600014576",
-      "displayName": "Ministério dos Negócios Estrangeiros",
-      "canonicalName": "Secretaria-Geral do Ministério dos Negócios Estrangeiros",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6916,
-          "ongoing": false,
-          "declaredRole": "Cônsul-Geral de Portugal em São Francisco",
-          "declaredStartDate": "2021-09-19T09:57:00Z",
-          "declaredEndDate": "2024-04-01T09:57:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600043606",
       "displayName": "Gabinete do Primeiro-Ministro",
       "canonicalName": "Gabinete do Primeiro-Ministro",
@@ -62,12 +44,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600014576",
+      "displayName": "Ministério dos Negócios Estrangeiros",
+      "canonicalName": "Secretaria-Geral do Ministério dos Negócios Estrangeiros",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6916,
+          "ongoing": false,
+          "declaredRole": "Cônsul-Geral de Portugal em São Francisco",
+          "declaredStartDate": "2021-09-19T09:57:00Z",
+          "declaredEndDate": "2024-04-01T09:57:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

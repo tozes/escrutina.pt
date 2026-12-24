@@ -250,6 +250,7 @@ a.ds-id-valor { display: inline-block; min-width: var(--alvo); padding: 12px 0; 
 .ds-tabela :is(th, td)[data-num] { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .ds-tabela td[data-mono] { font-family: var(--mono); font-size: var(--t-pequeno); letter-spacing: -0.02em; white-space: nowrap; }
 .ds-tabela td > a { display: inline-block; min-width: var(--alvo); padding: 11px 0; margin: -11px 0; }
+.ds-tabela td[data-mono] > a { padding: 12px 0; margin: -12px 0; }
 .ds-ordenar {
   display: inline-flex; align-items: center; gap: 5px; min-height: var(--alvo); min-width: var(--alvo); padding: 0;
   border: 0; background: none; color: var(--tinta2); cursor: pointer;
@@ -284,6 +285,9 @@ th[aria-sort="descending"] .ds-ordenar .sobe { opacity: 0; }
   .ds-tabela tbody td::before { content: attr(data-rotulo); font: var(--t-legenda)/1.7 var(--sans); letter-spacing: 0; color: var(--tinta2); }
   .ds-tabela tbody td > * { justify-self: start; }
 }
+
+/* The long tables of one record scroll in their box, so what follows stays near. */
+.ds-limitada .ds-tabela-corpo { max-height: max(420px, 75vh); overflow-y: auto; }
 
 /* ─── Tabs ─── */
 

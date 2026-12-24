@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508789230",
   "name": "Região de Turismo do Algarve",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 205792.61
       },
@@ -89,52 +83,6 @@
         "nif": "505387271",
         "name": "Universidade do Algarve",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 227,
-            "name": "José Carlos Capucho Queimado"
-          },
-          {
-            "holderId": 4254,
-            "name": "Maria Alexandra Patrocínio Rodrigues Gonçalves"
-          },
-          {
-            "holderId": 5005,
-            "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
-          },
-          {
-            "holderId": 5416,
-            "name": "João Pedro Valadas da Silva Monteiro"
-          },
-          {
-            "holderId": 5510,
-            "name": "Nuno Gonçalo Viana Pereira Ferreira Bicho"
-          },
-          {
-            "holderId": 6423,
-            "name": "João Carlos de Jesus Filipe Ribeiro"
-          },
-          {
-            "holderId": 7166,
-            "name": "Tiago Botelho Martins da Silva"
-          },
-          {
-            "holderId": 7400,
-            "name": "Pedro Gonçalo Tenazinha Pimpão"
-          },
-          {
-            "holderId": 9897,
-            "name": "Pedro Jorge Gomes Teodósio Castelo Branco"
-          },
-          {
-            "holderId": 12164,
-            "name": "João Miguel Mico Cascalheira"
-          },
-          {
-            "holderId": 12336,
-            "name": "Joel David Valente Guerreiro"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 176546
       },
@@ -142,12 +90,6 @@
         "nif": "500110379",
         "name": "Federação Portuguesa Ciclismo",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9010,
-            "name": "Delmino Albano Magalhães Pereira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 135000
       },
@@ -155,7 +97,95 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 91517.46
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 5,
+        "totalValueEUR": 88819
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 75584.16
+      },
+      {
+        "nif": "503604577",
+        "name": "MC - Media Consulting Consultores de Imagem e Comunicação, S.A.,",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 72765.83
+      },
+      {
+        "nif": "515943703",
+        "name": "Deloitte Business Consulting, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 52490
+      },
+      {
+        "nif": "502529750",
+        "name": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 48066.53
+      },
+      {
+        "nif": "501940626",
+        "name": "SIC - SOCIEDADE INDEPENDENTE DE COMUNICAÇÃO S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19977
+      },
+      {
+        "nif": "510914713",
+        "name": "Observador On Time SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 18000
+      },
+      {
+        "nif": "501984046",
+        "name": "IMPRESA PUBLISHING, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 16000
+      },
+      {
+        "nif": "504995650",
+        "name": "AREAL - Agência Regional de Energia e Ambiente do Algarve",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 4300
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500110379",
+        "holders": [
+          {
+            "holderId": 9010,
+            "name": "Delmino Albano Magalhães Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -188,15 +218,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 91517.46
+        ]
       },
       {
         "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -209,15 +235,11 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 88819
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -230,49 +252,61 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 75584.16
+        ]
       },
       {
-        "nif": "503604577",
-        "name": "MC - Media Consulting Consultores de Imagem e Comunicação, S.A.,",
-        "tier": "B",
-        "politicians": [
+        "nif": "501940626",
+        "holders": [
           {
-            "holderId": 174,
-            "name": "Pedro Miguel Tadeu Costa"
+            "holderId": 5169,
+            "name": "Mariana Rodrigues Mortágua"
+          },
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 5210,
+            "name": "Pedro Nuno de Oliveira Santos"
+          },
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          },
+          {
+            "holderId": 5939,
+            "name": "Maria Cristina Pacheco Rodrigues"
+          },
+          {
+            "holderId": 6868,
+            "name": "Catarina Soares Martins"
+          },
+          {
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 72765.83
+        ]
       },
       {
-        "nif": "515943703",
-        "name": "Deloitte Business Consulting, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "501984046",
+        "holders": [
           {
-            "holderId": 5654,
-            "name": "Ana Margarida Balseiro de Sousa Lopes"
+            "holderId": 5115,
+            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
           },
           {
-            "holderId": 6665,
-            "name": "Carolina Marques da Silva Leite"
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
           },
           {
-            "holderId": 12293,
-            "name": "Maria Margarida Soares Pisco"
+            "holderId": 5334,
+            "name": "Isabel de Lima Mayer Alves Moreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 52490
+        ]
       },
       {
         "nif": "502529750",
-        "name": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1769,
             "name": "Rui de Carvalho de Araújo Moreira"
@@ -333,90 +367,20 @@
             "holderId": 7525,
             "name": "Bernardino José Torrão Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 48066.53
+        ]
       },
       {
-        "nif": "501940626",
-        "name": "SIC - SOCIEDADE INDEPENDENTE DE COMUNICAÇÃO S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "503604577",
+        "holders": [
           {
-            "holderId": 5169,
-            "name": "Mariana Rodrigues Mortágua"
-          },
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 5210,
-            "name": "Pedro Nuno de Oliveira Santos"
-          },
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          },
-          {
-            "holderId": 5939,
-            "name": "Maria Cristina Pacheco Rodrigues"
-          },
-          {
-            "holderId": 6868,
-            "name": "Catarina Soares Martins"
-          },
-          {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
+            "holderId": 174,
+            "name": "Pedro Miguel Tadeu Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19977
-      },
-      {
-        "nif": "510914713",
-        "name": "Observador On Time SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5657,
-            "name": "Inês Carmelo Rosa Calado Lopes Domingos"
-          },
-          {
-            "holderId": 5673,
-            "name": "Manuel Alexandre Mateus Homem Cristo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18000
-      },
-      {
-        "nif": "501984046",
-        "name": "IMPRESA PUBLISHING, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5115,
-            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 5334,
-            "name": "Isabel de Lima Mayer Alves Moreira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16000
+        ]
       },
       {
         "nif": "504995650",
-        "name": "AREAL - Agência Regional de Energia e Ambiente do Algarve",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6519,
             "name": "José Pedro Henrique Cardoso"
@@ -425,9 +389,86 @@
             "holderId": 10311,
             "name": "Paulo Viegas Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4300
+        ]
+      },
+      {
+        "nif": "505387271",
+        "holders": [
+          {
+            "holderId": 227,
+            "name": "José Carlos Capucho Queimado"
+          },
+          {
+            "holderId": 4254,
+            "name": "Maria Alexandra Patrocínio Rodrigues Gonçalves"
+          },
+          {
+            "holderId": 5005,
+            "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
+          },
+          {
+            "holderId": 5416,
+            "name": "João Pedro Valadas da Silva Monteiro"
+          },
+          {
+            "holderId": 5510,
+            "name": "Nuno Gonçalo Viana Pereira Ferreira Bicho"
+          },
+          {
+            "holderId": 6423,
+            "name": "João Carlos de Jesus Filipe Ribeiro"
+          },
+          {
+            "holderId": 7166,
+            "name": "Tiago Botelho Martins da Silva"
+          },
+          {
+            "holderId": 7400,
+            "name": "Pedro Gonçalo Tenazinha Pimpão"
+          },
+          {
+            "holderId": 9897,
+            "name": "Pedro Jorge Gomes Teodósio Castelo Branco"
+          },
+          {
+            "holderId": 12164,
+            "name": "João Miguel Mico Cascalheira"
+          },
+          {
+            "holderId": 12336,
+            "name": "Joel David Valente Guerreiro"
+          }
+        ]
+      },
+      {
+        "nif": "510914713",
+        "holders": [
+          {
+            "holderId": 5657,
+            "name": "Inês Carmelo Rosa Calado Lopes Domingos"
+          },
+          {
+            "holderId": 5673,
+            "name": "Manuel Alexandre Mateus Homem Cristo"
+          }
+        ]
+      },
+      {
+        "nif": "515943703",
+        "holders": [
+          {
+            "holderId": 5654,
+            "name": "Ana Margarida Balseiro de Sousa Lopes"
+          },
+          {
+            "holderId": 6665,
+            "name": "Carolina Marques da Silva Leite"
+          },
+          {
+            "holderId": 12293,
+            "name": "Maria Margarida Soares Pisco"
+          }
+        ]
       }
     ]
   }

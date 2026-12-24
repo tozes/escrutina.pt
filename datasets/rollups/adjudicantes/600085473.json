@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085473",
   "name": "Agrupamento de Escolas Madeira Torres, Torres Vedras",
   "lifetime": {
@@ -66,14 +66,19 @@
         "nif": "503994138",
         "name": "Companhia Própria",
         "tier": "C",
-        "politicians": [
+        "contractCount": 11,
+        "totalValueEUR": 124718.42
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503994138",
+        "holders": [
           {
             "holderId": 10355,
             "name": "Maria Gabriela Escobar Rodrigues Marques"
           }
-        ],
-        "contractCount": 11,
-        "totalValueEUR": 124718.42
+        ]
       }
     ]
   }

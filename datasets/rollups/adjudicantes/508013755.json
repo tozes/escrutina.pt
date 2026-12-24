@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508013755",
   "name": "Associação para o Centro de Incubação de Base Tecnológica do Minho",
   "lifetime": {
@@ -36,28 +36,6 @@
         "nif": "504404830",
         "name": "EPRALIMA - Escola Profissional do Alto Lima, CIPRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5578,
-            "name": "João Manuel do Amaral Esteves"
-          },
-          {
-            "holderId": 8808,
-            "name": "Diana Isabel Rodrigues Sequeira"
-          },
-          {
-            "holderId": 10040,
-            "name": "José Alfredo Pereira Bastos de Oliveira"
-          },
-          {
-            "holderId": 10470,
-            "name": "Emília da Graça Neto Cerdeira"
-          },
-          {
-            "holderId": 10472,
-            "name": "Olegário Gomes Gonçalves"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 115553.4
       },
@@ -65,7 +43,35 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 38896
+      },
+      {
+        "nif": "504471350",
+        "name": "AREA Alto Minho - Agência Regional de Energia e Ambiente do Alto Minho",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      },
+      {
+        "nif": "516279890",
+        "name": "Words & Company - Comunicação, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 4878
+      },
+      {
+        "nif": "501345361",
+        "name": "Universidade de Trás-os-Montes e Alto Douro",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2439.02
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500960046",
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -94,41 +100,11 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 38896
-      },
-      {
-        "nif": "504471350",
-        "name": "AREA Alto Minho - Agência Regional de Energia e Ambiente do Alto Minho",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 10472,
-            "name": "Olegário Gomes Gonçalves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
-      },
-      {
-        "nif": "516279890",
-        "name": "Words & Company - Comunicação, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 9493,
-            "name": "Duarte Filipe da Silva Ribeiro Martins"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4878
+        ]
       },
       {
         "nif": "501345361",
-        "name": "Universidade de Trás-os-Montes e Alto Douro",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3707,
             "name": "Emídio Ferreira dos Santos Gomes"
@@ -165,9 +141,50 @@
             "holderId": 12517,
             "name": "João Manuel Pereira Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2439.02
+        ]
+      },
+      {
+        "nif": "504404830",
+        "holders": [
+          {
+            "holderId": 5578,
+            "name": "João Manuel do Amaral Esteves"
+          },
+          {
+            "holderId": 8808,
+            "name": "Diana Isabel Rodrigues Sequeira"
+          },
+          {
+            "holderId": 10040,
+            "name": "José Alfredo Pereira Bastos de Oliveira"
+          },
+          {
+            "holderId": 10470,
+            "name": "Emília da Graça Neto Cerdeira"
+          },
+          {
+            "holderId": 10472,
+            "name": "Olegário Gomes Gonçalves"
+          }
+        ]
+      },
+      {
+        "nif": "504471350",
+        "holders": [
+          {
+            "holderId": 10472,
+            "name": "Olegário Gomes Gonçalves"
+          }
+        ]
+      },
+      {
+        "nif": "516279890",
+        "holders": [
+          {
+            "holderId": 9493,
+            "name": "Duarte Filipe da Silva Ribeiro Martins"
+          }
+        ]
       }
     ]
   }

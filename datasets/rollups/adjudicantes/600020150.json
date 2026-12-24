@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600020150",
   "name": "Escola Secundária Infanta D. Maria, Coimbra",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 58,
         "totalValueEUR": 3326.17
       },
@@ -44,12 +38,6 @@
         "nif": "504646729",
         "name": "APPACDM de Coimbra - Associação Portuguesa de Pais e Amigos do Cidadão Deficiente Mental",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8774,
-            "name": "Carla Maria Simões Moura Agostinho"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 2627.86
       },
@@ -57,7 +45,91 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 763.79
+      },
+      {
+        "nif": "502265094",
+        "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 422.4
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 296.4
+      },
+      {
+        "nif": "600076954",
+        "name": "Agrupamento de Escolas Domingos Sequeira, Leiria",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 250
+      },
+      {
+        "nif": "600027350",
+        "name": "Universidade Politécnica de Coimbra",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 240
+      },
+      {
+        "nif": "506566307",
+        "name": "AC - Águas de Coimbra, EM",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 195
+      },
+      {
+        "nif": "500498601",
+        "name": "CP - Comboios de Portugal, E.P.E.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 161.35
+      },
+      {
+        "nif": "510103448",
+        "name": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 112.07
+      },
+      {
+        "nif": "500221103",
+        "name": "Porto Editora, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 103.66
+      },
+      {
+        "nif": "500960046",
+        "name": "Caixa Geral de Depósitos",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 86.1
+      },
+      {
+        "nif": "506415082",
+        "name": "Município de Coimbra",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 85
+      },
+      {
+        "nif": "501617582",
+        "name": "Universidade de Coimbra (OE)",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 50
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -82,140 +154,24 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 763.79
+        ]
       },
       {
-        "nif": "502265094",
-        "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "500221103",
+        "holders": [
           {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
+          },
+          {
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 422.4
-      },
-      {
-        "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          },
-          {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 296.4
-      },
-      {
-        "nif": "600076954",
-        "name": "Agrupamento de Escolas Domingos Sequeira, Leiria",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7442,
-            "name": "Anabela Fernandes da Graça"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 250
-      },
-      {
-        "nif": "600027350",
-        "name": "Universidade Politécnica de Coimbra",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5005,
-            "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
-          },
-          {
-            "holderId": 5152,
-            "name": "Maria do Rosário Gamboa Lopes de Carvalho"
-          },
-          {
-            "holderId": 5253,
-            "name": "Tiago Estevão Martins"
-          },
-          {
-            "holderId": 5520,
-            "name": "Nuno Miguel da Silva Faria"
-          },
-          {
-            "holderId": 5694,
-            "name": "Cristina Isabel Ferreira Figueiras Faustino Agreira"
-          },
-          {
-            "holderId": 6973,
-            "name": "Sofia de Lurdes Rosas da Silva"
-          },
-          {
-            "holderId": 7223,
-            "name": "Ricardo Manuel de Oliveira Moura"
-          },
-          {
-            "holderId": 10136,
-            "name": "Luís Miguel Ferreira Nunes"
-          },
-          {
-            "holderId": 10480,
-            "name": "Luís Manuel Francisco Filipe"
-          },
-          {
-            "holderId": 11107,
-            "name": "Margarida Tenente dos Santos Pocinho"
-          },
-          {
-            "holderId": 11561,
-            "name": "Jorge Manuel dos Santos Conde"
-          },
-          {
-            "holderId": 11562,
-            "name": "Cristina Fernandes de Oliveira"
-          },
-          {
-            "holderId": 11726,
-            "name": "Sérgio Roberto Leite da Costa Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 240
-      },
-      {
-        "nif": "506566307",
-        "name": "AC - Águas de Coimbra, EM",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5202,
-            "name": "Pedro Artur Barreirinhas Sales Guedes Coimbra"
-          },
-          {
-            "holderId": 10738,
-            "name": "Jaime Chantre Miranda da Silva"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 195
+        ]
       },
       {
         "nif": "500498601",
-        "name": "CP - Comboios de Portugal, E.P.E.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1304,
             "name": "Ana Maria dos Santos Malho"
@@ -228,49 +184,28 @@
             "holderId": 5614,
             "name": "Carlos António Cristino Alves"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 161.35
+        ]
       },
       {
-        "nif": "510103448",
-        "name": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
-        "tier": "B",
-        "politicians": [
+        "nif": "500792887",
+        "holders": [
           {
-            "holderId": 1391,
-            "name": "Alexandre José Lourenço Carvalho"
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
           },
           {
-            "holderId": 3724,
-            "name": "Licínio Oliveira de Carvalho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 112.07
-      },
-      {
-        "nif": "500221103",
-        "name": "Porto Editora, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
           },
           {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 103.66
+        ]
       },
       {
         "nif": "500960046",
-        "name": "Caixa Geral de Depósitos",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -299,84 +234,11 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 86.1
-      },
-      {
-        "nif": "506415082",
-        "name": "Município de Coimbra",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2873,
-            "name": "Paulo Jorge de Almeida Cardoso"
-          },
-          {
-            "holderId": 3662,
-            "name": "Bertília Isidora Cabeças da Silva Simão"
-          },
-          {
-            "holderId": 5218,
-            "name": "Ricardo Manuel Garrido Lino"
-          },
-          {
-            "holderId": 5253,
-            "name": "Tiago Estevão Martins"
-          },
-          {
-            "holderId": 5953,
-            "name": "Martim Arnaut Syder"
-          },
-          {
-            "holderId": 7406,
-            "name": "Carina Gisela Sousa Gomes"
-          },
-          {
-            "holderId": 7774,
-            "name": "Artur Jorge Baptista dos Santos"
-          },
-          {
-            "holderId": 7837,
-            "name": "Hernâni Pombas Caniço"
-          },
-          {
-            "holderId": 7893,
-            "name": "Lúcia Maria Loureiro Santos Ferraz"
-          },
-          {
-            "holderId": 8025,
-            "name": "Francisco José dos Santos Rodrigues"
-          },
-          {
-            "holderId": 8086,
-            "name": "Rosa Isabel da Cruz"
-          },
-          {
-            "holderId": 10475,
-            "name": "Ana Maria César Bastos Silva"
-          },
-          {
-            "holderId": 11521,
-            "name": "Ana Raquel Ferreira e Veiga"
-          },
-          {
-            "holderId": 11718,
-            "name": "Nelson da Costa Cruz"
-          },
-          {
-            "holderId": 12484,
-            "name": "Bruno Alexandre Silva Pedrosa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 85
+        ]
       },
       {
         "nif": "501617582",
-        "name": "Universidade de Coimbra (OE)",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 352,
             "name": "Alexandre Manuel de Oliveira Soares Tavares"
@@ -445,9 +307,191 @@
             "holderId": 11683,
             "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 50
+        ]
+      },
+      {
+        "nif": "502265094",
+        "holders": [
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504646729",
+        "holders": [
+          {
+            "holderId": 8774,
+            "name": "Carla Maria Simões Moura Agostinho"
+          }
+        ]
+      },
+      {
+        "nif": "506415082",
+        "holders": [
+          {
+            "holderId": 2873,
+            "name": "Paulo Jorge de Almeida Cardoso"
+          },
+          {
+            "holderId": 3662,
+            "name": "Bertília Isidora Cabeças da Silva Simão"
+          },
+          {
+            "holderId": 5218,
+            "name": "Ricardo Manuel Garrido Lino"
+          },
+          {
+            "holderId": 5253,
+            "name": "Tiago Estevão Martins"
+          },
+          {
+            "holderId": 5953,
+            "name": "Martim Arnaut Syder"
+          },
+          {
+            "holderId": 7406,
+            "name": "Carina Gisela Sousa Gomes"
+          },
+          {
+            "holderId": 7774,
+            "name": "Artur Jorge Baptista dos Santos"
+          },
+          {
+            "holderId": 7837,
+            "name": "Hernâni Pombas Caniço"
+          },
+          {
+            "holderId": 7893,
+            "name": "Lúcia Maria Loureiro Santos Ferraz"
+          },
+          {
+            "holderId": 8025,
+            "name": "Francisco José dos Santos Rodrigues"
+          },
+          {
+            "holderId": 8086,
+            "name": "Rosa Isabel da Cruz"
+          },
+          {
+            "holderId": 10475,
+            "name": "Ana Maria César Bastos Silva"
+          },
+          {
+            "holderId": 11521,
+            "name": "Ana Raquel Ferreira e Veiga"
+          },
+          {
+            "holderId": 11718,
+            "name": "Nelson da Costa Cruz"
+          },
+          {
+            "holderId": 12484,
+            "name": "Bruno Alexandre Silva Pedrosa"
+          }
+        ]
+      },
+      {
+        "nif": "506566307",
+        "holders": [
+          {
+            "holderId": 5202,
+            "name": "Pedro Artur Barreirinhas Sales Guedes Coimbra"
+          },
+          {
+            "holderId": 10738,
+            "name": "Jaime Chantre Miranda da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "510103448",
+        "holders": [
+          {
+            "holderId": 1391,
+            "name": "Alexandre José Lourenço Carvalho"
+          },
+          {
+            "holderId": 3724,
+            "name": "Licínio Oliveira de Carvalho"
+          }
+        ]
+      },
+      {
+        "nif": "600027350",
+        "holders": [
+          {
+            "holderId": 5005,
+            "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
+          },
+          {
+            "holderId": 5152,
+            "name": "Maria do Rosário Gamboa Lopes de Carvalho"
+          },
+          {
+            "holderId": 5253,
+            "name": "Tiago Estevão Martins"
+          },
+          {
+            "holderId": 5520,
+            "name": "Nuno Miguel da Silva Faria"
+          },
+          {
+            "holderId": 5694,
+            "name": "Cristina Isabel Ferreira Figueiras Faustino Agreira"
+          },
+          {
+            "holderId": 6973,
+            "name": "Sofia de Lurdes Rosas da Silva"
+          },
+          {
+            "holderId": 7223,
+            "name": "Ricardo Manuel de Oliveira Moura"
+          },
+          {
+            "holderId": 10136,
+            "name": "Luís Miguel Ferreira Nunes"
+          },
+          {
+            "holderId": 10480,
+            "name": "Luís Manuel Francisco Filipe"
+          },
+          {
+            "holderId": 11107,
+            "name": "Margarida Tenente dos Santos Pocinho"
+          },
+          {
+            "holderId": 11561,
+            "name": "Jorge Manuel dos Santos Conde"
+          },
+          {
+            "holderId": 11562,
+            "name": "Cristina Fernandes de Oliveira"
+          },
+          {
+            "holderId": 11726,
+            "name": "Sérgio Roberto Leite da Costa Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "600076954",
+        "holders": [
+          {
+            "holderId": 7442,
+            "name": "Anabela Fernandes da Graça"
+          }
+        ]
       }
     ]
   }

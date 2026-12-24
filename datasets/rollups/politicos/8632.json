@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8632,
   "name": "António Tavares Pinto Carmona Mendes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8632/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506642798",
-      "displayName": "Município de Vila Velha de Ródão",
-      "canonicalName": "Município de Vila Velha de Ródão",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10928,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Municipal",
-          "declaredStartDate": "2009-10-30T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "508831725",
       "displayName": "Comunidade Intermunicipal da Beira Baixa",
       "canonicalName": "Comunidade Intermunicipal da Beira Baixa",
@@ -51,12 +34,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "506642798",
+      "displayName": "Município de Vila Velha de Ródão",
+      "canonicalName": "Município de Vila Velha de Ródão",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10928,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Municipal",
+          "declaredStartDate": "2009-10-30T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

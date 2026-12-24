@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504602233",
   "name": "Escola Profissional de Vila do Conde, Unipessoal Lda.",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 205465.8
       },
@@ -49,7 +43,21 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 5621.02
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 4320
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -82,15 +90,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 5621.02
+        ]
       },
       {
         "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -103,9 +107,16 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4320
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501064508",
   "name": "ACICB - Associação Comercial e Empresarial da Beira Baixa",
   "lifetime": {
@@ -31,14 +31,19 @@
         "nif": "502245816",
         "name": "Companhia de Seguros Mapfre",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 4623.14
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502245816",
+        "holders": [
           {
             "holderId": 9350,
             "name": "Pedro Miguel Segura Gonçalves de Jesus"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 4623.14
+        ]
       }
     ]
   }

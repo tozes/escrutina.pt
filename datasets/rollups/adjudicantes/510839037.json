@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510839037",
   "name": "FREGUESIA DE QUELUZ E BELAS",
   "lifetime": {
@@ -56,7 +56,37 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 8,
+        "totalValueEUR": 158377.4
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 67686.96
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 60000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -69,35 +99,16 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 158377.4
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 67686.96
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 60000
+        ]
       }
     ]
   }

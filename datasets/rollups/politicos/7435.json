@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7435,
   "name": "Nuno Filipe Miragaia Matias",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7435/declaracoes",
@@ -28,31 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501101268",
-      "displayName": "Instituto Francisco Sá Carneiro",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14365,
-          "ongoing": false,
-          "declaredRole": "Vice-Presidente do Conselho de Administração",
-          "declaredStartDate": "2018-05-31T23:00:00Z",
-          "declaredEndDate": "2026-07-15T08:48:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7583,
-          "ongoing": true,
-          "declaredRole": "Vice-Presidente do Conselho de Administração",
-          "declaredStartDate": "2018-05-31T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "506084361",
       "displayName": "Entidade Nacional para o Setor Energético",
       "canonicalName": "Entidade Nacional para o Setor Energético, EPE",
@@ -77,12 +52,35 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501101268",
+      "displayName": "Instituto Francisco Sá Carneiro",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14365,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente do Conselho de Administração",
+          "declaredStartDate": "2018-05-31T23:00:00Z",
+          "declaredEndDate": "2026-07-15T08:48:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7583,
+          "ongoing": true,
+          "declaredRole": "Vice-Presidente do Conselho de Administração",
+          "declaredStartDate": "2018-05-31T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

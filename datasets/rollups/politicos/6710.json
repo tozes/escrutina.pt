@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6710,
   "name": "Sérgio Miguel Sousa Gonçalves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6710/declaracoes",
@@ -19,36 +19,21 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501312188",
-      "displayName": "PS Madeira",
+      "nif": "671000624",
+      "displayName": "Assembleia Legislativa da Madeira",
+      "canonicalName": "Assembleia Legislativa da Região Autónoma da Madeira",
       "links": [
         {
           "kind": "activity",
           "declarationId": 2411,
           "ongoing": false,
-          "declaredRole": "Presidente PS Madeira",
-          "declaredStartDate": "2022-02-19T00:00:00Z",
-          "declaredEndDate": "2023-12-02T00:00:00Z",
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2019-10-18T23:00:00Z",
+          "declaredEndDate": "2024-06-23T23:00:00Z",
           "declarationYear": 2024
         }
       ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "515738875",
-      "displayName": "Never Before Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 2411,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
+      "tier": "C",
       "exposure": null
     },
     {
@@ -70,28 +55,40 @@
       "exposure": null
     },
     {
-      "nif": "671000624",
-      "displayName": "Assembleia Legislativa da Madeira",
-      "canonicalName": "Assembleia Legislativa da Região Autónoma da Madeira",
+      "nif": "515738875",
+      "displayName": "Never Before Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 2411,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "501312188",
+      "displayName": "PS Madeira",
       "links": [
         {
           "kind": "activity",
           "declarationId": 2411,
           "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2019-10-18T23:00:00Z",
-          "declaredEndDate": "2024-06-23T23:00:00Z",
+          "declaredRole": "Presidente PS Madeira",
+          "declaredStartDate": "2022-02-19T00:00:00Z",
+          "declaredEndDate": "2023-12-02T00:00:00Z",
           "declarationYear": 2024
         }
       ],
-      "tier": "C",
+      "tier": "B",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

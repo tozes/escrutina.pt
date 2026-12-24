@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501903623",
   "name": "Citeforma-C.Form.P.T.E.C.Serviços",
   "lifetime": {
@@ -51,7 +51,21 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 22034.41
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 13321.82
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503454109",
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -64,22 +78,16 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 22034.41
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 13321.82
+        ]
       }
     ]
   }

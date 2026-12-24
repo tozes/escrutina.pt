@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600078256",
   "name": "Agrupamento de Escolas Rio Novo do Príncipe, Cacia - Aveiro",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "503994138",
         "name": "Companhia Própria",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10355,
-            "name": "Maria Gabriela Escobar Rodrigues Marques"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 6979.63
       },
@@ -54,14 +48,28 @@
         "nif": "502046511",
         "name": "António Ezequiel Lda.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 5838.44
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502046511",
+        "holders": [
           {
             "holderId": 11370,
             "name": "Alexandra Gonçalves Morais"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 5838.44
+        ]
+      },
+      {
+        "nif": "503994138",
+        "holders": [
+          {
+            "holderId": 10355,
+            "name": "Maria Gabriela Escobar Rodrigues Marques"
+          }
+        ]
       }
     ]
   }

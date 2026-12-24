@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502693789",
   "name": "Associação para a Promoção do Desenvolvimento Rural do Ribatejo",
   "lifetime": {
@@ -36,20 +36,6 @@
         "nif": "501403906",
         "name": "Universidade Politécnica de Santarém",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8552,
-            "name": "Fábio Emanuel Mousinho Pinto"
-          },
-          {
-            "holderId": 9624,
-            "name": "Filipe Vicente Caetano"
-          },
-          {
-            "holderId": 10715,
-            "name": "Carla dos Anjos Ferreira Jorge Galrão"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 44455.58
       },
@@ -57,12 +43,6 @@
         "nif": "502183772",
         "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6766,
-            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 33196.48
       },
@@ -70,7 +50,28 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 15040
+      },
+      {
+        "nif": "507488954",
+        "name": "Carlos Raleiras PGM - Projectos Globais de Média, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3881.81
+      },
+      {
+        "nif": "508626285",
+        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 2031.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -83,35 +84,51 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15040
+        ]
+      },
+      {
+        "nif": "501403906",
+        "holders": [
+          {
+            "holderId": 8552,
+            "name": "Fábio Emanuel Mousinho Pinto"
+          },
+          {
+            "holderId": 9624,
+            "name": "Filipe Vicente Caetano"
+          },
+          {
+            "holderId": 10715,
+            "name": "Carla dos Anjos Ferreira Jorge Galrão"
+          }
+        ]
+      },
+      {
+        "nif": "502183772",
+        "holders": [
+          {
+            "holderId": 6766,
+            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
+          }
+        ]
       },
       {
         "nif": "507488954",
-        "name": "Carlos Raleiras PGM - Projectos Globais de Média, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11934,
             "name": "José Luís da Costa Mendes Ribeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3881.81
+        ]
       },
       {
         "nif": "508626285",
-        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9124,
             "name": "Paulo Jorge Leitão Marcelo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2031.25
+        ]
       }
     ]
   }

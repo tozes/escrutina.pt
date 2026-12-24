@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672000830",
   "name": "Assembleia Legislativa da Região Autónoma dos Açores",
   "lifetime": {
@@ -81,12 +81,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 17,
         "totalValueEUR": 1713814.22
       },
@@ -94,12 +88,6 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 204482
       },
@@ -107,12 +95,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 169236.36
       },
@@ -120,7 +102,44 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 127500
+      },
+      {
+        "nif": "502586745",
+        "name": "MSFT, Software para Microcomputadores, Lda.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 86030
+      },
+      {
+        "nif": "510780962",
+        "name": "EDUARDO PAZ FERREIRA & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, RL",
+        "tier": "A",
+        "contractCount": 4,
+        "totalValueEUR": 74500
+      },
+      {
+        "nif": "512047707",
+        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 26967.77
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502586745",
+        "holders": [
+          {
+            "holderId": 5646,
+            "name": "Pedro Miguel de Azeredo Duarte"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -129,41 +148,47 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 127500
+        ]
       },
       {
-        "nif": "502586745",
-        "name": "MSFT, Software para Microcomputadores, Lda.",
-        "tier": "B",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 5646,
-            "name": "Pedro Miguel de Azeredo Duarte"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 86030
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
       },
       {
         "nif": "510780962",
-        "name": "EDUARDO PAZ FERREIRA & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, RL",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7813,
             "name": "Francisca Eugénia da Silva Dias Van Dunem"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 74500
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
       },
       {
         "nif": "512047707",
-        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -176,9 +201,7 @@
             "holderId": 6965,
             "name": "João Carlos Santos Correia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 26967.77
+        ]
       }
     ]
   }

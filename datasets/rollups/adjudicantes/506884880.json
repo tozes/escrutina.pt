@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506884880",
   "name": "Freguesia de Galveias",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "510767753",
         "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 1999,
-            "name": "António Joaquim da Silva Danado"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 57900
       },
@@ -74,12 +68,6 @@
         "nif": "509393284",
         "name": "Astel Comércio de Equipamentos Industriais, Lda",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8066,
-            "name": "José Frederico Abecassis Dotti"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 30000
       },
@@ -87,14 +75,37 @@
         "nif": "505839067",
         "name": "AREANATEJO - AGÊNCIA REGIONAL DE ENERGIA E AMBIENTE DO NORTE ALENTEJANO E TEJO",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 11400
+      }
+    ],
+    "holders": [
+      {
+        "nif": "505839067",
+        "holders": [
           {
             "holderId": 3170,
             "name": "José Fernando da Silva Pio"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11400
+        ]
+      },
+      {
+        "nif": "509393284",
+        "holders": [
+          {
+            "holderId": 8066,
+            "name": "José Frederico Abecassis Dotti"
+          }
+        ]
+      },
+      {
+        "nif": "510767753",
+        "holders": [
+          {
+            "holderId": 1999,
+            "name": "António Joaquim da Silva Danado"
+          }
+        ]
       }
     ]
   }

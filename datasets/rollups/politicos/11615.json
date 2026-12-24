@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11615,
   "name": "Ana Paula Carreiro Batista",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11615/declaracoes",
@@ -19,17 +19,35 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "512082723",
-      "displayName": "Junta de Freguesia",
-      "canonicalName": "Freguesia de Santa Bárbara",
+      "nif": "672002710",
+      "displayName": "EBI Canto da Maia",
+      "canonicalName": "Escola Básica Integrada de Canto da Maia",
       "links": [
         {
-          "kind": "support",
+          "kind": "activity",
           "declarationId": 12609,
           "ongoing": false,
-          "declaredRole": "241",
-          "declaredStartDate": "2017-10-25T00:00:00Z",
-          "declaredEndDate": "2025-10-18T00:00:00Z",
+          "declaredRole": "Professora",
+          "declaredStartDate": "2025-02-17T01:00:00Z",
+          "declaredEndDate": "2025-07-27T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "672002647",
+      "displayName": "EBI de Rabo de Peixe",
+      "canonicalName": "Escola Básica Integrada de Rabo de Peixe",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12609,
+          "ongoing": false,
+          "declaredRole": "Professora",
+          "declaredStartDate": "2023-09-20T00:00:00Z",
+          "declaredEndDate": "2024-08-31T00:00:00Z",
           "declarationYear": 2026
         }
       ],
@@ -53,35 +71,16 @@
       "exposure": null
     },
     {
-      "nif": "672002647",
-      "displayName": "EBI de Rabo de Peixe",
-      "canonicalName": "Escola Básica Integrada de Rabo de Peixe",
+      "nif": "512082723",
+      "displayName": "Junta de Freguesia",
+      "canonicalName": "Freguesia de Santa Bárbara",
       "links": [
         {
-          "kind": "activity",
+          "kind": "support",
           "declarationId": 12609,
           "ongoing": false,
-          "declaredRole": "Professora",
-          "declaredStartDate": "2023-09-20T00:00:00Z",
-          "declaredEndDate": "2024-08-31T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "672002710",
-      "displayName": "EBI Canto da Maia",
-      "canonicalName": "Escola Básica Integrada de Canto da Maia",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12609,
-          "ongoing": false,
-          "declaredRole": "Professora",
-          "declaredStartDate": "2025-02-17T01:00:00Z",
-          "declaredEndDate": "2025-07-27T00:00:00Z",
+          "declaredStartDate": "2017-10-25T00:00:00Z",
+          "declaredEndDate": "2025-10-18T00:00:00Z",
           "declarationYear": 2026
         }
       ],
@@ -89,10 +88,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

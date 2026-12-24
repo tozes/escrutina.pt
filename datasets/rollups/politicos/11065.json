@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11065,
   "name": "Hugo Roberto Azevedo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11065/declaracoes",
@@ -18,22 +18,6 @@
   "mostRecentDeclarationId": 9718,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "512026254",
-      "displayName": "Sociedade Recreativa Ninho d`Águia",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9718,
-          "ongoing": true,
-          "declaredRole": "Vice-presidente",
-          "declaredStartDate": "2024-04-17T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "512028818",
       "displayName": "Grupo Desportivo da Ribeirinha",
@@ -65,12 +49,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "512026254",
+      "displayName": "Sociedade Recreativa Ninho d`Águia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9718,
+          "ongoing": true,
+          "declaredRole": "Vice-presidente",
+          "declaredStartDate": "2024-04-17T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

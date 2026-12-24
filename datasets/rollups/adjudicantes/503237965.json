@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503237965",
   "name": "Instituto da Água, I. P.",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "502496878",
         "name": "CONSTRUÇÕES PRAGOSA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9694,
-            "name": "Paulo César da Costa Lourenço"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 990000.01
       },
@@ -39,7 +33,21 @@
         "nif": "501201920",
         "name": "Universidade de Évora",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 312000
+      },
+      {
+        "nif": "507299132",
+        "name": "Geoárea Consultores de Geotécnica e Ambiente Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12990
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501201920",
+        "holders": [
           {
             "holderId": 2115,
             "name": "António João Coelho de Sousa"
@@ -68,22 +76,25 @@
             "holderId": 12416,
             "name": "Tiago Fernandes Teotónio Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 312000
+        ]
+      },
+      {
+        "nif": "502496878",
+        "holders": [
+          {
+            "holderId": 9694,
+            "name": "Paulo César da Costa Lourenço"
+          }
+        ]
       },
       {
         "nif": "507299132",
-        "name": "Geoárea Consultores de Geotécnica e Ambiente Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 10718,
             "name": "Diogo Miguel Teixeira de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12990
+        ]
       }
     ]
   }

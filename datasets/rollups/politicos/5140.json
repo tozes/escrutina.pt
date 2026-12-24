@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5140,
   "name": "Ana Isabel Correia dos Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5140/declaracoes",
@@ -44,49 +44,36 @@
       "tier": "C",
       "exposure": {
         "contractCount": 28,
-        "totalValueEUR": 22811669.69,
-        "ajusteDiretoCount": 9,
-        "ajusteDiretoValueEUR": 121048.51,
-        "distinctBuyers": 9,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 28,
-        "duringLinkValueEUR": 22811669.69,
         "byYear": [
           [
             2013,
-            5,
-            62606.85
+            5
           ],
           [
             2014,
-            1,
-            15682.5
+            1
           ],
           [
             2015,
-            1,
-            22
+            1
           ],
           [
             2016,
-            1,
-            30046.4
+            1
           ],
           [
             2021,
-            1,
-            12690.76
+            1
           ],
           [
             2025,
-            13,
-            14152218.06
+            13
           ],
           [
             2026,
-            6,
-            8538403.12
+            6
           ]
         ]
       }
@@ -108,85 +95,39 @@
       "tier": "C",
       "exposure": {
         "contractCount": 15,
-        "totalValueEUR": 185849.11,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 182868.18,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 3332.42,
         "byYear": [
           [
             2013,
-            6,
-            42462.62
+            6
           ],
           [
             2014,
-            1,
-            46684.69
+            1
           ],
           [
             2015,
-            1,
-            46684.69
+            1
           ],
           [
             2016,
-            1,
-            46684.69
+            1
           ],
           [
             2021,
-            4,
-            351.49
+            4
           ],
           [
             2025,
-            1,
-            1447.16
+            1
           ],
           [
             2026,
-            1,
-            1533.77
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "505896095",
-      "displayName": "Clinica Mena Gaspar",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2998,
-          "ongoing": false,
-          "declaredRole": "Higienista Oral",
-          "declaredStartDate": "2018-03-13T18:08:00Z",
-          "declaredEndDate": "2023-10-25T17:09:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "510707629",
-      "displayName": "Clinica medica dentaria Cidade de sol",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2998,
-          "ongoing": true,
-          "declaredRole": "Higienista Oral",
-          "declaredStartDate": "2019-02-05T18:11:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -214,12 +155,43 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "510707629",
+      "displayName": "Clinica medica dentaria Cidade de sol",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2998,
+          "ongoing": true,
+          "declaredRole": "Higienista Oral",
+          "declaredStartDate": "2019-02-05T18:11:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "505896095",
+      "displayName": "Clinica Mena Gaspar",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2998,
+          "ongoing": false,
+          "declaredRole": "Higienista Oral",
+          "declaredStartDate": "2018-03-13T18:08:00Z",
+          "declaredEndDate": "2023-10-25T17:09:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 22997518.8
+    "companiesWithContracts": 2
   }
 }

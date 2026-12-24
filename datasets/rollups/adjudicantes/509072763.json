@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509072763",
   "name": "Fórum Oceano - Associação da Economia do Mar",
   "lifetime": {
@@ -66,20 +66,6 @@
         "nif": "515943703",
         "name": "Deloitte Business Consulting, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5654,
-            "name": "Ana Margarida Balseiro de Sousa Lopes"
-          },
-          {
-            "holderId": 6665,
-            "name": "Carolina Marques da Silva Leite"
-          },
-          {
-            "holderId": 12293,
-            "name": "Maria Margarida Soares Pisco"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 122000
       },
@@ -87,16 +73,6 @@
         "nif": "503222364",
         "name": "INDRA III SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO PORTUGAL, UNIPESSOAL LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1238,
-            "name": "Francisca Leal da Silva Ramalhosa"
-          },
-          {
-            "holderId": 6081,
-            "name": "Rui André Alves Castilho Dias"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 115482.84
       },
@@ -104,7 +80,56 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 68800
+      },
+      {
+        "nif": "502723157",
+        "name": "Associação para o Museu dos Transportes e Comunicações",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 62310
+      },
+      {
+        "nif": "510804462",
+        "name": "Crowe Advisory PT, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 24350
+      },
+      {
+        "nif": "501082522",
+        "name": "Universidade Católica Portuguesa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19700
+      },
+      {
+        "nif": "503794619",
+        "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      },
+      {
+        "nif": "513061231",
+        "name": "DNA CASCAIS - CASCAIS UM CONCELHO EMPREENDEDOR",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8130.08
+      },
+      {
+        "nif": "501797173",
+        "name": "UNINOVA - Instituto de Desenvolvimento de Novas Tecnologias",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -117,41 +142,11 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 68800
-      },
-      {
-        "nif": "502723157",
-        "name": "Associação para o Museu dos Transportes e Comunicações",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5776,
-            "name": "Ana Catarina da Rocha Araújo"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 62310
-      },
-      {
-        "nif": "510804462",
-        "name": "Crowe Advisory PT, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12598,
-            "name": "Miguel José Ferreira Manso do Espírito Santo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 24350
+        ]
       },
       {
         "nif": "501082522",
-        "name": "Universidade Católica Portuguesa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -336,15 +331,42 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19700
+        ]
+      },
+      {
+        "nif": "501797173",
+        "holders": [
+          {
+            "holderId": 6167,
+            "name": "Paulo Sérgio Lopes Manteigas"
+          }
+        ]
+      },
+      {
+        "nif": "502723157",
+        "holders": [
+          {
+            "holderId": 5776,
+            "name": "Ana Catarina da Rocha Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "503222364",
+        "holders": [
+          {
+            "holderId": 1238,
+            "name": "Francisca Leal da Silva Ramalhosa"
+          },
+          {
+            "holderId": 6081,
+            "name": "Rui André Alves Castilho Dias"
+          }
+        ]
       },
       {
         "nif": "503794619",
-        "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4361,
             "name": "Arlindo Manuel Limede de Oliveira"
@@ -353,15 +375,20 @@
             "holderId": 12333,
             "name": "José Maria de Eça de Queiroz Couceiro da Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
+        ]
+      },
+      {
+        "nif": "510804462",
+        "holders": [
+          {
+            "holderId": 12598,
+            "name": "Miguel José Ferreira Manso do Espírito Santo"
+          }
+        ]
       },
       {
         "nif": "513061231",
-        "name": "DNA CASCAIS - CASCAIS UM CONCELHO EMPREENDEDOR",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5884,
             "name": "Gonçalo Oliveira Lage"
@@ -370,22 +397,24 @@
             "holderId": 6239,
             "name": "Frederico Almeida Aguiar Nunes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8130.08
+        ]
       },
       {
-        "nif": "501797173",
-        "name": "UNINOVA - Instituto de Desenvolvimento de Novas Tecnologias",
-        "tier": "C",
-        "politicians": [
+        "nif": "515943703",
+        "holders": [
           {
-            "holderId": 6167,
-            "name": "Paulo Sérgio Lopes Manteigas"
+            "holderId": 5654,
+            "name": "Ana Margarida Balseiro de Sousa Lopes"
+          },
+          {
+            "holderId": 6665,
+            "name": "Carolina Marques da Silva Leite"
+          },
+          {
+            "holderId": 12293,
+            "name": "Maria Margarida Soares Pisco"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8000
+        ]
       }
     ]
   }

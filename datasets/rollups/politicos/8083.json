@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8083,
   "name": "Ricardo Jorge Martins Carlos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8083/declaracoes",
@@ -42,6 +42,41 @@
     "committeeCount": 4
   },
   "companies": [
+    {
+      "nif": "980000416",
+      "displayName": "BNP Paribas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14711,
+          "ongoing": false,
+          "declaredRole": "Analista funcional sénior",
+          "declaredStartDate": "2022-03-02T00:00:00Z",
+          "declaredEndDate": "2025-06-30T20:53:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14261,
+          "ongoing": false,
+          "declaredRole": "Analista funcional sénior",
+          "declaredStartDate": "2022-03-02T00:00:00Z",
+          "declaredEndDate": "2025-06-30T20:53:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 12775,
+          "ongoing": false,
+          "declaredRole": "Analista funcional sénior",
+          "declaredStartDate": "2022-03-02T00:00:00Z",
+          "declaredEndDate": "2025-06-30T20:53:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "502106506",
       "displayName": "Comunidade Intermunicipal do Médio Tejo",
@@ -207,47 +242,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "980000416",
-      "displayName": "BNP Paribas",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14711,
-          "ongoing": false,
-          "declaredRole": "Analista funcional sénior",
-          "declaredStartDate": "2022-03-02T00:00:00Z",
-          "declaredEndDate": "2025-06-30T20:53:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14261,
-          "ongoing": false,
-          "declaredRole": "Analista funcional sénior",
-          "declaredStartDate": "2022-03-02T00:00:00Z",
-          "declaredEndDate": "2025-06-30T20:53:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 12775,
-          "ongoing": false,
-          "declaredRole": "Analista funcional sénior",
-          "declaredStartDate": "2022-03-02T00:00:00Z",
-          "declaredEndDate": "2025-06-30T20:53:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511060408",
   "name": "ARDITI - Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação - Associação",
   "lifetime": {
@@ -31,7 +31,28 @@
         "nif": "503794619",
         "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 26500
+      },
+      {
+        "nif": "515319708",
+        "name": "GENEROUSRAIN, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 18255.86
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 16000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503794619",
+        "holders": [
           {
             "holderId": 4361,
             "name": "Arlindo Manuel Limede de Oliveira"
@@ -40,28 +61,11 @@
             "holderId": 12333,
             "name": "José Maria de Eça de Queiroz Couceiro da Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 26500
-      },
-      {
-        "nif": "515319708",
-        "name": "GENEROUSRAIN, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9487,
-            "name": "João Luís Aragão Garcia"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18255.86
+        ]
       },
       {
         "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -70,9 +74,16 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16000
+        ]
+      },
+      {
+        "nif": "515319708",
+        "holders": [
+          {
+            "holderId": 9487,
+            "name": "João Luís Aragão Garcia"
+          }
+        ]
       }
     ]
   }

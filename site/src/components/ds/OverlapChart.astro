@@ -1,0 +1,175 @@
+---
+/**
+ * Offices, declared links and the contracts of each declared entity on one
+ * axis. Every row of the table has its own line in the drawing: no two marks
+ * share one, and nothing marks a coincidence. Positions are percentages, so the
+ * drawing follows its box while the text keeps its size.
+ */
+import type { ChartProps } from "../../../../src/analysis/lib/explorer";
+import { labelLines, LANE, overlapViews, type OverlapEntity, type OverlapMark } from "../../../../src/analysis/lib/overlap";
+import { formatCount, formatDataDate } from "../../lib/ui";
+import ChartFrame from "./ChartFrame.astro";
+import Disclaimer from "./Disclaimer.astro";
+import LinkKindTag from "./LinkKindTag.astro";
+import Note from "./Note.astro";
+import Patterns from "./Patterns.astro";
+
+interface Props extends Pick<ChartProps, "group" | "subject" | "stamp" | "file"> {
+  entities: readonly OverlapEntity[];
+  /** First and last year of the axis. */
+  axis: readonly [number, number];
+  eptUrl: string;
+}
+
+const { entities, axis, eptUrl, group = "", ...rest } = Astro.props;
+const [first, last] = axis;
+const years = Array.from({ length: last - first + 1 }, (_, i) => first + i);
+const step = 100 / years.length;
+const views = overlapViews(entities, eptUrl, String(last));
+
+const LINE = 15;
+const BAR = 8;
+const PLOT = 38;
+/** Characters of a label that fit in the narrowest chart. */
+const LABEL = 40;
+
+function dates({ start, end }: OverlapMark): string {
+  if (!start) return "";
+  return end ? ` · ${formatDataDate(start)} a ${formatDataDate(end)}` : ` · desde ${formatDataDate(start)}`;
+}
+const contracts = (n: number) => `${formatCount(n)} ${n === 1 ? "contrato" : "contratos"} da entidade`;
+const tipOf = (m: OverlapMark) =>
+  m.lane === "contratos"
+    ? [m.year, contracts(m.count!), m.detail].filter(Boolean).join(" · ")
+    : `${LANE[m.lane]}: ${m.detail}${dates(m)}${m.declarationId === undefined ? "" : ` · declaração EpT ${m.declarationId}`}`;
+
+const panels = entities.map((entity) => {
+  const uid = ["g-sob", group, entity.nif].filter(Boolean).join("-");
+  const lane = (name: OverlapMark["lane"]) => entity.marks.filter((m) => m.lane === name);
+  let y = 0;
+  const heading = (text: string) => ({ text, y: (y += LINE) - 4 });
+  /** Offices are named beside their bar; a link only when there is no bar to point at. */
+  const spans = (marks: readonly OverlapMark[], named: boolean) =>
+    marks.map((mark) => {
+      const text = mark.interval ? (named ? mark.detail! : "") : `${mark.detail}${dates(mark)}`;
+      const lines = (text ? labelLines(text, LABEL) : []).map((line) => ({ line, y: (y += LINE) - 4 }));
+      const top = y + 1;
+      y += mark.interval ? BAR + 6 : 2;
+      return { ...mark, lines, top, tip: tipOf(mark) };
+    });
+  const offices = lane("cargo");
+  const lanes = [
+    ...(offices.length ? [{ name: "cargo", heading: heading("Cargos públicos"), marks: spans(offices, true) }] : []),
+    { name: "ligacao", heading: heading("Ligações declaradas"), marks: spans(lane("ligacao"), false) },
+  ];
+  const counted = lane("contratos");
+  const max = Math.max(...counted.map((m) => m.count!));
+  const plot = heading(`Contratos da entidade, máx. ${formatCount(max)} por ano`);
+  const base = y + 2 + PLOT;
+  const bars = counted.map((m) => {
+    const height = (m.count! / max) * PLOT;
+    return {
+      ...m,
+      tip: tipOf(m),
+      box: { x: `${(m.year! - first + 0.12) * step}%`, y: base - height, width: `${0.76 * step}%`, height },
+    };
+  });
+  return { ...entity, uid, lanes, plot, base, bars, height: base + 20 };
+});
+const percent = (n: number) => `${n * 100}%`;
+---
+
+<ChartFrame
+  {...rest}
+  id="sob"
+  group={group || undefined}
+  title="Sobreposição temporal"
+  extent={views.at(-1)!.extent}
+  scope="person"
+  unit="um cargo, uma ligação declarada ou os contratos de uma entidade num ano"
+  views={views}
+>
+  {
+    panels.map((panel, i) => (
+      <div class="g-painel" data-painel={i}>
+        <h4><a href={panel.href}>{panel.name}</a></h4>
+        <p class="g-ficha"><LinkKindTag label={panel.link} /> {contracts(panel.contracts)}</p>
+        <svg
+          class="g-svg"
+          width="100%"
+          height={panel.height}
+          role="group"
+          aria-roledescription="gráfico"
+          aria-label={`Sobreposição temporal: ${panel.name}. Setas para percorrer as linhas.`}
+          tabindex="0"
+          data-grafico
+        >
+          <Patterns id={panel.uid} />
+          <defs>
+            {panel.bars.filter((b) => b.partial).map((b) => <clipPath id={`${panel.uid}-${b.year}`}><rect {...b.box} /></clipPath>)}
+          </defs>
+          {[...years, last + 1].map((_, at) => (
+            <line class="g-grelha" x1={`${at * step}%`} x2={`${at * step}%`} y1="0" y2={panel.base} />
+          ))}
+          {panel.lanes.map((lane) => (
+            <>
+              <text class="g-faixa-nome" x="0" y={lane.heading.y}>{lane.heading.text}</text>
+              {lane.marks.map((m) => (
+                <g class={`g-${lane.name}`} role="img" aria-label={m.tip} data-marca={m.key} data-faixa={m.lane} data-valor="" data-tip={m.tip}>
+                  {m.lines.map((l) => <text x="0" y={l.y}>{l.line}</text>)}
+                  {m.interval && (
+                    <>
+                      <rect
+                        class="g-periodo"
+                        x={percent(m.interval.from)}
+                        y={m.top}
+                        width={percent(m.interval.to - m.interval.from)}
+                        height={BAR}
+                        style={lane.name === "ligacao" ? `fill: url(#${panel.uid}-riscas)` : undefined}
+                      />
+                      {[m.top, m.top + BAR].map((at) => (
+                        <line x1={percent(m.interval!.from)} x2={percent(m.interval!.to)} y1={at} y2={at} />
+                      ))}
+                      {!m.interval.openLeft && <line data-lado="inicio" x1={percent(m.interval.from)} x2={percent(m.interval.from)} y1={m.top} y2={m.top + BAR} />}
+                      {!m.interval.openRight && <line data-lado="fim" x1={percent(m.interval.to)} x2={percent(m.interval.to)} y1={m.top} y2={m.top + BAR} />}
+                    </>
+                  )}
+                </g>
+              ))}
+            </>
+          ))}
+          <text class="g-faixa-nome" x="0" y={panel.plot.y}>{panel.plot.text}</text>
+          <line class="g-eixo" x1="0" x2="100%" y1={panel.base + 0.5} y2={panel.base + 0.5} />
+          {years.map((year, at) => (
+            <text
+              class="g-ano"
+              x={`${(at + 0.5) * step}%`}
+              y={panel.height - 4}
+              text-anchor="middle"
+              data-ano={year}
+              data-alterno={(last - year) % 2 === 1 ? "" : undefined}
+            >{year}</text>
+          ))}
+          {panel.bars.map((b) => (
+            <rect
+              class={b.partial ? "g-parcial" : "g-serie"}
+              {...b.box}
+              clip-path={b.partial ? `url(#${panel.uid}-${b.year})` : undefined}
+              role="img"
+              aria-label={b.tip}
+              data-marca={b.key}
+              data-faixa={b.lane}
+              data-do-ano={b.year}
+              data-valor={b.count}
+              data-tip={b.tip}
+            />
+          ))}
+        </svg>
+      </div>
+    ))
+  }
+  <Fragment slot="nota">
+    <Note scope="person" text="O gráfico põe datas lado a lado: não mede influência nem causa. Os contratos são das entidades; nenhum é do titular." />
+    <Disclaimer />
+  </Fragment>
+</ChartFrame>

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3740,
   "name": "Flávio Miguel da Ponte Pacheco",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3740/declaracoes",
@@ -19,24 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "512065810",
-      "displayName": "Junta de Freguesia de São Pedro (Vila Franca do Campo)",
-      "canonicalName": "Freguesia de Vila Franca do Campo (São Pedro)",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7472,
-          "ongoing": false,
-          "declaredRole": "Presidente de Junta de Freguesia",
-          "declaredStartDate": "2021-10-15T11:56:00Z",
-          "declaredEndDate": "2025-10-28T12:57:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "672000830",
       "displayName": "Assembleia Legislativa Regional dos Açores",
       "canonicalName": "Assembleia Legislativa da Região Autónoma dos Açores",
@@ -53,12 +35,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "512065810",
+      "displayName": "Junta de Freguesia de São Pedro (Vila Franca do Campo)",
+      "canonicalName": "Freguesia de Vila Franca do Campo (São Pedro)",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7472,
+          "ongoing": false,
+          "declaredRole": "Presidente de Junta de Freguesia",
+          "declaredStartDate": "2021-10-15T11:56:00Z",
+          "declaredEndDate": "2025-10-28T12:57:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

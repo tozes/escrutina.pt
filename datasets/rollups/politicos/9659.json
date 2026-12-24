@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9659,
   "name": "Elsa Maria de Jesus Pombo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9659/declaracoes",
@@ -19,55 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "505305500",
-      "displayName": "Segurança Social",
-      "canonicalName": "Instituto da Segurança Social, IP",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12605,
-          "ongoing": true,
-          "declaredRole": "Assistente Social",
-          "declaredStartDate": "2024-10-01T14:41:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 90214.54,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 90214.54,
-        "distinctBuyers": 1,
-        "firstYear": 2020,
-        "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2020,
-            1,
-            2200
-          ],
-          [
-            2021,
-            1,
-            27134.3
-          ],
-          [
-            2023,
-            1,
-            30880.24
-          ],
-          [
-            2024,
-            1,
-            30000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "506215695",
       "displayName": "Municipio do Fundão",
       "canonicalName": "Município do Fundão",
@@ -85,43 +36,70 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 34077.5,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 15115,
-        "distinctBuyers": 3,
         "firstYear": 2018,
         "lastYear": 2022,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 34040,
         "byYear": [
           [
             2018,
-            1,
-            7240
+            1
           ],
           [
             2020,
-            1,
-            37.5
+            1
           ],
           [
             2021,
-            1,
-            18925
+            1
           ],
           [
             2022,
-            1,
-            7875
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "505305500",
+      "displayName": "Segurança Social",
+      "canonicalName": "Instituto da Segurança Social, IP",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12605,
+          "ongoing": true,
+          "declaredRole": "Assistente Social",
+          "declaredStartDate": "2024-10-01T14:41:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 4,
+        "firstYear": 2020,
+        "lastYear": 2024,
+        "byYear": [
+          [
+            2020,
+            1
+          ],
+          [
+            2021,
+            1
+          ],
+          [
+            2023,
+            1
+          ],
+          [
+            2024,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 124292.04
+    "companiesWithContracts": 2
   }
 }

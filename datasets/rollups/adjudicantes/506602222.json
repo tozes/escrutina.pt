@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506602222",
   "name": "Freguesia de Benfica",
   "lifetime": {
@@ -86,20 +86,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 595316.68
       },
@@ -107,12 +93,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 387194.27
       },
@@ -120,36 +100,6 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2744,
-            "name": "José Fernando Mendes Martins"
-          },
-          {
-            "holderId": 4362,
-            "name": "Francisco Ravara Cary"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          },
-          {
-            "holderId": 7060,
-            "name": "Martinho Manuel Casaca Azinheira"
-          },
-          {
-            "holderId": 8224,
-            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
-          },
-          {
-            "holderId": 9141,
-            "name": "Paulo Manuel Maia da Silva"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 371908.57
       },
@@ -157,12 +107,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 327928.08
       },
@@ -170,12 +114,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 287931.62
       },
@@ -183,12 +121,6 @@
         "nif": "509048382",
         "name": "Ambigold, Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5291,
-            "name": "Carlos Eduardo Vasconcelos Fernandes Ribeiro dos Reis"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 268834.75
       },
@@ -196,12 +128,6 @@
         "nif": "508602289",
         "name": "Wonderlevel Partners, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6216,
-            "name": "João Manuel Varandas Fernandes"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 218000
       },
@@ -209,12 +135,6 @@
         "nif": "504813480",
         "name": "Wavecom - Soluções Rádio, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5973,
-            "name": "Paulo César Lima Cavaleiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 213529.6
       },
@@ -222,12 +142,6 @@
         "nif": "980420636",
         "name": "ZURICH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 106379.48
       },
@@ -235,7 +149,103 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 67670.16
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 51360.82
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 33300
+      },
+      {
+        "nif": "512106088",
+        "name": "Blue Ocean Medical, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 16630.8
+      },
+      {
+        "nif": "501136827",
+        "name": "Movex S.A.",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 16564
+      },
+      {
+        "nif": "500645345",
+        "name": "Gelpeixe",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 14901
+      },
+      {
+        "nif": "502877472",
+        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 13920
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
+          {
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500645345",
+        "holders": [
+          {
+            "holderId": 6357,
+            "name": "António Pedro de Nobre Carmona Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -268,48 +278,79 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 67670.16
+        ]
       },
       {
-        "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
+        "nif": "500940231",
+        "holders": [
           {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
           },
           {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "500960046",
+        "holders": [
+          {
+            "holderId": 2744,
+            "name": "José Fernando Mendes Martins"
+          },
+          {
+            "holderId": 4362,
+            "name": "Francisco Ravara Cary"
           },
           {
             "holderId": 4369,
             "name": "Maria del Carmen Gil Marín"
           },
           {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
           },
           {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
+            "holderId": 7060,
+            "name": "Martinho Manuel Casaca Azinheira"
           },
           {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
+            "holderId": 8224,
+            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
+          },
+          {
+            "holderId": 9141,
+            "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 51360.82
+        ]
+      },
+      {
+        "nif": "501136827",
+        "holders": [
+          {
+            "holderId": 8924,
+            "name": "António Manuel Pereira Caldas de Castro Henriques"
+          }
+        ]
+      },
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
       },
       {
         "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 111,
             "name": "Maria Madalena Pereira da Silva Castro"
@@ -318,61 +359,70 @@
             "holderId": 498,
             "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 33300
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504813480",
+        "holders": [
+          {
+            "holderId": 5973,
+            "name": "Paulo César Lima Cavaleiro"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "508602289",
+        "holders": [
+          {
+            "holderId": 6216,
+            "name": "João Manuel Varandas Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "509048382",
+        "holders": [
+          {
+            "holderId": 5291,
+            "name": "Carlos Eduardo Vasconcelos Fernandes Ribeiro dos Reis"
+          }
+        ]
       },
       {
         "nif": "512106088",
-        "name": "Blue Ocean Medical, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8878,
             "name": "Luís Mendes Cabral"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16630.8
+        ]
       },
       {
-        "nif": "501136827",
-        "name": "Movex S.A.",
-        "tier": "A",
-        "politicians": [
+        "nif": "980420636",
+        "holders": [
           {
-            "holderId": 8924,
-            "name": "António Manuel Pereira Caldas de Castro Henriques"
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 16564
-      },
-      {
-        "nif": "500645345",
-        "name": "Gelpeixe",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6357,
-            "name": "António Pedro de Nobre Carmona Rodrigues"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14901
-      },
-      {
-        "nif": "502877472",
-        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13920
+        ]
       }
     ]
   }

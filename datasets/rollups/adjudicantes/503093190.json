@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503093190",
   "name": "Instituto de Tecnologia Química e Biológica",
   "lifetime": {
@@ -36,7 +36,44 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 24653.29
+      },
+      {
+        "nif": "506554791",
+        "name": "ECODEAL - Gestão Integral de Resíduos Industriais, S.A",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7500
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5573
+      },
+      {
+        "nif": "501082522",
+        "name": "Universidade Católica Portuguesa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 3273
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -69,41 +106,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 24653.29
-      },
-      {
-        "nif": "506554791",
-        "name": "ECODEAL - Gestão Integral de Resíduos Industriais, S.A",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2549,
-            "name": "Paulo Jorge Mira Lucas Cegonho Queimado"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7500
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5573
+        ]
       },
       {
         "nif": "501082522",
-        "name": "Universidade Católica Portuguesa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -288,9 +295,16 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3273
+        ]
+      },
+      {
+        "nif": "506554791",
+        "holders": [
+          {
+            "holderId": 2549,
+            "name": "Paulo Jorge Mira Lucas Cegonho Queimado"
+          }
+        ]
       }
     ]
   }

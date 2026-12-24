@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505987449",
   "name": "Municipio de Figueira de Castelo Rodrigo",
   "lifetime": {
@@ -86,20 +86,6 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 1988812.74
       },
@@ -107,12 +93,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 12,
         "totalValueEUR": 1514955
       },
@@ -120,12 +100,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 12,
         "totalValueEUR": 490173.17
       },
@@ -133,20 +107,6 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 1806,
-            "name": "Nuno Miguel Martins Rondão Moita da Costa"
-          },
-          {
-            "holderId": 5498,
-            "name": "Paulo Martins de Almeida"
-          }
-        ],
         "contractCount": 18,
         "totalValueEUR": 346274.05
       },
@@ -154,12 +114,6 @@
         "nif": "510383181",
         "name": "BPO - Barrocas, Preto & Oliveira, Sociedade de Advogados - SP, RL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12240,
-            "name": "António Alfredo Delgado da Silva Preto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74950
       },
@@ -167,12 +121,6 @@
         "nif": "504813480",
         "name": "Wavecom - Soluções Rádio, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5973,
-            "name": "Paulo César Lima Cavaleiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 57495.32
       },
@@ -180,7 +128,84 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 40415.33
+      },
+      {
+        "nif": "600023265",
+        "name": "Universidade Politécnica da Guarda",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 28800
+      },
+      {
+        "nif": "508293731",
+        "name": "Serralharia Pinto e Melo",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 27348
+      },
+      {
+        "nif": "510154212",
+        "name": "Follow Inspiration, Unipessoal Ldª",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 20000
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19998.74
+      },
+      {
+        "nif": "508602289",
+        "name": "Wonderlevel Partners, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 18000
+      },
+      {
+        "nif": "510780962",
+        "name": "EDUARDO PAZ FERREIRA & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, RL",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      },
+      {
+        "nif": "504756117",
+        "name": "ADSI - Agência para o Desenvolvimento da Sociedade de Informação e do Conhecimento",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 14400
+      },
+      {
+        "nif": "502117524",
+        "name": "Instituto de Gestão e Administração Pública",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 11015
+      },
+      {
+        "nif": "508371309",
+        "name": "Leya, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9154.32
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -189,54 +214,29 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 40415.33
+        ]
       },
       {
-        "nif": "600023265",
-        "name": "Universidade Politécnica da Guarda",
-        "tier": "C",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 11356,
-            "name": "Carlos Eduardo dos Santos Fonseca"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 28800
+        ]
       },
       {
-        "nif": "508293731",
-        "name": "Serralharia Pinto e Melo",
-        "tier": "A",
-        "politicians": [
+        "nif": "500906181",
+        "holders": [
           {
-            "holderId": 1494,
-            "name": "Juliana Sofia Ribeiro Melo Pinto"
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 27348
-      },
-      {
-        "nif": "510154212",
-        "name": "Follow Inspiration, Unipessoal Ldª",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9079,
-            "name": "Gabriela Loureiro Queiroz"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20000
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -269,58 +269,45 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19998.74
+        ]
       },
       {
-        "nif": "508602289",
-        "name": "Wonderlevel Partners, Lda",
-        "tier": "C",
-        "politicians": [
+        "nif": "501378669",
+        "holders": [
           {
-            "holderId": 6216,
-            "name": "João Manuel Varandas Fernandes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18000
-      },
-      {
-        "nif": "510780962",
-        "name": "EDUARDO PAZ FERREIRA & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, RL",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 7813,
-            "name": "Francisca Eugénia da Silva Dias Van Dunem"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
-      },
-      {
-        "nif": "504756117",
-        "name": "ADSI - Agência para o Desenvolvimento da Sociedade de Informação e do Conhecimento",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6394,
-            "name": "Eduardo António Rebelo Pinto"
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
           },
           {
-            "holderId": 11093,
-            "name": "Ana Carolina Cunha Videira"
+            "holderId": 1806,
+            "name": "Nuno Miguel Martins Rondão Moita da Costa"
+          },
+          {
+            "holderId": 5498,
+            "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14400
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
       },
       {
         "nif": "502117524",
-        "name": "Instituto de Gestão e Administração Pública",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5461,
             "name": "José Pedro Fernandes Barroso Dias Neto"
@@ -337,15 +324,51 @@
             "holderId": 8276,
             "name": "Alexandre Nuno dos Santos Antunes Capucha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11015
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504756117",
+        "holders": [
+          {
+            "holderId": 6394,
+            "name": "Eduardo António Rebelo Pinto"
+          },
+          {
+            "holderId": 11093,
+            "name": "Ana Carolina Cunha Videira"
+          }
+        ]
+      },
+      {
+        "nif": "504813480",
+        "holders": [
+          {
+            "holderId": 5973,
+            "name": "Paulo César Lima Cavaleiro"
+          }
+        ]
+      },
+      {
+        "nif": "508293731",
+        "holders": [
+          {
+            "holderId": 1494,
+            "name": "Juliana Sofia Ribeiro Melo Pinto"
+          }
+        ]
       },
       {
         "nif": "508371309",
-        "name": "Leya, S.A",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5915,
             "name": "José António Ribeiro de Carvalho"
@@ -354,22 +377,52 @@
             "holderId": 6791,
             "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9154.32
+        ]
       },
       {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "508602289",
+        "holders": [
           {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
+            "holderId": 6216,
+            "name": "João Manuel Varandas Fernandes"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 0
+        ]
+      },
+      {
+        "nif": "510154212",
+        "holders": [
+          {
+            "holderId": 9079,
+            "name": "Gabriela Loureiro Queiroz"
+          }
+        ]
+      },
+      {
+        "nif": "510383181",
+        "holders": [
+          {
+            "holderId": 12240,
+            "name": "António Alfredo Delgado da Silva Preto"
+          }
+        ]
+      },
+      {
+        "nif": "510780962",
+        "holders": [
+          {
+            "holderId": 7813,
+            "name": "Francisca Eugénia da Silva Dias Van Dunem"
+          }
+        ]
+      },
+      {
+        "nif": "600023265",
+        "holders": [
+          {
+            "holderId": 11356,
+            "name": "Carlos Eduardo dos Santos Fonseca"
+          }
+        ]
       }
     ]
   }

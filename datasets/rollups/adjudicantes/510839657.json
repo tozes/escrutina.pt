@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510839657",
   "name": "União das Freguesias de Santo Antão e São Julião do Tojal",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 71816.95
       },
@@ -44,7 +38,14 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 42137.06
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -57,9 +58,16 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 42137.06
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1567,
   "name": "Joaquim Manuel de Deus Catalão",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1567/declaracoes",
@@ -53,44 +53,32 @@
       "tier": "B",
       "exposure": {
         "contractCount": 11,
-        "totalValueEUR": 604085.07,
-        "ajusteDiretoCount": 9,
-        "ajusteDiretoValueEUR": 214085.07,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 200000,
         "byYear": [
           [
             2013,
-            5,
-            44528.3
+            5
           ],
           [
             2014,
-            2,
-            68691.23
+            2
           ],
           [
             2015,
-            1,
-            50432.77
+            1
           ],
           [
             2016,
-            1,
-            50432.77
+            1
           ],
           [
             2025,
-            1,
-            190000
+            1
           ],
           [
             2026,
-            1,
-            200000
+            1
           ]
         ]
       }
@@ -106,23 +94,6 @@
           "ongoing": true,
           "declaredRole": "Membro do Conselho de Administração",
           "declaredStartDate": "2025-12-09T11:42:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "504876864",
-      "displayName": "Resiurb",
-      "canonicalName": "RESIURB - Associação de Municípios para o Tratamento de Resíduos Sólidos",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13113,
-          "ongoing": true,
-          "declaredRole": "Membro do Conselho de Administração",
-          "declaredStartDate": "2025-11-27T11:45:00Z",
           "declarationYear": 2026
         }
       ],
@@ -155,12 +126,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "504876864",
+      "displayName": "Resiurb",
+      "canonicalName": "RESIURB - Associação de Municípios para o Tratamento de Resíduos Sólidos",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13113,
+          "ongoing": true,
+          "declaredRole": "Membro do Conselho de Administração",
+          "declaredStartDate": "2025-11-27T11:45:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 604085.07
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600083845",
   "name": "Serviços de Ação Social da Universidade Politécnica de Setúbal",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 135315.66
       },
@@ -59,12 +53,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 123901.72
       },
@@ -72,12 +60,6 @@
         "nif": "500131210",
         "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 8505.65
       },
@@ -85,7 +67,32 @@
         "nif": "505065630",
         "name": "IP Telecom - Serviços de Telecomunicações, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 5832
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "505065630",
+        "holders": [
           {
             "holderId": 2182,
             "name": "Gina Maria dos Santos Pimentel"
@@ -94,9 +101,16 @@
             "holderId": 12290,
             "name": "Rui Miguel Alves de Oliveira Coutinho"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 5832
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
       }
     ]
   }

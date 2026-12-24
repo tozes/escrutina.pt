@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503118214",
   "name": "EISNT - Centro de Formação Profissional, Engenharia Informática e Sistemas Novas Tecnologias, Lda.",
   "lifetime": {
@@ -26,20 +26,6 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 70000
       },
@@ -47,12 +33,6 @@
         "nif": "508449367",
         "name": "Rui Pena & Associados - Gabinete de Consultoria, Estudos e Formação, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10355,
-            "name": "Maria Gabriela Escobar Rodrigues Marques"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 70000
       },
@@ -60,7 +40,14 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 4999
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501689168",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -73,9 +60,33 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4999
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
+      },
+      {
+        "nif": "508449367",
+        "holders": [
+          {
+            "holderId": 10355,
+            "name": "Maria Gabriela Escobar Rodrigues Marques"
+          }
+        ]
       }
     ]
   }

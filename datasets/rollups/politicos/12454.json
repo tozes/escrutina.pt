@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12454,
   "name": "Fernando Miguel Machado Pereira da Silva Araújo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12454/declaracoes",
@@ -19,24 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "513939199",
-      "displayName": "Mobinov - associação do cluster automóvel e da mobilidade",
-      "canonicalName": "Mobinov - Associação do Cluster Automóvel",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14724,
-          "ongoing": false,
-          "declaredRole": "Diretor Geral",
-          "declaredStartDate": "2023-09-05T10:40:00Z",
-          "declaredEndDate": "2026-07-21T10:40:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "516646990",
       "displayName": "Cigarra Diligente Lda.",
       "links": [
@@ -45,7 +27,6 @@
           "declarationId": 14724,
           "ongoing": true,
           "declaredSharePercent": 0.15,
-          "declaredSocialValueEUR": 3750,
           "declarationYear": 2026
         }
       ],
@@ -68,12 +49,28 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "513939199",
+      "displayName": "Mobinov - associação do cluster automóvel e da mobilidade",
+      "canonicalName": "Mobinov - Associação do Cluster Automóvel",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14724,
+          "ongoing": false,
+          "declaredRole": "Diretor Geral",
+          "declaredStartDate": "2023-09-05T10:40:00Z",
+          "declaredEndDate": "2026-07-21T10:40:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

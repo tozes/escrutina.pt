@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600044068",
   "name": "Serviço de Ação Social da Universidade Politécnica de Castelo Branco",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 76416.19
       },
@@ -44,14 +38,28 @@
         "nif": "980420636",
         "name": "ZURICH",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 30610
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "980420636",
+        "holders": [
           {
             "holderId": 2355,
             "name": "Luís Filipe dos Santos Alberto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 30610
+        ]
       }
     ]
   }

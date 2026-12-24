@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506197174",
   "name": "MS - Matosinhos Sport - Empresa Municipal de Gestão e Equipamentos Desportivos e de Lazer, EM",
   "lifetime": {
@@ -81,12 +81,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 2089009
       },
@@ -94,12 +88,6 @@
         "nif": "501189432",
         "name": "Futebol Clube de Infesta",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9436,
-            "name": "Álvaro Guimarães Teixeira"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 81115.4
       },
@@ -107,16 +95,6 @@
         "nif": "518022145",
         "name": "NOTÍCIAS ILIMITADAS, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9010,
-            "name": "Delmino Albano Magalhães Pereira"
-          },
-          {
-            "holderId": 10754,
-            "name": "Miguel Pedro Pires Ribeiro Antunes Guimarães"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74000
       },
@@ -124,24 +102,6 @@
         "nif": "503024554",
         "name": "Rádio Noticias, Produções e Publicidade, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4979,
-            "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
-          },
-          {
-            "holderId": 5115,
-            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
-          },
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 5646,
-            "name": "Pedro Miguel de Azeredo Duarte"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 72500
       },
@@ -149,12 +109,6 @@
         "nif": "513854525",
         "name": "Os Golfinhos, Associação de Nadadores Salvadores",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10628,
-            "name": "Francisca Mendes Catarino"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 32506.86
       },
@@ -162,28 +116,6 @@
         "nif": "506663264",
         "name": "Município de Vila Nova de Famalicão",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5113,
-            "name": "Jorge Paulo da Silva Oliveira"
-          },
-          {
-            "holderId": 5647,
-            "name": "João Nuno Lacerda Teixeira de Melo"
-          },
-          {
-            "holderId": 8090,
-            "name": "Sofia Manuela Cadeias Machado Fernandes"
-          },
-          {
-            "holderId": 9130,
-            "name": "Vânia Alexandra Araújo Grilo Oliveira Marçal"
-          },
-          {
-            "holderId": 11731,
-            "name": "Ricardo Jorge da Costa Mendes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 28250
       },
@@ -191,12 +123,6 @@
         "nif": "506825469",
         "name": "Runporto.com",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6100,
-            "name": "Hermano Jorge Oliveira Ferreira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 21500
       },
@@ -204,28 +130,6 @@
         "nif": "507886550",
         "name": "ADEPORTO - AGÊNCIA DE ENERGIA DO PORTO",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4312,
-            "name": "Marta Moreira de Sá Peneda"
-          },
-          {
-            "holderId": 5776,
-            "name": "Ana Catarina da Rocha Araújo"
-          },
-          {
-            "holderId": 7009,
-            "name": "Maria Manuela de Carvalho Álvares"
-          },
-          {
-            "holderId": 7840,
-            "name": "Filipe Manuel Ventura Camões de Almeida Araújo"
-          },
-          {
-            "holderId": 9107,
-            "name": "Luís Filipe Castro de Araújo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 16500
       },
@@ -233,7 +137,70 @@
         "nif": "501082522",
         "name": "Universidade Católica Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      },
+      {
+        "nif": "500745749",
+        "name": "Cruz Vermelha Portuguesa",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 13735
+      },
+      {
+        "nif": "507797400",
+        "name": "MicroChem - Ensaios e Análises Técnicas Lda.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7785.45
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500745749",
+        "holders": [
+          {
+            "holderId": 519,
+            "name": "Fernanda Perpétua Rodrigues"
+          },
+          {
+            "holderId": 5185,
+            "name": "Patrícia Monte Pinto Ribeiro Faro"
+          },
+          {
+            "holderId": 5625,
+            "name": "José Ribeiro da Costa Nunes"
+          },
+          {
+            "holderId": 6165,
+            "name": "Octávio Félix de Oliveira"
+          },
+          {
+            "holderId": 6555,
+            "name": "Luís Miguel Pais Antunes"
+          },
+          {
+            "holderId": 7923,
+            "name": "Hernâni Varanda Gerós"
+          },
+          {
+            "holderId": 12283,
+            "name": "Ricardo Jorge Correia de Matos"
+          }
+        ]
+      },
+      {
+        "nif": "501082522",
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -418,59 +385,127 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
       },
       {
-        "nif": "500745749",
-        "name": "Cruz Vermelha Portuguesa",
-        "tier": "B",
-        "politicians": [
+        "nif": "501189432",
+        "holders": [
           {
-            "holderId": 519,
-            "name": "Fernanda Perpétua Rodrigues"
-          },
-          {
-            "holderId": 5185,
-            "name": "Patrícia Monte Pinto Ribeiro Faro"
-          },
-          {
-            "holderId": 5625,
-            "name": "José Ribeiro da Costa Nunes"
-          },
-          {
-            "holderId": 6165,
-            "name": "Octávio Félix de Oliveira"
-          },
-          {
-            "holderId": 6555,
-            "name": "Luís Miguel Pais Antunes"
-          },
-          {
-            "holderId": 7923,
-            "name": "Hernâni Varanda Gerós"
-          },
-          {
-            "holderId": 12283,
-            "name": "Ricardo Jorge Correia de Matos"
+            "holderId": 9436,
+            "name": "Álvaro Guimarães Teixeira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 13735
+        ]
+      },
+      {
+        "nif": "503024554",
+        "holders": [
+          {
+            "holderId": 4979,
+            "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
+          },
+          {
+            "holderId": 5115,
+            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
+          },
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 5646,
+            "name": "Pedro Miguel de Azeredo Duarte"
+          }
+        ]
+      },
+      {
+        "nif": "506663264",
+        "holders": [
+          {
+            "holderId": 5113,
+            "name": "Jorge Paulo da Silva Oliveira"
+          },
+          {
+            "holderId": 5647,
+            "name": "João Nuno Lacerda Teixeira de Melo"
+          },
+          {
+            "holderId": 8090,
+            "name": "Sofia Manuela Cadeias Machado Fernandes"
+          },
+          {
+            "holderId": 9130,
+            "name": "Vânia Alexandra Araújo Grilo Oliveira Marçal"
+          },
+          {
+            "holderId": 11731,
+            "name": "Ricardo Jorge da Costa Mendes"
+          }
+        ]
+      },
+      {
+        "nif": "506825469",
+        "holders": [
+          {
+            "holderId": 6100,
+            "name": "Hermano Jorge Oliveira Ferreira"
+          }
+        ]
       },
       {
         "nif": "507797400",
-        "name": "MicroChem - Ensaios e Análises Técnicas Lda.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9703,
             "name": "José Miguel de Vasconcelos Aguiar Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7785.45
+        ]
+      },
+      {
+        "nif": "507886550",
+        "holders": [
+          {
+            "holderId": 4312,
+            "name": "Marta Moreira de Sá Peneda"
+          },
+          {
+            "holderId": 5776,
+            "name": "Ana Catarina da Rocha Araújo"
+          },
+          {
+            "holderId": 7009,
+            "name": "Maria Manuela de Carvalho Álvares"
+          },
+          {
+            "holderId": 7840,
+            "name": "Filipe Manuel Ventura Camões de Almeida Araújo"
+          },
+          {
+            "holderId": 9107,
+            "name": "Luís Filipe Castro de Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "513854525",
+        "holders": [
+          {
+            "holderId": 10628,
+            "name": "Francisca Mendes Catarino"
+          }
+        ]
+      },
+      {
+        "nif": "518022145",
+        "holders": [
+          {
+            "holderId": 9010,
+            "name": "Delmino Albano Magalhães Pereira"
+          },
+          {
+            "holderId": 10754,
+            "name": "Miguel Pedro Pires Ribeiro Antunes Guimarães"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8469,
   "name": "Jorge Alberto Moreira dos Santos Bernardino",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8469/declaracoes",
@@ -19,29 +19,18 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501242600",
-      "displayName": "LAR SOCIAL DO ARRABAL",
-      "canonicalName": "Lar Social do Arrabal",
+      "nif": "514769998",
+      "displayName": "JSB INFORMÁTICA, UNIPESSOAL LDA",
       "links": [
         {
-          "kind": "activity",
+          "kind": "shareholding",
           "declarationId": 8475,
           "ongoing": true,
-          "declaredRole": "PRESIDENTE CONSELHO FISCAL",
-          "declaredStartDate": "2025-01-10T10:15:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 8475,
-          "ongoing": false,
-          "declaredRole": "VICE-PRESIDENTE CONSELHO FISCAL",
-          "declaredStartDate": "2022-01-10T10:17:00Z",
-          "declaredEndDate": "2025-01-09T10:17:00Z",
+          "declaredSharePercent": 1,
           "declarationYear": 2025
         }
       ],
-      "tier": "B",
+      "tier": "A",
       "exposure": null
     },
     {
@@ -71,26 +60,34 @@
       "exposure": null
     },
     {
-      "nif": "514769998",
-      "displayName": "JSB INFORMÁTICA, UNIPESSOAL LDA",
+      "nif": "501242600",
+      "displayName": "LAR SOCIAL DO ARRABAL",
+      "canonicalName": "Lar Social do Arrabal",
       "links": [
         {
-          "kind": "shareholding",
+          "kind": "activity",
           "declarationId": 8475,
           "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 10000,
+          "declaredRole": "PRESIDENTE CONSELHO FISCAL",
+          "declaredStartDate": "2025-01-10T10:15:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 8475,
+          "ongoing": false,
+          "declaredRole": "VICE-PRESIDENTE CONSELHO FISCAL",
+          "declaredStartDate": "2022-01-10T10:17:00Z",
+          "declaredEndDate": "2025-01-09T10:17:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "A",
+      "tier": "B",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

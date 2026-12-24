@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503533114",
   "name": "Associação Amigos do Coliseu do Porto",
   "lifetime": {
@@ -66,20 +66,6 @@
         "nif": "508180457",
         "name": "OPART - Organismo de Produção Artística, EPE",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5607,
-            "name": "Joana Maria Amaro da Costa Luz Carneiro"
-          },
-          {
-            "holderId": 7484,
-            "name": "Jorge Manuel Bonito Santos"
-          },
-          {
-            "holderId": 7798,
-            "name": "Sara Alexandra Gonçalves Gil Perestrello de Vasconcellos"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 184146.77
       },
@@ -87,16 +73,6 @@
         "nif": "502741481",
         "name": "Associação Música, Educação e Cultura - O Sentido dos Sons",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4408,
-            "name": "Carlos Manuel dos Reis Alves Pereira"
-          },
-          {
-            "holderId": 6306,
-            "name": "João Diogo Santos Moura"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 121000
       },
@@ -104,12 +80,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 49304.2
       },
@@ -117,36 +87,6 @@
         "nif": "503606251",
         "name": "Universidade Técnica do Porto",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4151,
-            "name": "Francisco José Pereira de Assis Miranda"
-          },
-          {
-            "holderId": 4795,
-            "name": "Pedro Daniel Machado Gomes"
-          },
-          {
-            "holderId": 4968,
-            "name": "José Luís Pereira Carneiro"
-          },
-          {
-            "holderId": 5762,
-            "name": "Emídio Guerreiro"
-          },
-          {
-            "holderId": 5984,
-            "name": "Pedro Miguel Neves de Sousa"
-          },
-          {
-            "holderId": 6029,
-            "name": "José Luís Pereira Carneiro"
-          },
-          {
-            "holderId": 6560,
-            "name": "Gabriela Maria Azevedo Pinheiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 27500
       },
@@ -154,24 +94,6 @@
         "nif": "502535369",
         "name": "Global Noticias - Media Group, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5169,
-            "name": "Mariana Rodrigues Mortágua"
-          },
-          {
-            "holderId": 5671,
-            "name": "Telmo Augusto Gomes de Noronha Correia"
-          },
-          {
-            "holderId": 5843,
-            "name": "Bruno Miguel Pedrosa Ventura"
-          },
-          {
-            "holderId": 8809,
-            "name": "António José Martins Seguro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 17000
       },
@@ -179,12 +101,6 @@
         "nif": "507636295",
         "name": "Fundação Casa da Música",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3666,
-            "name": "Rui Manuel de Sá Morais"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 14700
       },
@@ -192,7 +108,35 @@
         "nif": "501413197",
         "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 12936
+      },
+      {
+        "nif": "505732980",
+        "name": "Orquestra Clássica do Centro",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12385
+      },
+      {
+        "nif": "504418955",
+        "name": "ASSOCIAÇÃO ORQUESTRA JAZZ DE MATOSINHOS",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      },
+      {
+        "nif": "503578126",
+        "name": "Associação Musical das Beiras",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501413197",
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -349,41 +293,45 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12936
+        ]
       },
       {
-        "nif": "505732980",
-        "name": "Orquestra Clássica do Centro",
-        "tier": "C",
-        "politicians": [
+        "nif": "502535369",
+        "holders": [
           {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
+            "holderId": 5169,
+            "name": "Mariana Rodrigues Mortágua"
+          },
+          {
+            "holderId": 5671,
+            "name": "Telmo Augusto Gomes de Noronha Correia"
+          },
+          {
+            "holderId": 5843,
+            "name": "Bruno Miguel Pedrosa Ventura"
+          },
+          {
+            "holderId": 8809,
+            "name": "António José Martins Seguro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12385
+        ]
       },
       {
-        "nif": "504418955",
-        "name": "ASSOCIAÇÃO ORQUESTRA JAZZ DE MATOSINHOS",
-        "tier": "B",
-        "politicians": [
+        "nif": "502741481",
+        "holders": [
           {
-            "holderId": 5152,
-            "name": "Maria do Rosário Gamboa Lopes de Carvalho"
+            "holderId": 4408,
+            "name": "Carlos Manuel dos Reis Alves Pereira"
+          },
+          {
+            "holderId": 6306,
+            "name": "João Diogo Santos Moura"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
+        ]
       },
       {
         "nif": "503578126",
-        "name": "Associação Musical das Beiras",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7442,
             "name": "Anabela Fernandes da Graça"
@@ -392,9 +340,93 @@
             "holderId": 8265,
             "name": "Delfim dos Santos Bismarck Álvares Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7000
+        ]
+      },
+      {
+        "nif": "503606251",
+        "holders": [
+          {
+            "holderId": 4151,
+            "name": "Francisco José Pereira de Assis Miranda"
+          },
+          {
+            "holderId": 4795,
+            "name": "Pedro Daniel Machado Gomes"
+          },
+          {
+            "holderId": 4968,
+            "name": "José Luís Pereira Carneiro"
+          },
+          {
+            "holderId": 5762,
+            "name": "Emídio Guerreiro"
+          },
+          {
+            "holderId": 5984,
+            "name": "Pedro Miguel Neves de Sousa"
+          },
+          {
+            "holderId": 6029,
+            "name": "José Luís Pereira Carneiro"
+          },
+          {
+            "holderId": 6560,
+            "name": "Gabriela Maria Azevedo Pinheiro"
+          }
+        ]
+      },
+      {
+        "nif": "504418955",
+        "holders": [
+          {
+            "holderId": 5152,
+            "name": "Maria do Rosário Gamboa Lopes de Carvalho"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505732980",
+        "holders": [
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          }
+        ]
+      },
+      {
+        "nif": "507636295",
+        "holders": [
+          {
+            "holderId": 3666,
+            "name": "Rui Manuel de Sá Morais"
+          }
+        ]
+      },
+      {
+        "nif": "508180457",
+        "holders": [
+          {
+            "holderId": 5607,
+            "name": "Joana Maria Amaro da Costa Luz Carneiro"
+          },
+          {
+            "holderId": 7484,
+            "name": "Jorge Manuel Bonito Santos"
+          },
+          {
+            "holderId": 7798,
+            "name": "Sara Alexandra Gonçalves Gil Perestrello de Vasconcellos"
+          }
+        ]
       }
     ]
   }

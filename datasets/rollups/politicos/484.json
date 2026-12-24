@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 484,
   "name": "Bárbara Andreia Gonçalves Dias",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-484/declaracoes",
@@ -71,37 +71,90 @@
       "tier": "C",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 43508.2,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 43508.2,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2016,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            2,
-            8720.05
+            2
           ],
           [
             2014,
-            1,
-            11596.05
+            1
           ],
           [
             2015,
-            1,
-            11596.05
+            1
           ],
           [
             2016,
-            1,
-            11596.05
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12090,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2022-03-28T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 12090,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2023-03-27T14:32:00Z",
+          "declaredEndDate": "2024-03-26T15:32:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2440,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2022-03-28T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2440,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2023-03-24T00:00:00Z",
+          "declaredEndDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 481,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2022-03-28T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 481,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2023-03-27T14:32:00Z",
+          "declaredEndDate": "2024-03-26T15:32:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "510834892",
@@ -261,75 +314,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12090,
-          "ongoing": false,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2022-03-28T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 12090,
-          "ongoing": false,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2023-03-27T14:32:00Z",
-          "declaredEndDate": "2024-03-26T15:32:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2440,
-          "ongoing": false,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2022-03-28T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2440,
-          "ongoing": false,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2023-03-24T00:00:00Z",
-          "declaredEndDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 481,
-          "ongoing": false,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2022-03-28T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 481,
-          "ongoing": false,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2023-03-27T14:32:00Z",
-          "declaredEndDate": "2024-03-26T15:32:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 43508.2
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505812630",
   "name": "ADREPES - Associação de Desenvolvimento Regional da Península de Setúbal",
   "lifetime": {
@@ -66,24 +66,6 @@
         "nif": "503720364",
         "name": "Universidade Politécnica de Setúbal",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8246,
-            "name": "Vítor Manuel dos Ramos Caldeirinha"
-          },
-          {
-            "holderId": 9852,
-            "name": "Rui Nuno de Gouveia Amorim Vilela Dionísio"
-          },
-          {
-            "holderId": 11946,
-            "name": "Pedro Vieira Sales Pereira"
-          },
-          {
-            "holderId": 12112,
-            "name": "Pedro Miguel Pereira Salvado Ferreira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 50500
       },
@@ -91,12 +73,6 @@
         "nif": "505543745",
         "name": "Associação da Rota de Vinhos da Peninsula de Setúbal Costa Azul",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1313,
-            "name": "Pedro Gonçalo da Ponte Marques Taleço"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 39657.58
       },
@@ -104,12 +80,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 20337.84
       },
@@ -117,12 +87,6 @@
         "nif": "505869721",
         "name": "Instituto Superior de Agronomia",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5017,
-            "name": "Gonçalo Pereira Fernandes Caleia Rodrigues"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 16260.16
       },
@@ -130,12 +94,6 @@
         "nif": "500726477",
         "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12762,
-            "name": "Ana Teresa Vicente Custódio de Sá"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 11878.82
       },
@@ -143,7 +101,30 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 5930.7
+      },
+      {
+        "nif": "510345271",
+        "name": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 3999.8
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500726477",
+        "holders": [
+          {
+            "holderId": 12762,
+            "name": "Ana Teresa Vicente Custódio de Sá"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -176,22 +157,64 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5930.7
+        ]
+      },
+      {
+        "nif": "503720364",
+        "holders": [
+          {
+            "holderId": 8246,
+            "name": "Vítor Manuel dos Ramos Caldeirinha"
+          },
+          {
+            "holderId": 9852,
+            "name": "Rui Nuno de Gouveia Amorim Vilela Dionísio"
+          },
+          {
+            "holderId": 11946,
+            "name": "Pedro Vieira Sales Pereira"
+          },
+          {
+            "holderId": 12112,
+            "name": "Pedro Miguel Pereira Salvado Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505543745",
+        "holders": [
+          {
+            "holderId": 1313,
+            "name": "Pedro Gonçalo da Ponte Marques Taleço"
+          }
+        ]
+      },
+      {
+        "nif": "505869721",
+        "holders": [
+          {
+            "holderId": 5017,
+            "name": "Gonçalo Pereira Fernandes Caleia Rodrigues"
+          }
+        ]
       },
       {
         "nif": "510345271",
-        "name": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3711,
             "name": "Patrícia Mónica Guilherme Tavares Inácio"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3999.8
+        ]
       }
     ]
   }

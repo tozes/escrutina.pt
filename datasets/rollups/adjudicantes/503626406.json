@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503626406",
   "name": "Associação Exploratório Infante D. Henrique",
   "lifetime": {
@@ -36,7 +36,14 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 66230.99
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -69,9 +76,7 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 66230.99
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6533,
   "name": "Miguel Filipe da Silva Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6533/declaracoes",
@@ -45,7 +45,6 @@
           "declarationId": 13204,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 25000,
           "declarationYear": 2026
         },
         {
@@ -61,36 +60,26 @@
           "declarationId": 10384,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 25000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 92549.25,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 45504.12,
-        "distinctBuyers": 1,
         "firstYear": 2022,
         "lastYear": 2024,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 92549.25,
         "byYear": [
           [
             2022,
-            1,
-            25868.95
+            1
           ],
           [
             2023,
-            1,
-            26147.36
+            1
           ],
           [
             2024,
-            2,
-            40532.94
+            2
           ]
         ]
       }
@@ -113,10 +102,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 92549.25
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512074836",
   "name": "Município de Lajes das Flores",
   "lifetime": {
@@ -51,7 +51,56 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 219087.34
+      },
+      {
+        "nif": "512046468",
+        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 146720
+      },
+      {
+        "nif": "502503661",
+        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 98700
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 39989.64
+      },
+      {
+        "nif": "504474170",
+        "name": "FNWAY CONSULTING, LDA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 30450
+      },
+      {
+        "nif": "502827947",
+        "name": "Somirav, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 23841.85
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 16734
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -64,80 +113,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 219087.34
-      },
-      {
-        "nif": "512046468",
-        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 146720
-      },
-      {
-        "nif": "502503661",
-        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 98700
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 39989.64
-      },
-      {
-        "nif": "504474170",
-        "name": "FNWAY CONSULTING, LDA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7801,
-            "name": "João Jorge Arêde Correia Neves"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 30450
-      },
-      {
-        "nif": "502827947",
-        "name": "Somirav, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1206,
-            "name": "Vítor Manuel da Silva Pais"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 23841.85
+        ]
       },
       {
         "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -150,9 +130,52 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16734
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
+      },
+      {
+        "nif": "502827947",
+        "holders": [
+          {
+            "holderId": 1206,
+            "name": "Vítor Manuel da Silva Pais"
+          }
+        ]
+      },
+      {
+        "nif": "504474170",
+        "holders": [
+          {
+            "holderId": 7801,
+            "name": "João Jorge Arêde Correia Neves"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5151,
   "name": "André Alexandre Pinotes Batista",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5151/declaracoes",
@@ -158,84 +158,64 @@
       "tier": "C",
       "exposure": {
         "contractCount": 463,
-        "totalValueEUR": 15017752.13,
-        "ajusteDiretoCount": 402,
-        "ajusteDiretoValueEUR": 8351166.82,
-        "distinctBuyers": 155,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 352,
-        "duringLinkValueEUR": 13230761.72,
         "byYear": [
           [
             2013,
-            1,
-            137.7
+            1
           ],
           [
             2014,
-            1,
-            1235
+            1
           ],
           [
             2015,
-            11,
-            129635.35
+            11
           ],
           [
             2016,
-            31,
-            466585.91
+            31
           ],
           [
             2017,
-            32,
-            451027.5
+            32
           ],
           [
             2018,
-            48,
-            917284.67
+            48
           ],
           [
             2019,
-            41,
-            801456.33
+            41
           ],
           [
             2020,
-            24,
-            714342.22
+            24
           ],
           [
             2021,
-            31,
-            596191.82
+            31
           ],
           [
             2022,
-            42,
-            799784.25
+            42
           ],
           [
             2023,
-            49,
-            1225718.58
+            49
           ],
           [
             2024,
-            53,
-            2971602.85
+            53
           ],
           [
             2025,
-            49,
-            3167095.37
+            49
           ],
           [
             2026,
-            50,
-            2775654.58
+            50
           ]
         ]
       }
@@ -289,52 +269,57 @@
       "tier": "B",
       "exposure": {
         "contractCount": 15,
-        "totalValueEUR": 185849.11,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 182868.18,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 3332.42,
         "byYear": [
           [
             2013,
-            6,
-            42462.62
+            6
           ],
           [
             2014,
-            1,
-            46684.69
+            1
           ],
           [
             2015,
-            1,
-            46684.69
+            1
           ],
           [
             2016,
-            1,
-            46684.69
+            1
           ],
           [
             2021,
-            4,
-            351.49
+            4
           ],
           [
             2025,
-            1,
-            1447.16
+            1
           ],
           [
             2026,
-            1,
-            1533.77
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6751,
+          "ongoing": false,
+          "declaredRole": "Deputado na XVI Legislatura",
+          "declaredStartDate": "2024-03-26T17:06:00Z",
+          "declaredEndDate": "2025-03-20T17:07:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "507566106",
@@ -367,30 +352,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6751,
-          "ongoing": false,
-          "declaredRole": "Deputado na XVI Legislatura",
-          "declaredStartDate": "2024-03-26T17:06:00Z",
-          "declaredEndDate": "2025-03-20T17:07:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 15203601.24
+    "companiesWithContracts": 2
   }
 }

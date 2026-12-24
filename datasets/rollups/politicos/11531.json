@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11531,
   "name": "Lúcia Maria Rodrigues de Jesus",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11531/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "504098519",
-      "displayName": "Octávio Gomes - Aços, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12065,
-          "ongoing": true,
-          "declaredRole": "Comercial",
-          "declaredStartDate": "1988-10-01T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "507103130",
       "displayName": "Freguesia de Avelãs de Caminho",
       "links": [
@@ -49,12 +33,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "504098519",
+      "displayName": "Octávio Gomes - Aços, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12065,
+          "ongoing": true,
+          "declaredRole": "Comercial",
+          "declaredStartDate": "1988-10-01T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

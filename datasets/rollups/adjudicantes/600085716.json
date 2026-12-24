@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085716",
   "name": "Agrupamento de Escolas Águeda Sul",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 382051.82
       },
@@ -79,12 +73,6 @@
         "nif": "503994138",
         "name": "Companhia Própria",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10355,
-            "name": "Maria Gabriela Escobar Rodrigues Marques"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 153229.8
       },
@@ -92,7 +80,14 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 5644.38
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -113,9 +108,25 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 5644.38
+        ]
+      },
+      {
+        "nif": "503994138",
+        "holders": [
+          {
+            "holderId": 10355,
+            "name": "Maria Gabriela Escobar Rodrigues Marques"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

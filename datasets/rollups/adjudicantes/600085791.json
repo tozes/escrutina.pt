@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085791",
   "name": "Agrupamento de Escolas Professor Paula Nogueira, Olhão",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 7263.23
       },
@@ -39,14 +33,28 @@
         "nif": "503994138",
         "name": "Companhia Própria",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "503994138",
+        "holders": [
           {
             "holderId": 10355,
             "name": "Maria Gabriela Escobar Rodrigues Marques"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7000
+        ]
       }
     ]
   }

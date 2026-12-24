@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503013862",
   "name": "Conselho Português para os Refugiados - CPR",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 190194.24
       },
@@ -64,7 +58,30 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 103069.69
+      },
+      {
+        "nif": "504617990",
+        "name": "Fundação \"O Século\" ao Serviço da Infância Desprotegida",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 40000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -77,15 +94,11 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 103069.69
+        ]
       },
       {
         "nif": "504617990",
-        "name": "Fundação \"O Século\" ao Serviço da Infância Desprotegida",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6240,
             "name": "Frederico Manuel Pinho de Almeida"
@@ -94,9 +107,7 @@
             "holderId": 7140,
             "name": "Luís Filipe Bruno da Costa de Morais Sarmento"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 40000
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10987,
   "name": "Emília de Noronha Galvão Franco Frazão",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10987/declaracoes",
@@ -35,62 +35,63 @@
       "tier": "B",
       "exposure": {
         "contractCount": 18,
-        "totalValueEUR": 277478.13,
-        "ajusteDiretoCount": 15,
-        "ajusteDiretoValueEUR": 177260.19,
-        "distinctBuyers": 10,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 12,
-        "duringLinkValueEUR": 192380.32,
         "byYear": [
           [
             2015,
-            1,
-            10609.76
+            1
           ],
           [
             2016,
-            1,
-            20426.83
+            1
           ],
           [
             2017,
-            1,
-            27984.5
+            1
           ],
           [
             2018,
-            3,
-            26076.72
+            3
           ],
           [
             2021,
-            1,
-            14400
+            1
           ],
           [
             2022,
-            3,
-            24112.74
+            3
           ],
           [
             2023,
-            5,
-            114630.06
+            5
           ],
           [
             2025,
-            2,
-            25109.67
+            2
           ],
           [
             2026,
-            1,
-            14127.85
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "501874194",
+      "displayName": "Associação - Fundo de Assistência do Crédito Agrícola Mútuo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12628,
+          "ongoing": true,
+          "declaredRole": "Membro do Conselho Directivo",
+          "declaredStartDate": "2020-01-08T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "500137994",
@@ -103,23 +104,6 @@
           "declaredRole": "Vogal do Conselho de Administração com funções nãoexecutivas",
           "declaredStartDate": "2019-05-22T23:00:00Z",
           "declaredEndDate": "2024-08-30T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "501488227",
-      "displayName": "Monte D Alva - Alimentação SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12628,
-          "ongoing": false,
-          "declaredRole": "Vogal do Conselho Fiscal",
-          "declaredStartDate": "2020-01-06T00:00:00Z",
-          "declaredEndDate": "2024-09-29T23:00:00Z",
           "declarationYear": 2026
         }
       ],
@@ -143,26 +127,25 @@
       "exposure": null
     },
     {
-      "nif": "501874194",
-      "displayName": "Associação - Fundo de Assistência do Crédito Agrícola Mútuo",
+      "nif": "501488227",
+      "displayName": "Monte D Alva - Alimentação SA",
       "links": [
         {
           "kind": "activity",
           "declarationId": 12628,
-          "ongoing": true,
-          "declaredRole": "Membro do Conselho Directivo",
-          "declaredStartDate": "2020-01-08T00:00:00Z",
+          "ongoing": false,
+          "declaredRole": "Vogal do Conselho Fiscal",
+          "declaredStartDate": "2020-01-06T00:00:00Z",
+          "declaredEndDate": "2024-09-29T23:00:00Z",
           "declarationYear": 2026
         }
       ],
-      "tier": "C",
+      "tier": "B",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 277478.13
+    "companiesWithContracts": 1
   }
 }

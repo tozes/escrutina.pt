@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509817009",
   "name": "Associação Projecto Criar",
   "lifetime": {
@@ -31,7 +31,21 @@
         "nif": "502514531",
         "name": "MAIÊUTICA - Cooperativa de Ensino Superior, CRL",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 29886
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 5380
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502514531",
+        "holders": [
           {
             "holderId": 6113,
             "name": "Márcia Isabel Duarte Passos Resende"
@@ -52,22 +66,16 @@
             "holderId": 11913,
             "name": "Blandina Maria da Silva Soares"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 29886
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 5380
+        ]
       }
     ]
   }

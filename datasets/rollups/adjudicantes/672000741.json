@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672000741",
   "name": "Escola Básica Integrada de Roberto Ivens",
   "lifetime": {
@@ -91,7 +91,35 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 701762.65
+      },
+      {
+        "nif": "506402568",
+        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
+        "tier": "B",
+        "contractCount": 21,
+        "totalValueEUR": 363925.97
+      },
+      {
+        "nif": "512046468",
+        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 48825.64
+      },
+      {
+        "nif": "512061076",
+        "name": "Santa Casa da Misericórdia de Santo António da Lagoa - Açores",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 14822.2
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -100,48 +128,34 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 701762.65
+        ]
       },
       {
         "nif": "506402568",
-        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7980,
             "name": "António Aguiar"
           }
-        ],
-        "contractCount": 21,
-        "totalValueEUR": 363925.97
+        ]
       },
       {
         "nif": "512046468",
-        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 48825.64
+        ]
       },
       {
         "nif": "512061076",
-        "name": "Santa Casa da Misericórdia de Santo António da Lagoa - Açores",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3165,
             "name": "Cristina de Fátima Silva Calisto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14822.2
+        ]
       }
     ]
   }

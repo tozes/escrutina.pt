@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9547,
   "name": "António Carlos da Silva Simões",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9547/declaracoes",
@@ -19,40 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "502205539",
-      "displayName": "Pinturas e decorações Alexandre Gameiro, Lda",
-      "canonicalName": "Pinturas e Decorações Alexandre Gameiro Lda",
-      "links": [
-        {
-          "kind": "other_activity",
-          "declarationId": 10799,
-          "ongoing": true,
-          "declaredRole": "Técnico",
-          "declaredStartDate": "2007-03-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 45779.75,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 45779.75,
-        "distinctBuyers": 1,
-        "firstYear": 2014,
-        "lastYear": 2014,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 45779.75,
-        "byYear": [
-          [
-            2014,
-            1,
-            45779.75
-          ]
-        ]
-      }
-    },
-    {
       "nif": "507695984",
       "displayName": "Maglice Pastellaria, lda",
       "canonicalName": "MAGLICE - PASTELARIA, LDA.",
@@ -69,19 +35,39 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 154,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": null,
         "lastYear": null,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2020,
-            1,
-            154
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "502205539",
+      "displayName": "Pinturas e decorações Alexandre Gameiro, Lda",
+      "canonicalName": "Pinturas e Decorações Alexandre Gameiro Lda",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 10799,
+          "ongoing": true,
+          "declaredRole": "Técnico",
+          "declaredStartDate": "2007-03-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2014,
+        "lastYear": 2014,
+        "byYear": [
+          [
+            2014,
+            1
           ]
         ]
       }
@@ -103,10 +89,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 45933.75
+    "companiesWithContracts": 2
   }
 }

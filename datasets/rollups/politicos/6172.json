@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6172,
   "name": "Amadeu Albertino Marques Soares Albergaria",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6172/declaracoes",
@@ -28,6 +28,37 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "501627413",
+      "displayName": "Associação Nacional Municípios Portugueses",
+      "canonicalName": "ANMP - Associação Nacional de Municípios Portugueses",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10656,
+          "ongoing": true,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2025-12-13T14:16:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2018,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2018,
+            1
+          ],
+          [
+            2025,
+            2
+          ]
+        ]
+      }
+    },
+    {
       "nif": "508225736",
       "displayName": "ASSOCIAÇÃO DE DESENVOLVIMENTO REGIONAL INTEGRADO DAS TERRAS",
       "canonicalName": "Associação de Desenvolvimento Rural Integrado das Terras de Santa Maria",
@@ -52,72 +83,23 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 52644.3,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 11676.3,
-        "distinctBuyers": 2,
         "firstYear": 2018,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 40968,
         "byYear": [
           [
             2018,
-            1,
-            11676.3
+            1
           ],
           [
             2025,
-            1,
-            40968
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "501627413",
-      "displayName": "Associação Nacional Municípios Portugueses",
-      "canonicalName": "ANMP - Associação Nacional de Municípios Portugueses",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10656,
-          "ongoing": true,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2025-12-13T14:16:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 18991.78,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6159.17,
-        "distinctBuyers": 2,
-        "firstYear": 2018,
-        "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2018,
-            1,
-            6159.17
-          ],
-          [
-            2025,
-            2,
-            12832.61
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 71636.08
+    "companiesWithContracts": 2
   }
 }

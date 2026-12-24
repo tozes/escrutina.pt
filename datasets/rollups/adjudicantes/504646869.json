@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504646869",
   "name": "APPACDM de Setúbal - Associação Portuguesa de Pais e Amigos do Cidadão Deficiente Mental",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 14668.56
       },
@@ -49,14 +43,28 @@
         "nif": "503431397",
         "name": "Acciona Facilty Services S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 11957.33
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503431397",
+        "holders": [
           {
             "holderId": 9304,
             "name": "Diogo Domingues Louro"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 11957.33
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

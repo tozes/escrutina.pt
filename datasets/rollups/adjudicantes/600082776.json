@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600082776",
   "name": "Agrupamento de Escolas de Santo André, Barreiro",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 2126978.81
       },
@@ -39,7 +33,14 @@
         "nif": "500792887",
         "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6220.97
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500792887",
+        "holders": [
           {
             "holderId": 7864,
             "name": "Vítor Hugo Miranda Faria"
@@ -52,9 +53,16 @@
             "holderId": 12350,
             "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6220.97
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

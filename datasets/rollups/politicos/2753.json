@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2753,
   "name": "Victor Manuel de Jesus Mascarenhas",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2753/declaracoes",
@@ -52,29 +52,51 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 34000,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 34000,
-        "distinctBuyers": 2,
         "firstYear": 2022,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 4500,
         "byYear": [
           [
             2022,
-            1,
-            10000
+            1
           ],
           [
             2024,
-            2,
-            19500
+            2
           ],
           [
             2025,
-            1,
-            4500
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501169121",
+      "displayName": "bombeiros idanha-a-nova",
+      "canonicalName": "Associação Humanitária dos Bombeiros Voluntários de Idanha-a-Nova",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10650,
+          "ongoing": true,
+          "declaredRole": "assembleia geral",
+          "declaredStartDate": "2019-12-12T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2024,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2024,
+            1
+          ],
+          [
+            2025,
+            1
           ]
         ]
       }
@@ -104,61 +126,33 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 18000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 18000,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 18000,
         "byYear": [
           [
             2026,
-            1,
-            18000
+            1
           ]
         ]
       }
     },
     {
-      "nif": "501169121",
-      "displayName": "bombeiros idanha-a-nova",
-      "canonicalName": "Associação Humanitária dos Bombeiros Voluntários de Idanha-a-Nova",
+      "nif": "501547126",
+      "displayName": "confraria de nossa senhora do almortao",
+      "canonicalName": "Confraria de Nossa Senhora do Almortão",
       "links": [
         {
           "kind": "activity",
-          "declarationId": 10650,
-          "ongoing": true,
-          "declaredRole": "assembleia geral",
-          "declaredStartDate": "2019-12-12T00:00:00Z",
+          "declarationId": 10646,
+          "ongoing": false,
+          "declaredRole": "juiz da confraria",
+          "declaredStartDate": "2026-01-01T00:00:00Z",
+          "declaredEndDate": "2028-12-31T00:00:00Z",
           "declarationYear": 2025
         }
       ],
       "tier": "C",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 852.23,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 852.23,
-        "distinctBuyers": 1,
-        "firstYear": 2024,
-        "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 852.23,
-        "byYear": [
-          [
-            2024,
-            1,
-            412.53
-          ],
-          [
-            2025,
-            1,
-            439.7
-          ]
-        ]
-      }
+      "exposure": null
     },
     {
       "nif": "501121030",
@@ -184,30 +178,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "501547126",
-      "displayName": "confraria de nossa senhora do almortao",
-      "canonicalName": "Confraria de Nossa Senhora do Almortão",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10646,
-          "ongoing": false,
-          "declaredRole": "juiz da confraria",
-          "declaredStartDate": "2026-01-01T00:00:00Z",
-          "declaredEndDate": "2028-12-31T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 52852.23
+    "companiesWithContracts": 3
   }
 }

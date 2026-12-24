@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5269,
   "name": "Dora Maria Ramos de Abreu Brandão Machado Cruz",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5269/declaracoes",
@@ -44,37 +44,60 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 95208.34,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 95208.34,
-        "distinctBuyers": 4,
         "firstYear": 2014,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 35820.32,
         "byYear": [
           [
             2014,
-            3,
-            28047.62
+            3
           ],
           [
             2015,
-            1,
-            31340.4
+            1
           ],
           [
             2022,
-            1,
-            16020.32
+            1
           ],
           [
             2025,
-            1,
-            19800
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 1057,
+          "ongoing": false,
+          "declaredRole": "Deputada na Assembleia da República",
+          "declaredStartDate": "2021-10-17T23:00:00Z",
+          "declaredEndDate": "2024-03-31T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "513285598",
+      "displayName": "Green- Empaty Unipessoal Limitada",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 1057,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "156024250",
@@ -94,22 +117,6 @@
       "exposure": null
     },
     {
-      "nif": "513285598",
-      "displayName": "Green- Empaty Unipessoal Limitada",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 1057,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 100,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "515982342",
       "displayName": "Triangletree - Agricultura Turismo e Floresta,Unipessoal Lda",
       "links": [
@@ -118,36 +125,15 @@
           "declarationId": 1057,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 100000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 1057,
-          "ongoing": false,
-          "declaredRole": "Deputada na Assembleia da República",
-          "declaredStartDate": "2021-10-17T23:00:00Z",
-          "declaredEndDate": "2024-03-31T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 95208.34
+    "companiesWithContracts": 1
   }
 }

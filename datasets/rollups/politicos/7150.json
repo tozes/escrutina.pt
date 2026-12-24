@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7150,
   "name": "Ana Sofia Rocha Santos da Costa Coelho Fernandes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7150/declaracoes",
@@ -28,6 +28,32 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "600070077",
+      "displayName": "Inspeção-Geral dos Serviços de Justiça",
+      "canonicalName": "Inspeção-Geral dos Serviços de Justiça",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12604,
+          "ongoing": true,
+          "declaredRole": "Inspetor-geral",
+          "declaredStartDate": "2025-09-01T14:29:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7383,
+          "ongoing": false,
+          "declaredRole": "Subinspetora-geral",
+          "declaredStartDate": "2019-11-20T00:00:00Z",
+          "declaredEndDate": "2022-12-31T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "600018466",
       "displayName": "Tribunal Judicial Barreiro",
       "canonicalName": "Conselho Superior da Magistratura",
@@ -53,38 +79,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600070077",
-      "displayName": "Inspeção-Geral dos Serviços de Justiça",
-      "canonicalName": "Inspeção-Geral dos Serviços de Justiça",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12604,
-          "ongoing": true,
-          "declaredRole": "Inspetor-geral",
-          "declaredStartDate": "2025-09-01T14:29:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7383,
-          "ongoing": false,
-          "declaredRole": "Subinspetora-geral",
-          "declaredStartDate": "2019-11-20T00:00:00Z",
-          "declaredEndDate": "2022-12-31T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

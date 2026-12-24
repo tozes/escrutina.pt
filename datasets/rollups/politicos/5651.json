@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5651,
   "name": "Miguel Martinez de Castro Pinto Luz",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5651/declaracoes",
@@ -141,27 +141,44 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 573739,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 67665,
-        "distinctBuyers": 4,
         "firstYear": 2020,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2020,
-            3,
-            543739
+            3
           ],
           [
             2025,
-            1,
-            30000
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2946,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-27T11:51:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2196,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T09:17:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "508821509",
@@ -289,31 +306,6 @@
       "exposure": null
     },
     {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2946,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-27T11:51:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2196,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T09:17:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600087883",
       "displayName": "Governo de Portugal",
       "canonicalName": "Gabinete do Ministro das Infraestruturas e Habitação",
@@ -339,10 +331,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 573739
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502266643",
   "name": "Fundação de Serralves",
   "lifetime": {
@@ -36,7 +36,42 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 25000
+      },
+      {
+        "nif": "507617215",
+        "name": "Francisco Manso - Produção de Audiovisuais, Unipessoal Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 20000
+      },
+      {
+        "nif": "510624138",
+        "name": "Innovarisk, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13718.75
+      },
+      {
+        "nif": "501461108",
+        "name": "Universidade de Aveiro",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 9800
+      },
+      {
+        "nif": "501617582",
+        "name": "Universidade de Coimbra (OE)",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8255
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -49,41 +84,11 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25000
-      },
-      {
-        "nif": "507617215",
-        "name": "Francisco Manso - Produção de Audiovisuais, Unipessoal Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20000
-      },
-      {
-        "nif": "510624138",
-        "name": "Innovarisk, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13718.75
+        ]
       },
       {
         "nif": "501461108",
-        "name": "Universidade de Aveiro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -120,15 +125,11 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9800
+        ]
       },
       {
         "nif": "501617582",
-        "name": "Universidade de Coimbra (OE)",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 352,
             "name": "Alexandre Manuel de Oliveira Soares Tavares"
@@ -197,9 +198,25 @@
             "holderId": 11683,
             "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8255
+        ]
+      },
+      {
+        "nif": "507617215",
+        "holders": [
+          {
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
+          }
+        ]
+      },
+      {
+        "nif": "510624138",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          }
+        ]
       }
     ]
   }

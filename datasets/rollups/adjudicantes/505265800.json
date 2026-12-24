@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505265800",
   "name": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, EM",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "502976357",
         "name": "Anjos & Associados - SROC, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5640,
-            "name": "Jorge Manuel de Almeida Campino"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 39939.92
       },
@@ -74,12 +68,6 @@
         "nif": "501469460",
         "name": "MDS - Corretor de Seguros, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 34087.4
       },
@@ -87,7 +75,21 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 14054.2
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6192.16
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -112,22 +114,34 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 14054.2
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
+      },
+      {
+        "nif": "502976357",
+        "holders": [
+          {
+            "holderId": 5640,
+            "name": "Jorge Manuel de Almeida Campino"
+          }
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6192.16
+        ]
       }
     ]
   }

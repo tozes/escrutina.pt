@@ -2,13 +2,13 @@ import { describe, expect, test } from "bun:test";
 import published from "../../../datasets/rollups/search-index.json";
 import { SUGGESTION_LIMIT, parseSearchIndex, suggest } from "./search-suggestions.ts";
 
-const base = { v: 1, generatedAt: "2026-12-16T16:24:49.903Z", p: [], e: [], b: [], a: [] };
+const base = { v: 2, generatedAt: "2026-12-16T16:24:49.903Z", p: [], e: [], b: [], a: [] };
 const small = parseSearchIndex({
   ...base,
   p: [
-    [7, "Ana Porto", null, 9e9, 1, "A"],
-    [12, "Rui Portela", "Vogal", 0, 1, null],
-    [9, "Rui Portela", "Vogal", 5, 1, null],
+    [7, "Ana Porto", null, null, 1, "A", 1],
+    [12, "Rui Portela", "Vogal", null, 1, "A", 1],
+    [9, "Rui Portela", "Vogal", null, 1, null, 0],
   ],
   e: [
     ["501000001", "Porto Editora", 1, 1, null],
@@ -51,16 +51,16 @@ describe("search suggestions", () => {
       expect(new Set(found.map((s) => s.detail)).size).toBe(2);
     }
     expect(suggest(index, "a")).toHaveLength(SUGGESTION_LIMIT);
-    expect(JSON.stringify(suggest(index, "José Luís Pereira Carneiro"))).not.toContain("17801668");
+    expect(JSON.stringify(suggest(index, "José Luís Pereira Carneiro"))).not.toMatch(/[€]|\d{8}/);
   });
 
   const malformed: unknown[] = [
-    null, [], {}, "x", { ...base, v: 2 }, { ...base, generatedAt: null }, { ...base, generatedAt: "ontem" },
+    null, [], {}, "x", { ...base, v: 1 }, { ...base, v: "2" }, { ...base, generatedAt: null }, { ...base, generatedAt: "ontem" },
     { ...base, p: undefined }, { ...base, e: {} }, { ...base, b: [5] },
     { ...base, p: [["7", "Ana", null]] }, { ...base, p: [[7, null, null]] }, { ...base, p: [[7, "Ana", 5]] },
     { ...base, e: [[501000001, "X"]] },
   ];
-  test("refuses anything but a complete v1 index", () => {
+  test("refuses anything but a complete v2 index", () => {
     for (const raw of malformed) expect(() => parseSearchIndex(raw, "2026-12-16")).toThrow("índice inválido");
   });
 
@@ -73,6 +73,12 @@ describe("search suggestions", () => {
     ["no alias array", { ...published, a: undefined }],
     ["a three-cell holder", broken("p", (row) => row.slice(0, 3))],
     ["a holder without its class", broken("p", (row) => row.slice(0, 5))],
+    ["a holder without its suppliers", broken("p", (row) => row.slice(0, 6))],
+    ["an amount in the reserved cell", broken("p", cell(3, 17801668))],
+    ["a zero in the reserved cell", broken("p", cell(3, 0))],
+    ["a text count of suppliers", broken("p", cell(6, "3"))],
+    ["a negative count of suppliers", broken("p", cell(6, -1))],
+    ["the earlier version", { ...published, v: 1 }],
     ["an entity without its class", broken("e", (row) => row.slice(0, 4))],
     ["a buyer without its count", broken("b", (row) => row.slice(0, 3))],
     ["half an alias pair", broken("a", (row) => row.slice(0, 1))],
@@ -91,7 +97,7 @@ describe("search suggestions", () => {
   });
 
   test("extra fields, extra cells and unknown classes are harmless", () => {
-    const raw = { ...broken("p", (row) => [...row.slice(0, 5), "Z", "novo"]), explorer: {} };
+    const raw = { ...broken("p", (row) => [...row.slice(0, 5), "Z", row[6], "novo"]), explorer: {} };
     const day = published.generatedAt.slice(0, 10);
     expect(parseSearchIndex(raw, day)).toEqual(parseSearchIndex(published, day));
   });

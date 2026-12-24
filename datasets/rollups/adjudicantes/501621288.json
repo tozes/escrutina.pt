@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501621288",
   "name": "Faculdade de Motricidade Humana, da Universidade de Lisboa",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 163951.9
       },
@@ -89,12 +83,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 94026.09
       },
@@ -102,7 +90,137 @@
         "nif": "500110387",
         "name": "Federação Portuguesa de Futebol",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 56260
+      },
+      {
+        "nif": "503431397",
+        "name": "Acciona Facilty Services S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 54288
+      },
+      {
+        "nif": "500906840",
+        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 51446.68
+      },
+      {
+        "nif": "507846044",
+        "name": "SU Eletricidade, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 42549.52
+      },
+      {
+        "nif": "500851875",
+        "name": "Associação Protectora dos Diabéticos de Portugal",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 32624.02
+      },
+      {
+        "nif": "507857542",
+        "name": "Goldenergy - Comercializadora de Energia SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 30711.37
+      },
+      {
+        "nif": "503904040",
+        "name": "Fundação para a Ciência e a Tecnologia I.P.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 30013.01
+      },
+      {
+        "nif": "500912645",
+        "name": "Ernst & Young, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19900
+      },
+      {
+        "nif": "600018709",
+        "name": "Direção-Geral do Tribunal de Contas",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 17164
+      },
+      {
+        "nif": "513645500",
+        "name": "4ItFuture - Software Developers, Unipessoal, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 11466.4
+      },
+      {
+        "nif": "500069514",
+        "name": "Companhia de Seguros Allianz Portugal, S.A",
+        "tier": "C",
+        "contractCount": 7,
+        "totalValueEUR": 3452.07
+      },
+      {
+        "nif": "501353542",
+        "name": "INA – Instituto Nacional de Administração",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 2050
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 1730.87
+      },
+      {
+        "nif": "600017583",
+        "name": "Instituto Nacional da Propriedade Industrial, IP",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 209.34
+      },
+      {
+        "nif": "501263888",
+        "name": "Edições Almedina, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          },
+          {
+            "holderId": 2425,
+            "name": "Manuel Lima Soares"
+          },
+          {
+            "holderId": 10478,
+            "name": "Luís Miguel Gonçalves da Paixão"
+          }
+        ]
+      },
+      {
+        "nif": "500110387",
+        "holders": [
           {
             "holderId": 3627,
             "name": "José Pedro Oliveira Caldeira"
@@ -139,28 +257,29 @@
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 56260
+        ]
       },
       {
-        "nif": "503431397",
-        "name": "Acciona Facilty Services S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 9304,
-            "name": "Diogo Domingues Louro"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 54288
+        ]
+      },
+      {
+        "nif": "500851875",
+        "holders": [
+          {
+            "holderId": 5141,
+            "name": "Maria Antónia Moreno Areias de Almeida Santos"
+          }
+        ]
       },
       {
         "nif": "500906840",
-        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 628,
             "name": "Pedro Pinto de Jesus"
@@ -173,62 +292,112 @@
             "holderId": 7951,
             "name": "Luísa Maria Branco dos Santos Mota Delgado"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 51446.68
+        ]
       },
       {
-        "nif": "507846044",
-        "name": "SU Eletricidade, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "500912645",
+        "holders": [
           {
-            "holderId": 841,
-            "name": "Luís Manuel Prata Bernardo"
+            "holderId": 8784,
+            "name": "Mariana Campos Carvalho Coelho"
           },
           {
-            "holderId": 1742,
-            "name": "Maria Gracinda Lourenço Marçal"
+            "holderId": 9270,
+            "name": "Bruno Manuel Curto Marques"
           },
           {
-            "holderId": 5640,
-            "name": "Jorge Manuel de Almeida Campino"
+            "holderId": 12184,
+            "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 42549.52
+        ]
       },
       {
-        "nif": "500851875",
-        "name": "Associação Protectora dos Diabéticos de Portugal",
-        "tier": "C",
-        "politicians": [
+        "nif": "500918880",
+        "holders": [
           {
-            "holderId": 5141,
-            "name": "Maria Antónia Moreno Areias de Almeida Santos"
+            "holderId": 4373,
+            "name": "Nuno Alexandre de Carvalho Martins"
+          },
+          {
+            "holderId": 5218,
+            "name": "Ricardo Manuel Garrido Lino"
+          },
+          {
+            "holderId": 5964,
+            "name": "Patrícia Alexandra da Silva Bento Caixinha"
+          },
+          {
+            "holderId": 6137,
+            "name": "Manuel Domingos Rodrigues Batista"
+          },
+          {
+            "holderId": 7768,
+            "name": "Jean Paulo Gil Barroca"
+          },
+          {
+            "holderId": 8255,
+            "name": "Eduardo José Stock da Cunha"
+          },
+          {
+            "holderId": 10402,
+            "name": "Joaquim Manuel Carvalho e Silva"
+          },
+          {
+            "holderId": 11411,
+            "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 32624.02
+        ]
       },
       {
-        "nif": "507857542",
-        "name": "Goldenergy - Comercializadora de Energia SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "501263888",
+        "holders": [
           {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
+            "holderId": 3716,
+            "name": "Cátia Filipa Carreiro Sousa"
+          },
+          {
+            "holderId": 5525,
+            "name": "Ana Raquel Gonçalves Moniz"
+          },
+          {
+            "holderId": 5632,
+            "name": "Maria do Rosário Valente Rebelo Pinto Palma Ramalho"
+          },
+          {
+            "holderId": 5653,
+            "name": "Maria da Graça Martins da Silva Carvalho"
+          },
+          {
+            "holderId": 6877,
+            "name": "Susana Maria Aires de Sousa"
+          },
+          {
+            "holderId": 11001,
+            "name": "Ana Sofia Fadigas Barraca"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 30711.37
+        ]
+      },
+      {
+        "nif": "501353542",
+        "holders": [
+          {
+            "holderId": 6109,
+            "name": "António Edmundo Freire Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "503431397",
+        "holders": [
+          {
+            "holderId": 9304,
+            "name": "Diogo Domingues Louro"
+          }
+        ]
       },
       {
         "nif": "503904040",
-        "name": "Fundação para a Ciência e a Tecnologia I.P.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1328,
             "name": "Aida Maria Oliveira Carvalho"
@@ -277,36 +446,64 @@
             "holderId": 12508,
             "name": "João Carlos Simões Gonçalves Loureiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 30013.01
+        ]
       },
       {
-        "nif": "500912645",
-        "name": "Ernst & Young, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 8784,
-            "name": "Mariana Campos Carvalho Coelho"
-          },
-          {
-            "holderId": 9270,
-            "name": "Bruno Manuel Curto Marques"
-          },
-          {
-            "holderId": 12184,
-            "name": "Carla Cristina Martins de Sá Pereira"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19900
+        ]
+      },
+      {
+        "nif": "507846044",
+        "holders": [
+          {
+            "holderId": 841,
+            "name": "Luís Manuel Prata Bernardo"
+          },
+          {
+            "holderId": 1742,
+            "name": "Maria Gracinda Lourenço Marçal"
+          },
+          {
+            "holderId": 5640,
+            "name": "Jorge Manuel de Almeida Campino"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "513645500",
+        "holders": [
+          {
+            "holderId": 6191,
+            "name": "Nuno Miguel Simões Venes"
+          }
+        ]
+      },
+      {
+        "nif": "600017583",
+        "holders": [
+          {
+            "holderId": 3383,
+            "name": "Luís Manuel de Oliveira Metelo"
+          }
+        ]
       },
       {
         "nif": "600018709",
-        "name": "Direção-Geral do Tribunal de Contas",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2168,
             "name": "Rui Manuel Portugal da Silva Leal"
@@ -319,151 +516,7 @@
             "holderId": 11790,
             "name": "José Rui Constantino da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17164
-      },
-      {
-        "nif": "513645500",
-        "name": "4ItFuture - Software Developers, Unipessoal, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6191,
-            "name": "Nuno Miguel Simões Venes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11466.4
-      },
-      {
-        "nif": "500069514",
-        "name": "Companhia de Seguros Allianz Portugal, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          },
-          {
-            "holderId": 2425,
-            "name": "Manuel Lima Soares"
-          },
-          {
-            "holderId": 10478,
-            "name": "Luís Miguel Gonçalves da Paixão"
-          }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 3452.07
-      },
-      {
-        "nif": "501353542",
-        "name": "INA – Instituto Nacional de Administração",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6109,
-            "name": "António Edmundo Freire Ribeiro"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 2050
-      },
-      {
-        "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4373,
-            "name": "Nuno Alexandre de Carvalho Martins"
-          },
-          {
-            "holderId": 5218,
-            "name": "Ricardo Manuel Garrido Lino"
-          },
-          {
-            "holderId": 5964,
-            "name": "Patrícia Alexandra da Silva Bento Caixinha"
-          },
-          {
-            "holderId": 6137,
-            "name": "Manuel Domingos Rodrigues Batista"
-          },
-          {
-            "holderId": 7768,
-            "name": "Jean Paulo Gil Barroca"
-          },
-          {
-            "holderId": 8255,
-            "name": "Eduardo José Stock da Cunha"
-          },
-          {
-            "holderId": 10402,
-            "name": "Joaquim Manuel Carvalho e Silva"
-          },
-          {
-            "holderId": 11411,
-            "name": "Sérgio Barbas Afonso"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 1730.87
-      },
-      {
-        "nif": "600017583",
-        "name": "Instituto Nacional da Propriedade Industrial, IP",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3383,
-            "name": "Luís Manuel de Oliveira Metelo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 209.34
-      },
-      {
-        "nif": "501263888",
-        "name": "Edições Almedina, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3716,
-            "name": "Cátia Filipa Carreiro Sousa"
-          },
-          {
-            "holderId": 5525,
-            "name": "Ana Raquel Gonçalves Moniz"
-          },
-          {
-            "holderId": 5632,
-            "name": "Maria do Rosário Valente Rebelo Pinto Palma Ramalho"
-          },
-          {
-            "holderId": 5653,
-            "name": "Maria da Graça Martins da Silva Carvalho"
-          },
-          {
-            "holderId": 6877,
-            "name": "Susana Maria Aires de Sousa"
-          },
-          {
-            "holderId": 11001,
-            "name": "Ana Sofia Fadigas Barraca"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
       }
     ]
   }

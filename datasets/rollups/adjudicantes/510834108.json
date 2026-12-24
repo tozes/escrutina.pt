@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510834108",
   "name": "União das Freguesias de Aldoar, Foz do Douro e Nevogilde",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "513396748",
         "name": "KICAB - Companhia de Comunicação e Consultadoria do Porto, LDA.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11934,
-            "name": "José Luís da Costa Mendes Ribeiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 11000
       },
@@ -44,12 +38,6 @@
         "nif": "502095857",
         "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11565,
-            "name": "Ricardo Filipe Carvalho de Figueiredo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 5472
       },
@@ -57,14 +45,37 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 4393.08
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502095857",
+        "holders": [
+          {
+            "holderId": 11565,
+            "name": "Ricardo Filipe Carvalho de Figueiredo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4393.08
+        ]
+      },
+      {
+        "nif": "513396748",
+        "holders": [
+          {
+            "holderId": 11934,
+            "name": "José Luís da Costa Mendes Ribeiro"
+          }
+        ]
       }
     ]
   }

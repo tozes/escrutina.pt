@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11691,
   "name": "Carlos Manuel Gonçalves Vilas Boas",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11691/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "213945630",
-      "displayName": "Carlos Manuel Gonçalves Vilas Boas",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13146,
-          "ongoing": true,
-          "declaredRole": "Armador",
-          "declaredStartDate": "2019-04-18T10:27:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "513963723",
       "displayName": "C.M. Vilas Boas",
       "links": [
@@ -44,6 +28,22 @@
           "ongoing": true,
           "declaredRole": "Prestação de Serviços",
           "declaredStartDate": "2016-04-28T10:13:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "213945630",
+      "displayName": "Carlos Manuel Gonçalves Vilas Boas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13146,
+          "ongoing": true,
+          "declaredRole": "Armador",
+          "declaredStartDate": "2019-04-18T10:27:00Z",
           "declarationYear": 2026
         }
       ],
@@ -68,10 +68,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600084396",
   "name": "Agrupamento de Escolas de Nelas",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "502046511",
         "name": "António Ezequiel Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11370,
-            "name": "Alexandra Gonçalves Morais"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 33816.6
       },
@@ -44,44 +38,6 @@
         "nif": "501461108",
         "name": "Universidade de Aveiro",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1316,
-            "name": "Eduardo Elísio Silva Peralta Feio"
-          },
-          {
-            "holderId": 2065,
-            "name": "Paulo José de Ribeiro Moita de Macedo"
-          },
-          {
-            "holderId": 5640,
-            "name": "Jorge Manuel de Almeida Campino"
-          },
-          {
-            "holderId": 6758,
-            "name": "Sónia Maria da Silva Barbosa"
-          },
-          {
-            "holderId": 8029,
-            "name": "Sónia Marina Luiz da Silva Bastos"
-          },
-          {
-            "holderId": 9746,
-            "name": "Luís Manuel Souto de Miranda"
-          },
-          {
-            "holderId": 10136,
-            "name": "Luís Miguel Ferreira Nunes"
-          },
-          {
-            "holderId": 12326,
-            "name": "Mara Guadalupe Freire Martins"
-          },
-          {
-            "holderId": 12328,
-            "name": "Pedro Xavier Freitas de Jesus"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 1810
       },
@@ -89,16 +45,6 @@
         "nif": "510058086",
         "name": "Côa Parque - Fundação para a Salvaguarda e Valorização do Vale do Côa",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1328,
-            "name": "Aida Maria Oliveira Carvalho"
-          },
-          {
-            "holderId": 8897,
-            "name": "Ana Maria Proença Filipe"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 734.4
       },
@@ -106,7 +52,88 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 538.56
+      },
+      {
+        "nif": "500745684",
+        "name": "Fundação Calouste Gulbenkian",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 186
+      },
+      {
+        "nif": "500069514",
+        "name": "Companhia de Seguros Allianz Portugal, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 181.38
+      },
+      {
+        "nif": "510212913",
+        "name": "HSL - Hotel Serra da Lousã, Unipessoal Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 124.15
+      },
+      {
+        "nif": "502266643",
+        "name": "Fundação de Serralves",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 117.07
+      },
+      {
+        "nif": "502857145",
+        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 100.82
+      },
+      {
+        "nif": "502530863",
+        "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 97.56
+      },
+      {
+        "nif": "506676170",
+        "name": "Município de Seia",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          },
+          {
+            "holderId": 2425,
+            "name": "Manuel Lima Soares"
+          },
+          {
+            "holderId": 10478,
+            "name": "Luís Miguel Gonçalves da Paixão"
+          }
+        ]
+      },
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -131,15 +158,11 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 538.56
+        ]
       },
       {
         "nif": "500745684",
-        "name": "Fundação Calouste Gulbenkian",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1050,
             "name": "Mário Manuel Leal Monteiro"
@@ -184,57 +207,61 @@
             "holderId": 12508,
             "name": "João Carlos Simões Gonçalves Loureiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 186
+        ]
       },
       {
-        "nif": "500069514",
-        "name": "Companhia de Seguros Allianz Portugal, S.A",
-        "tier": "C",
-        "politicians": [
+        "nif": "501461108",
+        "holders": [
           {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
+            "holderId": 1316,
+            "name": "Eduardo Elísio Silva Peralta Feio"
           },
           {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
+            "holderId": 2065,
+            "name": "Paulo José de Ribeiro Moita de Macedo"
           },
           {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
+            "holderId": 5640,
+            "name": "Jorge Manuel de Almeida Campino"
           },
           {
-            "holderId": 2425,
-            "name": "Manuel Lima Soares"
+            "holderId": 6758,
+            "name": "Sónia Maria da Silva Barbosa"
           },
           {
-            "holderId": 10478,
-            "name": "Luís Miguel Gonçalves da Paixão"
+            "holderId": 8029,
+            "name": "Sónia Marina Luiz da Silva Bastos"
+          },
+          {
+            "holderId": 9746,
+            "name": "Luís Manuel Souto de Miranda"
+          },
+          {
+            "holderId": 10136,
+            "name": "Luís Miguel Ferreira Nunes"
+          },
+          {
+            "holderId": 12326,
+            "name": "Mara Guadalupe Freire Martins"
+          },
+          {
+            "holderId": 12328,
+            "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 181.38
+        ]
       },
       {
-        "nif": "510212913",
-        "name": "HSL - Hotel Serra da Lousã, Unipessoal Lda",
-        "tier": "C",
-        "politicians": [
+        "nif": "502046511",
+        "holders": [
           {
-            "holderId": 9800,
-            "name": "José Miguel Ramos Ferreira"
+            "holderId": 11370,
+            "name": "Alexandra Gonçalves Morais"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 124.15
+        ]
       },
       {
         "nif": "502266643",
-        "name": "Fundação de Serralves",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2523,
             "name": "Gonçalo Nuno Bertolo Gordalina Lopes"
@@ -259,36 +286,11 @@
             "holderId": 11945,
             "name": "Rui Manuel Oliveira Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 117.07
-      },
-      {
-        "nif": "502857145",
-        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4905,
-            "name": "Nuno Filipe Morais Pimentel Gomes"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 7963,
-            "name": "Bernardo Xavier Alabaça"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 100.82
+        ]
       },
       {
         "nif": "502530863",
-        "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 628,
             "name": "Pedro Pinto de Jesus"
@@ -313,15 +315,28 @@
             "holderId": 7602,
             "name": "Inês de Drummond Ludovice Mendes Gomes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 97.56
+        ]
+      },
+      {
+        "nif": "502857145",
+        "holders": [
+          {
+            "holderId": 4905,
+            "name": "Nuno Filipe Morais Pimentel Gomes"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 7963,
+            "name": "Bernardo Xavier Alabaça"
+          }
+        ]
       },
       {
         "nif": "506676170",
-        "name": "Município de Seia",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1421,
             "name": "José Alberto Amaral Abrantes"
@@ -338,9 +353,29 @@
             "holderId": 7295,
             "name": "Carlos Filipe Camelo Miranda de Figueiredo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10
+        ]
+      },
+      {
+        "nif": "510058086",
+        "holders": [
+          {
+            "holderId": 1328,
+            "name": "Aida Maria Oliveira Carvalho"
+          },
+          {
+            "holderId": 8897,
+            "name": "Ana Maria Proença Filipe"
+          }
+        ]
+      },
+      {
+        "nif": "510212913",
+        "holders": [
+          {
+            "holderId": 9800,
+            "name": "José Miguel Ramos Ferreira"
+          }
+        ]
       }
     ]
   }

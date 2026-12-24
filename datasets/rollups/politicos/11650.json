@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11650,
   "name": "Samuel Pedro da Silva Cruz",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11650/declaracoes",
@@ -52,44 +52,32 @@
       "tier": "C",
       "exposure": {
         "contractCount": 9,
-        "totalValueEUR": 188512.33,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 140512.33,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 32000,
         "byYear": [
           [
             2013,
-            3,
-            39066.19
+            3
           ],
           [
             2014,
-            1,
-            33815.38
+            1
           ],
           [
             2015,
-            1,
-            33815.38
+            1
           ],
           [
             2016,
-            1,
-            33815.38
+            1
           ],
           [
             2025,
-            1,
-            16000
+            1
           ],
           [
             2026,
-            2,
-            32000
+            2
           ]
         ]
       }
@@ -103,7 +91,6 @@
           "declarationId": 12838,
           "ongoing": true,
           "declaredSharePercent": 0.6666,
-          "declaredSocialValueEUR": 1100000,
           "declarationYear": 2026
         },
         {
@@ -111,7 +98,6 @@
           "declarationId": 12837,
           "ongoing": true,
           "declaredSharePercent": 0.6666,
-          "declaredSocialValueEUR": 1100000,
           "declarationYear": 2026
         }
       ],
@@ -119,10 +105,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 188512.33
+    "companiesWithContracts": 1
   }
 }

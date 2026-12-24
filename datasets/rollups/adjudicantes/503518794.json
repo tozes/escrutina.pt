@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503518794",
   "name": "Metropolitano Ligeiro de Mirandela, SA",
   "lifetime": {
@@ -41,14 +41,19 @@
         "nif": "500095914",
         "name": "Rodonorte Transportes Portugueses, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 402931.85
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500095914",
+        "holders": [
           {
             "holderId": 11045,
             "name": "José António Barros Monteiro"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 402931.85
+        ]
       }
     ]
   }

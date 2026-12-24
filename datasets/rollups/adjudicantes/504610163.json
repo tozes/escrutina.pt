@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504610163",
   "name": "EMES EM S.A - Empresa Municipal Estacionamento de Sintra, EM SA",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 155313.39
       },
@@ -69,7 +63,42 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19800
+      },
+      {
+        "nif": "513505512",
+        "name": "Prosegur, Logistica e Tratamento de Valores Portugal, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12000.84
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8928
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6915
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5281.26
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -94,49 +123,11 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19800
-      },
-      {
-        "nif": "513505512",
-        "name": "Prosegur, Logistica e Tratamento de Valores Portugal, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3857,
-            "name": "Vítor Lourenço Alves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000.84
-      },
-      {
-        "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8928
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -169,22 +160,51 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6915
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
       },
       {
         "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5281.26
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "513505512",
+        "holders": [
+          {
+            "holderId": 3857,
+            "name": "Vítor Lourenço Alves"
+          }
+        ]
       }
     ]
   }

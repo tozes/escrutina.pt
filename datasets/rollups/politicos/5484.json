@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5484,
   "name": "José Saturnino Sul Serrano Gordo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5484/declaracoes",
@@ -36,19 +36,12 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 2000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 2000,
-        "distinctBuyers": 1,
         "firstYear": 2016,
         "lastYear": 2016,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2016,
-            1,
-            2000
+            1
           ]
         ]
       }
@@ -62,7 +55,6 @@
           "declarationId": 14686,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2026
         }
       ],
@@ -70,10 +62,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 2000
+    "companiesWithContracts": 1
   }
 }

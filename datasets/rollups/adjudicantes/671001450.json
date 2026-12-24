@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "671001450",
   "name": "Escola Básica dos 2.º e 3.º Ciclos Cónego João Jacinto Gonçalves de Andrade, Ribeira Brava",
   "lifetime": {
@@ -31,7 +31,21 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 117851.93
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 15990.52
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -40,22 +54,16 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 117851.93
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15990.52
+        ]
       }
     ]
   }

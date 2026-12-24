@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11308,
   "name": "Ricardo Manuel Coelho Gonçalves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11308/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "513991875",
-      "displayName": "Júpiter Albufeira Indústria Hoteleira, S.A.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10890,
-          "ongoing": true,
-          "declaredRole": "Chefe de Receção",
-          "declaredStartDate": "2017-01-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "519049500",
       "displayName": "Junta de Freguesia de Benafim",
       "canonicalName": "Freguesia de Benafim",
@@ -50,12 +34,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "513991875",
+      "displayName": "Júpiter Albufeira Indústria Hoteleira, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10890,
+          "ongoing": true,
+          "declaredRole": "Chefe de Receção",
+          "declaredStartDate": "2017-01-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

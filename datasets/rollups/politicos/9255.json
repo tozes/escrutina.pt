@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9255,
   "name": "João Carlos Saião Rodrigues Garcia",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9255/declaracoes",
@@ -19,41 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506818837",
-      "displayName": "Camara Municipal de silves",
-      "canonicalName": "Município de Silves",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11094,
-          "ongoing": false,
-          "declaredRole": "Vereador não permanente",
-          "declaredStartDate": "2021-10-17T23:00:00Z",
-          "declaredEndDate": "2025-11-04T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 125000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 125000,
-        "byYear": [
-          [
-            2025,
-            1,
-            125000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "506804240",
       "displayName": "Camara Municipal de Lagoa",
       "canonicalName": "Município de Lagoa",
@@ -71,33 +36,51 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 13500,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 13500,
-        "distinctBuyers": 3,
         "firstYear": 2013,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            500
+            1
           ],
           [
             2014,
-            2,
-            13000
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "506818837",
+      "displayName": "Camara Municipal de silves",
+      "canonicalName": "Município de Silves",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11094,
+          "ongoing": false,
+          "declaredRole": "Vereador não permanente",
+          "declaredStartDate": "2021-10-17T23:00:00Z",
+          "declaredEndDate": "2025-11-04T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2025,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 138500
+    "companiesWithContracts": 2
   }
 }

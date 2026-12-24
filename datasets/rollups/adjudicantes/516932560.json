@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "516932560",
   "name": "Associação Aliança para a Transição Energética",
   "lifetime": {
@@ -26,7 +26,30 @@
         "nif": "518022145",
         "name": "NOTÍCIAS ILIMITADAS, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 35000
+      },
+      {
+        "nif": "502790652",
+        "name": "TELLES DE ABREU E ASSOCIADOS SOCIEDADE DE ADVOGADOS RL",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 17000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502790652",
+        "holders": [
+          {
+            "holderId": 5696,
+            "name": "João Rodrigo Pinho de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "518022145",
+        "holders": [
           {
             "holderId": 9010,
             "name": "Delmino Albano Magalhães Pereira"
@@ -35,22 +58,7 @@
             "holderId": 10754,
             "name": "Miguel Pedro Pires Ribeiro Antunes Guimarães"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 35000
-      },
-      {
-        "nif": "502790652",
-        "name": "TELLES DE ABREU E ASSOCIADOS SOCIEDADE DE ADVOGADOS RL",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5696,
-            "name": "João Rodrigo Pinho de Almeida"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 17000
+        ]
       }
     ]
   }

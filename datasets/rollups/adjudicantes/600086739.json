@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600086739",
   "name": "Estrutura de Gestão do IFRRU 2020",
   "lifetime": {
@@ -21,7 +21,35 @@
         "nif": "500844321",
         "name": "BANCO SANTANDER TOTTA, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 2126422.33
+      },
+      {
+        "nif": "501214534",
+        "name": "BPI",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1551713.59
+      },
+      {
+        "nif": "504441434",
+        "name": "Fundo de Contragarantia Mútuo (FCGM)",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1167373.28
+      },
+      {
+        "nif": "501525882",
+        "name": "Banco Comercial Português S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 977004.85
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500844321",
+        "holders": [
           {
             "holderId": 4140,
             "name": "Bruno Alexandre Ornelas de Freitas"
@@ -46,15 +74,11 @@
             "holderId": 11462,
             "name": "Gregória Fátima de Sousa Pereira Pita"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2126422.33
+        ]
       },
       {
         "nif": "501214534",
-        "name": "BPI",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5206,
             "name": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
@@ -79,28 +103,11 @@
             "holderId": 12334,
             "name": "Francisco Maria Rosa Fialho Camacho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1551713.59
-      },
-      {
-        "nif": "504441434",
-        "name": "Fundo de Contragarantia Mútuo (FCGM)",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1167373.28
+        ]
       },
       {
         "nif": "501525882",
-        "name": "Banco Comercial Português S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4592,
             "name": "Francisco Alves Laranjeira"
@@ -121,9 +128,16 @@
             "holderId": 8672,
             "name": "Rui Manuel Estrela da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 977004.85
+        ]
+      },
+      {
+        "nif": "504441434",
+        "holders": [
+          {
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
+          }
+        ]
       }
     ]
   }

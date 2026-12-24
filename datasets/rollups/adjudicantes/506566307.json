@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506566307",
   "name": "AC - Águas de Coimbra, EM",
   "lifetime": {
@@ -76,7 +76,184 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 1398184.43
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 1384105.07
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 1370392.1
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 851171.27
+      },
+      {
+        "nif": "500960046",
+        "name": "Caixa Geral de Depósitos",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 366830.55
+      },
+      {
+        "nif": "501617582",
+        "name": "Universidade de Coimbra (OE)",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 209000
+      },
+      {
+        "nif": "502245816",
+        "name": "Companhia de Seguros Mapfre",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 155824.28
+      },
+      {
+        "nif": "680015965",
+        "name": "Serviços Municipalizados de Transportes Urbanos de Coimbra",
+        "tier": "B",
+        "contractCount": 8,
+        "totalValueEUR": 149271.08
+      },
+      {
+        "nif": "501489126",
+        "name": "Domingos da Silva teixeira, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 84999.98
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 68265
+      },
+      {
+        "nif": "500032173",
+        "name": "AAC - Associação Académica de Coimbra - Secção de Fado",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 59480
+      },
+      {
+        "nif": "501632174",
+        "name": "Centro Tecnológico da Cerãmica e do Vidro",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 52798
+      },
+      {
+        "nif": "503195758",
+        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 42944.03
+      },
+      {
+        "nif": "503095303",
+        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 39750
+      },
+      {
+        "nif": "502523760",
+        "name": "ADNOVAIMS",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 36650
+      },
+      {
+        "nif": "510836119",
+        "name": "União das Freguesias de Coimbra",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 32000
+      },
+      {
+        "nif": "508184509",
+        "name": "ARTE - Agência para a Reforma Tecnológica do Estado",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 24197.64
+      },
+      {
+        "nif": "502883308",
+        "name": "Cesab - Centro de Serviços do Ambiente",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 22899.45
+      },
+      {
+        "nif": "505732980",
+        "name": "Orquestra Clássica do Centro",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 20000
+      },
+      {
+        "nif": "501559094",
+        "name": "Universidade Nova de Lisboa - Reitoria",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 18000
+      },
+      {
+        "nif": "501517227",
+        "name": "Odraude - Construção Civil e Obras Públicas, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 11850
+      },
+      {
+        "nif": "504394029",
+        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 9720.89
+      },
+      {
+        "nif": "510839460",
+        "name": "União das Freguesias de Santa Clara e Castelo Viegas",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8000
+      },
+      {
+        "nif": "504052241",
+        "name": "CH BUSINESS CONSULTING",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500032173",
+        "holders": [
+          {
+            "holderId": 12159,
+            "name": "Luís Filipe Carvalho Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -101,15 +278,20 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 1398184.43
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -142,41 +324,28 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 1384105.07
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500940231",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 1370392.1
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
           {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 851171.27
+        ]
       },
       {
         "nif": "500960046",
-        "name": "Caixa Geral de Depósitos",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -205,293 +374,29 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 366830.55
-      },
-      {
-        "nif": "501617582",
-        "name": "Universidade de Coimbra (OE)",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 352,
-            "name": "Alexandre Manuel de Oliveira Soares Tavares"
-          },
-          {
-            "holderId": 998,
-            "name": "António Alberto Vieira Cura"
-          },
-          {
-            "holderId": 2070,
-            "name": "Eduardo Jorge Gonçalves Barata"
-          },
-          {
-            "holderId": 4971,
-            "name": "Catarina Teresa Rola Sarmento e Castro"
-          },
-          {
-            "holderId": 5123,
-            "name": "José Pedro Leitão Ferreira"
-          },
-          {
-            "holderId": 5196,
-            "name": "Paulo Cardoso Correia da Mota Pinto"
-          },
-          {
-            "holderId": 5253,
-            "name": "Tiago Estevão Martins"
-          },
-          {
-            "holderId": 5307,
-            "name": "Cláudia Maria Cruz Santos"
-          },
-          {
-            "holderId": 5358,
-            "name": "João Paulo Lima Barbosa de Melo"
-          },
-          {
-            "holderId": 5525,
-            "name": "Ana Raquel Gonçalves Moniz"
-          },
-          {
-            "holderId": 5656,
-            "name": "Maria Dalila Aguiar Rodrigues"
-          },
-          {
-            "holderId": 6877,
-            "name": "Susana Maria Aires de Sousa"
-          },
-          {
-            "holderId": 7461,
-            "name": "Ana Teresa Vaz Ferreira"
-          },
-          {
-            "holderId": 9056,
-            "name": "Afonso Nunes Figueiredo Patrão"
-          },
-          {
-            "holderId": 10475,
-            "name": "Ana Maria César Bastos Silva"
-          },
-          {
-            "holderId": 10674,
-            "name": "Filipa Maria de Sampaio Melo de Vasconcelos e Brazão Montes"
-          },
-          {
-            "holderId": 11683,
-            "name": "António José Barata Figueiredo"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 209000
-      },
-      {
-        "nif": "502245816",
-        "name": "Companhia de Seguros Mapfre",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9350,
-            "name": "Pedro Miguel Segura Gonçalves de Jesus"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 155824.28
-      },
-      {
-        "nif": "680015965",
-        "name": "Serviços Municipalizados de Transportes Urbanos de Coimbra",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9802,
-            "name": "Marilene Regina Pereira de Carvalho Rodrigues"
-          },
-          {
-            "holderId": 10475,
-            "name": "Ana Maria César Bastos Silva"
-          }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 149271.08
+        ]
       },
       {
         "nif": "501489126",
-        "name": "Domingos da Silva teixeira, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5371,
             "name": "João Diogo da Silva Semedo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 84999.98
+        ]
       },
       {
-        "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "501517227",
+        "holders": [
           {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
+            "holderId": 7073,
+            "name": "Célia Margarida Gomes Marques"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 68265
-      },
-      {
-        "nif": "500032173",
-        "name": "AAC - Associação Académica de Coimbra - Secção de Fado",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12159,
-            "name": "Luís Filipe Carvalho Pereira"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 59480
-      },
-      {
-        "nif": "501632174",
-        "name": "Centro Tecnológico da Cerãmica e do Vidro",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3325,
-            "name": "Maria Lídia Martins Francisco de Paula Jacob"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 52798
-      },
-      {
-        "nif": "503195758",
-        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4669,
-            "name": "André Miguel Ferreira Ribeiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 42944.03
-      },
-      {
-        "nif": "503095303",
-        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 39750
-      },
-      {
-        "nif": "502523760",
-        "name": "ADNOVAIMS",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9071,
-            "name": "Manuel Inácio Veladas Dias"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 36650
-      },
-      {
-        "nif": "510836119",
-        "name": "União das Freguesias de Coimbra",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 11804,
-            "name": "Carlos Rogério Antunes Pinto"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 32000
-      },
-      {
-        "nif": "508184509",
-        "name": "ARTE - Agência para a Reforma Tecnológica do Estado",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6327,
-            "name": "Ana Sofia Rodrigues dos Reis Mota"
-          },
-          {
-            "holderId": 7031,
-            "name": "Daniel David Gomes Martins"
-          },
-          {
-            "holderId": 7220,
-            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 24197.64
-      },
-      {
-        "nif": "502883308",
-        "name": "Cesab - Centro de Serviços do Ambiente",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 2509,
-            "name": "João Manuel Ventura Grilo de Melo Lobo"
-          },
-          {
-            "holderId": 2554,
-            "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
-          },
-          {
-            "holderId": 4122,
-            "name": "Marco Filipe Pessoa de Almeida"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22899.45
-      },
-      {
-        "nif": "505732980",
-        "name": "Orquestra Clássica do Centro",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20000
+        ]
       },
       {
         "nif": "501559094",
-        "name": "Universidade Nova de Lisboa - Reitoria",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -612,28 +517,159 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 18000
+        ]
       },
       {
-        "nif": "501517227",
-        "name": "Odraude - Construção Civil e Obras Públicas, Lda.",
-        "tier": "A",
-        "politicians": [
+        "nif": "501617582",
+        "holders": [
           {
-            "holderId": 7073,
-            "name": "Célia Margarida Gomes Marques"
+            "holderId": 352,
+            "name": "Alexandre Manuel de Oliveira Soares Tavares"
+          },
+          {
+            "holderId": 998,
+            "name": "António Alberto Vieira Cura"
+          },
+          {
+            "holderId": 2070,
+            "name": "Eduardo Jorge Gonçalves Barata"
+          },
+          {
+            "holderId": 4971,
+            "name": "Catarina Teresa Rola Sarmento e Castro"
+          },
+          {
+            "holderId": 5123,
+            "name": "José Pedro Leitão Ferreira"
+          },
+          {
+            "holderId": 5196,
+            "name": "Paulo Cardoso Correia da Mota Pinto"
+          },
+          {
+            "holderId": 5253,
+            "name": "Tiago Estevão Martins"
+          },
+          {
+            "holderId": 5307,
+            "name": "Cláudia Maria Cruz Santos"
+          },
+          {
+            "holderId": 5358,
+            "name": "João Paulo Lima Barbosa de Melo"
+          },
+          {
+            "holderId": 5525,
+            "name": "Ana Raquel Gonçalves Moniz"
+          },
+          {
+            "holderId": 5656,
+            "name": "Maria Dalila Aguiar Rodrigues"
+          },
+          {
+            "holderId": 6877,
+            "name": "Susana Maria Aires de Sousa"
+          },
+          {
+            "holderId": 7461,
+            "name": "Ana Teresa Vaz Ferreira"
+          },
+          {
+            "holderId": 9056,
+            "name": "Afonso Nunes Figueiredo Patrão"
+          },
+          {
+            "holderId": 10475,
+            "name": "Ana Maria César Bastos Silva"
+          },
+          {
+            "holderId": 10674,
+            "name": "Filipa Maria de Sampaio Melo de Vasconcelos e Brazão Montes"
+          },
+          {
+            "holderId": 11683,
+            "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11850
+        ]
+      },
+      {
+        "nif": "501632174",
+        "holders": [
+          {
+            "holderId": 3325,
+            "name": "Maria Lídia Martins Francisco de Paula Jacob"
+          }
+        ]
+      },
+      {
+        "nif": "502245816",
+        "holders": [
+          {
+            "holderId": 9350,
+            "name": "Pedro Miguel Segura Gonçalves de Jesus"
+          }
+        ]
+      },
+      {
+        "nif": "502523760",
+        "holders": [
+          {
+            "holderId": 9071,
+            "name": "Manuel Inácio Veladas Dias"
+          }
+        ]
+      },
+      {
+        "nif": "502883308",
+        "holders": [
+          {
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 2509,
+            "name": "João Manuel Ventura Grilo de Melo Lobo"
+          },
+          {
+            "holderId": 2554,
+            "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
+          },
+          {
+            "holderId": 4122,
+            "name": "Marco Filipe Pessoa de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "503095303",
+        "holders": [
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          }
+        ]
+      },
+      {
+        "nif": "503195758",
+        "holders": [
+          {
+            "holderId": 4669,
+            "name": "André Miguel Ferreira Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "504052241",
+        "holders": [
+          {
+            "holderId": 5802,
+            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
+          }
+        ]
       },
       {
         "nif": "504394029",
-        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3478,
             "name": "Marco André Fernandes Martins"
@@ -646,35 +682,73 @@
             "holderId": 12305,
             "name": "Eugénio Baptista da Cruz"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9720.89
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505732980",
+        "holders": [
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          }
+        ]
+      },
+      {
+        "nif": "508184509",
+        "holders": [
+          {
+            "holderId": 6327,
+            "name": "Ana Sofia Rodrigues dos Reis Mota"
+          },
+          {
+            "holderId": 7031,
+            "name": "Daniel David Gomes Martins"
+          },
+          {
+            "holderId": 7220,
+            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
+          }
+        ]
+      },
+      {
+        "nif": "510836119",
+        "holders": [
+          {
+            "holderId": 11804,
+            "name": "Carlos Rogério Antunes Pinto"
+          }
+        ]
       },
       {
         "nif": "510839460",
-        "name": "União das Freguesias de Santa Clara e Castelo Viegas",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5986,
             "name": "Ana Catarina de Oliveira Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8000
+        ]
       },
       {
-        "nif": "504052241",
-        "name": "CH BUSINESS CONSULTING",
-        "tier": "C",
-        "politicians": [
+        "nif": "680015965",
+        "holders": [
           {
-            "holderId": 5802,
-            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
+            "holderId": 9802,
+            "name": "Marilene Regina Pereira de Carvalho Rodrigues"
+          },
+          {
+            "holderId": 10475,
+            "name": "Ana Maria César Bastos Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7000
+        ]
       }
     ]
   }

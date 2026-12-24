@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "513753362",
   "name": "Laboratório da Paisagem de Guimarães - Associação para a Promoção do Desenvolvimento Sustentável",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 212522.73
       },
@@ -44,7 +38,42 @@
         "nif": "501345361",
         "name": "Universidade de Trás-os-Montes e Alto Douro",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 32882.5
+      },
+      {
+        "nif": "502265094",
+        "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 20000
+      },
+      {
+        "nif": "502011378",
+        "name": "Universidade do Minho",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 13230
+      },
+      {
+        "nif": "515173070",
+        "name": "Prochild Colab Against Poverty And Social Exclusion - Association",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8800
+      },
+      {
+        "nif": "506619508",
+        "name": "Grupo Pestana Pousadas - Investimentos Turísticos, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7570.62
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501345361",
+        "holders": [
           {
             "holderId": 3707,
             "name": "Emídio Ferreira dos Santos Gomes"
@@ -81,28 +110,11 @@
             "holderId": 12517,
             "name": "João Manuel Pereira Barroso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 32882.5
-      },
-      {
-        "nif": "502265094",
-        "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20000
+        ]
       },
       {
         "nif": "502011378",
-        "name": "Universidade do Minho",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4431,
             "name": "Luís Miguel dos Santos Ferreira"
@@ -183,28 +195,29 @@
             "holderId": 12394,
             "name": "Alberto de Sousa Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13230
+        ]
       },
       {
-        "nif": "515173070",
-        "name": "Prochild Colab Against Poverty And Social Exclusion - Association",
-        "tier": "C",
-        "politicians": [
+        "nif": "502265094",
+        "holders": [
           {
-            "holderId": 5282,
-            "name": "Bruno Armando Aragão Henriques"
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8800
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "506619508",
-        "name": "Grupo Pestana Pousadas - Investimentos Turísticos, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7178,
             "name": "Miguel Tomás Cabral Gonçalves"
@@ -213,9 +226,16 @@
             "holderId": 7321,
             "name": "Luís Alberto Castanheira Lopes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7570.62
+        ]
+      },
+      {
+        "nif": "515173070",
+        "holders": [
+          {
+            "holderId": 5282,
+            "name": "Bruno Armando Aragão Henriques"
+          }
+        ]
       }
     ]
   }

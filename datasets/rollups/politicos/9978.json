@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9978,
   "name": "Ana Carla Marques Pereira Gomes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9978/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "503251178",
-      "displayName": "Colégio Dr. Luís Pereira da Costa",
-      "canonicalName": "Colégio Dr. Luís Pereira da Costa, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11035,
-          "ongoing": true,
-          "declaredRole": "Professora",
-          "declaredStartDate": "1995-09-01T14:41:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "510838103",
       "displayName": "Assembleia de Freguesia de Monte Redondo",
       "canonicalName": "União das Freguesias de Monte Redondo e Carreira",
@@ -52,12 +35,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "503251178",
+      "displayName": "Colégio Dr. Luís Pereira da Costa",
+      "canonicalName": "Colégio Dr. Luís Pereira da Costa, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11035,
+          "ongoing": true,
+          "declaredRole": "Professora",
+          "declaredStartDate": "1995-09-01T14:41:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

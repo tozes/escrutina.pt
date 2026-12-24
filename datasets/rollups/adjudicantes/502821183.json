@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502821183",
   "name": "Associação de Beneficiários da Obra da Vigia",
   "lifetime": {
@@ -31,14 +31,19 @@
         "nif": "502496878",
         "name": "CONSTRUÇÕES PRAGOSA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 5506214.66
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502496878",
+        "holders": [
           {
             "holderId": 9694,
             "name": "Paulo César da Costa Lourenço"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 5506214.66
+        ]
       }
     ]
   }

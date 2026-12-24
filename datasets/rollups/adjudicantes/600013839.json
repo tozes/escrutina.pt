@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600013839",
   "name": "Escola Secundária São Pedro, Vila Real",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "500095914",
         "name": "Rodonorte Transportes Portugueses, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11045,
-            "name": "José António Barros Monteiro"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 87661.84
       },
@@ -59,12 +53,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 22356.1
       },
@@ -72,14 +60,37 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6957.27
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500095914",
+        "holders": [
+          {
+            "holderId": 11045,
+            "name": "José António Barros Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
           {
             "holderId": 11644,
             "name": "Pedro Eduardo Carrola Farinha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6957.27
+        ]
       }
     ]
   }

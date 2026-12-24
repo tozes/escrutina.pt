@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11090,
   "name": "Luís Miguel da Silveira Soares",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11090/declaracoes",
@@ -35,22 +35,6 @@
       "exposure": null
     },
     {
-      "nif": "512034001",
-      "displayName": "FRUTERCOOP",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9795,
-          "ongoing": true,
-          "declaredRole": "Membro do Concelho de Administração",
-          "declaredStartDate": "2020-01-21T01:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "513307745",
       "displayName": "Centro Comunitário da Terra Chã",
       "canonicalName": "CCTC - Centro Comunitário da Terra Chã, IPSS",
@@ -67,12 +51,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "512034001",
+      "displayName": "FRUTERCOOP",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9795,
+          "ongoing": true,
+          "declaredRole": "Membro do Concelho de Administração",
+          "declaredStartDate": "2020-01-21T01:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

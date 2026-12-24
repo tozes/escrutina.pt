@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502690267",
   "name": "ADIRN - Associação para o Desenvolvimento Integrado do Ribatejo Norte",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "513989447",
         "name": "INSIGNEPLUSHOTEL, Unipessoal, Lda",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8502,
-            "name": "Purificação Pereira Reis"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 47786.18
       },
@@ -39,7 +33,14 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19850
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -64,9 +65,16 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19850
+        ]
+      },
+      {
+        "nif": "513989447",
+        "holders": [
+          {
+            "holderId": 8502,
+            "name": "Purificação Pereira Reis"
+          }
+        ]
       }
     ]
   }

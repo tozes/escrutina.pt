@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "518013588",
   "name": "Associação Évora 2027",
   "lifetime": {
@@ -26,7 +26,72 @@
         "nif": "501201920",
         "name": "Universidade de Évora",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 353600
+      },
+      {
+        "nif": "509484964",
+        "name": "ASSOCIAÇÃO TRIENAL DE ARQUITETURA DE LISBOA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 320000
+      },
+      {
+        "nif": "500730733",
+        "name": "Fundação Eugénio de Almeida",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 162601.63
+      },
+      {
+        "nif": "500825840",
+        "name": "Centro de Estudos Sociais",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 70000
+      },
+      {
+        "nif": "501816585",
+        "name": "Rádio Diana Coop. Radiodifusão, CRL",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 37065.6
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500730733",
+        "holders": [
+          {
+            "holderId": 5675,
+            "name": "Ana Maria Severino de Almeida e Paiva"
+          },
+          {
+            "holderId": 10544,
+            "name": "David Emanuel Vieira da Silva Prazeres"
+          }
+        ]
+      },
+      {
+        "nif": "500825840",
+        "holders": [
+          {
+            "holderId": 6448,
+            "name": "Paulo Jorge Nogueira da Costa"
+          },
+          {
+            "holderId": 9068,
+            "name": "Miguel Gonçalo Cardina Codinha"
+          },
+          {
+            "holderId": 11913,
+            "name": "Blandina Maria da Silva Soares"
+          }
+        ]
+      },
+      {
+        "nif": "501201920",
+        "holders": [
           {
             "holderId": 2115,
             "name": "António João Coelho de Sousa"
@@ -55,73 +120,25 @@
             "holderId": 12416,
             "name": "Tiago Fernandes Teotónio Pereira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 353600
+        ]
+      },
+      {
+        "nif": "501816585",
+        "holders": [
+          {
+            "holderId": 10544,
+            "name": "David Emanuel Vieira da Silva Prazeres"
+          }
+        ]
       },
       {
         "nif": "509484964",
-        "name": "ASSOCIAÇÃO TRIENAL DE ARQUITETURA DE LISBOA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6640,
             "name": "Patrícia Andreia Robalo Ribeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 320000
-      },
-      {
-        "nif": "500730733",
-        "name": "Fundação Eugénio de Almeida",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5675,
-            "name": "Ana Maria Severino de Almeida e Paiva"
-          },
-          {
-            "holderId": 10544,
-            "name": "David Emanuel Vieira da Silva Prazeres"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 162601.63
-      },
-      {
-        "nif": "500825840",
-        "name": "Centro de Estudos Sociais",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6448,
-            "name": "Paulo Jorge Nogueira da Costa"
-          },
-          {
-            "holderId": 9068,
-            "name": "Miguel Gonçalo Cardina Codinha"
-          },
-          {
-            "holderId": 11913,
-            "name": "Blandina Maria da Silva Soares"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 70000
-      },
-      {
-        "nif": "501816585",
-        "name": "Rádio Diana Coop. Radiodifusão, CRL",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10544,
-            "name": "David Emanuel Vieira da Silva Prazeres"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 37065.6
+        ]
       }
     ]
   }

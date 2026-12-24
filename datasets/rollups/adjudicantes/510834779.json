@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510834779",
   "name": "União das Freguesias de Aver-o-Mar, Amorim e Terroso",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "500007365",
         "name": "ACACIO DA CARIDADE FERREIRA & IRMÃO, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9450,
-            "name": "Joaquim da Silva Rodrigues"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 25210
       },
@@ -49,14 +43,28 @@
         "nif": "513854525",
         "name": "Os Golfinhos, Associação de Nadadores Salvadores",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 20438.8
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500007365",
+        "holders": [
+          {
+            "holderId": 9450,
+            "name": "Joaquim da Silva Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "513854525",
+        "holders": [
           {
             "holderId": 10628,
             "name": "Francisca Mendes Catarino"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 20438.8
+        ]
       }
     ]
   }

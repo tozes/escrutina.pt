@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507200683",
   "name": "Freguesia de Vreia de Bornes",
   "lifetime": {
@@ -41,14 +41,19 @@
         "nif": "510900283",
         "name": "Pedro Apolinário, Construções Unipessoal, Lda.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 388495
+      }
+    ],
+    "holders": [
+      {
+        "nif": "510900283",
+        "holders": [
           {
             "holderId": 1093,
             "name": "Alexandre Gomes Araújo"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 388495
+        ]
       }
     ]
   }

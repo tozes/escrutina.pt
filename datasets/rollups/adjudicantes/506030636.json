@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506030636",
   "name": "Faculdade de Economia da Universidade Nova de Lisboa",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 159000
       },
@@ -44,28 +38,6 @@
         "nif": "504000837",
         "name": "Nova Forum - Instituto de Formação de Executivos da Universidade Nova de Lisboa",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1344,
-            "name": "César Augusto Gundersen Rodrigues Pestana"
-          },
-          {
-            "holderId": 7220,
-            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
-          },
-          {
-            "holderId": 8784,
-            "name": "Mariana Campos Carvalho Coelho"
-          },
-          {
-            "holderId": 9071,
-            "name": "Manuel Inácio Veladas Dias"
-          },
-          {
-            "holderId": 10892,
-            "name": "Eduardo Polena Pacheco Araújo Costa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74000
       },
@@ -73,12 +45,6 @@
         "nif": "510041477",
         "name": "Nova Forum Executivos",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5974,
-            "name": "Paulo de Faria Lince Núncio"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 40000
       },
@@ -86,16 +52,6 @@
         "nif": "501810285",
         "name": "El Corte Inglés Grandes Armazéns S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 8340,
-            "name": "Tânia Alexandra Martins Liberato"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 13750
       },
@@ -103,16 +59,6 @@
         "nif": "502151595",
         "name": "Faculdade Ciências Sosiais e Humanas",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5221,
-            "name": "Rita Maria Cid Matias"
-          },
-          {
-            "holderId": 5866,
-            "name": "Elza Maria Henriques Deus Pais"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 8937.04
       },
@@ -120,7 +66,14 @@
         "nif": "501413197",
         "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7317.07
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501413197",
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -277,9 +230,76 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7317.07
+        ]
+      },
+      {
+        "nif": "501810285",
+        "holders": [
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 8340,
+            "name": "Tânia Alexandra Martins Liberato"
+          }
+        ]
+      },
+      {
+        "nif": "502151595",
+        "holders": [
+          {
+            "holderId": 5221,
+            "name": "Rita Maria Cid Matias"
+          },
+          {
+            "holderId": 5866,
+            "name": "Elza Maria Henriques Deus Pais"
+          }
+        ]
+      },
+      {
+        "nif": "504000837",
+        "holders": [
+          {
+            "holderId": 1344,
+            "name": "César Augusto Gundersen Rodrigues Pestana"
+          },
+          {
+            "holderId": 7220,
+            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
+          },
+          {
+            "holderId": 8784,
+            "name": "Mariana Campos Carvalho Coelho"
+          },
+          {
+            "holderId": 9071,
+            "name": "Manuel Inácio Veladas Dias"
+          },
+          {
+            "holderId": 10892,
+            "name": "Eduardo Polena Pacheco Araújo Costa"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "510041477",
+        "holders": [
+          {
+            "holderId": 5974,
+            "name": "Paulo de Faria Lince Núncio"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509245846",
   "name": "Agrupamento Europeu de Cooperação Territorial - ZASNET AECT",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "514535466",
         "name": "BIZFUTURE SERVICES LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6090,
-            "name": "Hugo Manuel Ribeiro Teixeira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 148240.01
       },
@@ -49,12 +43,6 @@
         "nif": "504095650",
         "name": "Fundação Hispano-Portuguesa Rei Afonso Henriques",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 985,
-            "name": "Hernâni Dinis Venâncio Dias"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 13052.47
       },
@@ -62,7 +50,14 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 11934.5
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501378669",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -75,9 +70,25 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 11934.5
+        ]
+      },
+      {
+        "nif": "504095650",
+        "holders": [
+          {
+            "holderId": 985,
+            "name": "Hernâni Dinis Venâncio Dias"
+          }
+        ]
+      },
+      {
+        "nif": "514535466",
+        "holders": [
+          {
+            "holderId": 6090,
+            "name": "Hugo Manuel Ribeiro Teixeira"
+          }
+        ]
       }
     ]
   }

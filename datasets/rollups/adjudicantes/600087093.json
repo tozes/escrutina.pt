@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087093",
   "name": "Direção Regional da organização, Planeamento e Emprego Público",
   "lifetime": {
@@ -31,7 +31,54 @@
         "nif": "516480430",
         "name": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 129500
+      },
+      {
+        "nif": "510722920",
+        "name": "Ask Blue, Lda",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 105500
+      },
+      {
+        "nif": "515943703",
+        "name": "Deloitte Business Consulting, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 31680
+      }
+    ],
+    "holders": [
+      {
+        "nif": "510722920",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "515943703",
+        "holders": [
+          {
+            "holderId": 5654,
+            "name": "Ana Margarida Balseiro de Sousa Lopes"
+          },
+          {
+            "holderId": 6665,
+            "name": "Carolina Marques da Silva Leite"
+          },
+          {
+            "holderId": 12293,
+            "name": "Maria Margarida Soares Pisco"
+          }
+        ]
+      },
+      {
+        "nif": "516480430",
+        "holders": [
           {
             "holderId": 1050,
             "name": "Mário Manuel Leal Monteiro"
@@ -72,43 +119,7 @@
             "holderId": 8260,
             "name": "António Pedro da Fonseca Delicado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 129500
-      },
-      {
-        "nif": "510722920",
-        "name": "Ask Blue, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 105500
-      },
-      {
-        "nif": "515943703",
-        "name": "Deloitte Business Consulting, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5654,
-            "name": "Ana Margarida Balseiro de Sousa Lopes"
-          },
-          {
-            "holderId": 6665,
-            "name": "Carolina Marques da Silva Leite"
-          },
-          {
-            "holderId": 12293,
-            "name": "Maria Margarida Soares Pisco"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 31680
+        ]
       }
     ]
   }

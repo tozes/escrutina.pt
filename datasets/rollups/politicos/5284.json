@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5284,
   "name": "Bruno Miguel de Oliveira Nunes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5284/declaracoes",
@@ -144,24 +144,16 @@
       "tier": "C",
       "exposure": {
         "contractCount": 10,
-        "totalValueEUR": 61802.58,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 61802.58,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            9,
-            53672.5
+            9
           ],
           [
             2015,
-            1,
-            8130.08
+            1
           ]
         ]
       }
@@ -175,7 +167,6 @@
           "declarationId": 9211,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         },
         {
@@ -183,7 +174,6 @@
           "declarationId": 6698,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         },
         {
@@ -191,7 +181,6 @@
           "declarationId": 2850,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2024
         },
         {
@@ -199,23 +188,6 @@
           "declarationId": 679,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "516369660",
-      "displayName": "Senhor das compras lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 679,
-          "ongoing": true,
-          "declaredSharePercent": 0.95,
-          "declaredSocialValueEUR": 450000,
           "declarationYear": 2024
         }
       ],
@@ -257,12 +229,25 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "516369660",
+      "displayName": "Senhor das compras lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 679,
+          "ongoing": true,
+          "declaredSharePercent": 0.95,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 61802.58
+    "companiesWithContracts": 1
   }
 }

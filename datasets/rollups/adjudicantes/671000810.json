@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "671000810",
   "name": "Escola Básica com Pré-escolar e Creche dos Louros",
   "lifetime": {
@@ -41,7 +41,28 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 657214.9
+      },
+      {
+        "nif": "511026340",
+        "name": "Horários do Funchal - Transportes Públicos, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 40314.29
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 33011.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -50,15 +71,20 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 657214.9
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "511026340",
-        "name": "Horários do Funchal - Transportes Públicos, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 599,
             "name": "Ricardo Nuno Pestana Abreu"
@@ -71,22 +97,7 @@
             "holderId": 1263,
             "name": "Susana Maria Florença Pinto Correia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 40314.29
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 33011.25
+        ]
       }
     ]
   }

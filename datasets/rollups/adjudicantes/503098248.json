@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503098248",
   "name": "Comissão Nacional de Proteção de Dados",
   "lifetime": {
@@ -36,14 +36,19 @@
         "nif": "510342191",
         "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 77092
+      }
+    ],
+    "holders": [
+      {
+        "nif": "510342191",
+        "holders": [
           {
             "holderId": 7558,
             "name": "Eugénio Manuel de Lima Antunes"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 77092
+        ]
       }
     ]
   }

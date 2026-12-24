@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7598,
   "name": "Miguel Jorge da Costa Gomes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7598/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "504504380",
-      "displayName": "Emfisco- Contabilidade e Consultoria",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 4495,
-          "ongoing": true,
-          "declaredSharePercent": 0.45,
-          "declaredSocialValueEUR": 225000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "506759040",
       "displayName": "Class Wash",
       "links": [
@@ -43,7 +27,21 @@
           "declarationId": 4495,
           "ongoing": true,
           "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 10000000,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "504504380",
+      "displayName": "Emfisco- Contabilidade e Consultoria",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 4495,
+          "ongoing": true,
+          "declaredSharePercent": 0.45,
           "declarationYear": 2025
         }
       ],
@@ -51,10 +49,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

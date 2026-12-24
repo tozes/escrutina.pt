@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510840230",
   "name": "União das Freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "502877472",
         "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 5151699.88
       },
@@ -84,20 +78,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 18,
         "totalValueEUR": 185669.31
       },
@@ -105,12 +85,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 100948.06
       },
@@ -118,7 +92,77 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 35594.1
+      },
+      {
+        "nif": "508457467",
+        "name": "Science4You, S.A.",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 30535.5
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 25000
+      },
+      {
+        "nif": "500745749",
+        "name": "Cruz Vermelha Portuguesa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7800
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500745749",
+        "holders": [
+          {
+            "holderId": 519,
+            "name": "Fernanda Perpétua Rodrigues"
+          },
+          {
+            "holderId": 5185,
+            "name": "Patrícia Monte Pinto Ribeiro Faro"
+          },
+          {
+            "holderId": 5625,
+            "name": "José Ribeiro da Costa Nunes"
+          },
+          {
+            "holderId": 6165,
+            "name": "Octávio Félix de Oliveira"
+          },
+          {
+            "holderId": 6555,
+            "name": "Luís Miguel Pais Antunes"
+          },
+          {
+            "holderId": 7923,
+            "name": "Hernâni Varanda Gerós"
+          },
+          {
+            "holderId": 12283,
+            "name": "Ricardo Jorge Correia de Matos"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -151,72 +195,51 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 35594.1
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "508457467",
-        "name": "Science4You, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5338,
             "name": "Ivan da Costa Gonçalves"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 30535.5
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25000
-      },
-      {
-        "nif": "500745749",
-        "name": "Cruz Vermelha Portuguesa",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 519,
-            "name": "Fernanda Perpétua Rodrigues"
-          },
-          {
-            "holderId": 5185,
-            "name": "Patrícia Monte Pinto Ribeiro Faro"
-          },
-          {
-            "holderId": 5625,
-            "name": "José Ribeiro da Costa Nunes"
-          },
-          {
-            "holderId": 6165,
-            "name": "Octávio Félix de Oliveira"
-          },
-          {
-            "holderId": 6555,
-            "name": "Luís Miguel Pais Antunes"
-          },
-          {
-            "holderId": 7923,
-            "name": "Hernâni Varanda Gerós"
-          },
-          {
-            "holderId": 12283,
-            "name": "Ricardo Jorge Correia de Matos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7800
+        ]
       }
     ]
   }

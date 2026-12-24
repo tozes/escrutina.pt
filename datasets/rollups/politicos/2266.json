@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2266,
   "name": "Nuno Rafael Oliveira Dias",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2266/declaracoes",
@@ -35,23 +35,6 @@
       "exposure": null
     },
     {
-      "nif": "506818829",
-      "displayName": "Município de Oliveira do Hospital",
-      "canonicalName": "Município de Oliveira do Hospital",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 7450,
-          "ongoing": true,
-          "declaredRole": "Senha de Presença",
-          "declaredStartDate": "2025-10-17T15:03:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "506978737",
       "displayName": "Junta de Freguesia de São Gião",
       "canonicalName": "Freguesia de São Gião",
@@ -67,12 +50,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "506818829",
+      "displayName": "Município de Oliveira do Hospital",
+      "canonicalName": "Município de Oliveira do Hospital",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 7450,
+          "ongoing": true,
+          "declaredRole": "Senha de Presença",
+          "declaredStartDate": "2025-10-17T15:03:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

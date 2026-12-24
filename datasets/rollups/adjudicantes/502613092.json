@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502613092",
   "name": "IP Património - Administração e Gestão Imobiliária, SA",
   "lifetime": {
@@ -36,16 +36,6 @@
         "nif": "504475606",
         "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 111,
-            "name": "Maria Madalena Pereira da Silva Castro"
-          },
-          {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 96360
       },
@@ -53,7 +43,35 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 37742.61
+      },
+      {
+        "nif": "510780962",
+        "name": "EDUARDO PAZ FERREIRA & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, RL",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 20000
+      },
+      {
+        "nif": "508947758",
+        "name": "Bdotprime - Mediação Imobiliária Lda",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 16080
+      },
+      {
+        "nif": "980420636",
+        "name": "ZURICH",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 14330.81
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -86,48 +104,47 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 37742.61
+        ]
       },
       {
-        "nif": "510780962",
-        "name": "EDUARDO PAZ FERREIRA & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, RL",
-        "tier": "A",
-        "politicians": [
+        "nif": "504475606",
+        "holders": [
           {
-            "holderId": 7813,
-            "name": "Francisca Eugénia da Silva Dias Van Dunem"
+            "holderId": 111,
+            "name": "Maria Madalena Pereira da Silva Castro"
+          },
+          {
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20000
+        ]
       },
       {
         "nif": "508947758",
-        "name": "Bdotprime - Mediação Imobiliária Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8045,
             "name": "Angélique Inês da Teresa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 16080
+        ]
+      },
+      {
+        "nif": "510780962",
+        "holders": [
+          {
+            "holderId": 7813,
+            "name": "Francisca Eugénia da Silva Dias Van Dunem"
+          }
+        ]
       },
       {
         "nif": "980420636",
-        "name": "ZURICH",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2355,
             "name": "Luís Filipe dos Santos Alberto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14330.81
+        ]
       }
     ]
   }

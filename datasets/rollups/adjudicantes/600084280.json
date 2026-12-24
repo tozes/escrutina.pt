@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600084280",
   "name": "Agrupamento de Escolas de Vila Nova de Paiva",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "505913704",
         "name": "FERNANDO LOPES SANTOS, LIMITADA",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 11768,
-            "name": "Carla Manuela Morgado Moreira"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 51726.66
       },
@@ -59,12 +53,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 21904.05
       },
@@ -72,12 +60,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 1559.64
       },
@@ -85,14 +67,46 @@
         "nif": "506808122",
         "name": "MUNICÍPIO DE AROUCA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 150
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505913704",
+        "holders": [
+          {
+            "holderId": 11768,
+            "name": "Carla Manuela Morgado Moreira"
+          }
+        ]
+      },
+      {
+        "nif": "506808122",
+        "holders": [
           {
             "holderId": 879,
             "name": "José Albino Ferreira de Oliveira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 150
+        ]
       }
     ]
   }

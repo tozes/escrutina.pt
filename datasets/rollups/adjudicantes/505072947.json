@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505072947",
   "name": "Loures Parque, Empresa Municipal de Estacionament",
   "lifetime": {
@@ -76,7 +76,77 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 556950
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 9,
+        "totalValueEUR": 200449.88
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 154965.94
+      },
+      {
+        "nif": "513505512",
+        "name": "Prosegur, Logistica e Tratamento de Valores Portugal, SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 89292
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 48813.18
+      },
+      {
+        "nif": "500131210",
+        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 32761.6
+      },
+      {
+        "nif": "500844321",
+        "name": "BANCO SANTANDER TOTTA, S.A.",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 27448.97
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 20949.08
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 8358
+      },
+      {
+        "nif": "512103380",
+        "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5888
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -101,15 +171,75 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 556950
+        ]
+      },
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500792887",
+        "holders": [
+          {
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
+          },
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          },
+          {
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
+          }
+        ]
+      },
+      {
+        "nif": "500844321",
+        "holders": [
+          {
+            "holderId": 4140,
+            "name": "Bruno Alexandre Ornelas de Freitas"
+          },
+          {
+            "holderId": 9495,
+            "name": "Paulo Jorge Araújo do Vale"
+          },
+          {
+            "holderId": 9639,
+            "name": "Ricardo José Fernandes de Andrade"
+          },
+          {
+            "holderId": 9983,
+            "name": "Nuno Miguel Branco Guerreiro"
+          },
+          {
+            "holderId": 11105,
+            "name": "Amândio José Couteiro da Silva"
+          },
+          {
+            "holderId": 11462,
+            "name": "Gregória Fátima de Sousa Pereira Pita"
+          }
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -142,15 +272,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 200449.88
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -163,128 +289,34 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 154965.94
-      },
-      {
-        "nif": "513505512",
-        "name": "Prosegur, Logistica e Tratamento de Valores Portugal, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3857,
-            "name": "Vítor Lourenço Alves"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 89292
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 48813.18
-      },
-      {
-        "nif": "500131210",
-        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 32761.6
-      },
-      {
-        "nif": "500844321",
-        "name": "BANCO SANTANDER TOTTA, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4140,
-            "name": "Bruno Alexandre Ornelas de Freitas"
-          },
-          {
-            "holderId": 9495,
-            "name": "Paulo Jorge Araújo do Vale"
-          },
-          {
-            "holderId": 9639,
-            "name": "Ricardo José Fernandes de Andrade"
-          },
-          {
-            "holderId": 9983,
-            "name": "Nuno Miguel Branco Guerreiro"
-          },
-          {
-            "holderId": 11105,
-            "name": "Amândio José Couteiro da Silva"
-          },
-          {
-            "holderId": 11462,
-            "name": "Gregória Fátima de Sousa Pereira Pita"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 27448.97
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 20949.08
-      },
-      {
-        "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          },
-          {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 8358
+        ]
       },
       {
         "nif": "512103380",
-        "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3629,
             "name": "Miguel Ângelo Couto Bernardo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5888
+        ]
+      },
+      {
+        "nif": "513505512",
+        "holders": [
+          {
+            "holderId": 3857,
+            "name": "Vítor Lourenço Alves"
+          }
+        ]
       }
     ]
   }

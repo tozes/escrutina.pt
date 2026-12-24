@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8040,
   "name": "Adriana Helena da Silva Rodrigues",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8040/declaracoes",
@@ -69,49 +69,36 @@
       "tier": "C",
       "exposure": {
         "contractCount": 9,
-        "totalValueEUR": 316497.99,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 67797.74,
-        "distinctBuyers": 9,
         "firstYear": 2012,
         "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            3600
+            1
           ],
           [
             2013,
-            1,
-            13800
+            1
           ],
           [
             2017,
-            1,
-            9007.5
+            1
           ],
           [
             2019,
-            1,
-            24390.24
+            1
           ],
           [
             2021,
-            1,
-            55400.25
+            1
           ],
           [
             2023,
-            3,
-            205300
+            3
           ],
           [
             2024,
-            1,
-            5000
+            1
           ]
         ]
       }
@@ -143,22 +130,32 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 19995,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19995,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            1,
-            19995
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "506735524",
+      "displayName": "Assembleia Municipal Vale de Cambra",
+      "canonicalName": "Município de Vale de Cambra",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8070,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2025-11-02T18:45:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "503449997",
@@ -186,29 +183,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "506735524",
-      "displayName": "Assembleia Municipal Vale de Cambra",
-      "canonicalName": "Município de Vale de Cambra",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8070,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2025-11-02T18:45:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 336492.99
+    "companiesWithContracts": 2
   }
 }

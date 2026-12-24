@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600076237",
   "name": "Agrupamento de Escolas Miguel Torga, Sabrosa",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "500095914",
         "name": "Rodonorte Transportes Portugueses, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11045,
-            "name": "José António Barros Monteiro"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 57307.31
       },
@@ -64,7 +58,37 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 5251.33
+      },
+      {
+        "nif": "502245816",
+        "name": "Companhia de Seguros Mapfre",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 471.84
+      },
+      {
+        "nif": "500674205",
+        "name": "Rádio Popular - Electrodomésticos, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 216.92
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500095914",
+        "holders": [
+          {
+            "holderId": 11045,
+            "name": "José António Barros Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -73,35 +97,25 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 5251.33
-      },
-      {
-        "nif": "502245816",
-        "name": "Companhia de Seguros Mapfre",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9350,
-            "name": "Pedro Miguel Segura Gonçalves de Jesus"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 471.84
+        ]
       },
       {
         "nif": "500674205",
-        "name": "Rádio Popular - Electrodomésticos, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5630,
             "name": "Luís Filipe Montenegro Cardoso de Morais Esteves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 216.92
+        ]
+      },
+      {
+        "nif": "502245816",
+        "holders": [
+          {
+            "holderId": 9350,
+            "name": "Pedro Miguel Segura Gonçalves de Jesus"
+          }
+        ]
       }
     ]
   }

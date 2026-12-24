@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8064,
   "name": "João Pedro Vila Viçosa Louro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8064/declaracoes",
@@ -51,89 +51,111 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1821,
-        "totalValueEUR": 228039375.83,
-        "ajusteDiretoCount": 1152,
-        "ajusteDiretoValueEUR": 68082147.87,
-        "distinctBuyers": 423,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 445,
-        "duringLinkValueEUR": 102553697.81,
         "byYear": [
           [
             2012,
-            64,
-            1166770.17
+            64
           ],
           [
             2013,
-            67,
-            2104408.75
+            67
           ],
           [
             2014,
-            67,
-            1955198.52
+            67
           ],
           [
             2015,
-            97,
-            3092251.21
+            97
           ],
           [
             2016,
-            85,
-            10745866.64
+            85
           ],
           [
             2017,
-            86,
-            5988092.25
+            86
           ],
           [
             2018,
-            82,
-            2874689.92
+            82
           ],
           [
             2019,
-            94,
-            5244637.49
+            94
           ],
           [
             2020,
-            201,
-            10316002.56
+            201
           ],
           [
             2021,
-            165,
-            12902852.69
+            165
           ],
           [
             2022,
-            141,
-            34635582.53
+            141
           ],
           [
             2023,
-            142,
-            26186024.61
+            142
           ],
           [
             2024,
-            175,
-            41861602.71
+            175
           ],
           [
             2025,
-            198,
-            42505100.05
+            198
           ],
           [
             2026,
-            157,
-            26460295.73
+            157
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "506788490",
+      "displayName": "Câmara Municipal de Alcochete",
+      "canonicalName": "Município de Alcochete",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6745,
+          "ongoing": true,
+          "declaredRole": "Membro suplente da Assembleia Municipal de Alcochete",
+          "declaredStartDate": "2021-09-26T09:50:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 8,
+        "firstYear": 2013,
+        "lastYear": 2021,
+        "byYear": [
+          [
+            2013,
+            4
+          ],
+          [
+            2014,
+            1
+          ],
+          [
+            2015,
+            1
+          ],
+          [
+            2016,
+            1
+          ],
+          [
+            2021,
+            1
           ]
         ]
       }
@@ -156,82 +178,19 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 40434.31,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 40434.31,
-        "distinctBuyers": 3,
         "firstYear": 2017,
         "lastYear": 2017,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 40434.31,
         "byYear": [
           [
             2017,
-            3,
-            40434.31
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "506788490",
-      "displayName": "Câmara Municipal de Alcochete",
-      "canonicalName": "Município de Alcochete",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6745,
-          "ongoing": true,
-          "declaredRole": "Membro suplente da Assembleia Municipal de Alcochete",
-          "declaredStartDate": "2021-09-26T09:50:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 21016.46,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 21016.46,
-        "distinctBuyers": 2,
-        "firstYear": 2013,
-        "lastYear": 2021,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2013,
-            4,
-            4195.48
-          ],
-          [
-            2014,
-            1,
-            4387.48
-          ],
-          [
-            2015,
-            1,
-            4387.48
-          ],
-          [
-            2016,
-            1,
-            4387.48
-          ],
-          [
-            2021,
-            1,
-            3658.54
+            3
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 228100826.6
+    "companiesWithContracts": 3
   }
 }

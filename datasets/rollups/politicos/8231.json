@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8231,
   "name": "Paulo Sérgio Gomes Tomaz",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8231/declaracoes",
@@ -34,24 +34,6 @@
   },
   "companies": [
     {
-      "nif": "501090436",
-      "displayName": "Município de Águeda",
-      "canonicalName": "Município de Águeda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6952,
-          "ongoing": false,
-          "declaredRole": "Membro da Assembleia Municipal de Águeda",
-          "declaredStartDate": "2021-09-15T23:00:00Z",
-          "declaredEndDate": "2025-10-11T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600054128",
       "displayName": "Assembleia da República - G.P.P.S.",
       "canonicalName": "Assembleia da República",
@@ -77,12 +59,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501090436",
+      "displayName": "Município de Águeda",
+      "canonicalName": "Município de Águeda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6952,
+          "ongoing": false,
+          "declaredRole": "Membro da Assembleia Municipal de Águeda",
+          "declaredStartDate": "2021-09-15T23:00:00Z",
+          "declaredEndDate": "2025-10-11T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

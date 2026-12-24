@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5703,
   "name": "António Fernando da Silva Fernandes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5703/declaracoes",
@@ -28,30 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "507153316",
-      "displayName": "EHF, Hidroelétrica de Felgueiras",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11153,
-          "ongoing": true,
-          "declaredRole": "Membro do Conselho de Administração",
-          "declaredStartDate": "2017-10-24T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 284,
-          "ongoing": true,
-          "declaredRole": "Membro do Conselho de Administração",
-          "declaredStartDate": "2017-10-24T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "507974530",
       "displayName": "ACLEM.EM, empresa municipal",
       "canonicalName": "ACLEM - Arte, Cultura e Lazer, Empresa Municipal, EM",
@@ -75,12 +51,34 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "507153316",
+      "displayName": "EHF, Hidroelétrica de Felgueiras",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11153,
+          "ongoing": true,
+          "declaredRole": "Membro do Conselho de Administração",
+          "declaredStartDate": "2017-10-24T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 284,
+          "ongoing": true,
+          "declaredRole": "Membro do Conselho de Administração",
+          "declaredStartDate": "2017-10-24T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

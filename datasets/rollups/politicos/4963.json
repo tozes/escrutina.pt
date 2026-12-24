@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4963,
   "name": "Francisco Gonçalo Nunes André",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4963/declaracoes",
@@ -28,24 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "600014576",
-      "displayName": "Ministerio Negocios Estrangeiros Paris OCDE",
-      "canonicalName": "Secretaria-Geral do Ministério dos Negócios Estrangeiros",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4811,
-          "ongoing": false,
-          "declaredRole": "Conselheiro Tecnico",
-          "declaredStartDate": "2024-04-03T01:00:00Z",
-          "declaredEndDate": "2024-09-01T01:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600061280",
       "displayName": "Governo",
       "canonicalName": "Gabinete do Ministro dos Negócios Estrangeiros",
@@ -70,12 +52,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600014576",
+      "displayName": "Ministerio Negocios Estrangeiros Paris OCDE",
+      "canonicalName": "Secretaria-Geral do Ministério dos Negócios Estrangeiros",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4811,
+          "ongoing": false,
+          "declaredRole": "Conselheiro Tecnico",
+          "declaredStartDate": "2024-04-03T01:00:00Z",
+          "declaredEndDate": "2024-09-01T01:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

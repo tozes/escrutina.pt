@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600082520",
   "name": "Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais",
   "lifetime": {
@@ -61,16 +61,6 @@
         "nif": "504193279",
         "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74000
       },
@@ -78,12 +68,6 @@
         "nif": "510342191",
         "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19377
       },
@@ -91,12 +75,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 14015.61
       },
@@ -104,12 +82,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 4197.09
       },
@@ -117,7 +89,23 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 446.26
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -130,9 +118,38 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 446.26
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
       }
     ]
   }

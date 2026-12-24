@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "515877964",
   "name": "Ordem Dos Fisioterapeutas",
   "lifetime": {
@@ -26,48 +26,6 @@
         "nif": "502801034",
         "name": "Medialivre SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1799,
-            "name": "Carlos Manuel Félix Moedas"
-          },
-          {
-            "holderId": 4957,
-            "name": "Mariana Guimarães Vieira da Silva"
-          },
-          {
-            "holderId": 4974,
-            "name": "Fernando Medina Maciel Almeida Correia"
-          },
-          {
-            "holderId": 5139,
-            "name": "Marcos da Cunha e Lorena Perestrello de Vasconcellos"
-          },
-          {
-            "holderId": 5151,
-            "name": "André Alexandre Pinotes Batista"
-          },
-          {
-            "holderId": 5221,
-            "name": "Rita Maria Cid Matias"
-          },
-          {
-            "holderId": 6773,
-            "name": "Bruno Alexandre da Rocha Gonçalves"
-          },
-          {
-            "holderId": 6833,
-            "name": "João Manuel Peixoto Ferreira"
-          },
-          {
-            "holderId": 8779,
-            "name": "Emanuel Francisco dos Santos Rocha de Abreu Gonçalves"
-          },
-          {
-            "holderId": 11608,
-            "name": "Paulo Alexandre Baptista Teixeira de Morais"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 39000
       },
@@ -75,12 +33,6 @@
         "nif": "502310685",
         "name": "Adecco",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9963,
-            "name": "Stephen Paul da Rocha"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 38547.2
       },
@@ -88,16 +40,6 @@
         "nif": "510914713",
         "name": "Observador On Time SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5657,
-            "name": "Inês Carmelo Rosa Calado Lopes Domingos"
-          },
-          {
-            "holderId": 5673,
-            "name": "Manuel Alexandre Mateus Homem Cristo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19990
       },
@@ -105,7 +47,14 @@
         "nif": "501559094",
         "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 12600
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501559094",
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -226,9 +175,74 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12600
+        ]
+      },
+      {
+        "nif": "502310685",
+        "holders": [
+          {
+            "holderId": 9963,
+            "name": "Stephen Paul da Rocha"
+          }
+        ]
+      },
+      {
+        "nif": "502801034",
+        "holders": [
+          {
+            "holderId": 1799,
+            "name": "Carlos Manuel Félix Moedas"
+          },
+          {
+            "holderId": 4957,
+            "name": "Mariana Guimarães Vieira da Silva"
+          },
+          {
+            "holderId": 4974,
+            "name": "Fernando Medina Maciel Almeida Correia"
+          },
+          {
+            "holderId": 5139,
+            "name": "Marcos da Cunha e Lorena Perestrello de Vasconcellos"
+          },
+          {
+            "holderId": 5151,
+            "name": "André Alexandre Pinotes Batista"
+          },
+          {
+            "holderId": 5221,
+            "name": "Rita Maria Cid Matias"
+          },
+          {
+            "holderId": 6773,
+            "name": "Bruno Alexandre da Rocha Gonçalves"
+          },
+          {
+            "holderId": 6833,
+            "name": "João Manuel Peixoto Ferreira"
+          },
+          {
+            "holderId": 8779,
+            "name": "Emanuel Francisco dos Santos Rocha de Abreu Gonçalves"
+          },
+          {
+            "holderId": 11608,
+            "name": "Paulo Alexandre Baptista Teixeira de Morais"
+          }
+        ]
+      },
+      {
+        "nif": "510914713",
+        "holders": [
+          {
+            "holderId": 5657,
+            "name": "Inês Carmelo Rosa Calado Lopes Domingos"
+          },
+          {
+            "holderId": 5673,
+            "name": "Manuel Alexandre Mateus Homem Cristo"
+          }
+        ]
       }
     ]
   }

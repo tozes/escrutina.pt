@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6843,
   "name": "Sérgio António Gomes da Silva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6843/declaracoes",
@@ -35,64 +35,35 @@
       "tier": "B",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 65781.29,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 55451.29,
-        "distinctBuyers": 6,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 30680,
         "byYear": [
           [
             2013,
-            2,
-            27197.31
+            2
           ],
           [
             2014,
-            1,
-            7903.98
+            1
           ],
           [
             2018,
-            1,
-            6100
+            1
           ],
           [
             2023,
-            1,
-            8100
+            1
           ],
           [
             2025,
-            1,
-            6150
+            1
           ],
           [
             2026,
-            1,
-            10330
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "504326856",
-      "displayName": "Observatório da Comunicação",
-      "canonicalName": "Obercom - Observatório da Comunicação",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2838,
-          "ongoing": true,
-          "declaredRole": "Membro da Comissão Executiva",
-          "declaredStartDate": "2016-03-17T00:31:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600030865",
@@ -111,12 +82,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "504326856",
+      "displayName": "Observatório da Comunicação",
+      "canonicalName": "Obercom - Observatório da Comunicação",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2838,
+          "ongoing": true,
+          "declaredRole": "Membro da Comissão Executiva",
+          "declaredStartDate": "2016-03-17T00:31:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 65781.29
+    "companiesWithContracts": 1
   }
 }

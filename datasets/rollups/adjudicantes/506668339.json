@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506668339",
   "name": "Inova Ria - Associação de Empresas para uma Rede de Inovação em Aveiro",
   "lifetime": {
@@ -41,16 +41,6 @@
         "nif": "504193279",
         "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 143690
       },
@@ -58,12 +48,6 @@
         "nif": "501935550",
         "name": "UNAVE, Associação para a Formação Profissional e Investigação da Universidade de Aveiro",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5012,
-            "name": "Maria Fernanda da Silva Rodrigues"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 138000
       },
@@ -71,12 +55,6 @@
         "nif": "504474170",
         "name": "FNWAY CONSULTING, LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7801,
-            "name": "João Jorge Arêde Correia Neves"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 24100
       },
@@ -84,7 +62,14 @@
         "nif": "501461108",
         "name": "Universidade de Aveiro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 10500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501461108",
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -121,9 +106,38 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10500
+        ]
+      },
+      {
+        "nif": "501935550",
+        "holders": [
+          {
+            "holderId": 5012,
+            "name": "Maria Fernanda da Silva Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "504474170",
+        "holders": [
+          {
+            "holderId": 7801,
+            "name": "João Jorge Arêde Correia Neves"
+          }
+        ]
       }
     ]
   }

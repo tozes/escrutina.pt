@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600034984",
   "name": "Escola Profissional Agrícola Eng.º Silva Nunes, Molares - Celorico de Basto",
   "lifetime": {
@@ -91,12 +91,6 @@
         "nif": "980420636",
         "name": "ZURICH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 123715.42
       },
@@ -104,20 +98,6 @@
         "nif": "502141999",
         "name": "Domingos Teixeira & Ca, Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2859,
-            "name": "Inácio Manuel da Mota Oliveira"
-          },
-          {
-            "holderId": 10197,
-            "name": "Domingos Jorge da Cunha Teixeira"
-          },
-          {
-            "holderId": 11215,
-            "name": "Miguel Fernando Cunha Teixeira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 120002.55
       },
@@ -125,12 +105,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 29959.55
       },
@@ -138,12 +112,6 @@
         "nif": "502095857",
         "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11565,
-            "name": "Ricardo Filipe Carvalho de Figueiredo"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 26993
       },
@@ -151,7 +119,81 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 21032.48
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 10,
+        "totalValueEUR": 15137.46
+      },
+      {
+        "nif": "500069514",
+        "name": "Companhia de Seguros Allianz Portugal, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 11615.46
+      },
+      {
+        "nif": "503606251",
+        "name": "Universidade Técnica do Porto",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7920
+      },
+      {
+        "nif": "501553045",
+        "name": "VIVEIROS VITIOESTE DE HORTO POENSE - SOCIEDADE AGRÍCOLA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6882
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5797.44
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 2232
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          },
+          {
+            "holderId": 2425,
+            "name": "Manuel Lima Soares"
+          },
+          {
+            "holderId": 10478,
+            "name": "Luís Miguel Gonçalves da Paixão"
+          }
+        ]
+      },
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -160,15 +202,20 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21032.48
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -201,44 +248,46 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 10,
-        "totalValueEUR": 15137.46
+        ]
       },
       {
-        "nif": "500069514",
-        "name": "Companhia de Seguros Allianz Portugal, S.A",
-        "tier": "C",
-        "politicians": [
+        "nif": "501553045",
+        "holders": [
           {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          },
-          {
-            "holderId": 2425,
-            "name": "Manuel Lima Soares"
-          },
-          {
-            "holderId": 10478,
-            "name": "Luís Miguel Gonçalves da Paixão"
+            "holderId": 816,
+            "name": "Álvaro José Monteiro Benjamim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11615.46
+        ]
+      },
+      {
+        "nif": "502095857",
+        "holders": [
+          {
+            "holderId": 11565,
+            "name": "Ricardo Filipe Carvalho de Figueiredo"
+          }
+        ]
+      },
+      {
+        "nif": "502141999",
+        "holders": [
+          {
+            "holderId": 2859,
+            "name": "Inácio Manuel da Mota Oliveira"
+          },
+          {
+            "holderId": 10197,
+            "name": "Domingos Jorge da Cunha Teixeira"
+          },
+          {
+            "holderId": 11215,
+            "name": "Miguel Fernando Cunha Teixeira"
+          }
+        ]
       },
       {
         "nif": "503606251",
-        "name": "Universidade Técnica do Porto",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4151,
             "name": "Francisco José Pereira de Assis Miranda"
@@ -267,48 +316,34 @@
             "holderId": 6560,
             "name": "Gabriela Maria Azevedo Pinheiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7920
-      },
-      {
-        "nif": "501553045",
-        "name": "VIVEIROS VITIOESTE DE HORTO POENSE - SOCIEDADE AGRÍCOLA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 816,
-            "name": "Álvaro José Monteiro Benjamim"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6882
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5797.44
+        ]
       },
       {
         "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 2232
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "980420636",
+        "holders": [
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          }
+        ]
       }
     ]
   }

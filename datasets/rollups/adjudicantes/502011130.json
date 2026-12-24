@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502011130",
   "name": "Centro de Formação Profissional da Indústria Electrónica, Energia, Telecomunicações e Tecnologias da Informação",
   "lifetime": {
@@ -66,7 +66,71 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 9,
+        "totalValueEUR": 110307
+      },
+      {
+        "nif": "507846044",
+        "name": "SU Eletricidade, SA",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 47906.54
+      },
+      {
+        "nif": "502503661",
+        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 45000
+      },
+      {
+        "nif": "500131210",
+        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 37387.08
+      },
+      {
+        "nif": "502801034",
+        "name": "Medialivre SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7500
+      },
+      {
+        "nif": "500221103",
+        "name": "Porto Editora, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5934.72
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "500221103",
+        "holders": [
+          {
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
+          },
+          {
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -79,62 +143,20 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 110307
-      },
-      {
-        "nif": "507846044",
-        "name": "SU Eletricidade, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 841,
-            "name": "Luís Manuel Prata Bernardo"
-          },
-          {
-            "holderId": 1742,
-            "name": "Maria Gracinda Lourenço Marçal"
-          },
-          {
-            "holderId": 5640,
-            "name": "Jorge Manuel de Almeida Campino"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 47906.54
+        ]
       },
       {
         "nif": "502503661",
-        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2668,
             "name": "Joana Taveira Almodovar"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 45000
-      },
-      {
-        "nif": "500131210",
-        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 37387.08
+        ]
       },
       {
         "nif": "502801034",
-        "name": "Medialivre SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1799,
             "name": "Carlos Manuel Félix Moedas"
@@ -175,26 +197,24 @@
             "holderId": 11608,
             "name": "Paulo Alexandre Baptista Teixeira de Morais"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7500
+        ]
       },
       {
-        "nif": "500221103",
-        "name": "Porto Editora, Lda",
-        "tier": "C",
-        "politicians": [
+        "nif": "507846044",
+        "holders": [
           {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
+            "holderId": 841,
+            "name": "Luís Manuel Prata Bernardo"
           },
           {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
+            "holderId": 1742,
+            "name": "Maria Gracinda Lourenço Marçal"
+          },
+          {
+            "holderId": 5640,
+            "name": "Jorge Manuel de Almeida Campino"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5934.72
+        ]
       }
     ]
   }

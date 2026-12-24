@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10373,
   "name": "Joel André Ferreira de Azevedo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10373/declaracoes",
@@ -35,44 +35,32 @@
       "tier": "B",
       "exposure": {
         "contractCount": 9,
-        "totalValueEUR": 73377.5,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 69552.5,
-        "distinctBuyers": 2,
         "firstYear": 2014,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            5600
+            1
           ],
           [
             2015,
-            2,
-            18789.5
+            2
           ],
           [
             2016,
-            2,
-            16235.5
+            2
           ],
           [
             2017,
-            1,
-            8937.5
+            1
           ],
           [
             2018,
-            2,
-            3825
+            2
           ],
           [
             2019,
-            1,
-            19990
+            1
           ]
         ]
       }
@@ -95,19 +83,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 6650,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6650,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            1,
-            6650
+            1
           ]
         ]
       }
@@ -121,23 +102,6 @@
           "declarationId": 13597,
           "ongoing": true,
           "declaredSharePercent": 0.51,
-          "declaredSocialValueEUR": 2805000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "513166319",
-      "displayName": "Muda, Unipessoal, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13597,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 100000,
           "declarationYear": 2026
         }
       ],
@@ -153,7 +117,21 @@
           "declarationId": 13597,
           "ongoing": true,
           "declaredSharePercent": 0.6,
-          "declaredSocialValueEUR": 300000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "513166319",
+      "displayName": "Muda, Unipessoal, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13597,
+          "ongoing": true,
+          "declaredSharePercent": 1,
           "declarationYear": 2026
         }
       ],
@@ -161,10 +139,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 80027.5
+    "companiesWithContracts": 2
   }
 }

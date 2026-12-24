@@ -1,52 +1,28 @@
 ---
-/** List-page table over search-index politician tuples. */
-import Badge from "./Badge.astro";
-import { formatCompactEUR, formatCount, tierVariant } from "../lib/ui";
+/** Titulares of one index page: counts only, in the order of the index. */
+import { field, linkLabel } from "../../../src/analysis/lib/person-guard";
+import type { HolderTuple } from "../../../src/analysis/lib/publication";
+import { dataStamp } from "../lib/data";
+import DataTable from "./ds/DataTable.astro";
+import Note from "./ds/Note.astro";
 
 interface Props {
-  /** [holderId, name, latest office role, total exposure EUR, linked companies, best tier] */
-  rows: [number, string, string | null, number, number, string | null][];
-  startRank: number;
+  rows: readonly HolderTuple[];
 }
 
-const { rows, startRank } = Astro.props;
+const rows = Astro.props.rows.map(([id, name, office, , entities, link, suppliers]) => ({
+  cells: { holder: name, holderId: String(id), office, link: suppliers > 0 ? linkLabel(link) : null, entities, suppliers },
+  hrefs: { holder: `/politicos/${id}/` },
+}));
 ---
 
-<div class="table-wrap">
-  <table class="data">
-    <thead>
-      <tr>
-        <th class="num">#</th>
-        <th>Titular</th>
-        <th>Cargo mais recente</th>
-        <th>Vínculo mais forte</th>
-        <th class="num">Empresas ligadas</th>
-        <th class="num">Exposição (fornecedor)</th>
-      </tr>
-    </thead>
-    <tbody>
-      {
-        rows.map(([holderId, name, role, exposureEUR, linkedCompanies, tier], i) => (
-          <tr>
-            <td class="num mono tiny">{startRank + i}</td>
-            <td>
-              <a class="cell-main" href={`/politicos/${holderId}`}>{name}</a>
-            </td>
-            <td>
-              <span class="cell-sub" style="max-width:36ch;">{role ?? "—"}</span>
-            </td>
-            <td>
-              {tier ? (
-                <Badge variant={tierVariant(tier)} label={`tier ${tier}`} />
-              ) : (
-                <span class="muted tiny">sem contratos</span>
-              )}
-            </td>
-            <td class="num">{formatCount(linkedCompanies)}</td>
-            <td class="num">{exposureEUR > 0 ? formatCompactEUR(exposureEUR) : "—"}</td>
-          </tr>
-        ))
-      }
-    </tbody>
-  </table>
-</div>
+<DataTable
+  id="titulares"
+  scope="person"
+  caption="Titulares"
+  empty="Sem titulares."
+  stamp={dataStamp("EpT", "BASE")}
+  columns={[field("holder"), field("holderId"), field("office"), field("link"), field("entities"), field("suppliers")]}
+  rows={rows}
+/>
+<Note scope="person" text="O tipo de ligação é atribuído automaticamente a partir do texto declarado e refere-se às entidades com contratos. Os contratos são das entidades; nenhum é do titular." />

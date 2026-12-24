@@ -14,6 +14,7 @@ import IdPill from "../components/ds/IdPill.astro";
 import LinkKindTag from "../components/ds/LinkKindTag.astro";
 import Logo from "../components/ds/Logo.astro";
 import Note from "../components/ds/Note.astro";
+import OverlapChart from "../components/ds/OverlapChart.astro";
 import ShareBars from "../components/ds/ShareBars.astro";
 import SourceStamp from "../components/ds/SourceStamp.astro";
 import StatPanel from "../components/ds/StatPanel.astro";
@@ -21,6 +22,7 @@ import Tabs from "../components/ds/Tabs.astro";
 import TypeBadge from "../components/ds/TypeBadge.astro";
 import YearBars from "../components/ds/YearBars.astro";
 import { SHARE_ITEMS, shareRows, yearRows, type Measure } from "../../../src/analysis/lib/explorer";
+import { overlapEntities, yearCounts as countsByYear } from "../../../src/analysis/lib/overlap";
 import {
   field,
   linkLabel,
@@ -28,7 +30,7 @@ import {
   type ProtectedRow,
   type Stamp,
 } from "../../../src/analysis/lib/person-guard";
-import { adjudicantesWithPages, getEmpresaRollup, getPoliticoRollup, getSiteStats } from "../lib/data";
+import { adjudicantesWithPages, dataStamp, getEmpresaRollup, getPoliticoRollup, getSiteStats } from "../lib/data";
 import { ICONS, type IconName } from "../lib/icons";
 import { baseContractUrl, formatCount, ofContracts } from "../lib/ui";
 
@@ -38,40 +40,37 @@ const ENTITY = "501082522";
 const site = getSiteStats();
 const holder = getPoliticoRollup(HOLDER);
 const entity = getEmpresaRollup(ENTITY);
-if (!site || !holder || !entity) throw new Error("galeria: dados publicados em falta");
+if (!holder || !entity) throw new Error("galeria: dados publicados em falta");
 
-const stamp: Stamp = {
-  sources: ["EpT", "BASE"],
-  date: site.generatedAt.slice(0, 10),
-  until: site.corpus.lastContractDate,
-};
+const stamp: Stamp = dataStamp("EpT", "BASE");
 const baseStamp: Stamp = { ...stamp, sources: ["BASE"] };
 
-const suppliers = holder.companies.filter((c: any) => c.exposure?.contractCount > 0);
+const suppliers = holder.companies.filter((c) => c.exposure);
 const [firstYear, lastYear] = site.corpus.contractYears;
 const holderFacts: ProtectedFact[] = [
   { ...field("entities"), value: holder.companies.length },
   { ...field("suppliers"), value: suppliers.length, period: { from: firstYear, to: lastYear } },
   { ...field("declarations"), value: holder.declarationCount },
 ];
-const holderRows: ProtectedRow[] = holder.companies.map((c: any) => ({
+const holderRows: ProtectedRow[] = holder.companies.map((c) => ({
   cells: {
     entity: c.displayName,
     link: linkLabel(c.tier),
     contracts: c.exposure?.contractCount ?? 0,
+    yearly: c.exposure && countsByYear(c.exposure.byYear, site.corpus.contractYears),
   },
   hrefs: { entity: `/empresas/${c.nif}/` },
 }));
 const linkCounts = new Map<string, number>();
 for (const { cells } of holderRows) linkCounts.set(cells.link!, (linkCounts.get(cells.link!) ?? 0) + 1);
 
-const contracts = site.feeds.recentTrackedContracts.slice(0, 6).map((c: any) => ({
+const contracts = site.feeds.recentTrackedContracts.slice(0, 6).map((c) => ({
   cells: {
     id: String(c.contractId),
     date: c.date,
-    buyer: c.buyerName,
+    buyer: c.buyerName ?? null,
     supplier: c.companyName,
-    value: c.valueEUR,
+    value: c.valueEUR ?? null,
   },
   hrefs: { id: baseContractUrl(c.contractId), supplier: `/empresas/${c.companyNif}/` },
 }));
@@ -122,12 +121,13 @@ const years = {
 function buyerShares(nif: string, id: string) {
   const { name, whole, buyers, inUnit, chart } = supplierOf(nif);
   const everyone = whole.distinct <= SHARE_ITEMS;
+  const others = whole.distinct - SHARE_ITEMS === 1 ? "o restante" : "os restantes";
   return {
     ...chart,
     id,
     title: "Adjudicantes",
-    extent: everyone ? (whole.distinct === 1 ? "um só adjudicante" : `todos os ${whole.distinct}`) : `os ${SHARE_ITEMS} com maior valor e os restantes`,
-    unit: everyone ? "um adjudicante" : "um adjudicante, ou os restantes em conjunto",
+    extent: everyone ? (whole.distinct === 1 ? "um só adjudicante" : `todos os ${whole.distinct}`) : `os ${SHARE_ITEMS} com maior valor e ${others}`,
+    unit: everyone ? "um adjudicante" : others === "o restante" ? "um adjudicante" : "um adjudicante, ou os restantes em conjunto",
     views: MEASURE_ORDER.map((measure) => ({
       measure,
       ...shareRows(buyers, whole, measure, {
@@ -140,8 +140,8 @@ function buyerShares(nif: string, id: string) {
         (measure === "contratos" && !everyone ? " Os adjudicantes são os mesmos: a escolha é feita pelo valor." : ""),
       filter: everyone
         ? "Nenhum. Todos os adjudicantes, um a um."
-        : `Os ${SHARE_ITEMS} adjudicantes com maior valor, um a um; os restantes numa só linha.`,
-      order: `Do maior valor para o menor${everyone ? "" : "; os restantes no fim"}`,
+        : `Os ${SHARE_ITEMS} adjudicantes com maior valor, um a um; ${others} ${others === "o restante" ? "na última" : "numa só"} linha.`,
+      order: `Do maior valor para o menor${everyone ? "" : `; ${others} no fim`}`,
     })),
   };
 }
@@ -345,7 +345,7 @@ const PALETTE = [
                 caption={`Entidades declaradas por ${holder.name}`}
                 empty="Nenhuma entidade com este tipo de ligação."
                 stamp={stamp}
-                columns={[field("entity"), field("link"), field("contracts")]}
+                columns={[field("entity"), field("link"), field("contracts"), field("yearly")]}
                 rows={holderRows}
               />
             </section>
@@ -398,12 +398,36 @@ const PALETTE = [
     </div>
   </section>
 
+  <section id="sobreposicao">
+    <h2>Sobreposição temporal</h2>
+    <p class="texto">
+      Cargos, ligações declaradas e contratos de cada entidade no mesmo eixo. Cada linha da tabela tem a sua
+      marca. Uma ligação sem datas é só texto, e um fim por declarar deixa a barra aberta à direita.
+    </p>
+    <div class="amostras">
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <OverlapChart
+            group={suffix}
+            subject={`${holder.name} (EpT ${HOLDER})`}
+            stamp={stamp}
+            file={`titular-${HOLDER}`}
+            entities={overlapEntities(holder, site.corpus.contractYears, site.corpus.lastContractDate)}
+            axis={site.corpus.contractYears}
+            eptUrl={holder.eptUrl}
+          />
+        </div>
+      ))}
+    </div>
+  </section>
+
   <section id="casos-limite">
     <h2>Casos-limite</h2>
     <p class="texto">
       Entidades publicadas com poucos adjudicantes, ou com um adjudicante cujo valor líquido é zero ou negativo.
       Mostram-se os {SHARE_ITEMS} adjudicantes com maior valor, os mesmos nas duas medidas;
-      havendo mais, os restantes ficam numa só linha. Uma linha a zero ou menos fica sem barra e sem percentagem:
+      havendo mais, ficam todos na última linha. Uma linha a zero ou menos fica sem barra e sem percentagem:
       as partes são da soma das linhas acima de zero.
     </p>
     <div class="amostras">

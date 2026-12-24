@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504776150",
   "name": "JRS Portugal - Serviço Jesuíta aos Refugiados - Associação Humanitária",
   "lifetime": {
@@ -31,20 +31,6 @@
         "nif": "508184258",
         "name": "iRN - Instituto dos Registos e Notariado",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5550,
-            "name": "Adolfo Viana Soares dos Reis"
-          },
-          {
-            "holderId": 8535,
-            "name": "Maria da Conceição Gonçalves Ferreira"
-          },
-          {
-            "holderId": 12181,
-            "name": "Carlos Alberto Tavares Salomão"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74873.11
       },
@@ -52,12 +38,6 @@
         "nif": "510921760",
         "name": "Pardal Monteiro Arquitectos Imobiliaria Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8195,
-            "name": "Sara Oliveira Ribeiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 49000
       },
@@ -65,7 +45,14 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6497.73
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -78,9 +65,33 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6497.73
+        ]
+      },
+      {
+        "nif": "508184258",
+        "holders": [
+          {
+            "holderId": 5550,
+            "name": "Adolfo Viana Soares dos Reis"
+          },
+          {
+            "holderId": 8535,
+            "name": "Maria da Conceição Gonçalves Ferreira"
+          },
+          {
+            "holderId": 12181,
+            "name": "Carlos Alberto Tavares Salomão"
+          }
+        ]
+      },
+      {
+        "nif": "510921760",
+        "holders": [
+          {
+            "holderId": 8195,
+            "name": "Sara Oliveira Ribeiro"
+          }
+        ]
       }
     ]
   }

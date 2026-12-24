@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506898792",
   "name": "NERCAB Formação - Centro de Formação Empresarial da Beira Baixa, Unipessoal, L.da",
   "lifetime": {
@@ -46,7 +46,14 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 7010.17
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503454109",
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -59,9 +66,7 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 7010.17
+        ]
       }
     ]
   }

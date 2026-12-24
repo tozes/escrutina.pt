@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600041247",
   "name": "Escola Artística Cons.Música Calouste Gulbenkian",
   "lifetime": {
@@ -26,7 +26,14 @@
         "nif": "504807684",
         "name": "TUB - Transportes Urbanos de Braga, EM",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 31301.08
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504807684",
+        "holders": [
           {
             "holderId": 3598,
             "name": "Sandra Cristina Leitão Cerqueira"
@@ -39,9 +46,7 @@
             "holderId": 7705,
             "name": "João Vasconcelos Barros Rodrigues"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 31301.08
+        ]
       }
     ]
   }

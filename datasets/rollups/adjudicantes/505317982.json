@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505317982",
   "name": "Gespaços - Gestão de Equipamentos Municipais, EM, SA",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "505253739",
         "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6113,
-            "name": "Márcia Isabel Duarte Passos Resende"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 93400
       },
@@ -44,7 +38,14 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 50665
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501378669",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -57,9 +58,16 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 50665
+        ]
+      },
+      {
+        "nif": "505253739",
+        "holders": [
+          {
+            "holderId": 6113,
+            "name": "Márcia Isabel Duarte Passos Resende"
+          }
+        ]
       }
     ]
   }

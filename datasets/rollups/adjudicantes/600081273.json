@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600081273",
   "name": "Agrupamento de Escolas de Idães, Felgueiras",
   "lifetime": {
@@ -46,7 +46,30 @@
         "nif": "502141999",
         "name": "Domingos Teixeira & Ca, Lda",
         "tier": "A",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 25273.41
+      },
+      {
+        "nif": "501489126",
+        "name": "Domingos da Silva teixeira, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7317.07
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501489126",
+        "holders": [
+          {
+            "holderId": 5371,
+            "name": "João Diogo da Silva Semedo"
+          }
+        ]
+      },
+      {
+        "nif": "502141999",
+        "holders": [
           {
             "holderId": 2859,
             "name": "Inácio Manuel da Mota Oliveira"
@@ -59,22 +82,7 @@
             "holderId": 11215,
             "name": "Miguel Fernando Cunha Teixeira"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 25273.41
-      },
-      {
-        "nif": "501489126",
-        "name": "Domingos da Silva teixeira, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5371,
-            "name": "João Diogo da Silva Semedo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7317.07
+        ]
       }
     ]
   }

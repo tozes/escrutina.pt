@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12328,
   "name": "Pedro Xavier Freitas de Jesus",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12328/declaracoes",
@@ -35,109 +35,71 @@
       "tier": "C",
       "exposure": {
         "contractCount": 278,
-        "totalValueEUR": 17317066.14,
-        "ajusteDiretoCount": 188,
-        "ajusteDiretoValueEUR": 6249966.5,
-        "distinctBuyers": 144,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 13,
-        "duringLinkValueEUR": 1779227.79,
         "byYear": [
           [
             2012,
-            12,
-            466361.44
+            12
           ],
           [
             2013,
-            11,
-            213726
+            11
           ],
           [
             2014,
-            14,
-            441810.84
+            14
           ],
           [
             2015,
-            13,
-            291071.3
+            13
           ],
           [
             2016,
-            16,
-            434983.8
+            16
           ],
           [
             2017,
-            19,
-            949784.3
+            19
           ],
           [
             2018,
-            18,
-            935106.93
+            18
           ],
           [
             2019,
-            22,
-            1782995.81
+            22
           ],
           [
             2020,
-            21,
-            993595.15
+            21
           ],
           [
             2021,
-            22,
-            1506363.59
+            22
           ],
           [
             2022,
-            14,
-            525553.03
+            14
           ],
           [
             2023,
-            25,
-            797704.14
+            25
           ],
           [
             2024,
-            12,
-            676764.03
+            12
           ],
           [
             2025,
-            35,
-            1773285.75
+            35
           ],
           [
             2026,
-            24,
-            5527960.03
+            24
           ]
         ]
       }
-    },
-    {
-      "nif": "502871725",
-      "displayName": "PERFIGESTÃO-SOCIEDADE GESTORA DE PARTICIPAÇÕES SOCIAIS S.A.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14704,
-          "ongoing": false,
-          "declaredRole": "Diretor Executivo",
-          "declaredStartDate": "2025-08-31T23:00:00Z",
-          "declaredEndDate": "2026-02-04T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "508411378",
@@ -157,6 +119,23 @@
       "exposure": null
     },
     {
+      "nif": "502871725",
+      "displayName": "PERFIGESTÃO-SOCIEDADE GESTORA DE PARTICIPAÇÕES SOCIAIS S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14704,
+          "ongoing": false,
+          "declaredRole": "Diretor Executivo",
+          "declaredStartDate": "2025-08-31T23:00:00Z",
+          "declaredEndDate": "2026-02-04T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "519525647",
       "displayName": "SDG - Serena Dental Holding, Lda",
       "links": [
@@ -165,7 +144,6 @@
           "declarationId": 14704,
           "ongoing": true,
           "declaredSharePercent": 0.5014,
-          "declaredSocialValueEUR": 100280,
           "declarationYear": 2026
         }
       ],
@@ -181,7 +159,6 @@
           "declarationId": 14704,
           "ongoing": true,
           "declaredSharePercent": 0.376,
-          "declaredSocialValueEUR": 18785,
           "declarationYear": 2026
         }
       ],
@@ -189,10 +166,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 17317066.14
+    "companiesWithContracts": 1
   }
 }

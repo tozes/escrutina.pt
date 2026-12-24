@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2221,
   "name": "Paulo Duarte Gomes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2221/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "512044040",
-      "displayName": "Assembleia municipal de angra do heroismo",
-      "canonicalName": "Município de Angra do Heroísmo",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 9541,
-          "ongoing": true,
-          "declaredRole": "senhas de presença",
-          "declaredStartDate": "2025-10-24T09:53:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "672000830",
       "displayName": "Assembleia Legislativa Região Autonoma dos Açores",
       "canonicalName": "Assembleia Legislativa da Região Autónoma dos Açores",
@@ -51,12 +34,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "512044040",
+      "displayName": "Assembleia municipal de angra do heroismo",
+      "canonicalName": "Município de Angra do Heroísmo",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 9541,
+          "ongoing": true,
+          "declaredRole": "senhas de presença",
+          "declaredStartDate": "2025-10-24T09:53:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

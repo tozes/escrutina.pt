@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "671000780",
   "name": "Secção Regional da Madeira",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "510342191",
         "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 54185
       },
@@ -49,7 +43,21 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1454.19
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 252
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -62,22 +70,25 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1454.19
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 252
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
       }
     ]
   }

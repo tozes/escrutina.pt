@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085902",
   "name": "Secretaria Regional da Agricultura e Alimentação",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 14,
         "totalValueEUR": 1566698.43
       },
@@ -59,12 +53,6 @@
         "nif": "512097585",
         "name": "Resiaçores - Gestão de Resíduos dos Açores, Lda.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12297,
-            "name": "Sara Maria Grácio Cerdeira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 98400
       },
@@ -72,12 +60,6 @@
         "nif": "512022798",
         "name": "José de Simas Moniz & Filhos, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2235,
-            "name": "António José Pacheco Dutra"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 61718.13
       },
@@ -85,16 +67,6 @@
         "nif": "512054436",
         "name": "Praia Cultural - Cooperativa de Interesse Público e de Responsabilidade Limitada",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2217,
-            "name": "Vasco Miguel Valadão de Lima"
-          },
-          {
-            "holderId": 6625,
-            "name": "Marco Aurélio Pamplona Meneses"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 48632.51
       },
@@ -102,12 +74,6 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 42900
       },
@@ -115,12 +81,6 @@
         "nif": "505002892",
         "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5684,
-            "name": "Alberto Manuel Rodrigues da Silva"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 34800
       },
@@ -128,12 +88,6 @@
         "nif": "512013632",
         "name": "Nova Gráfica - Artes Gráficas",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2226,
-            "name": "Pedro Miguel da Silva Melo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 24260
       },
@@ -141,12 +95,6 @@
         "nif": "512006300",
         "name": "Câmara do Comércio e Indústria de Ponta Delgada",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8196,
-            "name": "Eduardo Manuel Gomes Nicolau"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 22237.27
       },
@@ -154,7 +102,75 @@
         "nif": "512047707",
         "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19031.05
+      },
+      {
+        "nif": "512073821",
+        "name": "Município da Horta",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505002892",
+        "holders": [
+          {
+            "holderId": 5684,
+            "name": "Alberto Manuel Rodrigues da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "512006300",
+        "holders": [
+          {
+            "holderId": 8196,
+            "name": "Eduardo Manuel Gomes Nicolau"
+          }
+        ]
+      },
+      {
+        "nif": "512013632",
+        "holders": [
+          {
+            "holderId": 2226,
+            "name": "Pedro Miguel da Silva Melo"
+          }
+        ]
+      },
+      {
+        "nif": "512022798",
+        "holders": [
+          {
+            "holderId": 2235,
+            "name": "António José Pacheco Dutra"
+          }
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
+      },
+      {
+        "nif": "512047707",
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -167,15 +183,24 @@
             "holderId": 6965,
             "name": "João Carlos Santos Correia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19031.05
+        ]
+      },
+      {
+        "nif": "512054436",
+        "holders": [
+          {
+            "holderId": 2217,
+            "name": "Vasco Miguel Valadão de Lima"
+          },
+          {
+            "holderId": 6625,
+            "name": "Marco Aurélio Pamplona Meneses"
+          }
+        ]
       },
       {
         "nif": "512073821",
-        "name": "Município da Horta",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 631,
             "name": "Maria Teresa Fortuna de Faria Ribeiro Cândido"
@@ -184,9 +209,16 @@
             "holderId": 8074,
             "name": "Maria Nuna Monteiro Vila Lobos Menezes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
+      },
+      {
+        "nif": "512097585",
+        "holders": [
+          {
+            "holderId": 12297,
+            "name": "Sara Maria Grácio Cerdeira"
+          }
+        ]
       }
     ]
   }

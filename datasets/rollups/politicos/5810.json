@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5810,
   "name": "Luís Manuel Madureira de Almeida",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5810/declaracoes",
@@ -35,89 +35,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 207,
-        "totalValueEUR": 53879758.89,
-        "ajusteDiretoCount": 104,
-        "ajusteDiretoValueEUR": 3571036.18,
-        "distinctBuyers": 61,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 207,
-        "duringLinkValueEUR": 53879758.89,
         "byYear": [
           [
             2012,
-            5,
-            134921
+            5
           ],
           [
             2013,
-            4,
-            154159.34
+            4
           ],
           [
             2014,
-            6,
-            227100.02
+            6
           ],
           [
             2015,
-            5,
-            173400
+            5
           ],
           [
             2016,
-            16,
-            468806.03
+            16
           ],
           [
             2017,
-            9,
-            922505.01
+            9
           ],
           [
             2018,
-            9,
-            1205665.01
+            9
           ],
           [
             2019,
-            15,
-            836915
+            15
           ],
           [
             2020,
-            17,
-            2169180.01
+            17
           ],
           [
             2021,
-            18,
-            6326045.55
+            18
           ],
           [
             2022,
-            16,
-            16150910.18
+            16
           ],
           [
             2023,
-            21,
-            1221361.8
+            21
           ],
           [
             2024,
-            27,
-            8866305.23
+            27
           ],
           [
             2025,
-            23,
-            10595039.68
+            23
           ],
           [
             2026,
-            16,
-            4427445.03
+            16
           ]
         ]
       }
@@ -139,62 +118,64 @@
       "tier": "C",
       "exposure": {
         "contractCount": 13,
-        "totalValueEUR": 2881506.01,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 247075.5,
-        "distinctBuyers": 4,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 12,
-        "duringLinkValueEUR": 2874506.01,
         "byYear": [
           [
             2013,
-            1,
-            7000
+            1
           ],
           [
             2014,
-            1,
-            11000
+            1
           ],
           [
             2015,
-            2,
-            28050
+            2
           ],
           [
             2016,
-            1,
-            14460
+            1
           ],
           [
             2020,
-            1,
-            24602
+            1
           ],
           [
             2023,
-            1,
-            138825
+            1
           ],
           [
             2024,
-            1,
-            619132
+            1
           ],
           [
             2025,
-            1,
-            250000
+            1
           ],
           [
             2026,
-            4,
-            1788437.01
+            4
           ]
         ]
       }
+    },
+    {
+      "nif": "600076652",
+      "displayName": "Conselho Geral Agrupamento Escolas D. Sancho II",
+      "canonicalName": "Agrupamento de Escolas D. Sancho II, Alijó",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8107,
+          "ongoing": true,
+          "declaredRole": "Conselheiro",
+          "declaredStartDate": "2023-12-20T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "501131833",
@@ -222,29 +203,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600076652",
-      "displayName": "Conselho Geral Agrupamento Escolas D. Sancho II",
-      "canonicalName": "Agrupamento de Escolas D. Sancho II, Alijó",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8107,
-          "ongoing": true,
-          "declaredRole": "Conselheiro",
-          "declaredStartDate": "2023-12-20T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 56761264.9
+    "companiesWithContracts": 2
   }
 }

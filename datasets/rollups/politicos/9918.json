@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9918,
   "name": "Fernanda Manuela Almeida Pésinho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9918/declaracoes",
@@ -19,6 +19,41 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "501380574",
+      "displayName": "Associação dos Municípios da Região de Setúbal",
+      "canonicalName": "Associação de Municípios da Região de Setúbal",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10883,
+          "ongoing": true,
+          "declaredRole": "Assembleia Intermunicipal",
+          "declaredStartDate": "2025-11-19T17:24:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2024,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2024,
+            1
+          ],
+          [
+            2025,
+            1
+          ],
+          [
+            2026,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "504706675",
       "displayName": "Palmela Desporto, E.M. Unipessoal, Lda.",
       "canonicalName": "Palmela Desporto, Empresa Local de Promoção do Desporto, Saúde e Qualidade de Vida, EM Unipessoal, Lda",
@@ -35,29 +70,20 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 60106.42,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 8272.98,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            1,
-            27443.2
+            1
           ],
           [
             2022,
-            1,
-            8272.98
+            1
           ],
           [
             2025,
-            1,
-            24390.24
+            1
           ]
         ]
       }
@@ -79,63 +105,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 35000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 35000,
-        "distinctBuyers": 1,
         "firstYear": 2020,
         "lastYear": 2020,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2020,
-            1,
-            35000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "501380574",
-      "displayName": "Associação dos Municípios da Região de Setúbal",
-      "canonicalName": "Associação de Municípios da Região de Setúbal",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10883,
-          "ongoing": true,
-          "declaredRole": "Assembleia Intermunicipal",
-          "declaredStartDate": "2025-11-19T17:24:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 25100,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2024,
-        "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 7600,
-        "byYear": [
-          [
-            2024,
-            1,
-            8750
-          ],
-          [
-            2025,
-            1,
-            8750
-          ],
-          [
-            2026,
-            1,
-            7600
+            1
           ]
         ]
       }
@@ -157,22 +132,47 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 19966.63,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19966.63,
-        "distinctBuyers": 1,
         "firstYear": 2024,
         "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2024,
-            1,
-            19966.63
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "502131047",
+      "displayName": "Associação dos Municípios Portugueses com Centro Histórico",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10883,
+          "ongoing": true,
+          "declaredRole": "Representação",
+          "declaredStartDate": "2025-11-19T17:36:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "513565469",
+      "displayName": "Associação Ibérica de História Militar",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10883,
+          "ongoing": true,
+          "declaredRole": "Representação",
+          "declaredStartDate": "2025-11-19T17:39:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "501056785",
@@ -200,54 +200,6 @@
           "ongoing": true,
           "declaredRole": "Assembleia Geral",
           "declaredStartDate": "2025-11-19T17:33:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "502131047",
-      "displayName": "Associação dos Municípios Portugueses com Centro Histórico",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10883,
-          "ongoing": true,
-          "declaredRole": "Representação",
-          "declaredStartDate": "2025-11-19T17:36:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "504941569",
-      "displayName": "Rede Portuguesa de Municípios Saudáveis",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10883,
-          "ongoing": true,
-          "declaredRole": "Assembleia Intermunicipal",
-          "declaredStartDate": "2025-11-19T17:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "513565469",
-      "displayName": "Associação Ibérica de História Militar",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10883,
-          "ongoing": true,
-          "declaredRole": "Representação",
-          "declaredStartDate": "2025-11-19T17:39:00Z",
           "declarationYear": 2025
         }
       ],
@@ -287,12 +239,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "504941569",
+      "displayName": "Rede Portuguesa de Municípios Saudáveis",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10883,
+          "ongoing": true,
+          "declaredRole": "Assembleia Intermunicipal",
+          "declaredStartDate": "2025-11-19T17:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 11,
-    "companiesWithContracts": 4,
-    "totalExposureEUR": 140173.05
+    "companiesWithContracts": 4
   }
 }

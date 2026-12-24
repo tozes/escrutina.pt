@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500246467",
   "name": "Sociedade dos Transportes Colectivos do Porto, SA",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "510013635",
         "name": "Citidy Bus, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9278,
-            "name": "Álvaro Fernando Monteiro Pereira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 22358410
       },
@@ -59,12 +53,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 13583152
       },
@@ -72,12 +60,6 @@
         "nif": "500906181",
         "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 7234292.4
       },
@@ -85,12 +67,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 3191610.04
       },
@@ -98,14 +74,55 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1265860
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
           {
             "holderId": 3915,
             "name": "António Augusto de Vila Araújo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1265860
+        ]
+      },
+      {
+        "nif": "510013635",
+        "holders": [
+          {
+            "holderId": 9278,
+            "name": "Álvaro Fernando Monteiro Pereira"
+          }
+        ]
       }
     ]
   }

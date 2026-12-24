@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506862852",
   "name": "Freguesia de Porto Covo",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "501464301",
         "name": "Caixa Central de Crédito Agrí­cola Mútuo, CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4976,
-            "name": "João Nuno Marques de Carvalho Mendes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 51474.71
       },
@@ -44,7 +38,21 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 25187.43
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13007.16
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -57,22 +65,25 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25187.43
+        ]
+      },
+      {
+        "nif": "501464301",
+        "holders": [
+          {
+            "holderId": 4976,
+            "name": "João Nuno Marques de Carvalho Mendes"
+          }
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13007.16
+        ]
       }
     ]
   }

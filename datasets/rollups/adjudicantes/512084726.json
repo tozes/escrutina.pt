@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512084726",
   "name": "Unidade de Saúde da Ilha do Pico",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "507925173",
         "name": "Siemens Healthcare, Unipessoal Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 288214.35
       },
@@ -69,12 +63,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 112966.62
       },
@@ -82,7 +70,80 @@
         "nif": "512047707",
         "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 51452.4
+      },
+      {
+        "nif": "500293023",
+        "name": "BOERINGER INGLHEIM PORTUGAL",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 20059.05
+      },
+      {
+        "nif": "500139962",
+        "name": "GLAXOSMITHKLINE-PROD. FARMACÊUTICOS, LDA.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8706.8
+      },
+      {
+        "nif": "500220913",
+        "name": "BIAL PORTELA COMPANHIA SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 625.51
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500139962",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
+      },
+      {
+        "nif": "500220913",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
+      },
+      {
+        "nif": "500293023",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507925173",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "512047707",
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -95,48 +156,7 @@
             "holderId": 6965,
             "name": "João Carlos Santos Correia"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 51452.4
-      },
-      {
-        "nif": "500293023",
-        "name": "BOERINGER INGLHEIM PORTUGAL",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20059.05
-      },
-      {
-        "nif": "500139962",
-        "name": "GLAXOSMITHKLINE-PROD. FARMACÊUTICOS, LDA.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8706.8
-      },
-      {
-        "nif": "500220913",
-        "name": "BIAL PORTELA COMPANHIA SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 625.51
+        ]
       }
     ]
   }

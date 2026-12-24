@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5641,
   "name": "Adriano Rafael de Sousa Moreira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5641/declaracoes",
@@ -28,6 +28,21 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "509134750",
+      "displayName": "Adriano Rafael Moreira & Associados, Sociedade de Advogados",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 6942,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "503436909",
       "displayName": "Orbis Terra, Lda",
       "links": [
@@ -36,7 +51,6 @@
           "declarationId": 6942,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 450000,
           "declarationYear": 2025
         }
       ],
@@ -52,23 +66,6 @@
           "declarationId": 6942,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "509134750",
-      "displayName": "Adriano Rafael Moreira & Associados, Sociedade de Advogados",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 6942,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 350000,
           "declarationYear": 2025
         }
       ],
@@ -76,10 +73,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

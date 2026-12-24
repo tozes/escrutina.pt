@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "671001116",
   "name": "Serviços de Ação Social da Universidade da Madeira",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 10448.12
       },
@@ -49,14 +43,28 @@
         "nif": "500674205",
         "name": "Rádio Popular - Electrodomésticos, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 499.96
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500674205",
+        "holders": [
           {
             "holderId": 5630,
             "name": "Luís Filipe Montenegro Cardoso de Morais Esteves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 499.96
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

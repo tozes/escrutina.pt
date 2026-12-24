@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512044023",
   "name": "Município da Praia da Vitória",
   "lifetime": {
@@ -71,20 +71,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 513237.4
       },
@@ -92,12 +78,6 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 337920.91
       },
@@ -105,20 +85,6 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 1806,
-            "name": "Nuno Miguel Martins Rondão Moita da Costa"
-          },
-          {
-            "holderId": 5498,
-            "name": "Paulo Martins de Almeida"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 239731
       },
@@ -126,12 +92,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 140629.79
       },
@@ -139,12 +99,6 @@
         "nif": "502503661",
         "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 65000
       },
@@ -152,24 +106,6 @@
         "nif": "509620515",
         "name": "Teramb-Empresa Municipal de Gestão e Valorização Ambiental da Ilha Terceira, EM",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 358,
-            "name": "Ricky Joe Baptista"
-          },
-          {
-            "holderId": 3600,
-            "name": "Paulo Alexandre Silva Lima"
-          },
-          {
-            "holderId": 3610,
-            "name": "Sónia Alexandra Valadão da Silva"
-          },
-          {
-            "holderId": 4124,
-            "name": "José Gabriel do Álamo de Meneses"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 30000
       },
@@ -177,12 +113,6 @@
         "nif": "510455018",
         "name": "ASSOCIAÇÃO PARA CIÊNCIA E DESENV.DOS AÇORES",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4347,
-            "name": "António Félix Flores Rodrigues"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 25000
       },
@@ -190,16 +120,6 @@
         "nif": "504193279",
         "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19980
       },
@@ -207,7 +127,28 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 13179
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12625.68
+      },
+      {
+        "nif": "512047707",
+        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12445
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -240,28 +181,124 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13179
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
+          {
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 1806,
+            "name": "Nuno Miguel Martins Rondão Moita da Costa"
+          },
+          {
+            "holderId": 5498,
+            "name": "Paulo Martins de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12625.68
+        ]
+      },
+      {
+        "nif": "509620515",
+        "holders": [
+          {
+            "holderId": 358,
+            "name": "Ricky Joe Baptista"
+          },
+          {
+            "holderId": 3600,
+            "name": "Paulo Alexandre Silva Lima"
+          },
+          {
+            "holderId": 3610,
+            "name": "Sónia Alexandra Valadão da Silva"
+          },
+          {
+            "holderId": 4124,
+            "name": "José Gabriel do Álamo de Meneses"
+          }
+        ]
+      },
+      {
+        "nif": "510455018",
+        "holders": [
+          {
+            "holderId": 4347,
+            "name": "António Félix Flores Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
       },
       {
         "nif": "512047707",
-        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -274,9 +311,7 @@
             "holderId": 6965,
             "name": "João Carlos Santos Correia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12445
+        ]
       }
     ]
   }

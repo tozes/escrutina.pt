@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9530,
   "name": "Joaquim Manuel Umbelino Ramalho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9530/declaracoes",
@@ -19,6 +19,22 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "515582530",
+      "displayName": "ASSOCIAÇÃO- SONS DA CONCERTINA DE ALBEIRA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9338,
+          "ongoing": true,
+          "declaredRole": "PRESIDENTE DA ASSOCIAÇÃO",
+          "declaredStartDate": "2019-07-22T16:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "510832822",
       "displayName": "JUNTA DE FREGUESIA DE ALVERCA DA BEIRA/BOUÇA COVA",
       "canonicalName": "Freguesia de Alverca da Beira / Bouça Cova",
@@ -34,28 +50,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "515582530",
-      "displayName": "ASSOCIAÇÃO- SONS DA CONCERTINA DE ALBEIRA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9338,
-          "ongoing": true,
-          "declaredRole": "PRESIDENTE DA ASSOCIAÇÃO",
-          "declaredStartDate": "2019-07-22T16:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

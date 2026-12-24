@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2195,
   "name": "Marco André dos Santos Martins Lopes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2195/declaracoes",
@@ -46,78 +46,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501394192",
-      "displayName": "Lipor – Serviço Intermunicipalizado de Gestão de Resíduos do",
-      "canonicalName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12751,
-          "ongoing": false,
-          "declaredRole": "Presidente da Mesa da Asssembleia Intermunicipal",
-          "declaredStartDate": "2017-10-31T00:00:00Z",
-          "declaredEndDate": "2025-01-31T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5085,
-          "ongoing": false,
-          "declaredRole": "Presidente da Mesa da Asssembleia Intermunicipal",
-          "declaredStartDate": "2017-10-31T00:00:00Z",
-          "declaredEndDate": "2025-01-31T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5084,
-          "ongoing": false,
-          "declaredRole": "Presidente da Mesa da Asssembleia Intermunicipal",
-          "declaredStartDate": "2017-10-31T00:00:00Z",
-          "declaredEndDate": "2025-01-31T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4719,
-          "ongoing": false,
-          "declaredRole": "Presidente da Mesa da Asssembleia Intermunicipal",
-          "declaredStartDate": "2017-10-31T00:00:00Z",
-          "declaredEndDate": "2025-01-31T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 40000,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 40000,
-        "distinctBuyers": 2,
-        "firstYear": 2024,
-        "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 15000,
-        "byYear": [
-          [
-            2024,
-            1,
-            15000
-          ],
-          [
-            2025,
-            1,
-            19000
-          ],
-          [
-            2026,
-            1,
-            6000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "501627413",
       "displayName": "Associação Nacional de Municipios Portugueses",
       "canonicalName": "ANMP - Associação Nacional de Municípios Portugueses",
@@ -162,24 +90,79 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 18991.78,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6159.17,
-        "distinctBuyers": 2,
         "firstYear": 2018,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 6159.17,
         "byYear": [
           [
             2018,
-            1,
-            6159.17
+            1
           ],
           [
             2025,
-            2,
-            12832.61
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501394192",
+      "displayName": "Lipor – Serviço Intermunicipalizado de Gestão de Resíduos do",
+      "canonicalName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12751,
+          "ongoing": false,
+          "declaredRole": "Presidente da Mesa da Asssembleia Intermunicipal",
+          "declaredStartDate": "2017-10-31T00:00:00Z",
+          "declaredEndDate": "2025-01-31T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5085,
+          "ongoing": false,
+          "declaredRole": "Presidente da Mesa da Asssembleia Intermunicipal",
+          "declaredStartDate": "2017-10-31T00:00:00Z",
+          "declaredEndDate": "2025-01-31T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5084,
+          "ongoing": false,
+          "declaredRole": "Presidente da Mesa da Asssembleia Intermunicipal",
+          "declaredStartDate": "2017-10-31T00:00:00Z",
+          "declaredEndDate": "2025-01-31T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4719,
+          "ongoing": false,
+          "declaredRole": "Presidente da Mesa da Asssembleia Intermunicipal",
+          "declaredStartDate": "2017-10-31T00:00:00Z",
+          "declaredEndDate": "2025-01-31T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2024,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2024,
+            1
+          ],
+          [
+            2025,
+            1
+          ],
+          [
+            2026,
+            1
           ]
         ]
       }
@@ -230,10 +213,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 58991.78
+    "companiesWithContracts": 2
   }
 }

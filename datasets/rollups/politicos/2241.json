@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2241,
   "name": "João Gomes Luís",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2241/declaracoes",
@@ -18,6 +18,29 @@
   "mostRecentDeclarationId": 11353,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "517405849",
+      "displayName": "Ajuizadabelha Unipessoal Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11353,
+          "ongoing": true,
+          "declaredRole": "Sócio Gerente",
+          "declaredStartDate": "2023-03-07T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 11353,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
     {
       "nif": "511236638",
       "displayName": "Junta de Freguesia da Ilha",
@@ -50,36 +73,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "517405849",
-      "displayName": "Ajuizadabelha Unipessoal Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11353,
-          "ongoing": true,
-          "declaredRole": "Sócio Gerente",
-          "declaredStartDate": "2023-03-07T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 11353,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 300000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

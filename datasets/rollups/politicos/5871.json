@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5871,
   "name": "Eva Luna Brás Pinho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5871/declaracoes",
@@ -79,135 +79,6 @@
   },
   "companies": [
     {
-      "nif": "502529750",
-      "displayName": "TVI – Televisão Independente, SA",
-      "canonicalName": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14596,
-          "ongoing": true,
-          "declaredRole": "Comentadora",
-          "declaredStartDate": "2025-02-14T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14345,
-          "ongoing": false,
-          "declaredRole": "Comentadora",
-          "declaredStartDate": "2025-02-14T00:00:00Z",
-          "declaredEndDate": "2025-12-31T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6724,
-          "ongoing": true,
-          "declaredRole": "Comentadora",
-          "declaredStartDate": "2025-02-14T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4567,
-          "ongoing": true,
-          "declaredRole": "Comentadora",
-          "declaredStartDate": "2025-02-14T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 173,
-        "totalValueEUR": 14947042.69,
-        "ajusteDiretoCount": 147,
-        "ajusteDiretoValueEUR": 4011013.27,
-        "distinctBuyers": 91,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 38,
-        "duringLinkValueEUR": 8160233.96,
-        "byYear": [
-          [
-            2012,
-            5,
-            230480.51
-          ],
-          [
-            2013,
-            8,
-            360625.89
-          ],
-          [
-            2014,
-            3,
-            70829.62
-          ],
-          [
-            2015,
-            7,
-            107285.27
-          ],
-          [
-            2016,
-            7,
-            268467.27
-          ],
-          [
-            2017,
-            13,
-            465854.6
-          ],
-          [
-            2018,
-            16,
-            320993.4
-          ],
-          [
-            2019,
-            17,
-            354063.33
-          ],
-          [
-            2020,
-            14,
-            492979.75
-          ],
-          [
-            2021,
-            6,
-            217551.15
-          ],
-          [
-            2022,
-            10,
-            301430.47
-          ],
-          [
-            2023,
-            15,
-            534464.33
-          ],
-          [
-            2024,
-            14,
-            3061783.14
-          ],
-          [
-            2025,
-            19,
-            3578126.06
-          ],
-          [
-            2026,
-            19,
-            4582107.9
-          ]
-        ]
-      }
-    },
-    {
       "nif": "503095303",
       "displayName": "Morais Leitão, Galvão Teles, Soares da Silva e Associados",
       "canonicalName": "Morais Leitão, Galvão Teles, Soares da Silva",
@@ -261,89 +132,176 @@
       "tier": "C",
       "exposure": {
         "contractCount": 324,
-        "totalValueEUR": 13756202.93,
-        "ajusteDiretoCount": 294,
-        "ajusteDiretoValueEUR": 12443792.94,
-        "distinctBuyers": 128,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 46,
-        "duringLinkValueEUR": 2507665.76,
         "byYear": [
           [
             2012,
-            6,
-            179783.24
+            6
           ],
           [
             2013,
-            12,
-            835457.77
+            12
           ],
           [
             2014,
-            14,
-            566796.35
+            14
           ],
           [
             2015,
-            13,
-            817886
+            13
           ],
           [
             2016,
-            16,
-            813120
+            16
           ],
           [
             2017,
-            14,
-            778720
+            14
           ],
           [
             2018,
-            20,
-            605390
+            20
           ],
           [
             2019,
-            30,
-            1147797.6
+            30
           ],
           [
             2020,
-            35,
-            1032123
+            35
           ],
           [
             2021,
-            35,
-            1130114.22
+            35
           ],
           [
             2022,
-            30,
-            1207475
+            30
           ],
           [
             2023,
-            29,
-            1497740.76
+            29
           ],
           [
             2024,
-            20,
-            1099209
+            20
           ],
           [
             2025,
-            31,
-            1280850
+            31
           ],
           [
             2026,
-            19,
-            763739.99
+            19
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "502529750",
+      "displayName": "TVI – Televisão Independente, SA",
+      "canonicalName": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14596,
+          "ongoing": true,
+          "declaredRole": "Comentadora",
+          "declaredStartDate": "2025-02-14T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14345,
+          "ongoing": false,
+          "declaredRole": "Comentadora",
+          "declaredStartDate": "2025-02-14T00:00:00Z",
+          "declaredEndDate": "2025-12-31T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6724,
+          "ongoing": true,
+          "declaredRole": "Comentadora",
+          "declaredStartDate": "2025-02-14T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4567,
+          "ongoing": true,
+          "declaredRole": "Comentadora",
+          "declaredStartDate": "2025-02-14T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 173,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2012,
+            5
+          ],
+          [
+            2013,
+            8
+          ],
+          [
+            2014,
+            3
+          ],
+          [
+            2015,
+            7
+          ],
+          [
+            2016,
+            7
+          ],
+          [
+            2017,
+            13
+          ],
+          [
+            2018,
+            16
+          ],
+          [
+            2019,
+            17
+          ],
+          [
+            2020,
+            14
+          ],
+          [
+            2021,
+            6
+          ],
+          [
+            2022,
+            10
+          ],
+          [
+            2023,
+            15
+          ],
+          [
+            2024,
+            14
+          ],
+          [
+            2025,
+            19
+          ],
+          [
+            2026,
+            19
           ]
         ]
       }
@@ -421,33 +379,23 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 573739,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 67665,
-        "distinctBuyers": 4,
         "firstYear": 2020,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 30000,
         "byYear": [
           [
             2020,
-            3,
-            543739
+            3
           ],
           [
             2025,
-            1,
-            30000
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 29276984.62
+    "companiesWithContracts": 3
   }
 }

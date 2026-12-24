@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508208416",
   "name": "IFCTS - Instituto de Formação para o Comércio, Turismo e Serviços, C. R. L.",
   "lifetime": {
@@ -21,12 +21,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 577.84
       },
@@ -34,7 +28,23 @@
         "nif": "504807692",
         "name": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 552
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504807692",
+        "holders": [
           {
             "holderId": 3666,
             "name": "Rui Manuel de Sá Morais"
@@ -43,9 +53,7 @@
             "holderId": 7516,
             "name": "Alexandra Suzana Abreu de Faria Carvalho Röger"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 552
+        ]
       }
     ]
   }

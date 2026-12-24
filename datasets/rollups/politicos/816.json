@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 816,
   "name": "Álvaro José Monteiro Benjamim",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-816/declaracoes",
@@ -19,50 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "515163937",
-      "displayName": "S.B.A Metalúrgica, Lda.",
-      "canonicalName": "S.B.A. METALÚRGICA, LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 8765,
-          "ongoing": true,
-          "declaredSharePercent": 0.33,
-          "declaredSocialValueEUR": 165000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 102887.3,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 31498,
-        "distinctBuyers": 1,
-        "firstYear": 2020,
-        "lastYear": 2022,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 102887.3,
-        "byYear": [
-          [
-            2020,
-            1,
-            71389.3
-          ],
-          [
-            2021,
-            1,
-            11538
-          ],
-          [
-            2022,
-            1,
-            19960
-          ]
-        ]
-      }
-    },
-    {
       "nif": "501553045",
       "displayName": "Viveiros VitiOeste de Horto-Poense, S.A.",
       "canonicalName": "VIVEIROS VITIOESTE DE HORTO POENSE - SOCIEDADE AGRÍCOLA, S.A.",
@@ -79,34 +35,24 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 57285,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 38462,
-        "distinctBuyers": 6,
         "firstYear": 2018,
         "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 57285,
         "byYear": [
           [
             2018,
-            2,
-            6154
+            2
           ],
           [
             2021,
-            2,
-            14032
+            2
           ],
           [
             2023,
-            2,
-            19041
+            2
           ],
           [
             2026,
-            1,
-            18058
+            1
           ]
         ]
       }
@@ -128,34 +74,58 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 38976.6,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 38976.6,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2016,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            9744.15
+            1
           ],
           [
             2014,
-            1,
-            9744.15
+            1
           ],
           [
             2015,
-            1,
-            9744.15
+            1
           ],
           [
             2016,
-            1,
-            9744.15
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "515163937",
+      "displayName": "S.B.A Metalúrgica, Lda.",
+      "canonicalName": "S.B.A. METALÚRGICA, LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 8765,
+          "ongoing": true,
+          "declaredSharePercent": 0.33,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2020,
+        "lastYear": 2022,
+        "byYear": [
+          [
+            2020,
+            1
+          ],
+          [
+            2021,
+            1
+          ],
+          [
+            2022,
+            1
           ]
         ]
       }
@@ -178,10 +148,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 199148.9
+    "companiesWithContracts": 3
   }
 }

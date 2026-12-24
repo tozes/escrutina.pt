@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512013322",
   "name": "Lotaçor - Serviço de Lotas dos Açores, SA",
   "lifetime": {
@@ -61,20 +61,6 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 589858.8
       },
@@ -82,12 +68,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 390874.85
       },
@@ -95,12 +75,6 @@
         "nif": "512022798",
         "name": "José de Simas Moniz & Filhos, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2235,
-            "name": "António José Pacheco Dutra"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 25788
       },
@@ -108,7 +82,14 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 21450
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -121,9 +102,42 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21450
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "512022798",
+        "holders": [
+          {
+            "holderId": 2235,
+            "name": "António José Pacheco Dutra"
+          }
+        ]
       }
     ]
   }

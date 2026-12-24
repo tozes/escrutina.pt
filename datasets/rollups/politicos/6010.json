@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6010,
   "name": "Silvério Rodrigues Regalado",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6010/declaracoes",
@@ -70,68 +70,6 @@
   },
   "companies": [
     {
-      "nif": "513606181",
-      "displayName": "Águas do Centro Litoral",
-      "canonicalName": "Águas do Centro Litoral, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7100,
-          "ongoing": false,
-          "declaredRole": "Administrador Não Executivo",
-          "declaredStartDate": "2015-06-29T23:00:00Z",
-          "declaredEndDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5383,
-          "ongoing": false,
-          "declaredRole": "Administrador Não Executivo",
-          "declaredStartDate": "2015-06-29T23:00:00Z",
-          "declaredEndDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4948,
-          "ongoing": false,
-          "declaredRole": "Administrador Não Executivo",
-          "declaredStartDate": "2015-06-29T23:00:00Z",
-          "declaredEndDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2581,
-          "ongoing": false,
-          "declaredRole": "Administrador Não Executivo",
-          "declaredStartDate": "2015-06-29T23:00:00Z",
-          "declaredEndDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 32314235.98,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2025,
-            3,
-            32314235.98
-          ]
-        ]
-      }
-    },
-    {
       "nif": "509107630",
       "displayName": "Águas da Região de Aveiro",
       "canonicalName": "AdRA - Águas da Região de Aveiro, SA",
@@ -176,54 +114,95 @@
       "tier": "B",
       "exposure": {
         "contractCount": 19,
-        "totalValueEUR": 1420486.64,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 128579.8,
-        "distinctBuyers": 8,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 28055.86,
         "byYear": [
           [
             2012,
-            1,
-            21226.42
+            1
           ],
           [
             2013,
-            3,
-            75797.52
+            3
           ],
           [
             2014,
-            1,
-            15095.09
+            1
           ],
           [
             2019,
-            1,
-            12000
+            1
           ],
           [
             2021,
-            3,
-            960.77
+            3
           ],
           [
             2024,
-            3,
-            314221.46
+            3
           ],
           [
             2025,
-            3,
-            158474.73
+            3
           ],
           [
             2026,
-            4,
-            822710.65
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "513606181",
+      "displayName": "Águas do Centro Litoral",
+      "canonicalName": "Águas do Centro Litoral, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7100,
+          "ongoing": false,
+          "declaredRole": "Administrador Não Executivo",
+          "declaredStartDate": "2015-06-29T23:00:00Z",
+          "declaredEndDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5383,
+          "ongoing": false,
+          "declaredRole": "Administrador Não Executivo",
+          "declaredStartDate": "2015-06-29T23:00:00Z",
+          "declaredEndDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4948,
+          "ongoing": false,
+          "declaredRole": "Administrador Não Executivo",
+          "declaredStartDate": "2015-06-29T23:00:00Z",
+          "declaredEndDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2581,
+          "ongoing": false,
+          "declaredRole": "Administrador Não Executivo",
+          "declaredStartDate": "2015-06-29T23:00:00Z",
+          "declaredEndDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2025,
+            3
           ]
         ]
       }
@@ -344,10 +323,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 33734722.62
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502736208",
   "name": "Faculdade de Direito da Universidade de Lisboa",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 269417.05
       },
@@ -84,12 +78,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 164360.65
       },
@@ -97,12 +85,6 @@
         "nif": "500920869",
         "name": "Associação Académica da Faculdade de Direito da Universidade Lis",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5632,
-            "name": "Maria do Rosário Valente Rebelo Pinto Palma Ramalho"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 125000
       },
@@ -110,12 +92,6 @@
         "nif": "508602289",
         "name": "Wonderlevel Partners, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6216,
-            "name": "João Manuel Varandas Fernandes"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 123071.55
       },
@@ -123,28 +99,6 @@
         "nif": "506512495",
         "name": "Instituto de Ciências Juridico-Políticas",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1355,
-            "name": "Ana Cristina Raposo Freire Bordalo Ramos Preto"
-          },
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 5525,
-            "name": "Ana Raquel Gonçalves Moniz"
-          },
-          {
-            "holderId": 6448,
-            "name": "Paulo Jorge Nogueira da Costa"
-          },
-          {
-            "holderId": 7276,
-            "name": "Maria José Reis Rangel de Mesquita"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 60875
       },
@@ -152,12 +106,6 @@
         "nif": "500247480",
         "name": "Siemens, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 59095.38
       },
@@ -165,12 +113,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 48461.65
       },
@@ -178,16 +120,6 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 47988
       },
@@ -195,12 +127,6 @@
         "nif": "501313672",
         "name": "ISPA, Crl.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5674,
-            "name": "Pedro Tiago Dantas Machado da Cunha"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 29045
       },
@@ -208,32 +134,6 @@
         "nif": "501263888",
         "name": "Edições Almedina, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3716,
-            "name": "Cátia Filipa Carreiro Sousa"
-          },
-          {
-            "holderId": 5525,
-            "name": "Ana Raquel Gonçalves Moniz"
-          },
-          {
-            "holderId": 5632,
-            "name": "Maria do Rosário Valente Rebelo Pinto Palma Ramalho"
-          },
-          {
-            "holderId": 5653,
-            "name": "Maria da Graça Martins da Silva Carvalho"
-          },
-          {
-            "holderId": 6877,
-            "name": "Susana Maria Aires de Sousa"
-          },
-          {
-            "holderId": 11001,
-            "name": "Ana Sofia Fadigas Barraca"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 18777.38
       },
@@ -241,7 +141,28 @@
         "nif": "500051070",
         "name": "Município de Lisboa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 16197.48
+      },
+      {
+        "nif": "503009482",
+        "name": "Abreu & Associados – Sociedade de Advogados, SP, RL",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12500
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1.43
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500051070",
+        "holders": [
           {
             "holderId": 174,
             "name": "Pedro Miguel Tadeu Costa"
@@ -458,28 +379,38 @@
             "holderId": 12476,
             "name": "Gabriela Maria Chico de Cardoso Seara"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16197.48
+        ]
       },
       {
-        "nif": "503009482",
-        "name": "Abreu & Associados – Sociedade de Advogados, SP, RL",
-        "tier": "C",
-        "politicians": [
+        "nif": "500247480",
+        "holders": [
           {
-            "holderId": 5645,
-            "name": "Manuel Castro de Almeida"
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12500
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500920869",
+        "holders": [
+          {
+            "holderId": 5632,
+            "name": "Maria do Rosário Valente Rebelo Pinto Palma Ramalho"
+          }
+        ]
       },
       {
         "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -492,9 +423,119 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1.43
+        ]
+      },
+      {
+        "nif": "501263888",
+        "holders": [
+          {
+            "holderId": 3716,
+            "name": "Cátia Filipa Carreiro Sousa"
+          },
+          {
+            "holderId": 5525,
+            "name": "Ana Raquel Gonçalves Moniz"
+          },
+          {
+            "holderId": 5632,
+            "name": "Maria do Rosário Valente Rebelo Pinto Palma Ramalho"
+          },
+          {
+            "holderId": 5653,
+            "name": "Maria da Graça Martins da Silva Carvalho"
+          },
+          {
+            "holderId": 6877,
+            "name": "Susana Maria Aires de Sousa"
+          },
+          {
+            "holderId": 11001,
+            "name": "Ana Sofia Fadigas Barraca"
+          }
+        ]
+      },
+      {
+        "nif": "501313672",
+        "holders": [
+          {
+            "holderId": 5674,
+            "name": "Pedro Tiago Dantas Machado da Cunha"
+          }
+        ]
+      },
+      {
+        "nif": "503009482",
+        "holders": [
+          {
+            "holderId": 5645,
+            "name": "Manuel Castro de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506512495",
+        "holders": [
+          {
+            "holderId": 1355,
+            "name": "Ana Cristina Raposo Freire Bordalo Ramos Preto"
+          },
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 5525,
+            "name": "Ana Raquel Gonçalves Moniz"
+          },
+          {
+            "holderId": 6448,
+            "name": "Paulo Jorge Nogueira da Costa"
+          },
+          {
+            "holderId": 7276,
+            "name": "Maria José Reis Rangel de Mesquita"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "508602289",
+        "holders": [
+          {
+            "holderId": 6216,
+            "name": "João Manuel Varandas Fernandes"
+          }
+        ]
       }
     ]
   }

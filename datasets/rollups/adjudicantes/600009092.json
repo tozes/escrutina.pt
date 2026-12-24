@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600009092",
   "name": "Tribunal da Relação de Évora",
   "lifetime": {
@@ -61,7 +61,35 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 231000
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 9,
+        "totalValueEUR": 172497.21
+      },
+      {
+        "nif": "508569974",
+        "name": "COPS - Companhia Operacional de Segurança, Lda.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 138221.76
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 950.72
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -86,48 +114,34 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 231000
+        ]
       },
       {
         "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9839,
             "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 172497.21
-      },
-      {
-        "nif": "508569974",
-        "name": "COPS - Companhia Operacional de Segurança, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 138221.76
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 950.72
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
       }
     ]
   }

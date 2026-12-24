@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504443127",
   "name": "Coopetape - Cooperativa de Ensino, CRL",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "508041414",
         "name": "Mário Sá – Arquitetos, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1551,
-            "name": "Mário Brito de Sá"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19542
       },
@@ -39,7 +33,23 @@
         "nif": "508371309",
         "name": "Leya, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 19037.19
+      }
+    ],
+    "holders": [
+      {
+        "nif": "508041414",
+        "holders": [
+          {
+            "holderId": 1551,
+            "name": "Mário Brito de Sá"
+          }
+        ]
+      },
+      {
+        "nif": "508371309",
+        "holders": [
           {
             "holderId": 5915,
             "name": "José António Ribeiro de Carvalho"
@@ -48,9 +58,7 @@
             "holderId": 6791,
             "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 19037.19
+        ]
       }
     ]
   }

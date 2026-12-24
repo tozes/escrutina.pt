@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11405,
   "name": "José Manuel Mendes Batista Sancho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11405/declaracoes",
@@ -18,22 +18,6 @@
   "mostRecentDeclarationId": 12196,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "217812724",
-      "displayName": "José Manuel Mendes Batista Sancho",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12196,
-          "ongoing": true,
-          "declaredRole": "trabalhador independente",
-          "declaredStartDate": "2016-08-30T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
     {
       "nif": "503074888",
       "displayName": "Associação Desportiva de Rio Torto",
@@ -65,12 +49,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "217812724",
+      "displayName": "José Manuel Mendes Batista Sancho",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12196,
+          "ongoing": true,
+          "declaredRole": "trabalhador independente",
+          "declaredStartDate": "2016-08-30T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

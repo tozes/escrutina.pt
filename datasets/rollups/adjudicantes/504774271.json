@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504774271",
   "name": "MINHA TERRA - Federação Portuguesa de Associações de Desenvolvimento Local",
   "lifetime": {
@@ -36,24 +36,6 @@
         "nif": "503024554",
         "name": "Rádio Noticias, Produções e Publicidade, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4979,
-            "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
-          },
-          {
-            "holderId": 5115,
-            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
-          },
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 5646,
-            "name": "Pedro Miguel de Azeredo Duarte"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 46800
       },
@@ -61,7 +43,28 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 25000
+      },
+      {
+        "nif": "501345361",
+        "name": "Universidade de Trás-os-Montes e Alto Douro",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 15950
+      },
+      {
+        "nif": "502183772",
+        "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -74,15 +77,11 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25000
+        ]
       },
       {
         "nif": "501345361",
-        "name": "Universidade de Trás-os-Montes e Alto Douro",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3707,
             "name": "Emídio Ferreira dos Santos Gomes"
@@ -119,22 +118,37 @@
             "holderId": 12517,
             "name": "João Manuel Pereira Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15950
+        ]
       },
       {
         "nif": "502183772",
-        "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6766,
             "name": "Ricardo Gonçalves Ribeiro Gonçalves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000
+        ]
+      },
+      {
+        "nif": "503024554",
+        "holders": [
+          {
+            "holderId": 4979,
+            "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
+          },
+          {
+            "holderId": 5115,
+            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
+          },
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 5646,
+            "name": "Pedro Miguel de Azeredo Duarte"
+          }
+        ]
       }
     ]
   }

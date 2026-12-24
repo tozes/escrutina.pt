@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10988,
   "name": "António José Santiago de Freitas",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10988/declaracoes",
@@ -19,6 +19,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "513180966",
+      "displayName": "Efacec Power Systems SGPS,SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13020,
+          "ongoing": false,
+          "declaredRole": "Conselho Fiscal",
+          "declaredStartDate": "2020-10-08T23:00:00Z",
+          "declaredEndDate": "2023-10-31T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "502135310",
       "displayName": "Montedor I Consultores Lda",
       "links": [
@@ -35,7 +52,6 @@
           "declarationId": 13020,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2026
         }
       ],
@@ -57,29 +73,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "513180966",
-      "displayName": "Efacec Power Systems SGPS,SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13020,
-          "ongoing": false,
-          "declaredRole": "Conselho Fiscal",
-          "declaredStartDate": "2020-10-08T23:00:00Z",
-          "declaredEndDate": "2023-10-31T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

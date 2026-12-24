@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8290,
   "name": "Joaquim Pedro Formigal Cardoso da Costa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8290/declaracoes",
@@ -37,64 +37,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "509435785",
-      "displayName": "Pragma, sociedade de advogados",
-      "canonicalName": "PRAGMA - SOCIEDADE DE ADVOGADOS, SP, R.L.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14573,
-          "ongoing": false,
-          "declaredRole": "of counsel (advogado)",
-          "declaredStartDate": "2023-12-01T00:00:00Z",
-          "declaredEndDate": "2024-12-06T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14555,
-          "ongoing": false,
-          "declaredRole": "of counsel (advogado)",
-          "declaredStartDate": "2023-12-01T00:00:00Z",
-          "declaredEndDate": "2024-12-06T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7157,
-          "ongoing": false,
-          "declaredRole": "of counsel (advogado)",
-          "declaredStartDate": "2023-12-01T00:00:00Z",
-          "declaredEndDate": "2024-12-05T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 355000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 340000,
-        "distinctBuyers": 2,
-        "firstYear": 2016,
-        "lastYear": 2022,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2016,
-            1,
-            340000
-          ],
-          [
-            2022,
-            1,
-            15000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "600084779",
       "displayName": "Centro de Estudos Fiscais, Aut Tributária, Min Finanças",
       "canonicalName": "AUTORIDADE TRIBUTARIA ADUANEIRA",
@@ -130,64 +72,48 @@
       "tier": "C",
       "exposure": {
         "contractCount": 20,
-        "totalValueEUR": 143387.63,
-        "ajusteDiretoCount": 20,
-        "ajusteDiretoValueEUR": 143387.63,
-        "distinctBuyers": 4,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 18,
-        "duringLinkValueEUR": 48859.43,
         "byYear": [
           [
             2014,
-            3,
-            535.79
+            3
           ],
           [
             2015,
-            4,
-            530.04
+            4
           ],
           [
             2016,
-            3,
-            511.55
+            3
           ],
           [
             2017,
-            3,
-            544.59
+            3
           ],
           [
             2018,
-            2,
-            550
+            2
           ],
           [
             2019,
-            1,
-            37.74
+            1
           ],
           [
             2023,
-            1,
-            264
+            1
           ],
           [
             2024,
-            1,
-            45885.72
+            1
           ],
           [
             2025,
-            1,
-            45888.33
+            1
           ],
           [
             2026,
-            1,
-            48639.87
+            1
           ]
         ]
       }
@@ -210,39 +136,78 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 51664,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 29539,
-        "distinctBuyers": 7,
         "firstYear": 2015,
         "lastYear": 2025,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 23139,
         "byYear": [
           [
             2015,
-            2,
-            14326
+            2
           ],
           [
             2016,
-            1,
-            6760
+            1
           ],
           [
             2017,
-            1,
-            2053
+            1
           ],
           [
             2023,
-            1,
-            6400
+            1
           ],
           [
             2025,
-            2,
-            22125
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "509435785",
+      "displayName": "Pragma, sociedade de advogados",
+      "canonicalName": "PRAGMA - SOCIEDADE DE ADVOGADOS, SP, R.L.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14573,
+          "ongoing": false,
+          "declaredRole": "of counsel (advogado)",
+          "declaredStartDate": "2023-12-01T00:00:00Z",
+          "declaredEndDate": "2024-12-06T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14555,
+          "ongoing": false,
+          "declaredRole": "of counsel (advogado)",
+          "declaredStartDate": "2023-12-01T00:00:00Z",
+          "declaredEndDate": "2024-12-06T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7157,
+          "ongoing": false,
+          "declaredRole": "of counsel (advogado)",
+          "declaredStartDate": "2023-12-01T00:00:00Z",
+          "declaredEndDate": "2024-12-05T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2016,
+        "lastYear": 2022,
+        "byYear": [
+          [
+            2016,
+            1
+          ],
+          [
+            2022,
+            1
           ]
         ]
       }
@@ -284,24 +249,6 @@
       "exposure": null
     },
     {
-      "nif": "600018954",
-      "displayName": "Provedoria de Justiça",
-      "canonicalName": "Provedoria de Justiça",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7157,
-          "ongoing": false,
-          "declaredRole": "Provedor-Adjunto",
-          "declaredStartDate": "2017-12-01T00:00:00Z",
-          "declaredEndDate": "2022-01-31T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600087212",
       "displayName": "CEJURE - Centro Jurídico do Estado",
       "canonicalName": "Centro Jurídico do Estado",
@@ -318,12 +265,28 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "600018954",
+      "displayName": "Provedoria de Justiça",
+      "canonicalName": "Provedoria de Justiça",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7157,
+          "ongoing": false,
+          "declaredRole": "Provedor-Adjunto",
+          "declaredStartDate": "2017-12-01T00:00:00Z",
+          "declaredEndDate": "2022-01-31T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 550051.63
+    "companiesWithContracts": 3
   }
 }

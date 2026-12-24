@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "515511579",
   "name": "Casa do Pessoal da CMA/SMAS",
   "lifetime": {
@@ -31,7 +31,14 @@
         "nif": "500122237",
         "name": "Fundação INATEL",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 108586.65
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500122237",
+        "holders": [
           {
             "holderId": 866,
             "name": "Armindo Manuel Costa Vilas Boas"
@@ -44,9 +51,7 @@
             "holderId": 9859,
             "name": "Paulo Alexandre Ribeiro Sabino"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 108586.65
+        ]
       }
     ]
   }

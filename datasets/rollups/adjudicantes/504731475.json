@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504731475",
   "name": "EsproMinho - Escola Profissional do Minho, Lda",
   "lifetime": {
@@ -31,7 +31,35 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 61447.7
+      },
+      {
+        "nif": "502095857",
+        "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10539
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 6157.2
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1305
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -44,41 +72,20 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 61447.7
+        ]
       },
       {
         "nif": "502095857",
-        "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11565,
             "name": "Ricardo Filipe Carvalho de Figueiredo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10539
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 6157.2
+        ]
       },
       {
         "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -91,9 +98,16 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1305
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

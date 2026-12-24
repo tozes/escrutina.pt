@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8487,
   "name": "Alexandre Manuel Gomes Sousa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8487/declaracoes",
@@ -35,22 +35,47 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 8376,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 8376,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 8376,
         "byYear": [
           [
             2025,
-            1,
-            8376
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "516928180",
+      "displayName": "Aventuras Nauticas LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8772,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2022-04-28T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "514008431",
+      "displayName": "Follow UP",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8772,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2016-07-14T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "513056068",
@@ -83,44 +108,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "514008431",
-      "displayName": "Follow UP",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8772,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2016-07-14T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "516928180",
-      "displayName": "Aventuras Nauticas LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8772,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2022-04-28T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 8376
+    "companiesWithContracts": 1
   }
 }

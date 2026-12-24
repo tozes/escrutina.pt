@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4834,
   "name": "Elsa Marlene da Costa Castro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4834/declaracoes",
@@ -18,6 +18,23 @@
   "mostRecentDeclarationId": 4832,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "510584039",
+      "displayName": "AADD - Associação de Atletas de Dança Desportiva",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4832,
+          "ongoing": false,
+          "declaredRole": "Vogal da Direção",
+          "declaredStartDate": "2021-12-01T00:00:00Z",
+          "declaredEndDate": "2024-12-15T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
     {
       "nif": "504669788",
       "displayName": "ENSILIS - Educação e Formação, Lda (Universidade Europeia)",
@@ -51,29 +68,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "510584039",
-      "displayName": "AADD - Associação de Atletas de Dança Desportiva",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4832,
-          "ongoing": false,
-          "declaredRole": "Vogal da Direção",
-          "declaredStartDate": "2021-12-01T00:00:00Z",
-          "declaredEndDate": "2024-12-15T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600080315",
   "name": "Agrupamento de Escolas Dr. Mário Fonseca, Lousada",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "503785814",
         "name": "Consultâmega - Consultoria e Formação, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 3178,
-            "name": "José Luís Gaspar Jorge"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 30960
       },
@@ -69,12 +63,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 30214.33
       },
@@ -82,7 +70,14 @@
         "nif": "502141999",
         "name": "Domingos Teixeira & Ca, Lda",
         "tier": "A",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 12254.67
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502141999",
+        "holders": [
           {
             "holderId": 2859,
             "name": "Inácio Manuel da Mota Oliveira"
@@ -95,9 +90,25 @@
             "holderId": 11215,
             "name": "Miguel Fernando Cunha Teixeira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 12254.67
+        ]
+      },
+      {
+        "nif": "503785814",
+        "holders": [
+          {
+            "holderId": 3178,
+            "name": "José Luís Gaspar Jorge"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

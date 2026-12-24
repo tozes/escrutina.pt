@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1137,
   "name": "José Manuel Félix de Lemos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1137/declaracoes",
@@ -36,40 +36,6 @@
       "exposure": null
     },
     {
-      "nif": "505161974",
-      "displayName": "Município de Meda",
-      "canonicalName": "Município de Mêda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11550,
-          "ongoing": true,
-          "declaredRole": "Técnico Superior",
-          "declaredStartDate": "2001-07-10T14:47:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "510837867",
-      "displayName": "Junta de freguesia de Mêda, Outeiro de Gatos e Fonte ...",
-      "canonicalName": "Freguesia de Mêda, Outeiro de Gatos e Fonte Longa",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11550,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2021-09-26T14:48:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "517786583",
       "displayName": "FAROL100NUVENS LDA",
       "links": [
@@ -95,18 +61,49 @@
           "declarationId": 11550,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 100,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "510837867",
+      "displayName": "Junta de freguesia de Mêda, Outeiro de Gatos e Fonte ...",
+      "canonicalName": "Freguesia de Mêda, Outeiro de Gatos e Fonte Longa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11550,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-09-26T14:48:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "505161974",
+      "displayName": "Município de Meda",
+      "canonicalName": "Município de Mêda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11550,
+          "ongoing": true,
+          "declaredRole": "Técnico Superior",
+          "declaredStartDate": "2001-07-10T14:47:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

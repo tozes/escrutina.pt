@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506990346",
   "name": "Freguesia de Gâmbia - Pontes - Alto da Guerra",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 11835
       },
@@ -44,12 +38,6 @@
         "nif": "510767753",
         "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 1999,
-            "name": "António Joaquim da Silva Danado"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 3000
       },
@@ -57,14 +45,37 @@
         "nif": "500892598",
         "name": "Santa Casa da Misericórdia de Canha",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 200
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500892598",
+        "holders": [
           {
             "holderId": 11470,
             "name": "Henrique do Nascimento Gomes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 200
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "510767753",
+        "holders": [
+          {
+            "holderId": 1999,
+            "name": "António Joaquim da Silva Danado"
+          }
+        ]
       }
     ]
   }

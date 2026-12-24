@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600005305",
   "name": "Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 785617.86
       },
@@ -79,12 +73,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 208880.4
       },
@@ -92,14 +80,37 @@
         "nif": "501521135",
         "name": "ISLA - Santarém, Educação e Cultura, Unipessoal Lda.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 21193
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501521135",
+        "holders": [
           {
             "holderId": 10057,
             "name": "Marcelo Caetano Martins Delgado"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21193
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

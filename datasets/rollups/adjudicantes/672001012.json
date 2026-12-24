@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672001012",
   "name": "Direção Regional de Apoio ao Investimento e à Competitividade",
   "lifetime": {
@@ -36,16 +36,6 @@
         "nif": "503794619",
         "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4361,
-            "name": "Arlindo Manuel Limede de Oliveira"
-          },
-          {
-            "holderId": 12333,
-            "name": "José Maria de Eça de Queiroz Couceiro da Costa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74500
       },
@@ -53,12 +43,6 @@
         "nif": "503604577",
         "name": "MC - Media Consulting Consultores de Imagem e Comunicação, S.A.,",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 174,
-            "name": "Pedro Miguel Tadeu Costa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 73000
       },
@@ -66,12 +50,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 72533.52
       },
@@ -79,7 +57,21 @@
         "nif": "500122237",
         "name": "Fundação INATEL",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 49500
+      },
+      {
+        "nif": "512006300",
+        "name": "Câmara do Comércio e Indústria de Ponta Delgada",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19660
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500122237",
+        "holders": [
           {
             "holderId": 866,
             "name": "Armindo Manuel Costa Vilas Boas"
@@ -92,22 +84,47 @@
             "holderId": 9859,
             "name": "Paulo Alexandre Ribeiro Sabino"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 49500
+        ]
+      },
+      {
+        "nif": "503604577",
+        "holders": [
+          {
+            "holderId": 174,
+            "name": "Pedro Miguel Tadeu Costa"
+          }
+        ]
+      },
+      {
+        "nif": "503794619",
+        "holders": [
+          {
+            "holderId": 4361,
+            "name": "Arlindo Manuel Limede de Oliveira"
+          },
+          {
+            "holderId": 12333,
+            "name": "José Maria de Eça de Queiroz Couceiro da Costa"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
       },
       {
         "nif": "512006300",
-        "name": "Câmara do Comércio e Indústria de Ponta Delgada",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8196,
             "name": "Eduardo Manuel Gomes Nicolau"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19660
+        ]
       }
     ]
   }

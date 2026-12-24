@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8332,
   "name": "Vítor Carlos Latourrette Marques",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8332/declaracoes",
@@ -19,6 +19,65 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "504134353",
+      "displayName": "Sociedade de Turismo de Santa Maria da Feira, S.A.",
+      "canonicalName": "Sociedade de Turismo de Santa Maria da Feira, EM, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12377,
+          "ongoing": true,
+          "declaredRole": "Presidente Conselho Administração",
+          "declaredStartDate": "2021-11-26T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 11,
+        "firstYear": 2012,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2012,
+            2
+          ],
+          [
+            2013,
+            1
+          ],
+          [
+            2014,
+            1
+          ],
+          [
+            2015,
+            1
+          ],
+          [
+            2017,
+            1
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2019,
+            2
+          ],
+          [
+            2020,
+            1
+          ],
+          [
+            2025,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "504454536",
       "displayName": "Energaia - Agência de Energia do Sul da Área Metropolitana d",
       "canonicalName": "Energaia - Agência de Energia do Sul da Área Metropolitana do Porto",
@@ -35,44 +94,32 @@
       "tier": "C",
       "exposure": {
         "contractCount": 10,
-        "totalValueEUR": 179349,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 145849,
-        "distinctBuyers": 7,
         "firstYear": 2014,
         "lastYear": 2025,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 99349,
         "byYear": [
           [
             2014,
-            2,
-            55000
+            2
           ],
           [
             2017,
-            1,
-            25000
+            1
           ],
           [
             2022,
-            2,
-            26250
+            2
           ],
           [
             2023,
-            1,
-            6250
+            1
           ],
           [
             2024,
-            1,
-            24900
+            1
           ],
           [
             2025,
-            3,
-            41949
+            3
           ]
         ]
       }
@@ -94,107 +141,23 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 94820.36,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 94820.36,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            2,
-            69279.84
+            2
           ],
           [
             2014,
-            1,
-            25540.52
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "504134353",
-      "displayName": "Sociedade de Turismo de Santa Maria da Feira, S.A.",
-      "canonicalName": "Sociedade de Turismo de Santa Maria da Feira, EM, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12377,
-          "ongoing": true,
-          "declaredRole": "Presidente Conselho Administração",
-          "declaredStartDate": "2021-11-26T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 11,
-        "totalValueEUR": 37886.5,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 277886.5,
-        "distinctBuyers": 3,
-        "firstYear": 2012,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 4500,
-        "byYear": [
-          [
-            2012,
-            2,
-            61545.5
-          ],
-          [
-            2013,
-            1,
-            13170.5
-          ],
-          [
-            2014,
-            1,
-            13170.5
-          ],
-          [
-            2015,
-            1,
-            -240000
-          ],
-          [
-            2017,
-            1,
-            70000
-          ],
-          [
-            2018,
-            1,
-            70000
-          ],
-          [
-            2019,
-            2,
-            30000
-          ],
-          [
-            2020,
-            1,
-            15500
-          ],
-          [
-            2025,
-            1,
-            4500
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 312055.86
+    "companiesWithContracts": 3
   }
 }

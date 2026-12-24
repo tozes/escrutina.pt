@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507031059",
   "name": "IPAC - Instituto Português de Acreditação, IP",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "506199150",
         "name": "Turitubuci - Agência de Viagens e Turismo, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10757,
-            "name": "João António Pinelas Rijo Marques Morgado"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 165000
       },
@@ -49,14 +43,28 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 4090.12
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 4090.12
+        ]
+      },
+      {
+        "nif": "506199150",
+        "holders": [
+          {
+            "holderId": 10757,
+            "name": "João António Pinelas Rijo Marques Morgado"
+          }
+        ]
       }
     ]
   }

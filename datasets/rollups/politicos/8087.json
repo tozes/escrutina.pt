@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8087,
   "name": "Rui Miguel Candeias Cardoso",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8087/declaracoes",
@@ -51,23 +51,6 @@
     "committeeCount": 4
   },
   "companies": [
-    {
-      "nif": "506151174",
-      "displayName": "Câmara Municipal de Viana do Alentejo",
-      "canonicalName": "Município de Viana do Alentejo",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9271,
-          "ongoing": true,
-          "declaredRole": "Vereador",
-          "declaredStartDate": "2025-10-23T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
     {
       "nif": "600054128",
       "displayName": "Assembleia da República",
@@ -127,12 +110,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "506151174",
+      "displayName": "Câmara Municipal de Viana do Alentejo",
+      "canonicalName": "Município de Viana do Alentejo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9271,
+          "ongoing": true,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2025-10-23T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

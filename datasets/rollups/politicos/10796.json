@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10796,
   "name": "Maria Natália de Sousa Pinheiro Amarante",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10796/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "202876853",
-      "displayName": "Universidade Trás-os-Montes e Alto Douro",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12560,
-          "ongoing": true,
-          "declaredRole": "Professora universitária",
-          "declaredStartDate": "1997-09-19T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "506824942",
       "displayName": "Câmara Municipal de Sabrosa",
       "canonicalName": "Município de Sabrosa",
@@ -51,12 +35,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "202876853",
+      "displayName": "Universidade Trás-os-Montes e Alto Douro",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12560,
+          "ongoing": true,
+          "declaredRole": "Professora universitária",
+          "declaredStartDate": "1997-09-19T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

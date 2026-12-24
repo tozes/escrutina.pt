@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672002752",
   "name": "Escola Básica Integrada da Praia da Vitória",
   "lifetime": {
@@ -51,7 +51,21 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 8,
+        "totalValueEUR": 728831.72
+      },
+      {
+        "nif": "512067481",
+        "name": "Freguesia do Porto Martins",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 13091
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -60,22 +74,16 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 728831.72
+        ]
       },
       {
         "nif": "512067481",
-        "name": "Freguesia do Porto Martins",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2227,
             "name": "Bruno Narciso Meneses Lopes"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 13091
+        ]
       }
     ]
   }

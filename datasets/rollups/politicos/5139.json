@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5139,
   "name": "Marcos da Cunha e Lorena Perestrello de Vasconcellos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5139/declaracoes",
@@ -161,168 +161,67 @@
       "tier": "C",
       "exposure": {
         "contractCount": 463,
-        "totalValueEUR": 15017752.13,
-        "ajusteDiretoCount": 402,
-        "ajusteDiretoValueEUR": 8351166.82,
-        "distinctBuyers": 155,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 339,
-        "duringLinkValueEUR": 13051846,
         "byYear": [
           [
             2013,
-            1,
-            137.7
+            1
           ],
           [
             2014,
-            1,
-            1235
+            1
           ],
           [
             2015,
-            11,
-            129635.35
+            11
           ],
           [
             2016,
-            31,
-            466585.91
+            31
           ],
           [
             2017,
-            32,
-            451027.5
+            32
           ],
           [
             2018,
-            48,
-            917284.67
+            48
           ],
           [
             2019,
-            41,
-            801456.33
+            41
           ],
           [
             2020,
-            24,
-            714342.22
+            24
           ],
           [
             2021,
-            31,
-            596191.82
+            31
           ],
           [
             2022,
-            42,
-            799784.25
+            42
           ],
           [
             2023,
-            49,
-            1225718.58
+            49
           ],
           [
             2024,
-            53,
-            2971602.85
+            53
           ],
           [
             2025,
-            49,
-            3167095.37
+            49
           ],
           [
             2026,
-            50,
-            2775654.58
+            50
           ]
         ]
       }
-    },
-    {
-      "nif": "201332035",
-      "displayName": "Profissional Liberal",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14148,
-          "ongoing": true,
-          "declaredRole": "Advogado",
-          "declaredStartDate": "2019-01-10T18:42:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 8742,
-          "ongoing": true,
-          "declaredRole": "Advogado",
-          "declaredStartDate": "2019-01-10T18:42:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6493,
-          "ongoing": true,
-          "declaredRole": "Advogado",
-          "declaredStartDate": "2019-01-01T11:15:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5350,
-          "ongoing": true,
-          "declaredRole": "Advogado",
-          "declaredStartDate": "2019-01-10T18:42:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 502,
-          "ongoing": true,
-          "declaredRole": "Advogado",
-          "declaredStartDate": "2019-01-10T18:42:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "501619631",
-      "displayName": "Comissão Portuguesa do Atlântico",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6493,
-          "ongoing": true,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2020-11-10T11:20:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "504510436",
-      "displayName": "Os Belenenses, Sociedade Desportiva de Futebol, SAD",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 502,
-          "ongoing": false,
-          "declaredRole": "Secretário da Sociedade",
-          "declaredStartDate": "2019-06-17T17:45:00Z",
-          "declaredEndDate": "2022-03-31T17:46:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -377,12 +276,91 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501619631",
+      "displayName": "Comissão Portuguesa do Atlântico",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6493,
+          "ongoing": true,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2020-11-10T11:20:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "504510436",
+      "displayName": "Os Belenenses, Sociedade Desportiva de Futebol, SAD",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 502,
+          "ongoing": false,
+          "declaredRole": "Secretário da Sociedade",
+          "declaredStartDate": "2019-06-17T17:45:00Z",
+          "declaredEndDate": "2022-03-31T17:46:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "201332035",
+      "displayName": "Profissional Liberal",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14148,
+          "ongoing": true,
+          "declaredRole": "Advogado",
+          "declaredStartDate": "2019-01-10T18:42:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 8742,
+          "ongoing": true,
+          "declaredRole": "Advogado",
+          "declaredStartDate": "2019-01-10T18:42:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6493,
+          "ongoing": true,
+          "declaredRole": "Advogado",
+          "declaredStartDate": "2019-01-01T11:15:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5350,
+          "ongoing": true,
+          "declaredRole": "Advogado",
+          "declaredStartDate": "2019-01-10T18:42:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 502,
+          "ongoing": true,
+          "declaredRole": "Advogado",
+          "declaredStartDate": "2019-01-10T18:42:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 15017752.13
+    "companiesWithContracts": 1
   }
 }

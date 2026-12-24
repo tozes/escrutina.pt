@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8428,
   "name": "João Paulo Lopes Gouveia",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8428/declaracoes",
@@ -44,29 +44,20 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 27730.94,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 27730.94,
-        "distinctBuyers": 1,
         "firstYear": 2024,
         "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 27730.94,
         "byYear": [
           [
             2024,
-            2,
-            1512.18
+            2
           ],
           [
             2025,
-            2,
-            1358.05
+            2
           ],
           [
             2026,
-            2,
-            24860.71
+            2
           ]
         ]
       }
@@ -81,50 +72,25 @@
           "declarationId": 8020,
           "ongoing": true,
           "declaredSharePercent": 0.49,
-          "declaredSocialValueEUR": 245000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 3800,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 3800,
-        "distinctBuyers": 1,
         "firstYear": 2017,
         "lastYear": 2018,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 3800,
         "byYear": [
           [
             2017,
-            1,
-            1900
+            1
           ],
           [
             2018,
-            1,
-            1900
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "506602605",
-      "displayName": "Vines e Wines Consultores de Enologia Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 8020,
-          "ongoing": true,
-          "declaredSharePercent": 0.004,
-          "declaredSocialValueEUR": 200000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "508286620",
@@ -135,7 +101,6 @@
           "declarationId": 8020,
           "ongoing": true,
           "declaredSharePercent": 0.0375,
-          "declaredSocialValueEUR": 3307500,
           "declarationYear": 2025
         }
       ],
@@ -151,7 +116,21 @@
           "declarationId": 8020,
           "ongoing": true,
           "declaredSharePercent": 0.1118,
-          "declaredSocialValueEUR": 29067912,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "506602605",
+      "displayName": "Vines e Wines Consultores de Enologia Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 8020,
+          "ongoing": true,
+          "declaredSharePercent": 0.004,
           "declarationYear": 2025
         }
       ],
@@ -159,10 +138,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 31530.94
+    "companiesWithContracts": 2
   }
 }

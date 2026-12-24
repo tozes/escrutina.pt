@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12066,
   "name": "Rui Jorge dos Santos Anunciação",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12066/declaracoes",
@@ -19,39 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "209499494",
-      "displayName": "Rui Santos",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13904,
-          "ongoing": false,
-          "declaredRole": "Solicitador",
-          "declaredStartDate": "2007-02-12T20:46:00Z",
-          "declaredEndDate": "2026-03-24T20:48:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "510041370",
-      "displayName": "Passos Concretos Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13904,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 2500000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "902055623",
       "displayName": "Administração Conjunta AUGI 57 Casal de Cambra",
       "links": [
@@ -67,12 +34,42 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "510041370",
+      "displayName": "Passos Concretos Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13904,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "209499494",
+      "displayName": "Rui Santos",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13904,
+          "ongoing": false,
+          "declaredRole": "Solicitador",
+          "declaredStartDate": "2007-02-12T20:46:00Z",
+          "declaredEndDate": "2026-03-24T20:48:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511233639",
   "name": "Câmara Municipal da Calheta",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "511000235",
         "name": "Diário de Noticias",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5862,
-            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 244990
       },
@@ -89,12 +83,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 170790.32
       },
@@ -102,12 +90,6 @@
         "nif": "509574513",
         "name": "ARM - Águas e Resíduos da Madeira, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8715,
-            "name": "Ivo Moniz Ribeira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 168918.39
       },
@@ -115,12 +97,6 @@
         "nif": "503095303",
         "name": "Morais Leitão, Galvão Teles, Soares da Silva",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 120500
       },
@@ -128,7 +104,35 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 107293.84
+      },
+      {
+        "nif": "680041982",
+        "name": "Universidade da Madeira",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 47500
+      },
+      {
+        "nif": "511120613",
+        "name": "ADIM – Associação de Amadores de Arte Dramática Inglesa da Madeira,",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      },
+      {
+        "nif": "503888460",
+        "name": "Tabique - Engenharia, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 3954.85
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -137,15 +141,65 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 107293.84
+        ]
+      },
+      {
+        "nif": "503095303",
+        "holders": [
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          }
+        ]
+      },
+      {
+        "nif": "503888460",
+        "holders": [
+          {
+            "holderId": 12072,
+            "name": "Fernando Manuel de Almeida Santos"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "509574513",
+        "holders": [
+          {
+            "holderId": 8715,
+            "name": "Ivo Moniz Ribeira"
+          }
+        ]
+      },
+      {
+        "nif": "511000235",
+        "holders": [
+          {
+            "holderId": 5862,
+            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "511120613",
+        "holders": [
+          {
+            "holderId": 4823,
+            "name": "Pedro Miguel Abreu dos Santos Gouveia"
+          }
+        ]
       },
       {
         "nif": "680041982",
-        "name": "Universidade da Madeira",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4951,
             "name": "Jorge Afonso Correia Pinto Pereira Freitas"
@@ -170,35 +224,7 @@
             "holderId": 8019,
             "name": "Eduardo Miguel Dias Marques"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 47500
-      },
-      {
-        "nif": "511120613",
-        "name": "ADIM – Associação de Amadores de Arte Dramática Inglesa da Madeira,",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4823,
-            "name": "Pedro Miguel Abreu dos Santos Gouveia"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
-      },
-      {
-        "nif": "503888460",
-        "name": "Tabique - Engenharia, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12072,
-            "name": "Fernando Manuel de Almeida Santos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3954.85
+        ]
       }
     ]
   }

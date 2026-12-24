@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1259,
   "name": "Alejandro Marcelino Gonçalves Gonçalves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1259/declaracoes",
@@ -28,6 +28,77 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "511007116",
+      "displayName": "TIIM,  S.A.",
+      "canonicalName": "TIIM - TRANSPORTES INTEGRADOS E INTERMODAIS DA MADEIRA, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7139,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2022-01-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 162,
+        "firstYear": 2012,
+        "lastYear": 2023,
+        "byYear": [
+          [
+            2012,
+            15
+          ],
+          [
+            2013,
+            37
+          ],
+          [
+            2014,
+            14
+          ],
+          [
+            2015,
+            12
+          ],
+          [
+            2016,
+            11
+          ],
+          [
+            2017,
+            9
+          ],
+          [
+            2018,
+            10
+          ],
+          [
+            2019,
+            14
+          ],
+          [
+            2020,
+            7
+          ],
+          [
+            2021,
+            11
+          ],
+          [
+            2022,
+            12
+          ],
+          [
+            2023,
+            10
+          ]
+        ]
+      }
+    },
+    {
       "nif": "511026340",
       "displayName": "HORÁRIOS DO FUNCHAL,  S.A.",
       "canonicalName": "Horários do Funchal - Transportes Públicos, SA",
@@ -45,187 +116,75 @@
       "tier": "B",
       "exposure": {
         "contractCount": 151,
-        "totalValueEUR": 7293008.68,
-        "ajusteDiretoCount": 138,
-        "ajusteDiretoValueEUR": 6470815.42,
-        "distinctBuyers": 27,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 31,
-        "duringLinkValueEUR": 1442368.35,
         "byYear": [
           [
             2012,
-            6,
-            319320.94
+            6
           ],
           [
             2013,
-            20,
-            820909.88
+            20
           ],
           [
             2014,
-            14,
-            794828.29
+            14
           ],
           [
             2015,
-            10,
-            536212.7
+            10
           ],
           [
             2016,
-            10,
-            634504.27
+            10
           ],
           [
             2017,
-            11,
-            746779.71
+            11
           ],
           [
             2018,
-            10,
-            499041.31
+            10
           ],
           [
             2019,
-            9,
-            387521.3
+            9
           ],
           [
             2020,
-            11,
-            416855.01
+            11
           ],
           [
             2021,
-            11,
-            359306.48
+            11
           ],
           [
             2022,
-            14,
-            659241.4
+            14
           ],
           [
             2023,
-            10,
-            384820.55
+            10
           ],
           [
             2024,
-            3,
-            199077.6
+            3
           ],
           [
             2025,
-            7,
-            211829.74
+            7
           ],
           [
             2026,
-            5,
-            322759.5
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "511007116",
-      "displayName": "TIIM,  S.A.",
-      "canonicalName": "TIIM - TRANSPORTES INTEGRADOS E INTERMODAIS DA MADEIRA, S.A.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7139,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2022-01-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 162,
-        "totalValueEUR": 3133978.65,
-        "ajusteDiretoCount": 151,
-        "ajusteDiretoValueEUR": 2642641.93,
-        "distinctBuyers": 24,
-        "firstYear": 2012,
-        "lastYear": 2023,
-        "duringLinkCount": 22,
-        "duringLinkValueEUR": 332515.57,
-        "byYear": [
-          [
-            2012,
-            15,
-            81854.98
-          ],
-          [
-            2013,
-            37,
-            548882.17
-          ],
-          [
-            2014,
-            14,
-            475925.56
-          ],
-          [
-            2015,
-            12,
-            396050.79
-          ],
-          [
-            2016,
-            11,
-            333241.79
-          ],
-          [
-            2017,
-            9,
-            326283.85
-          ],
-          [
-            2018,
-            10,
-            211881.43
-          ],
-          [
-            2019,
-            14,
-            242935.89
-          ],
-          [
-            2020,
-            7,
-            84060.73
-          ],
-          [
-            2021,
-            11,
-            100345.89
-          ],
-          [
-            2022,
-            12,
-            222509.91
-          ],
-          [
-            2023,
-            10,
-            110005.66
+            5
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 10426987.33
+    "companiesWithContracts": 2
   }
 }

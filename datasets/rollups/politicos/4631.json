@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4631,
   "name": "Joaquim Ribeiro de Magalhães",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4631/declaracoes",
@@ -19,6 +19,37 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "510834108",
+      "displayName": "FREGUESIA NEVOGILDE",
+      "canonicalName": "União das Freguesias de Aldoar, Foz do Douro e Nevogilde",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10119,
+          "ongoing": true,
+          "declaredRole": "PRESIDENTE JUNTA DE FREGUESIA",
+          "declaredStartDate": "2021-10-19T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2025,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2025,
+            1
+          ],
+          [
+            2026,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "504469665",
       "displayName": "MAG-E-SIL - MONTAGENS DE TELECOMUNICAÇÕES LDA",
       "canonicalName": "MAG E SIL - MONTAGENS DE TELECOMUNICAÇÕES, LDA",
@@ -36,90 +67,25 @@
           "declarationId": 10119,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 5000000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 80864.38,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
         "firstYear": 2024,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 80864.38,
         "byYear": [
           [
             2024,
-            1,
-            36955.84
+            1
           ],
           [
             2026,
-            1,
-            43908.54
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "510834108",
-      "displayName": "FREGUESIA NEVOGILDE",
-      "canonicalName": "União das Freguesias de Aldoar, Foz do Douro e Nevogilde",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10119,
-          "ongoing": true,
-          "declaredRole": "PRESIDENTE JUNTA DE FREGUESIA",
-          "declaredStartDate": "2021-10-19T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 10500,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2025,
-        "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 10500,
-        "byYear": [
-          [
-            2025,
-            1,
-            5000
-          ],
-          [
-            2026,
-            1,
-            5500
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "505279460",
-      "displayName": "MUNICIPIO LOUSADA",
-      "canonicalName": "Município de Lousada",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10119,
-          "ongoing": true,
-          "declaredRole": "DEPUTADO ASSEMBELEIA MUNICIPAL",
-          "declaredStartDate": "2021-09-30T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "516739034",
@@ -138,18 +104,32 @@
           "declarationId": 10119,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 100000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "505279460",
+      "displayName": "MUNICIPIO LOUSADA",
+      "canonicalName": "Município de Lousada",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10119,
+          "ongoing": true,
+          "declaredRole": "DEPUTADO ASSEMBELEIA MUNICIPAL",
+          "declaredStartDate": "2021-09-30T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 91364.38
+    "companiesWithContracts": 2
   }
 }

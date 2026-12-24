@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503554286",
   "name": "Cesae Digital - Centro para o Desenvolvimento de Competências Digitais",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 114975.04
       },
@@ -54,14 +48,28 @@
         "nif": "501469460",
         "name": "MDS - Corretor de Seguros, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 81103.8
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501469460",
+        "holders": [
           {
             "holderId": 8787,
             "name": "Liliana Matias Soares"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 81103.8
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

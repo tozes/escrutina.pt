@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600086550",
   "name": "Tribunal Judicial da Comarca de Viseu",
   "lifetime": {
@@ -31,7 +31,30 @@
         "nif": "500792887",
         "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 14808.64
+      },
+      {
+        "nif": "500112550",
+        "name": "Ferma - Fernando Martins Carvalho & Irmãos, S.A",
+        "tier": "B",
+        "contractCount": 7,
+        "totalValueEUR": 11313.5
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500112550",
+        "holders": [
+          {
+            "holderId": 5324,
+            "name": "Hugo Daniel Alves Martins de Carvalho"
+          }
+        ]
+      },
+      {
+        "nif": "500792887",
+        "holders": [
           {
             "holderId": 7864,
             "name": "Vítor Hugo Miranda Faria"
@@ -44,22 +67,7 @@
             "holderId": 12350,
             "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14808.64
-      },
-      {
-        "nif": "500112550",
-        "name": "Ferma - Fernando Martins Carvalho & Irmãos, S.A",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5324,
-            "name": "Hugo Daniel Alves Martins de Carvalho"
-          }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 11313.5
+        ]
       }
     ]
   }

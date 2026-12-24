@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5190,
   "name": "Maria Fátima Sousa Aveiro Freitas",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5190/declaracoes",
@@ -19,6 +19,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "510474314",
+      "displayName": "Instituto Segurança Social",
+      "canonicalName": "Instituto de Segurança Social da Madeira, IP-RAM",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9689,
+          "ongoing": true,
+          "declaredRole": "Técnica superior",
+          "declaredStartDate": "1989-03-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "510068502",
       "displayName": "Mão Solidária - Associação Distribuição Alimentar",
       "canonicalName": "Mão Solidária - Associação de Apoio à Distribuição Alimentar na R. A. M.",
@@ -35,29 +52,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "510474314",
-      "displayName": "Instituto Segurança Social",
-      "canonicalName": "Instituto de Segurança Social da Madeira, IP-RAM",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9689,
-          "ongoing": true,
-          "declaredRole": "Técnica superior",
-          "declaredStartDate": "1989-03-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5295,
   "name": "Carlos Manuel de Brito Cação",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5295/declaracoes",
@@ -78,89 +78,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 127,
-        "totalValueEUR": 15110278.55,
-        "ajusteDiretoCount": 36,
-        "ajusteDiretoValueEUR": 1644923.61,
-        "distinctBuyers": 24,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 79,
-        "duringLinkValueEUR": 7181712.14,
         "byYear": [
           [
             2012,
-            3,
-            211645
+            3
           ],
           [
             2013,
-            7,
-            460038.6
+            7
           ],
           [
             2014,
-            4,
-            342201.96
+            4
           ],
           [
             2015,
-            1,
-            23200
+            1
           ],
           [
             2016,
-            8,
-            475146.02
+            8
           ],
           [
             2017,
-            17,
-            1702805.28
+            17
           ],
           [
             2018,
-            10,
-            564525.28
+            10
           ],
           [
             2019,
-            7,
-            1112200
+            7
           ],
           [
             2020,
-            11,
-            1206775
+            11
           ],
           [
             2021,
-            7,
-            935305
+            7
           ],
           [
             2022,
-            8,
-            388085
+            8
           ],
           [
             2023,
-            14,
-            1461965.51
+            14
           ],
           [
             2024,
-            7,
-            627363.4
+            7
           ],
           [
             2025,
-            17,
-            4765867.5
+            17
           ],
           [
             2026,
-            6,
-            833155
+            6
           ]
         ]
       }
@@ -222,62 +201,65 @@
       "tier": "B",
       "exposure": {
         "contractCount": 10,
-        "totalValueEUR": 219497.26,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 87546.46,
-        "distinctBuyers": 3,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 189947.26,
         "byYear": [
           [
             2015,
-            1,
-            15000
+            1
           ],
           [
             2016,
-            1,
-            14550
+            1
           ],
           [
             2017,
-            1,
-            15100
+            1
           ],
           [
             2020,
-            1,
-            24800
+            1
           ],
           [
             2021,
-            1,
-            14875
+            1
           ],
           [
             2022,
-            1,
-            58930
+            1
           ],
           [
             2023,
-            1,
-            15180.8
+            1
           ],
           [
             2024,
-            1,
-            33040
+            1
           ],
           [
             2026,
-            2,
-            28021.46
+            2
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da Republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6681,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T10:19:00Z",
+          "declaredEndDate": "2025-07-03T09:22:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "506641376",
@@ -378,7 +360,6 @@
           "declarationId": 6681,
           "ongoing": true,
           "declaredSharePercent": 0.995,
-          "declaredSocialValueEUR": 4975000,
           "declarationYear": 2025
         },
         {
@@ -394,7 +375,6 @@
           "declarationId": 6675,
           "ongoing": true,
           "declaredSharePercent": 0.995,
-          "declaredSocialValueEUR": 4975000,
           "declarationYear": 2025
         },
         {
@@ -402,7 +382,6 @@
           "declarationId": 2170,
           "ongoing": true,
           "declaredSharePercent": 0.995,
-          "declaredSocialValueEUR": 4975000,
           "declarationYear": 2024
         },
         {
@@ -410,36 +389,15 @@
           "declarationId": 408,
           "ongoing": true,
           "declaredSharePercent": 0.995,
-          "declaredSocialValueEUR": 4975000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da Republica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6681,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T10:19:00Z",
-          "declaredEndDate": "2025-07-03T09:22:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 15329775.81
+    "companiesWithContracts": 2
   }
 }

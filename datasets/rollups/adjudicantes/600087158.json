@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087158",
   "name": "Direção Regional da Energia",
   "lifetime": {
@@ -31,7 +31,46 @@
         "nif": "512047707",
         "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 143750
+      },
+      {
+        "nif": "505232200",
+        "name": "Instituto de Engenharia de Sistemas e Computadores de Coimbra",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 70500
+      },
+      {
+        "nif": "508569974",
+        "name": "COPS - Companhia Operacional de Segurança, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 32962.2
+      }
+    ],
+    "holders": [
+      {
+        "nif": "505232200",
+        "holders": [
+          {
+            "holderId": 11756,
+            "name": "Ricardo de Jesus Gomes"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "512047707",
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -44,35 +83,7 @@
             "holderId": 6965,
             "name": "João Carlos Santos Correia"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 143750
-      },
-      {
-        "nif": "505232200",
-        "name": "Instituto de Engenharia de Sistemas e Computadores de Coimbra",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11756,
-            "name": "Ricardo de Jesus Gomes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 70500
-      },
-      {
-        "nif": "508569974",
-        "name": "COPS - Companhia Operacional de Segurança, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 32962.2
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6011,
   "name": "Sofia Isabel Carreira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6011/declaracoes",
@@ -122,57 +122,61 @@
       "tier": "C",
       "exposure": {
         "contractCount": 11,
-        "totalValueEUR": 436993.8,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 335912.1,
-        "distinctBuyers": 4,
         "firstYear": 2012,
         "lastYear": 2023,
-        "duringLinkCount": 11,
-        "duringLinkValueEUR": 436993.8,
         "byYear": [
           [
             2012,
-            1,
-            16202.52
+            1
           ],
           [
             2015,
-            1,
-            5921
+            1
           ],
           [
             2016,
-            3,
-            81947.01
+            3
           ],
           [
             2017,
-            1,
-            24120
+            1
           ],
           [
             2018,
-            1,
-            48780.74
+            1
           ],
           [
             2019,
-            1,
-            138984.98
+            1
           ],
           [
             2020,
-            1,
-            101081.7
+            1
           ],
           [
             2023,
-            2,
-            19955.85
+            2
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da Republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13627,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2025-03-26T14:41:00Z",
+          "declaredEndDate": "2026-03-02T14:41:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "200292170",
@@ -271,30 +275,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da Republica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13627,
-          "ongoing": false,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2025-03-26T14:41:00Z",
-          "declaredEndDate": "2026-03-02T14:41:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 436993.8
+    "companiesWithContracts": 1
   }
 }

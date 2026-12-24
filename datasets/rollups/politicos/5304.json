@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5304,
   "name": "Francisco Fernandes Dinis",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5304/declaracoes",
@@ -59,59 +59,44 @@
       "tier": "C",
       "exposure": {
         "contractCount": 22,
-        "totalValueEUR": 576980.33,
-        "ajusteDiretoCount": 15,
-        "ajusteDiretoValueEUR": 549738.63,
-        "distinctBuyers": 7,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 24157,
         "byYear": [
           [
             2013,
-            6,
-            370481.37
+            6
           ],
           [
             2014,
-            1,
-            8000
+            1
           ],
           [
             2015,
-            2,
-            42768.76
+            2
           ],
           [
             2016,
-            4,
-            108193.3
+            4
           ],
           [
             2018,
-            1,
-            1750
+            1
           ],
           [
             2020,
-            1,
-            20289
+            1
           ],
           [
             2024,
-            1,
-            6.2
+            1
           ],
           [
             2025,
-            3,
-            14096.9
+            3
           ],
           [
             2026,
-            3,
-            11394.8
+            3
           ]
         ]
       }
@@ -133,49 +118,40 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 90214.54,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 90214.54,
-        "distinctBuyers": 1,
         "firstYear": 2020,
         "lastYear": 2024,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 30000,
         "byYear": [
           [
             2020,
-            1,
-            2200
+            1
           ],
           [
             2021,
-            1,
-            27134.3
+            1
           ],
           [
             2023,
-            1,
-            30880.24
+            1
           ],
           [
             2024,
-            1,
-            30000
+            1
           ]
         ]
       }
     },
     {
-      "nif": "506608972",
-      "displayName": "Assembleia Municipal",
-      "canonicalName": "Município de Torres Novas",
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
       "links": [
         {
           "kind": "activity",
           "declarationId": 11505,
-          "ongoing": true,
-          "declaredRole": "Membro",
-          "declaredStartDate": "2021-10-15T23:00:00Z",
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -201,17 +177,16 @@
       "exposure": null
     },
     {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
+      "nif": "506608972",
+      "displayName": "Assembleia Municipal",
+      "canonicalName": "Município de Torres Novas",
       "links": [
         {
           "kind": "activity",
           "declarationId": 11505,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "ongoing": true,
+          "declaredRole": "Membro",
+          "declaredStartDate": "2021-10-15T23:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -219,10 +194,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 667194.87
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 700,
   "name": "Maria do Rosário de Oliveira Serra Alegra Baptista",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-700/declaracoes",
@@ -19,6 +19,21 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "511271247",
+      "displayName": "Casa do Calhau unipessoal, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 6514,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "508960231",
       "displayName": "Instituto de Emprego da Madeira, IP- RAM",
       "canonicalName": "Instituto de Emprego da Madeira, IP-RAM",
@@ -35,28 +50,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "511271247",
-      "displayName": "Casa do Calhau unipessoal, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 6514,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

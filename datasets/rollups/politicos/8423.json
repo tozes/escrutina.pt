@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8423,
   "name": "Adelino da Silva Cunha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8423/declaracoes",
@@ -28,40 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "507533208",
-      "displayName": "Centro Social Vale do Homem",
-      "canonicalName": "Centro Social do Vale do Homem",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14964,
-          "ongoing": true,
-          "declaredRole": "1 secretário Assembleia Geral",
-          "declaredStartDate": "2023-01-12T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 49300,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 49300,
-        "distinctBuyers": 1,
-        "firstYear": 2017,
-        "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2017,
-            1,
-            49300
-          ]
-        ]
-      }
-    },
-    {
       "nif": "501754083",
       "displayName": "AH Bombeiros V. Terras de Bouro",
       "canonicalName": "ASSOCIAÇAO HUMANITARIA BOMBEIROS VOLUNTARIOS TERRAS DE BOURO",
@@ -78,29 +44,20 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 37432.69,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 17400,
-        "distinctBuyers": 3,
         "firstYear": 2022,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 17542.69,
         "byYear": [
           [
             2022,
-            1,
-            19890
+            1
           ],
           [
             2025,
-            1,
-            8400
+            1
           ],
           [
             2026,
-            2,
-            9142.69
+            2
           ]
         ]
       }
@@ -130,33 +87,50 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 37357.6,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 37357.6,
-        "distinctBuyers": 2,
         "firstYear": 2016,
         "lastYear": 2023,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2016,
-            3,
-            24207.6
+            3
           ],
           [
             2023,
-            1,
-            13150
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "507533208",
+      "displayName": "Centro Social Vale do Homem",
+      "canonicalName": "Centro Social do Vale do Homem",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14964,
+          "ongoing": true,
+          "declaredRole": "1 secretário Assembleia Geral",
+          "declaredStartDate": "2023-01-12T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2017,
+        "lastYear": 2017,
+        "byYear": [
+          [
+            2017,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 124090.29
+    "companiesWithContracts": 3
   }
 }

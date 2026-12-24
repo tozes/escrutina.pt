@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501226010",
   "name": "CIRE - Centro de Integração e Reabilitação de Tomar",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "980420636",
         "name": "ZURICH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 38899.32
       },
@@ -44,14 +38,28 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9963
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9963
+        ]
+      },
+      {
+        "nif": "980420636",
+        "holders": [
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5289,
   "name": "Eurídice Maria de Sousa Pereira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5289/declaracoes",
@@ -70,30 +70,6 @@
   },
   "companies": [
     {
-      "nif": "501312188",
-      "displayName": "Federação Distrital de Setúbal do PS",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7473,
-          "ongoing": true,
-          "declaredRole": "Membro do Secretariado Distrital",
-          "declaredStartDate": "2024-10-25T12:56:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7473,
-          "ongoing": true,
-          "declaredRole": "Secretária da Mesa da Comissão Política Nacional",
-          "declaredStartDate": "2024-01-23T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600054128",
       "displayName": "Assembleia da República",
       "canonicalName": "Assembleia da República",
@@ -142,12 +118,34 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501312188",
+      "displayName": "Federação Distrital de Setúbal do PS",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7473,
+          "ongoing": true,
+          "declaredRole": "Membro do Secretariado Distrital",
+          "declaredStartDate": "2024-10-25T12:56:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7473,
+          "ongoing": true,
+          "declaredRole": "Secretária da Mesa da Comissão Política Nacional",
+          "declaredStartDate": "2024-01-23T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

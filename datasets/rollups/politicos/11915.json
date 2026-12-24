@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11915,
   "name": "Paulo Alexandre Castanheira Madeira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11915/declaracoes",
@@ -35,29 +35,20 @@
       "tier": "B",
       "exposure": {
         "contractCount": 17,
-        "totalValueEUR": 141946.97,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
         "firstYear": 2024,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 5812.94,
         "byYear": [
           [
             2024,
-            5,
-            29581.5
+            5
           ],
           [
             2025,
-            9,
-            60624.35
+            9
           ],
           [
             2026,
-            3,
-            51741.12
+            3
           ]
         ]
       }
@@ -80,50 +71,25 @@
           "declarationId": 13728,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 45940,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 13700,
-        "distinctBuyers": 2,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 45940,
         "byYear": [
           [
             2025,
-            1,
-            7810
+            1
           ],
           [
             2026,
-            3,
-            38130
+            3
           ]
         ]
       }
-    },
-    {
-      "nif": "216408237",
-      "displayName": "Trabalhador independente",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13728,
-          "ongoing": true,
-          "declaredRole": "Formador profissional",
-          "declaredStartDate": "2021-05-12T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "519334876",
@@ -142,18 +108,31 @@
           "declarationId": 13728,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 187500,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "216408237",
+      "displayName": "Trabalhador independente",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13728,
+          "ongoing": true,
+          "declaredRole": "Formador profissional",
+          "declaredStartDate": "2021-05-12T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 187886.97
+    "companiesWithContracts": 2
   }
 }

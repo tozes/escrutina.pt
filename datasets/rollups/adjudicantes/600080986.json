@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600080986",
   "name": "Autoridade de Segurança Alimentar e Económica - ASAE",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 947734.15
       },
@@ -89,20 +83,6 @@
         "nif": "500792887",
         "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          },
-          {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 68703.15
       },
@@ -110,12 +90,6 @@
         "nif": "501469460",
         "name": "MDS - Corretor de Seguros, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 67080.96
       },
@@ -123,20 +97,6 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 50896.76
       },
@@ -144,12 +104,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 45397.08
       },
@@ -157,12 +111,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 18143.16
       },
@@ -170,7 +118,63 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 16627.98
+      },
+      {
+        "nif": "507031059",
+        "name": "IPAC - Instituto Português de Acreditação, IP",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8342.2
+      },
+      {
+        "nif": "508457467",
+        "name": "Science4You, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5500
+      },
+      {
+        "nif": "503586730",
+        "name": "Quadros & Metas - Consultores de Gest. e Form., Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 280
+      },
+      {
+        "nif": "500399670",
+        "name": "Quilaban, S.A",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 259.8
+      },
+      {
+        "nif": "600081125",
+        "name": "Secretaria-Geral do Ministério da Economia e Coesão Territorial",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 250
+      },
+      {
+        "nif": "600021610",
+        "name": "Estado-Maior do Exército",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 119.74
+      },
+      {
+        "nif": "600006662",
+        "name": "Comando Distrital Psp de Beja",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 75
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -195,117 +199,117 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 16627.98
-      },
-      {
-        "nif": "507031059",
-        "name": "IPAC - Instituto Português de Acreditação, IP",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5536,
-            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8342.2
-      },
-      {
-        "nif": "508457467",
-        "name": "Science4You, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5338,
-            "name": "Ivan da Costa Gonçalves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5500
-      },
-      {
-        "nif": "503586730",
-        "name": "Quadros & Metas - Consultores de Gest. e Form., Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6758,
-            "name": "Sónia Maria da Silva Barbosa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 280
+        ]
       },
       {
         "nif": "500399670",
-        "name": "Quilaban, S.A",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12291,
             "name": "Ana Rita Baião Matos"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 259.8
+        ]
       },
       {
-        "nif": "600081125",
-        "name": "Secretaria-Geral do Ministério da Economia e Coesão Territorial",
-        "tier": "B",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 1343,
-            "name": "Maria Helena do Carmo Sanches"
-          },
-          {
-            "holderId": 7585,
-            "name": "Luís Ricardo Castilho Reinales"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 250
+        ]
       },
       {
-        "nif": "600021610",
-        "name": "Estado-Maior do Exército",
-        "tier": "B",
-        "politicians": [
+        "nif": "500792887",
+        "holders": [
           {
-            "holderId": 3414,
-            "name": "Paulo Fernando Viegas Nunes"
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
           },
           {
-            "holderId": 3499,
-            "name": "José António de Oliveira Carreira"
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
           },
           {
-            "holderId": 5852,
-            "name": "Carlos Nuno Gomes e Simões de Melo"
-          },
-          {
-            "holderId": 6553,
-            "name": "Sérgio Agostinho Dias Janeiro"
-          },
-          {
-            "holderId": 8017,
-            "name": "Eduardo Manuel Braga da Cruz Mendes Ferrão"
-          },
-          {
-            "holderId": 8854,
-            "name": "Ricardo Manuel de Carvalho Varandas dos Santos"
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 119.74
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
+      },
+      {
+        "nif": "503586730",
+        "holders": [
+          {
+            "holderId": 6758,
+            "name": "Sónia Maria da Silva Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507031059",
+        "holders": [
+          {
+            "holderId": 5536,
+            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
+          }
+        ]
+      },
+      {
+        "nif": "508457467",
+        "holders": [
+          {
+            "holderId": 5338,
+            "name": "Ivan da Costa Gonçalves"
+          }
+        ]
       },
       {
         "nif": "600006662",
-        "name": "Comando Distrital Psp de Beja",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3287,
             "name": "Rui Manuel dos Santos Ferreira"
@@ -346,9 +350,49 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 75
+        ]
+      },
+      {
+        "nif": "600021610",
+        "holders": [
+          {
+            "holderId": 3414,
+            "name": "Paulo Fernando Viegas Nunes"
+          },
+          {
+            "holderId": 3499,
+            "name": "José António de Oliveira Carreira"
+          },
+          {
+            "holderId": 5852,
+            "name": "Carlos Nuno Gomes e Simões de Melo"
+          },
+          {
+            "holderId": 6553,
+            "name": "Sérgio Agostinho Dias Janeiro"
+          },
+          {
+            "holderId": 8017,
+            "name": "Eduardo Manuel Braga da Cruz Mendes Ferrão"
+          },
+          {
+            "holderId": 8854,
+            "name": "Ricardo Manuel de Carvalho Varandas dos Santos"
+          }
+        ]
+      },
+      {
+        "nif": "600081125",
+        "holders": [
+          {
+            "holderId": 1343,
+            "name": "Maria Helena do Carmo Sanches"
+          },
+          {
+            "holderId": 7585,
+            "name": "Luís Ricardo Castilho Reinales"
+          }
+        ]
       }
     ]
   }

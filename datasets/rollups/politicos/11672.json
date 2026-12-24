@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11672,
   "name": "Paula Cristina Martins Louro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11672/declaracoes",
@@ -36,44 +36,19 @@
       "tier": "C",
       "exposure": {
         "contractCount": 10,
-        "totalValueEUR": 61802.58,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 61802.58,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            9,
-            53672.5
+            9
           ],
           [
             2015,
-            1,
-            8130.08
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "501284141",
-      "displayName": "Centro Cultura Desporto Município Loures",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12956,
-          "ongoing": false,
-          "declaredRole": "Presidente Conselho Fiscal",
-          "declaredStartDate": "2013-02-27T16:17:00Z",
-          "declaredEndDate": "2026-02-05T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "514247304",
@@ -92,12 +67,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "501284141",
+      "displayName": "Centro Cultura Desporto Município Loures",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12956,
+          "ongoing": false,
+          "declaredRole": "Presidente Conselho Fiscal",
+          "declaredStartDate": "2013-02-27T16:17:00Z",
+          "declaredEndDate": "2026-02-05T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 61802.58
+    "companiesWithContracts": 1
   }
 }

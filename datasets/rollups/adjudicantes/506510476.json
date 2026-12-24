@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506510476",
   "name": "Municipio de Gouveia",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 304447.14
       },
@@ -89,12 +83,6 @@
         "nif": "513781978",
         "name": "TERRITÓRIO XXI - GESTÃO INTEGRADA DO TERRITÓRIO E DO AMBIENTE",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 4960,
-            "name": "Eduardo Nuno Rodrigues e Pinheiro"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 282300
       },
@@ -102,7 +90,156 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 254907.75
+      },
+      {
+        "nif": "504813480",
+        "name": "Wavecom - Soluções Rádio, SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 58133.9
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 44632.96
+      },
+      {
+        "nif": "504756117",
+        "name": "ADSI - Agência para o Desenvolvimento da Sociedade de Informação e do Conhecimento",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 37490
+      },
+      {
+        "nif": "500221103",
+        "name": "Porto Editora, Lda",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 25935
+      },
+      {
+        "nif": "501617582",
+        "name": "Universidade de Coimbra (OE)",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 22899
+      },
+      {
+        "nif": "510043380",
+        "name": "Bag Consulting, Ldª",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 21000
+      },
+      {
+        "nif": "501345361",
+        "name": "Universidade de Trás-os-Montes e Alto Douro",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19650
+      },
+      {
+        "nif": "513913394",
+        "name": "Associação Geopark Estrela",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 16000
+      },
+      {
+        "nif": "500900469",
+        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 859.25
+      },
+      {
+        "nif": "980420636",
+        "name": "ZURICH",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 155.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
+          {
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
+          },
+          {
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500900469",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501345361",
+        "holders": [
+          {
+            "holderId": 3707,
+            "name": "Emídio Ferreira dos Santos Gomes"
+          },
+          {
+            "holderId": 4900,
+            "name": "Gilberto Paulo Peixoto Igrejas"
+          },
+          {
+            "holderId": 4983,
+            "name": "Júlio Manuel Pires de Azevedo"
+          },
+          {
+            "holderId": 5152,
+            "name": "Maria do Rosário Gamboa Lopes de Carvalho"
+          },
+          {
+            "holderId": 6403,
+            "name": "Ana Filipa Teixeira da Fonseca"
+          },
+          {
+            "holderId": 8000,
+            "name": "José Manuel Ribeiro Baptista"
+          },
+          {
+            "holderId": 9892,
+            "name": "José Luís Fernandes Teixeira"
+          },
+          {
+            "holderId": 11934,
+            "name": "José Luís da Costa Mendes Ribeiro"
+          },
+          {
+            "holderId": 12517,
+            "name": "João Manuel Pereira Barroso"
+          }
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -115,75 +252,11 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 254907.75
-      },
-      {
-        "nif": "504813480",
-        "name": "Wavecom - Soluções Rádio, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5973,
-            "name": "Paulo César Lima Cavaleiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 58133.9
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 44632.96
-      },
-      {
-        "nif": "504756117",
-        "name": "ADSI - Agência para o Desenvolvimento da Sociedade de Informação e do Conhecimento",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6394,
-            "name": "Eduardo António Rebelo Pinto"
-          },
-          {
-            "holderId": 11093,
-            "name": "Ana Carolina Cunha Videira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 37490
-      },
-      {
-        "nif": "500221103",
-        "name": "Porto Editora, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
-          },
-          {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 25935
+        ]
       },
       {
         "nif": "501617582",
-        "name": "Universidade de Coimbra (OE)",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 352,
             "name": "Alexandre Manuel de Oliveira Soares Tavares"
@@ -252,73 +325,60 @@
             "holderId": 11683,
             "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 22899
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504756117",
+        "holders": [
+          {
+            "holderId": 6394,
+            "name": "Eduardo António Rebelo Pinto"
+          },
+          {
+            "holderId": 11093,
+            "name": "Ana Carolina Cunha Videira"
+          }
+        ]
+      },
+      {
+        "nif": "504813480",
+        "holders": [
+          {
+            "holderId": 5973,
+            "name": "Paulo César Lima Cavaleiro"
+          }
+        ]
       },
       {
         "nif": "510043380",
-        "name": "Bag Consulting, Ldª",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7768,
             "name": "Jean Paulo Gil Barroca"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21000
+        ]
       },
       {
-        "nif": "501345361",
-        "name": "Universidade de Trás-os-Montes e Alto Douro",
-        "tier": "C",
-        "politicians": [
+        "nif": "513781978",
+        "holders": [
           {
-            "holderId": 3707,
-            "name": "Emídio Ferreira dos Santos Gomes"
-          },
-          {
-            "holderId": 4900,
-            "name": "Gilberto Paulo Peixoto Igrejas"
-          },
-          {
-            "holderId": 4983,
-            "name": "Júlio Manuel Pires de Azevedo"
-          },
-          {
-            "holderId": 5152,
-            "name": "Maria do Rosário Gamboa Lopes de Carvalho"
-          },
-          {
-            "holderId": 6403,
-            "name": "Ana Filipa Teixeira da Fonseca"
-          },
-          {
-            "holderId": 8000,
-            "name": "José Manuel Ribeiro Baptista"
-          },
-          {
-            "holderId": 9892,
-            "name": "José Luís Fernandes Teixeira"
-          },
-          {
-            "holderId": 11934,
-            "name": "José Luís da Costa Mendes Ribeiro"
-          },
-          {
-            "holderId": 12517,
-            "name": "João Manuel Pereira Barroso"
+            "holderId": 4960,
+            "name": "Eduardo Nuno Rodrigues e Pinheiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19650
+        ]
       },
       {
         "nif": "513913394",
-        "name": "Associação Geopark Estrela",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 655,
             "name": "Vítor Manuel Pinheiro Pereira"
@@ -331,35 +391,16 @@
             "holderId": 9758,
             "name": "José Nuno Ribeiro Saraiva Silva Santos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16000
-      },
-      {
-        "nif": "500900469",
-        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 859.25
+        ]
       },
       {
         "nif": "980420636",
-        "name": "ZURICH",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2355,
             "name": "Luís Filipe dos Santos Alberto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 155.25
+        ]
       }
     ]
   }

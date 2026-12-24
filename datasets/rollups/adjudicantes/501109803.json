@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501109803",
   "name": "Associação de Educação e Cultura",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 30848.21
       },
@@ -44,12 +38,6 @@
         "nif": "500906181",
         "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 13200
       },
@@ -57,14 +45,37 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 4644
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4644
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
       }
     ]
   }

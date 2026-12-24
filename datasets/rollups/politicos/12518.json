@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12518,
   "name": "Isilda Maria Mendes Guerreiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12518/declaracoes",
@@ -43,34 +43,55 @@
           "declarationId": 14837,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 50000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 23535,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 23535,
-        "distinctBuyers": 1,
         "firstYear": 2020,
         "lastYear": 2021,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 23535,
         "byYear": [
           [
             2020,
-            1,
-            11350
+            1
           ],
           [
             2021,
-            1,
-            12185
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "507966120",
+      "displayName": "Algarestofos Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14837,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "513118365",
+      "displayName": "Algarmotor, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14837,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "503830704",
@@ -88,44 +109,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "507966120",
-      "displayName": "Algarestofos Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14837,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "513118365",
-      "displayName": "Algarmotor, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14837,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 23535
+    "companiesWithContracts": 1
   }
 }

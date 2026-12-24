@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12059,
   "name": "António Miguel Dias Cruz de Oliveira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12059/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "503440809",
-      "displayName": "Lusotanque Lavandaria Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13881,
-          "ongoing": false,
-          "declaredRole": "Trabalhador",
-          "declaredStartDate": "2000-01-01T00:00:00Z",
-          "declaredEndDate": "2024-04-29T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "517147963",
       "displayName": "Cruz de Oliveira Lda",
       "links": [
@@ -53,18 +36,32 @@
           "declarationId": 13881,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 100000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "503440809",
+      "displayName": "Lusotanque Lavandaria Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13881,
+          "ongoing": false,
+          "declaredRole": "Trabalhador",
+          "declaredStartDate": "2000-01-01T00:00:00Z",
+          "declaredEndDate": "2024-04-29T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8918,
   "name": "Maria de Fátima Maduro Gregório Soares",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8918/declaracoes",
@@ -19,6 +19,22 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "505721678",
+      "displayName": "Fundação das Salinas do Samouco",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9017,
+          "ongoing": true,
+          "declaredRole": "Vogal do Conselho Administrativo",
+          "declaredStartDate": "2020-01-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "500847762",
       "displayName": "Fundação João Gonçalves Júnior",
       "canonicalName": "Fundação João Gonçalves Júnior",
@@ -34,28 +50,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "505721678",
-      "displayName": "Fundação das Salinas do Samouco",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9017,
-          "ongoing": true,
-          "declaredRole": "Vogal do Conselho Administrativo",
-          "declaredStartDate": "2020-01-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

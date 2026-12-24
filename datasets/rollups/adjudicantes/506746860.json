@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506746860",
   "name": "APCB-ASSOCIAÇÃO DE PARALISIA CEREBRAL DE BRAGA",
   "lifetime": {
@@ -26,36 +26,6 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2744,
-            "name": "José Fernando Mendes Martins"
-          },
-          {
-            "holderId": 4362,
-            "name": "Francisco Ravara Cary"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          },
-          {
-            "holderId": 7060,
-            "name": "Martinho Manuel Casaca Azinheira"
-          },
-          {
-            "holderId": 8224,
-            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
-          },
-          {
-            "holderId": 9141,
-            "name": "Paulo Manuel Maia da Silva"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 80790.28
       },
@@ -63,12 +33,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 22098.6
       },
@@ -76,7 +40,14 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 365
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -109,9 +80,49 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 365
+        ]
+      },
+      {
+        "nif": "500960046",
+        "holders": [
+          {
+            "holderId": 2744,
+            "name": "José Fernando Mendes Martins"
+          },
+          {
+            "holderId": 4362,
+            "name": "Francisco Ravara Cary"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
+          },
+          {
+            "holderId": 7060,
+            "name": "Martinho Manuel Casaca Azinheira"
+          },
+          {
+            "holderId": 8224,
+            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
+          },
+          {
+            "holderId": 9141,
+            "name": "Paulo Manuel Maia da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

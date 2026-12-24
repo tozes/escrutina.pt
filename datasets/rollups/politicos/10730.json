@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10730,
   "name": "Pedro Filipe Dias Antunes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10730/declaracoes",
@@ -19,6 +19,21 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "515848522",
+      "displayName": "Neves Sousa Unipessoal Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 11359,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "243635672",
       "displayName": "Pedro Antunes Solicitador",
       "links": [
@@ -33,28 +48,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "515848522",
-      "displayName": "Neves Sousa Unipessoal Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 11359,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

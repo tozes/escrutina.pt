@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5176,
   "name": "Miguel Filipe Pardal Cabrita",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5176/declaracoes",
@@ -59,89 +59,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 127,
-        "totalValueEUR": 4179663.35,
-        "ajusteDiretoCount": 88,
-        "ajusteDiretoValueEUR": 1841806.27,
-        "distinctBuyers": 75,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 28,
-        "duringLinkValueEUR": 1158516.86,
         "byYear": [
           [
             2012,
-            4,
-            110268.04
+            4
           ],
           [
             2013,
-            6,
-            233374.2
+            6
           ],
           [
             2014,
-            9,
-            268999.47
+            9
           ],
           [
             2015,
-            6,
-            135398.49
+            6
           ],
           [
             2016,
-            13,
-            228326.59
+            13
           ],
           [
             2017,
-            9,
-            339465.18
+            9
           ],
           [
             2018,
-            5,
-            93463.67
+            5
           ],
           [
             2019,
-            15,
-            433927.5
+            15
           ],
           [
             2020,
-            7,
-            131982
+            7
           ],
           [
             2021,
-            15,
-            745503.35
+            15
           ],
           [
             2022,
-            10,
-            300438
+            10
           ],
           [
             2023,
-            6,
-            366317.88
+            6
           ],
           [
             2024,
-            8,
-            149868.78
+            8
           ],
           [
             2025,
-            7,
-            258804.1
+            7
           ],
           [
             2026,
-            7,
-            383526.1
+            7
           ]
         ]
       }
@@ -223,46 +202,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 19000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19000,
-        "distinctBuyers": 1,
         "firstYear": 2017,
         "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2017,
-            1,
-            19000
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "506265676",
-      "displayName": "Sociedade Pontiodivel Auto Táxis, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 7173,
-          "ongoing": true,
-          "declaredSharePercent": 0.125,
-          "declaredSocialValueEUR": 62500,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 573,
-          "ongoing": true,
-          "declaredSharePercent": 0.125,
-          "declaredSocialValueEUR": 62500,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "600054218",
@@ -325,12 +273,32 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "506265676",
+      "displayName": "Sociedade Pontiodivel Auto Táxis, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 7173,
+          "ongoing": true,
+          "declaredSharePercent": 0.125,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 573,
+          "ongoing": true,
+          "declaredSharePercent": 0.125,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 4198663.35
+    "companiesWithContracts": 2
   }
 }

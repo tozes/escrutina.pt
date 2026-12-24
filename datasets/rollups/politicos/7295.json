@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7295,
   "name": "Carlos Filipe Camelo Miranda de Figueiredo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7295/declaracoes",
@@ -108,19 +108,12 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 7000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 7000,
         "byYear": [
           [
             2025,
-            1,
-            7000
+            1
           ]
         ]
       }
@@ -143,40 +136,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 10,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": null,
         "lastYear": null,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2026,
-            1,
-            10
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "504503219",
-      "displayName": "PROSENA",
-      "canonicalName": "ProSena - Empresa Promotora de Serviços de Ensino, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 3087,
-          "ongoing": false,
-          "declaredRole": "Presidente do Conselho Fiscal",
-          "declaredStartDate": "2020-07-31T23:00:00Z",
-          "declaredEndDate": "2022-09-29T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "600084388",
@@ -195,12 +163,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "504503219",
+      "displayName": "PROSENA",
+      "canonicalName": "ProSena - Empresa Promotora de Serviços de Ensino, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 3087,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho Fiscal",
+          "declaredStartDate": "2020-07-31T23:00:00Z",
+          "declaredEndDate": "2022-09-29T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 7010
+    "companiesWithContracts": 2
   }
 }

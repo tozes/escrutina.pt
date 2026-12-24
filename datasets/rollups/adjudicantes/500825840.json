@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500825840",
   "name": "Centro de Estudos Sociais",
   "lifetime": {
@@ -31,7 +31,14 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 71282.36
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -52,9 +59,7 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 71282.36
+        ]
       }
     ]
   }

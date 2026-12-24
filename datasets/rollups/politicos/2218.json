@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2218,
   "name": "Noémia Lima Ventura",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2218/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "512031630",
-      "displayName": "Junta de Freguesia de SVF",
-      "canonicalName": "Freguesia de São Vicente Ferreira",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7597,
-          "ongoing": true,
-          "declaredRole": "presidente",
-          "declaredStartDate": "2021-09-29T12:08:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "517553813",
       "displayName": "CQA, IPRA",
       "canonicalName": "Centro de Qualificação dos Açores, IPRA",
@@ -51,12 +34,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "512031630",
+      "displayName": "Junta de Freguesia de SVF",
+      "canonicalName": "Freguesia de São Vicente Ferreira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7597,
+          "ongoing": true,
+          "declaredRole": "presidente",
+          "declaredStartDate": "2021-09-29T12:08:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

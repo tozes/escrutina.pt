@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "517638754",
   "name": "Comissão de Coordenação e Desenvolvimento Regional do Centro, IP",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 268200.33
       },
@@ -49,12 +43,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 231675.76
       },
@@ -62,12 +50,6 @@
         "nif": "503195758",
         "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4669,
-            "name": "André Miguel Ferreira Ribeiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 129900
       },
@@ -75,16 +57,6 @@
         "nif": "505065630",
         "name": "IP Telecom - Serviços de Telecomunicações, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2182,
-            "name": "Gina Maria dos Santos Pimentel"
-          },
-          {
-            "holderId": 12290,
-            "name": "Rui Miguel Alves de Oliveira Coutinho"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 76200
       },
@@ -92,12 +64,6 @@
         "nif": "504813480",
         "name": "Wavecom - Soluções Rádio, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5973,
-            "name": "Paulo César Lima Cavaleiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 74591.48
       },
@@ -105,12 +71,6 @@
         "nif": "502503661",
         "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 59000
       },
@@ -118,12 +78,6 @@
         "nif": "505128985",
         "name": "NOESIS PORTUGAL - CONSULTADORIA EM SISTEMAS INFORMÁTICOS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8921,
-            "name": "Miguel Filipe Nunes da Silva"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 33248.33
       },
@@ -131,7 +85,72 @@
         "nif": "501413197",
         "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 30000
+      },
+      {
+        "nif": "503714577",
+        "name": "Associação para o Desenvolvimento e Investigação de Viseu",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 29500
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 28997.66
+      },
+      {
+        "nif": "513989447",
+        "name": "INSIGNEPLUSHOTEL, Unipessoal, Lda",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12240
+      },
+      {
+        "nif": "514234946",
+        "name": "Sociedade Valério, Figueiredo & Associados, sociedade de advogados, SPRL",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 12000
+      },
+      {
+        "nif": "600084973",
+        "name": "Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 11200
+      },
+      {
+        "nif": "502573430",
+        "name": "ADICES - Associação de Desenvolvimento Local",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      },
+      {
+        "nif": "501984046",
+        "name": "IMPRESA PUBLISHING, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501413197",
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -288,101 +307,11 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 30000
-      },
-      {
-        "nif": "503714577",
-        "name": "Associação para o Desenvolvimento e Investigação de Viseu",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3188,
-            "name": "Ivo Luís de La Cerda Garcia e Sousa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 29500
-      },
-      {
-        "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 28997.66
-      },
-      {
-        "nif": "513989447",
-        "name": "INSIGNEPLUSHOTEL, Unipessoal, Lda",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8502,
-            "name": "Purificação Pereira Reis"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12240
-      },
-      {
-        "nif": "514234946",
-        "name": "Sociedade Valério, Figueiredo & Associados, sociedade de advogados, SPRL",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 6755,
-            "name": "Paulo Rui da Costa Valério"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000
-      },
-      {
-        "nif": "600084973",
-        "name": "Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4906,
-            "name": "Sónia da Gama Pimentel de Paulo Soares"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11200
-      },
-      {
-        "nif": "502573430",
-        "name": "ADICES - Associação de Desenvolvimento Local",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7388,
-            "name": "Miguel Cláudio Torres Bruno"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
+        ]
       },
       {
         "nif": "501984046",
-        "name": "IMPRESA PUBLISHING, S.A",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5115,
             "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
@@ -395,9 +324,127 @@
             "holderId": 5334,
             "name": "Isabel de Lima Mayer Alves Moreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6500
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
+      },
+      {
+        "nif": "502573430",
+        "holders": [
+          {
+            "holderId": 7388,
+            "name": "Miguel Cláudio Torres Bruno"
+          }
+        ]
+      },
+      {
+        "nif": "503195758",
+        "holders": [
+          {
+            "holderId": 4669,
+            "name": "André Miguel Ferreira Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
+      },
+      {
+        "nif": "503714577",
+        "holders": [
+          {
+            "holderId": 3188,
+            "name": "Ivo Luís de La Cerda Garcia e Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504813480",
+        "holders": [
+          {
+            "holderId": 5973,
+            "name": "Paulo César Lima Cavaleiro"
+          }
+        ]
+      },
+      {
+        "nif": "505065630",
+        "holders": [
+          {
+            "holderId": 2182,
+            "name": "Gina Maria dos Santos Pimentel"
+          },
+          {
+            "holderId": 12290,
+            "name": "Rui Miguel Alves de Oliveira Coutinho"
+          }
+        ]
+      },
+      {
+        "nif": "505128985",
+        "holders": [
+          {
+            "holderId": 8921,
+            "name": "Miguel Filipe Nunes da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "513989447",
+        "holders": [
+          {
+            "holderId": 8502,
+            "name": "Purificação Pereira Reis"
+          }
+        ]
+      },
+      {
+        "nif": "514234946",
+        "holders": [
+          {
+            "holderId": 6755,
+            "name": "Paulo Rui da Costa Valério"
+          }
+        ]
+      },
+      {
+        "nif": "600084973",
+        "holders": [
+          {
+            "holderId": 4906,
+            "name": "Sónia da Gama Pimentel de Paulo Soares"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5822,
   "name": "Amílcar Rodrigues Alves Castro de Almeida",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5822/declaracoes",
@@ -96,22 +96,101 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 45000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 45000,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            45000
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "502924055",
+      "displayName": "AMAT",
+      "canonicalName": "Associação de Municípios do Alto Tâmega (AMAT)",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14886,
+          "ongoing": false,
+          "declaredRole": "Vogal do Conselho Diretivo",
+          "declaredStartDate": "2017-01-01T11:50:00Z",
+          "declaredEndDate": "2024-03-25T11:50:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14886,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T14:17:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14886,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T12:22:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6568,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T14:17:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6462,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T14:17:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 453,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T14:17:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "506874320",
+      "displayName": "Câmara Municipal de Valpaços",
+      "canonicalName": "Município de Valpaços",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14886,
+          "ongoing": false,
+          "declaredRole": "Presidente de Câmara",
+          "declaredStartDate": "2021-10-15T11:19:00Z",
+          "declaredEndDate": "2034-03-25T12:20:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "502227842",
@@ -143,24 +222,6 @@
           "declaredRole": "Presidente da Assembleia Geral",
           "declaredStartDate": "2023-01-01T11:47:00Z",
           "declaredEndDate": "2024-03-25T11:47:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "502924055",
-      "displayName": "AMAT",
-      "canonicalName": "Associação de Municípios do Alto Tâmega (AMAT)",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14886,
-          "ongoing": false,
-          "declaredRole": "Vogal do Conselho Diretivo",
-          "declaredStartDate": "2017-01-01T11:50:00Z",
-          "declaredEndDate": "2024-03-25T11:50:00Z",
           "declarationYear": 2026
         }
       ],
@@ -220,24 +281,6 @@
       "exposure": null
     },
     {
-      "nif": "506874320",
-      "displayName": "Câmara Municipal de Valpaços",
-      "canonicalName": "Município de Valpaços",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14886,
-          "ongoing": false,
-          "declaredRole": "Presidente de Câmara",
-          "declaredStartDate": "2021-10-15T11:19:00Z",
-          "declaredEndDate": "2034-03-25T12:20:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "508094453",
       "displayName": "Eólica de Montenegrelo, S:A:",
       "links": [
@@ -262,62 +305,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14886,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T14:17:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14886,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T12:22:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6568,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T14:17:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6462,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T14:17:00Z",
-          "declaredEndDate": "2025-06-01T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 453,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T14:17:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 8,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 45000
+    "companiesWithContracts": 1
   }
 }

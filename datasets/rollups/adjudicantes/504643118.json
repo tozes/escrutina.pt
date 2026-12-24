@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504643118",
   "name": "Associação para o Ensino Bento de Jesus Caraça",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 95287.42
       },
@@ -79,7 +73,77 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 8,
+        "totalValueEUR": 42474.19
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 32504.41
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 19581.46
+      },
+      {
+        "nif": "501278699",
+        "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 15230.68
+      },
+      {
+        "nif": "502245816",
+        "name": "Companhia de Seguros Mapfre",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 11992.94
+      },
+      {
+        "nif": "500726477",
+        "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 11250
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 11205.26
+      },
+      {
+        "nif": "503994138",
+        "name": "Companhia Própria",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9500
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 796.57
+      },
+      {
+        "nif": "505993082",
+        "name": "Vimágua - Empresa de Água e Saneamento de Guimarães e Vizela, EIM, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 420
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -100,114 +164,29 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 42474.19
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 32504.41
-      },
-      {
-        "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 19581.46
-      },
-      {
-        "nif": "501278699",
-        "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7788,
-            "name": "Luís Manuel Gonçalves Marques Mendes"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 15230.68
-      },
-      {
-        "nif": "502245816",
-        "name": "Companhia de Seguros Mapfre",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9350,
-            "name": "Pedro Miguel Segura Gonçalves de Jesus"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 11992.94
-      },
-      {
-        "nif": "500726477",
-        "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12762,
-            "name": "Ana Teresa Vicente Custódio de Sá"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11250
+        ]
       },
       {
         "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9839,
             "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 11205.26
+        ]
       },
       {
-        "nif": "503994138",
-        "name": "Companhia Própria",
-        "tier": "C",
-        "politicians": [
+        "nif": "500726477",
+        "holders": [
           {
-            "holderId": 10355,
-            "name": "Maria Gabriela Escobar Rodrigues Marques"
+            "holderId": 12762,
+            "name": "Ana Teresa Vicente Custódio de Sá"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9500
+        ]
       },
       {
         "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -220,15 +199,73 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 796.57
+        ]
+      },
+      {
+        "nif": "501278699",
+        "holders": [
+          {
+            "holderId": 7788,
+            "name": "Luís Manuel Gonçalves Marques Mendes"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
+      },
+      {
+        "nif": "502245816",
+        "holders": [
+          {
+            "holderId": 9350,
+            "name": "Pedro Miguel Segura Gonçalves de Jesus"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "503994138",
+        "holders": [
+          {
+            "holderId": 10355,
+            "name": "Maria Gabriela Escobar Rodrigues Marques"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "505993082",
-        "name": "Vimágua - Empresa de Água e Saneamento de Guimarães e Vizela, EIM, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3136,
             "name": "Vitor Hugo Machado da Costa Salgado de Abreu"
@@ -241,9 +278,7 @@
             "holderId": 3595,
             "name": "Maria Agostinha Ribeiro de Freitas"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 420
+        ]
       }
     ]
   }

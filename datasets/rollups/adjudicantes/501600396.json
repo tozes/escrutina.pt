@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501600396",
   "name": "Associação dos Municípios da Cova da Beira",
   "lifetime": {
@@ -56,16 +56,6 @@
         "nif": "504475606",
         "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 111,
-            "name": "Maria Madalena Pereira da Silva Castro"
-          },
-          {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 1365359.47
       },
@@ -73,12 +63,6 @@
         "nif": "503075736",
         "name": "A2O - Água, Ambiente e Organização, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12222,
-            "name": "Joana da Costa Baptista Gomes Barrocas"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 206300
       },
@@ -86,12 +70,6 @@
         "nif": "504131680",
         "name": "Associação para a Formação Tecnológica e Profissional da Beira Interior",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 655,
-            "name": "Vítor Manuel Pinheiro Pereira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 66420
       },
@@ -99,12 +77,6 @@
         "nif": "600023265",
         "name": "Universidade Politécnica da Guarda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11356,
-            "name": "Carlos Eduardo dos Santos Fonseca"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 52650
       },
@@ -112,48 +84,6 @@
         "nif": "502801034",
         "name": "Medialivre SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1799,
-            "name": "Carlos Manuel Félix Moedas"
-          },
-          {
-            "holderId": 4957,
-            "name": "Mariana Guimarães Vieira da Silva"
-          },
-          {
-            "holderId": 4974,
-            "name": "Fernando Medina Maciel Almeida Correia"
-          },
-          {
-            "holderId": 5139,
-            "name": "Marcos da Cunha e Lorena Perestrello de Vasconcellos"
-          },
-          {
-            "holderId": 5151,
-            "name": "André Alexandre Pinotes Batista"
-          },
-          {
-            "holderId": 5221,
-            "name": "Rita Maria Cid Matias"
-          },
-          {
-            "holderId": 6773,
-            "name": "Bruno Alexandre da Rocha Gonçalves"
-          },
-          {
-            "holderId": 6833,
-            "name": "João Manuel Peixoto Ferreira"
-          },
-          {
-            "holderId": 8779,
-            "name": "Emanuel Francisco dos Santos Rocha de Abreu Gonçalves"
-          },
-          {
-            "holderId": 11608,
-            "name": "Paulo Alexandre Baptista Teixeira de Morais"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 52400
       },
@@ -161,7 +91,53 @@
         "nif": "502529750",
         "name": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 40000
+      },
+      {
+        "nif": "502083514",
+        "name": "Universidade da Beira Interior",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19990
+      },
+      {
+        "nif": "600084965",
+        "name": "Direção-Geral do Território",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 13375
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502083514",
+        "holders": [
+          {
+            "holderId": 1250,
+            "name": "Pedro Manuel Figueiredo Neto"
+          },
+          {
+            "holderId": 5324,
+            "name": "Hugo Daniel Alves Martins de Carvalho"
+          },
+          {
+            "holderId": 6894,
+            "name": "Francisco Goiana Godinho da Silva"
+          },
+          {
+            "holderId": 7464,
+            "name": "Mário Lino Barata Raposo"
+          },
+          {
+            "holderId": 7471,
+            "name": "Ana Isabel de Jesus Martinho"
+          }
+        ]
+      },
+      {
+        "nif": "502529750",
+        "holders": [
           {
             "holderId": 1769,
             "name": "Rui de Carvalho de Araújo Moreira"
@@ -222,44 +198,96 @@
             "holderId": 7525,
             "name": "Bernardino José Torrão Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 40000
+        ]
       },
       {
-        "nif": "502083514",
-        "name": "Universidade da Beira Interior",
-        "tier": "B",
-        "politicians": [
+        "nif": "502801034",
+        "holders": [
           {
-            "holderId": 1250,
-            "name": "Pedro Manuel Figueiredo Neto"
+            "holderId": 1799,
+            "name": "Carlos Manuel Félix Moedas"
           },
           {
-            "holderId": 5324,
-            "name": "Hugo Daniel Alves Martins de Carvalho"
+            "holderId": 4957,
+            "name": "Mariana Guimarães Vieira da Silva"
           },
           {
-            "holderId": 6894,
-            "name": "Francisco Goiana Godinho da Silva"
+            "holderId": 4974,
+            "name": "Fernando Medina Maciel Almeida Correia"
           },
           {
-            "holderId": 7464,
-            "name": "Mário Lino Barata Raposo"
+            "holderId": 5139,
+            "name": "Marcos da Cunha e Lorena Perestrello de Vasconcellos"
           },
           {
-            "holderId": 7471,
-            "name": "Ana Isabel de Jesus Martinho"
+            "holderId": 5151,
+            "name": "André Alexandre Pinotes Batista"
+          },
+          {
+            "holderId": 5221,
+            "name": "Rita Maria Cid Matias"
+          },
+          {
+            "holderId": 6773,
+            "name": "Bruno Alexandre da Rocha Gonçalves"
+          },
+          {
+            "holderId": 6833,
+            "name": "João Manuel Peixoto Ferreira"
+          },
+          {
+            "holderId": 8779,
+            "name": "Emanuel Francisco dos Santos Rocha de Abreu Gonçalves"
+          },
+          {
+            "holderId": 11608,
+            "name": "Paulo Alexandre Baptista Teixeira de Morais"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19990
+        ]
+      },
+      {
+        "nif": "503075736",
+        "holders": [
+          {
+            "holderId": 12222,
+            "name": "Joana da Costa Baptista Gomes Barrocas"
+          }
+        ]
+      },
+      {
+        "nif": "504131680",
+        "holders": [
+          {
+            "holderId": 655,
+            "name": "Vítor Manuel Pinheiro Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "504475606",
+        "holders": [
+          {
+            "holderId": 111,
+            "name": "Maria Madalena Pereira da Silva Castro"
+          },
+          {
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
+          }
+        ]
+      },
+      {
+        "nif": "600023265",
+        "holders": [
+          {
+            "holderId": 11356,
+            "name": "Carlos Eduardo dos Santos Fonseca"
+          }
+        ]
       },
       {
         "nif": "600084965",
-        "name": "Direção-Geral do Território",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1355,
             "name": "Ana Cristina Raposo Freire Bordalo Ramos Preto"
@@ -268,9 +296,7 @@
             "holderId": 5461,
             "name": "José Pedro Fernandes Barroso Dias Neto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13375
+        ]
       }
     ]
   }

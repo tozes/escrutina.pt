@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5994,
   "name": "Ricardo José Machado Pereira da Silva Araújo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5994/declaracoes",
@@ -61,65 +61,6 @@
   },
   "companies": [
     {
-      "nif": "505948605",
-      "displayName": "Câmara Municipal Guimarães",
-      "canonicalName": "Município de Guimarães",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13489,
-          "ongoing": false,
-          "declaredRole": "Vereador",
-          "declaredStartDate": "2021-10-09T23:00:00Z",
-          "declaredEndDate": "2025-10-23T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13489,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2025-10-24T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6763,
-          "ongoing": true,
-          "declaredRole": "Vereador",
-          "declaredStartDate": "2021-10-09T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4574,
-          "ongoing": true,
-          "declaredRole": "Vereador",
-          "declaredStartDate": "2021-10-09T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 1499803.58,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2026,
-        "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 1499803.58,
-        "byYear": [
-          [
-            2026,
-            1,
-            1499803.58
-          ]
-        ]
-      }
-    },
-    {
       "nif": "510893376",
       "displayName": "Efacec Elctric Mobility SA",
       "canonicalName": "Efacec Electric Mobility, S.A.",
@@ -164,62 +105,184 @@
       "tier": "C",
       "exposure": {
         "contractCount": 27,
-        "totalValueEUR": 1245310,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 766073,
-        "distinctBuyers": 26,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 92556,
         "byYear": [
           [
             2014,
-            1,
-            2895
+            1
           ],
           [
             2015,
-            1,
-            19920
+            1
           ],
           [
             2017,
-            14,
-            339995
+            14
           ],
           [
             2018,
-            3,
-            658194
+            3
           ],
           [
             2019,
-            3,
-            71920
+            3
           ],
           [
             2020,
-            1,
-            59800
+            1
           ],
           [
             2022,
-            1,
-            7836
+            1
           ],
           [
             2024,
-            1,
-            42600
+            1
           ],
           [
             2026,
-            2,
-            42150
+            2
           ]
         ]
       }
+    },
+    {
+      "nif": "505948605",
+      "displayName": "Câmara Municipal Guimarães",
+      "canonicalName": "Município de Guimarães",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13489,
+          "ongoing": false,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2021-10-09T23:00:00Z",
+          "declaredEndDate": "2025-10-23T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13489,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2025-10-24T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6763,
+          "ongoing": true,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2021-10-09T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4574,
+          "ongoing": true,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2021-10-09T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2026,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13489,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T14:04:00Z",
+          "declaredEndDate": "2025-10-23T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6763,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T14:04:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4574,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T14:04:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "514785390",
+      "displayName": "Innovataste",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 568,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "505891964",
+      "displayName": "Mercoglobal Comércio Internacional",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13489,
+          "ongoing": true,
+          "declaredSharePercent": 0.3333,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6763,
+          "ongoing": true,
+          "declaredSharePercent": 0.3333,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 4574,
+          "ongoing": true,
+          "declaredSharePercent": 0.3333,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 568,
+          "ongoing": true,
+          "declaredSharePercent": 0.3333,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "500835012",
@@ -297,102 +360,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "505891964",
-      "displayName": "Mercoglobal Comércio Internacional",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13489,
-          "ongoing": true,
-          "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 166700,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6763,
-          "ongoing": true,
-          "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 166700,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 4574,
-          "ongoing": true,
-          "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 166700,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 568,
-          "ongoing": true,
-          "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 166700,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "514785390",
-      "displayName": "Innovataste",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 568,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 600000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13489,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T14:04:00Z",
-          "declaredEndDate": "2025-10-23T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6763,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T14:04:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4574,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T14:04:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 2745113.58
+    "companiesWithContracts": 2
   }
 }

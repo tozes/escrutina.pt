@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2095,
   "name": "Augusta Manuel Pereira de Jesus Cachoupo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2095/declaracoes",
@@ -53,84 +53,120 @@
       "tier": "B",
       "exposure": {
         "contractCount": 62,
-        "totalValueEUR": 1357026.64,
-        "ajusteDiretoCount": 53,
-        "ajusteDiretoValueEUR": 1212605.83,
-        "distinctBuyers": 26,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 59,
-        "duringLinkValueEUR": 1350146.64,
         "byYear": [
           [
             2012,
-            3,
-            27195
+            3
           ],
           [
             2013,
-            4,
-            94224.53
+            4
           ],
           [
             2014,
-            8,
-            224525
+            8
           ],
           [
             2015,
-            4,
-            114185
+            4
           ],
           [
             2016,
-            6,
-            192081.3
+            6
           ],
           [
             2017,
-            4,
-            199725
+            4
           ],
           [
             2019,
-            5,
-            95002
+            5
           ],
           [
             2020,
-            4,
-            38072
+            4
           ],
           [
             2021,
-            5,
-            32100
+            5
           ],
           [
             2022,
-            7,
-            137410
+            7
           ],
           [
             2023,
-            4,
-            78187.81
+            4
           ],
           [
             2024,
-            4,
-            48043
+            4
           ],
           [
             2025,
-            3,
-            57476
+            3
           ],
           [
             2026,
-            1,
-            18800
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "502280301",
+      "displayName": "NERBE",
+      "canonicalName": "NERBE/AEBAL - Associação Empresarial do Baixo Alentejo e Litoral",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14571,
+          "ongoing": false,
+          "declaredRole": "Administradora",
+          "declaredStartDate": "2015-01-02T00:00:00Z",
+          "declaredEndDate": "2026-07-09T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 12325,
+          "ongoing": true,
+          "declaredRole": "Administradora",
+          "declaredStartDate": "2015-01-02T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 12,
+        "firstYear": 2016,
+        "lastYear": 2023,
+        "byYear": [
+          [
+            2016,
+            2
+          ],
+          [
+            2019,
+            2
+          ],
+          [
+            2020,
+            3
+          ],
+          [
+            2021,
+            2
+          ],
+          [
+            2022,
+            1
+          ],
+          [
+            2023,
+            2
           ]
         ]
       }
@@ -169,111 +205,31 @@
       "tier": "B",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 262097.49,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 192122.49,
-        "distinctBuyers": 7,
         "firstYear": 2012,
         "lastYear": 2023,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 262097.49,
         "byYear": [
           [
             2012,
-            2,
-            101385
+            2
           ],
           [
             2016,
-            1,
-            7199.65
+            1
           ],
           [
             2017,
-            2,
-            64537.84
+            2
           ],
           [
             2023,
-            2,
-            88975
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "502280301",
-      "displayName": "NERBE",
-      "canonicalName": "NERBE/AEBAL - Associação Empresarial do Baixo Alentejo e Litoral",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14571,
-          "ongoing": false,
-          "declaredRole": "Administradora",
-          "declaredStartDate": "2015-01-02T00:00:00Z",
-          "declaredEndDate": "2026-07-09T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 12325,
-          "ongoing": true,
-          "declaredRole": "Administradora",
-          "declaredStartDate": "2015-01-02T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 37074.15,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 37074.15,
-        "distinctBuyers": 2,
-        "firstYear": 2016,
-        "lastYear": 2023,
-        "duringLinkCount": 12,
-        "duringLinkValueEUR": 37074.15,
-        "byYear": [
-          [
-            2016,
-            2,
-            4455
-          ],
-          [
-            2019,
-            2,
-            5363.15
-          ],
-          [
-            2020,
-            3,
-            2640
-          ],
-          [
-            2021,
-            2,
-            8052
-          ],
-          [
-            2022,
-            1,
-            737.5
-          ],
-          [
-            2023,
-            2,
-            15826.5
+            2
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 1656198.28
+    "companiesWithContracts": 3
   }
 }

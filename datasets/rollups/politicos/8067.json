@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8067,
   "name": "José Carlos do Lago Gonçalves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8067/declaracoes",
@@ -34,50 +34,6 @@
   },
   "companies": [
     {
-      "nif": "508754496",
-      "displayName": "Assembleia Intermunicipal da CIM Alto Minho",
-      "canonicalName": "Comunidade Intermunicipal do Alto Minho",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 6807,
-          "ongoing": true,
-          "declaredRole": "Senhas de Presença",
-          "declaredStartDate": "2022-01-17T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 160020,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 124992,
-        "distinctBuyers": 1,
-        "firstYear": 2013,
-        "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2013,
-            1,
-            54936
-          ],
-          [
-            2015,
-            1,
-            70056
-          ],
-          [
-            2017,
-            1,
-            35028
-          ]
-        ]
-      }
-    },
-    {
       "nif": "500965099",
       "displayName": "Ordem dos Advogados",
       "canonicalName": "Ordem dos Advogados",
@@ -94,58 +50,47 @@
       "tier": "C",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 40000,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 40000,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 40000,
         "byYear": [
           [
             2025,
-            5,
-            40000
+            5
           ]
         ]
       }
     },
     {
-      "nif": "515213063",
-      "displayName": "Partículas Narrativas - Comunicação e Imagem, Unipessoal Lda",
-      "canonicalName": "Partículas Narrativas - Comunicação e Imagem Unipessoal Lda",
+      "nif": "508754496",
+      "displayName": "Assembleia Intermunicipal da CIM Alto Minho",
+      "canonicalName": "Comunidade Intermunicipal do Alto Minho",
       "links": [
         {
-          "kind": "shareholding",
+          "kind": "support",
           "declarationId": 6807,
           "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 100000,
+          "declaredRole": "Senhas de Presença",
+          "declaredStartDate": "2022-01-17T00:00:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "A",
+      "tier": "C",
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 28115,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 28115,
-        "distinctBuyers": 2,
-        "firstYear": 2020,
-        "lastYear": 2024,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 28115,
+        "contractCount": 3,
+        "firstYear": 2013,
+        "lastYear": 2017,
         "byYear": [
           [
-            2020,
-            1,
-            13715
+            2013,
+            1
           ],
           [
-            2024,
-            1,
-            14400
+            2015,
+            1
+          ],
+          [
+            2017,
+            1
           ]
         ]
       }
@@ -167,33 +112,53 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 23000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 23000,
         "byYear": [
           [
             2025,
-            1,
-            15000
+            1
           ],
           [
             2026,
-            1,
-            8000
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "515213063",
+      "displayName": "Partículas Narrativas - Comunicação e Imagem, Unipessoal Lda",
+      "canonicalName": "Partículas Narrativas - Comunicação e Imagem Unipessoal Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 6807,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2020,
+        "lastYear": 2024,
+        "byYear": [
+          [
+            2020,
+            1
+          ],
+          [
+            2024,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 4,
-    "totalExposureEUR": 251135
+    "companiesWithContracts": 4
   }
 }

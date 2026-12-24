@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600014002",
   "name": "Instituto da Defesa Nacional",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 45917.2
       },
@@ -44,32 +38,6 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
-          },
-          {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
-          },
-          {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
-          },
-          {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 10650
       },
@@ -77,12 +45,6 @@
         "nif": "510474357",
         "name": "MOBINTEG - SOLUÇÕES EMPRESARIAIS DE MOBILIDADE, LDA.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5637,
-            "name": "Cláudia Sofia Gomes Monteiro de Aguiar"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 9900
       },
@@ -90,20 +52,6 @@
         "nif": "500906840",
         "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 628,
-            "name": "Pedro Pinto de Jesus"
-          },
-          {
-            "holderId": 5443,
-            "name": "Marcos Sá Rodrigues"
-          },
-          {
-            "holderId": 7951,
-            "name": "Luísa Maria Branco dos Santos Mota Delgado"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 9433.97
       },
@@ -111,32 +59,6 @@
         "nif": "600021610",
         "name": "Estado-Maior do Exército",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3414,
-            "name": "Paulo Fernando Viegas Nunes"
-          },
-          {
-            "holderId": 3499,
-            "name": "José António de Oliveira Carreira"
-          },
-          {
-            "holderId": 5852,
-            "name": "Carlos Nuno Gomes e Simões de Melo"
-          },
-          {
-            "holderId": 6553,
-            "name": "Sérgio Agostinho Dias Janeiro"
-          },
-          {
-            "holderId": 8017,
-            "name": "Eduardo Manuel Braga da Cruz Mendes Ferrão"
-          },
-          {
-            "holderId": 8854,
-            "name": "Ricardo Manuel de Carvalho Varandas dos Santos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 6290
       },
@@ -144,12 +66,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 3000
       },
@@ -157,20 +73,6 @@
         "nif": "507718666",
         "name": "Águas e Energia do Porto E.M",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5776,
-            "name": "Ana Catarina da Rocha Araújo"
-          },
-          {
-            "holderId": 7840,
-            "name": "Filipe Manuel Ventura Camões de Almeida Araújo"
-          },
-          {
-            "holderId": 7841,
-            "name": "Ruben Gabriel Teixeira Fernandes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 2830.18
       },
@@ -178,7 +80,14 @@
         "nif": "500051070",
         "name": "Município de Lisboa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 202.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500051070",
+        "holders": [
           {
             "holderId": 174,
             "name": "Pedro Miguel Tadeu Costa"
@@ -395,9 +304,126 @@
             "holderId": 12476,
             "name": "Gabriela Maria Chico de Cardoso Seara"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 202.25
+        ]
+      },
+      {
+        "nif": "500077568",
+        "holders": [
+          {
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500906840",
+        "holders": [
+          {
+            "holderId": 628,
+            "name": "Pedro Pinto de Jesus"
+          },
+          {
+            "holderId": 5443,
+            "name": "Marcos Sá Rodrigues"
+          },
+          {
+            "holderId": 7951,
+            "name": "Luísa Maria Branco dos Santos Mota Delgado"
+          }
+        ]
+      },
+      {
+        "nif": "507718666",
+        "holders": [
+          {
+            "holderId": 5776,
+            "name": "Ana Catarina da Rocha Araújo"
+          },
+          {
+            "holderId": 7840,
+            "name": "Filipe Manuel Ventura Camões de Almeida Araújo"
+          },
+          {
+            "holderId": 7841,
+            "name": "Ruben Gabriel Teixeira Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "510474357",
+        "holders": [
+          {
+            "holderId": 5637,
+            "name": "Cláudia Sofia Gomes Monteiro de Aguiar"
+          }
+        ]
+      },
+      {
+        "nif": "600021610",
+        "holders": [
+          {
+            "holderId": 3414,
+            "name": "Paulo Fernando Viegas Nunes"
+          },
+          {
+            "holderId": 3499,
+            "name": "José António de Oliveira Carreira"
+          },
+          {
+            "holderId": 5852,
+            "name": "Carlos Nuno Gomes e Simões de Melo"
+          },
+          {
+            "holderId": 6553,
+            "name": "Sérgio Agostinho Dias Janeiro"
+          },
+          {
+            "holderId": 8017,
+            "name": "Eduardo Manuel Braga da Cruz Mendes Ferrão"
+          },
+          {
+            "holderId": 8854,
+            "name": "Ricardo Manuel de Carvalho Varandas dos Santos"
+          }
+        ]
       }
     ]
   }

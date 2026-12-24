@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510834221",
   "name": "União das Freguesias de Almada, Cova da Piedade, Pragal e Cacilhas",
   "lifetime": {
@@ -41,7 +41,28 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 203605.09
+      },
+      {
+        "nif": "510130984",
+        "name": "Índice Numérico, Lda.",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 19200
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8359.11
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -74,35 +95,25 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 203605.09
-      },
-      {
-        "nif": "510130984",
-        "name": "Índice Numérico, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 7194,
-            "name": "Afonso Augusto da Silva Luz"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 19200
+        ]
       },
       {
         "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8359.11
+        ]
+      },
+      {
+        "nif": "510130984",
+        "holders": [
+          {
+            "holderId": 7194,
+            "name": "Afonso Augusto da Silva Luz"
+          }
+        ]
       }
     ]
   }

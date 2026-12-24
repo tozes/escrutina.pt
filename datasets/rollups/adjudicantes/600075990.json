@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600075990",
   "name": "Agrupamento de Escolas de Celorico de Basto",
   "lifetime": {
@@ -56,7 +56,14 @@
         "nif": "502141999",
         "name": "Domingos Teixeira & Ca, Lda",
         "tier": "A",
-        "politicians": [
+        "contractCount": 11,
+        "totalValueEUR": 203214.75
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502141999",
+        "holders": [
           {
             "holderId": 2859,
             "name": "Inácio Manuel da Mota Oliveira"
@@ -69,9 +76,7 @@
             "holderId": 11215,
             "name": "Miguel Fernando Cunha Teixeira"
           }
-        ],
-        "contractCount": 11,
-        "totalValueEUR": 203214.75
+        ]
       }
     ]
   }

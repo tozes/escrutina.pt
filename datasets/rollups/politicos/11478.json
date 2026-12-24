@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11478,
   "name": "Maria de Lurdes da Silva Ferreira dos Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11478/declaracoes",
@@ -18,6 +18,24 @@
   "mostRecentDeclarationId": 11759,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "600078019",
+      "displayName": "Agrupamento de Escolas Tomaz Pelayo,Santo Tirso",
+      "canonicalName": "Agrupamento de Escolas Tomaz Pelayo, Santo Tirso",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11759,
+          "ongoing": false,
+          "declaredRole": "Professora",
+          "declaredStartDate": "1981-09-09T16:37:00Z",
+          "declaredEndDate": "2025-06-30T16:38:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "501306870",
       "displayName": "Municipio de Santo Tirso",
@@ -53,30 +71,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600078019",
-      "displayName": "Agrupamento de Escolas Tomaz Pelayo,Santo Tirso",
-      "canonicalName": "Agrupamento de Escolas Tomaz Pelayo, Santo Tirso",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11759,
-          "ongoing": false,
-          "declaredRole": "Professora",
-          "declaredStartDate": "1981-09-09T16:37:00Z",
-          "declaredEndDate": "2025-06-30T16:38:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

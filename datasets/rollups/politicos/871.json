@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 871,
   "name": "Helder Manuel Caetano Linguiça",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-871/declaracoes",
@@ -18,6 +18,22 @@
   "mostRecentDeclarationId": 13989,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "506699553",
+      "displayName": "Câmara Municipal",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 13989,
+          "ongoing": false,
+          "declaredStartDate": "2021-01-04T23:39:00Z",
+          "declaredEndDate": "2025-10-31T23:40:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "500881985",
       "displayName": "Cooperativa Caminhos do Futuro",
@@ -67,7 +83,6 @@
           "kind": "support",
           "declarationId": 13989,
           "ongoing": false,
-          "declaredRole": "301,41€",
           "declaredStartDate": "2021-10-04T22:42:00Z",
           "declaredEndDate": "2025-10-31T23:43:00Z",
           "declarationYear": 2026
@@ -75,29 +90,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "506699553",
-      "displayName": "Câmara Municipal",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 13989,
-          "ongoing": false,
-          "declaredRole": "76,53€",
-          "declaredStartDate": "2021-01-04T23:39:00Z",
-          "declaredEndDate": "2025-10-31T23:40:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600086941",
   "name": "Comissão de Recrutamento e Seleção para a Administração Pública (CRESAP)",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 18662.23
       },
@@ -49,7 +43,39 @@
         "nif": "516480430",
         "name": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 8404
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1620
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "516480430",
+        "holders": [
           {
             "holderId": 1050,
             "name": "Mário Manuel Leal Monteiro"
@@ -90,22 +116,7 @@
             "holderId": 8260,
             "name": "António Pedro da Fonseca Delicado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8404
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1620
+        ]
       }
     ]
   }

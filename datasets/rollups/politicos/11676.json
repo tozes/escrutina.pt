@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11676,
   "name": "Mariana Filipa Correia Vasconcelos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11676/declaracoes",
@@ -18,6 +18,22 @@
   "mostRecentDeclarationId": 13000,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "511093160",
+      "displayName": "Associação de Bombeiros Voluntários do Porto Santo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13000,
+          "ongoing": true,
+          "declaredRole": "Segunda Secretária da Direção",
+          "declaredStartDate": "2024-11-21T11:41:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "215915330",
       "displayName": "Enfermeira",
@@ -50,28 +66,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "511093160",
-      "displayName": "Associação de Bombeiros Voluntários do Porto Santo",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13000,
-          "ongoing": true,
-          "declaredRole": "Segunda Secretária da Direção",
-          "declaredStartDate": "2024-11-21T11:41:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

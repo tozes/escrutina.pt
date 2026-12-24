@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7314,
   "name": "Vítor Miguel do Amaral Figueiredo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7314/declaracoes",
@@ -19,71 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "680033548",
-      "displayName": "ESAV-IPV",
-      "canonicalName": "Universidade Politécnica de Viseu",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8396,
-          "ongoing": false,
-          "declaredRole": "Assistente Convidado",
-          "declaredStartDate": "2025-09-15T14:18:00Z",
-          "declaredEndDate": "2026-02-14T15:20:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 9,
-        "totalValueEUR": 316497.99,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 67797.74,
-        "distinctBuyers": 9,
-        "firstYear": 2012,
-        "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2012,
-            1,
-            3600
-          ],
-          [
-            2013,
-            1,
-            13800
-          ],
-          [
-            2017,
-            1,
-            9007.5
-          ],
-          [
-            2019,
-            1,
-            24390.24
-          ],
-          [
-            2021,
-            1,
-            55400.25
-          ],
-          [
-            2023,
-            3,
-            205300
-          ],
-          [
-            2024,
-            1,
-            5000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "600084779",
       "displayName": "AT",
       "canonicalName": "AUTORIDADE TRIBUTARIA ADUANEIRA",
@@ -101,64 +36,100 @@
       "tier": "C",
       "exposure": {
         "contractCount": 20,
-        "totalValueEUR": 143387.63,
-        "ajusteDiretoCount": 20,
-        "ajusteDiretoValueEUR": 143387.63,
-        "distinctBuyers": 4,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 19,
-        "duringLinkValueEUR": 94747.76,
         "byYear": [
           [
             2014,
-            3,
-            535.79
+            3
           ],
           [
             2015,
-            4,
-            530.04
+            4
           ],
           [
             2016,
-            3,
-            511.55
+            3
           ],
           [
             2017,
-            3,
-            544.59
+            3
           ],
           [
             2018,
-            2,
-            550
+            2
           ],
           [
             2019,
-            1,
-            37.74
+            1
           ],
           [
             2023,
-            1,
-            264
+            1
           ],
           [
             2024,
-            1,
-            45885.72
+            1
           ],
           [
             2025,
-            1,
-            45888.33
+            1
           ],
           [
             2026,
-            1,
-            48639.87
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "680033548",
+      "displayName": "ESAV-IPV",
+      "canonicalName": "Universidade Politécnica de Viseu",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8396,
+          "ongoing": false,
+          "declaredRole": "Assistente Convidado",
+          "declaredStartDate": "2025-09-15T14:18:00Z",
+          "declaredEndDate": "2026-02-14T15:20:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 9,
+        "firstYear": 2012,
+        "lastYear": 2024,
+        "byYear": [
+          [
+            2012,
+            1
+          ],
+          [
+            2013,
+            1
+          ],
+          [
+            2017,
+            1
+          ],
+          [
+            2019,
+            1
+          ],
+          [
+            2021,
+            1
+          ],
+          [
+            2023,
+            3
+          ],
+          [
+            2024,
+            1
           ]
         ]
       }
@@ -181,64 +152,35 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 90360,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 82860,
-        "distinctBuyers": 6,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2016,
-            1,
-            1200
+            1
           ],
           [
             2018,
-            1,
-            12500
+            1
           ],
           [
             2022,
-            1,
-            25000
+            1
           ],
           [
             2023,
-            2,
-            38400
+            2
           ],
           [
             2024,
-            1,
-            7500
+            1
           ],
           [
             2026,
-            1,
-            5760
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "179468480",
-      "displayName": "Conta própria",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8396,
-          "ongoing": false,
-          "declaredRole": "Consultor",
-          "declaredStartDate": "1994-12-31T23:00:00Z",
-          "declaredEndDate": "2025-12-31T15:26:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "510424350",
@@ -258,18 +200,32 @@
           "declarationId": 8396,
           "ongoing": true,
           "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 166600,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "179468480",
+      "displayName": "Conta própria",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8396,
+          "ongoing": false,
+          "declaredRole": "Consultor",
+          "declaredStartDate": "1994-12-31T23:00:00Z",
+          "declaredEndDate": "2025-12-31T15:26:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 550245.62
+    "companiesWithContracts": 3
   }
 }

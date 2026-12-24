@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500849579",
   "name": "ACILIS  Associação de Comércio, Indústria e Serviços da Região de Leiria",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 23317.2
       },
@@ -49,12 +43,6 @@
         "nif": "500971293",
         "name": "ACISO - Associação Empresarial Ourém - Fátima",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8502,
-            "name": "Purificação Pereira Reis"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 14975
       },
@@ -62,14 +50,37 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 4573.83
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500971293",
+        "holders": [
+          {
+            "holderId": 8502,
+            "name": "Purificação Pereira Reis"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
           {
             "holderId": 11644,
             "name": "Pedro Eduardo Carrola Farinha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4573.83
+        ]
       }
     ]
   }

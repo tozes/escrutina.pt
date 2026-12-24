@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4757,
   "name": "Custódio Miguel Barroso Mendes de Barbosa Freitas",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4757/declaracoes",
@@ -37,30 +37,6 @@
       "exposure": null
     },
     {
-      "nif": "509708862",
-      "displayName": "Revicorck, lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8521,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2018-02-08T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 8521,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 1200000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "517384353",
       "displayName": "Miguel Barbosa Building, unipessoal Lda",
       "links": [
@@ -77,7 +53,29 @@
           "declarationId": 8521,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "509708862",
+      "displayName": "Revicorck, lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8521,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2018-02-08T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 8521,
+          "ongoing": true,
+          "declaredSharePercent": 1,
           "declarationYear": 2025
         }
       ],
@@ -85,10 +83,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

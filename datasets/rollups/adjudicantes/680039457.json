@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "680039457",
   "name": "Serviços Municipalizados de Água e Saneamento da Câmara Municipal de Tomar",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74999
       },
@@ -54,16 +48,6 @@
         "nif": "504085840",
         "name": "A.LOGOS - ASSOCIAÇÃO PARA O DESENVOLVIMENTO DE ASSESSORIA E ENSAIOS TÉCNICOS",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2516,
-            "name": "Vasco António Mendonça Sequeira Estrela"
-          },
-          {
-            "holderId": 12062,
-            "name": "Pedro José Lopes Pereira"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 30047.5
       },
@@ -71,7 +55,30 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9325
+      },
+      {
+        "nif": "502523760",
+        "name": "ADNOVAIMS",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 4500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -84,22 +91,29 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9325
+        ]
       },
       {
         "nif": "502523760",
-        "name": "ADNOVAIMS",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9071,
             "name": "Manuel Inácio Veladas Dias"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4500
+        ]
+      },
+      {
+        "nif": "504085840",
+        "holders": [
+          {
+            "holderId": 2516,
+            "name": "Vasco António Mendonça Sequeira Estrela"
+          },
+          {
+            "holderId": 12062,
+            "name": "Pedro José Lopes Pereira"
+          }
+        ]
       }
     ]
   }

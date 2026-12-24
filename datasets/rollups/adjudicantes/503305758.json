@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503305758",
   "name": "Associação Nacional de Criadores de Suínos de Raça Bizara",
   "lifetime": {
@@ -36,24 +36,6 @@
         "nif": "600013758",
         "name": "Universidade Politécnica de Bragança",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1328,
-            "name": "Aida Maria Oliveira Carvalho"
-          },
-          {
-            "holderId": 5014,
-            "name": "Isabel Cristina Fernandes Rodrigues Ferreira"
-          },
-          {
-            "holderId": 5292,
-            "name": "Fátima Liliana Fontes Correia Pinto"
-          },
-          {
-            "holderId": 8832,
-            "name": "Márcio Manuel Rebelo Félix"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 65356.51
       },
@@ -61,7 +43,21 @@
         "nif": "501345361",
         "name": "Universidade de Trás-os-Montes e Alto Douro",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 25000
+      },
+      {
+        "nif": "508767229",
+        "name": "Associação para o Desenvolvimento do Brigantia Ecopark",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8170.74
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501345361",
+        "holders": [
           {
             "holderId": 3707,
             "name": "Emídio Ferreira dos Santos Gomes"
@@ -98,15 +94,11 @@
             "holderId": 12517,
             "name": "João Manuel Pereira Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25000
+        ]
       },
       {
         "nif": "508767229",
-        "name": "Associação para o Desenvolvimento do Brigantia Ecopark",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 985,
             "name": "Hernâni Dinis Venâncio Dias"
@@ -119,9 +111,28 @@
             "holderId": 8213,
             "name": "Alexandre Manuel Mouta Favaios"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8170.74
+        ]
+      },
+      {
+        "nif": "600013758",
+        "holders": [
+          {
+            "holderId": 1328,
+            "name": "Aida Maria Oliveira Carvalho"
+          },
+          {
+            "holderId": 5014,
+            "name": "Isabel Cristina Fernandes Rodrigues Ferreira"
+          },
+          {
+            "holderId": 5292,
+            "name": "Fátima Liliana Fontes Correia Pinto"
+          },
+          {
+            "holderId": 8832,
+            "name": "Márcio Manuel Rebelo Félix"
+          }
+        ]
       }
     ]
   }

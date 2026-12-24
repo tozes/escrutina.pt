@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5765,
   "name": "Maria Teresa da Silva Morais",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5765/declaracoes",
@@ -84,84 +84,64 @@
       "tier": "B",
       "exposure": {
         "contractCount": 93,
-        "totalValueEUR": 4678336.19,
-        "ajusteDiretoCount": 70,
-        "ajusteDiretoValueEUR": 1378223.66,
-        "distinctBuyers": 25,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 61,
-        "duringLinkValueEUR": 2447528.55,
         "byYear": [
           [
             2012,
-            1,
-            14104.8
+            1
           ],
           [
             2013,
-            2,
-            36541.36
+            2
           ],
           [
             2014,
-            6,
-            380176.72
+            6
           ],
           [
             2016,
-            4,
-            240335.01
+            4
           ],
           [
             2017,
-            2,
-            384244
+            2
           ],
           [
             2018,
-            8,
-            483808.75
+            8
           ],
           [
             2019,
-            8,
-            563330
+            8
           ],
           [
             2020,
-            1,
-            128267
+            1
           ],
           [
             2021,
-            16,
-            405423.6
+            16
           ],
           [
             2022,
-            33,
-            593065.51
+            33
           ],
           [
             2023,
-            1,
-            475
+            1
           ],
           [
             2024,
-            4,
-            194834
+            4
           ],
           [
             2025,
-            4,
-            651400
+            4
           ],
           [
             2026,
-            3,
-            602330.44
+            3
           ]
         ]
       }
@@ -202,75 +182,31 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 51664,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 29539,
-        "distinctBuyers": 7,
         "firstYear": 2015,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 6400,
         "byYear": [
           [
             2015,
-            2,
-            14326
+            2
           ],
           [
             2016,
-            1,
-            6760
+            1
           ],
           [
             2017,
-            1,
-            2053
+            1
           ],
           [
             2023,
-            1,
-            6400
+            1
           ],
           [
             2025,
-            2,
-            22125
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "504669788",
-      "displayName": "Universidade Europeia (ENSILIS - Educação e Formação, Lda.)",
-      "canonicalName": "ENSILIS - EDUCAÇÃO E FORMAÇÃO UNIPESSOAL LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6526,
-          "ongoing": true,
-          "declaredRole": "Docente universitária",
-          "declaredStartDate": "2018-02-01T11:34:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4403,
-          "ongoing": true,
-          "declaredRole": "Docente universitária",
-          "declaredStartDate": "2018-02-01T11:34:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 336,
-          "ongoing": true,
-          "declaredRole": "Docente universitária",
-          "declaredStartDate": "2018-02-01T11:34:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "516233670",
@@ -306,12 +242,43 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "504669788",
+      "displayName": "Universidade Europeia (ENSILIS - Educação e Formação, Lda.)",
+      "canonicalName": "ENSILIS - EDUCAÇÃO E FORMAÇÃO UNIPESSOAL LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6526,
+          "ongoing": true,
+          "declaredRole": "Docente universitária",
+          "declaredStartDate": "2018-02-01T11:34:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4403,
+          "ongoing": true,
+          "declaredRole": "Docente universitária",
+          "declaredStartDate": "2018-02-01T11:34:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 336,
+          "ongoing": true,
+          "declaredRole": "Docente universitária",
+          "declaredStartDate": "2018-02-01T11:34:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 4730000.19
+    "companiesWithContracts": 2
   }
 }

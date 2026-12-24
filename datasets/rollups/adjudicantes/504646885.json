@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504646885",
   "name": "APPACDM de Viana do Castelo - Associação Portuguesa de Pais e Amigos do Cidadão Deficiente Mental",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 362442.44
       },
@@ -69,12 +63,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 87481.8
       },
@@ -82,14 +70,37 @@
         "nif": "500843902",
         "name": "Lar de Santa Teresa",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 6349
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500843902",
+        "holders": [
           {
             "holderId": 7360,
             "name": "Artur Guilherme Lima de Sousa Emílio"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 6349
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

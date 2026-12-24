@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600077152",
   "name": "Agrupamento de Escolas de Real, Braga",
   "lifetime": {
@@ -41,7 +41,21 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 114597.73
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1795.92
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -70,22 +84,16 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 114597.73
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1795.92
+        ]
       }
     ]
   }

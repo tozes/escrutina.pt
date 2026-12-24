@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510832946",
   "name": "Freguesia de Belém",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 281206.45
       },
@@ -74,20 +68,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 51218.25
       },
@@ -95,12 +75,6 @@
         "nif": "500726477",
         "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12762,
-            "name": "Ana Teresa Vicente Custódio de Sá"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 27299.17
       },
@@ -108,7 +82,14 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 959.97
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -129,9 +110,42 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 959.97
+        ]
+      },
+      {
+        "nif": "500726477",
+        "holders": [
+          {
+            "holderId": 12762,
+            "name": "Ana Teresa Vicente Custódio de Sá"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
       }
     ]
   }

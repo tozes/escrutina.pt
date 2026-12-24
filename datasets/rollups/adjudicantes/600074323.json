@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600074323",
   "name": "Agrupamento de Escolas Damião de Goes, Alenquer",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 1062459.91
       },
@@ -84,12 +78,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 196578.76
       },
@@ -97,7 +85,30 @@
         "nif": "501305734",
         "name": "Município de Alenquer",
         "tier": "B",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 42828.58
+      },
+      {
+        "nif": "503994138",
+        "name": "Companhia Própria",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 33891.67
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501305734",
+        "holders": [
           {
             "holderId": 5355,
             "name": "João Miguel Maçarico Nicolau"
@@ -106,22 +117,25 @@
             "holderId": 7456,
             "name": "João Bernardo Cassola de Sousa Galvão Teles"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 42828.58
+        ]
       },
       {
         "nif": "503994138",
-        "name": "Companhia Própria",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 10355,
             "name": "Maria Gabriela Escobar Rodrigues Marques"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 33891.67
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6780,
   "name": "Marco José Freitas da Costa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6780/declaracoes",
@@ -27,6 +27,24 @@
   "mostRecentDeclarationId": 9560,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "672000830",
+      "displayName": "ALRA",
+      "canonicalName": "Assembleia Legislativa da Região Autónoma dos Açores",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9560,
+          "ongoing": false,
+          "declaredRole": "Deputado Regional",
+          "declaredStartDate": "2016-11-11T14:04:00Z",
+          "declaredEndDate": "2024-02-04T14:04:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "512070946",
       "displayName": "Câmara Municipal da Madalena",
@@ -63,36 +81,15 @@
           "declarationId": 9560,
           "ongoing": true,
           "declaredSharePercent": 0.95,
-          "declaredSocialValueEUR": 475000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "672000830",
-      "displayName": "ALRA",
-      "canonicalName": "Assembleia Legislativa da Região Autónoma dos Açores",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9560,
-          "ongoing": false,
-          "declaredRole": "Deputado Regional",
-          "declaredStartDate": "2016-11-11T14:04:00Z",
-          "declaredEndDate": "2024-02-04T14:04:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

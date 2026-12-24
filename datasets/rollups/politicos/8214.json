@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8214,
   "name": "Marcelino Vasconcelos Tavares",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8214/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501064974",
-      "displayName": "Liga das Associações de Socorro Mútuo de Vila Nova de Gaia",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6780,
-          "ongoing": false,
-          "declaredRole": "Diretor de Clínica Médica",
-          "declaredStartDate": "2009-01-01T00:00:00Z",
-          "declaredEndDate": "2025-07-07T13:59:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "506790625",
       "displayName": "Junta de Freguesia de Oliveira do Douro",
       "links": [
@@ -51,12 +34,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501064974",
+      "displayName": "Liga das Associações de Socorro Mútuo de Vila Nova de Gaia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6780,
+          "ongoing": false,
+          "declaredRole": "Diretor de Clínica Médica",
+          "declaredStartDate": "2009-01-01T00:00:00Z",
+          "declaredEndDate": "2025-07-07T13:59:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

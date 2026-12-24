@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1410,
   "name": "Paulo Jorge Leite da Cunha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1410/declaracoes",
@@ -28,30 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "209714476",
-      "displayName": "Própria",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8421,
-          "ongoing": true,
-          "declaredRole": "Trabalhador Independente",
-          "declaredStartDate": "2014-01-01T10:48:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7775,
-          "ongoing": true,
-          "declaredRole": "Trabalhador Independente",
-          "declaredStartDate": "2014-01-01T11:10:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "510928897",
       "displayName": "ISSA Açores",
       "canonicalName": "Instituto da Segurança Social dos Açores, IPRA",
@@ -70,32 +46,6 @@
           "ongoing": true,
           "declaredRole": "Coordenador Técnico",
           "declaredStartDate": "2005-03-01T11:12:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "512020566",
-      "displayName": "Santa Cruz Sport Club",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8421,
-          "ongoing": false,
-          "declaredRole": "Treinador de Voleibol",
-          "declaredStartDate": "2020-09-01T09:45:00Z",
-          "declaredEndDate": "2025-05-10T13:08:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7775,
-          "ongoing": false,
-          "declaredRole": "Treinador de Voleibol",
-          "declaredStartDate": "2020-09-01T10:09:00Z",
-          "declaredEndDate": "2025-05-10T13:10:00Z",
           "declarationYear": 2025
         }
       ],
@@ -181,12 +131,60 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "209714476",
+      "displayName": "Própria",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8421,
+          "ongoing": true,
+          "declaredRole": "Trabalhador Independente",
+          "declaredStartDate": "2014-01-01T10:48:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7775,
+          "ongoing": true,
+          "declaredRole": "Trabalhador Independente",
+          "declaredStartDate": "2014-01-01T11:10:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "512020566",
+      "displayName": "Santa Cruz Sport Club",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8421,
+          "ongoing": false,
+          "declaredRole": "Treinador de Voleibol",
+          "declaredStartDate": "2020-09-01T09:45:00Z",
+          "declaredEndDate": "2025-05-10T13:08:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7775,
+          "ongoing": false,
+          "declaredRole": "Treinador de Voleibol",
+          "declaredStartDate": "2020-09-01T10:09:00Z",
+          "declaredEndDate": "2025-05-10T13:10:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504194569",
   "name": "Lisboa E-Nova - Agência de Energia de Ambiente de Lisboa",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 25889
       },
@@ -54,16 +48,6 @@
         "nif": "504475606",
         "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 111,
-            "name": "Maria Madalena Pereira da Silva Castro"
-          },
-          {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 17850
       },
@@ -71,7 +55,37 @@
         "nif": "501507930",
         "name": "Instituto Superior Técnico",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 12000
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      },
+      {
+        "nif": "500247480",
+        "name": "Siemens, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5354
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "501507930",
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -116,15 +130,11 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000
+        ]
       },
       {
         "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -133,22 +143,29 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
+        ]
       },
       {
-        "nif": "500247480",
-        "name": "Siemens, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "504475606",
+        "holders": [
           {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
+            "holderId": 111,
+            "name": "Maria Madalena Pereira da Silva Castro"
+          },
+          {
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5354
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

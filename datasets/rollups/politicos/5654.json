@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5654,
   "name": "Ana Margarida Balseiro de Sousa Lopes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5654/declaracoes",
@@ -96,49 +96,36 @@
       "tier": "C",
       "exposure": {
         "contractCount": 101,
-        "totalValueEUR": 8535561.91,
-        "ajusteDiretoCount": 26,
-        "ajusteDiretoValueEUR": 708563.47,
-        "distinctBuyers": 72,
         "firstYear": 2020,
         "lastYear": 2026,
-        "duringLinkCount": 38,
-        "duringLinkValueEUR": 3931789.48,
         "byYear": [
           [
             2020,
-            5,
-            206420
+            5
           ],
           [
             2021,
-            17,
-            1027911
+            17
           ],
           [
             2022,
-            23,
-            1354510.15
+            23
           ],
           [
             2023,
-            22,
-            2824954.33
+            22
           ],
           [
             2024,
-            12,
-            1421226.8
+            12
           ],
           [
             2025,
-            7,
-            837104
+            7
           ],
           [
             2026,
-            15,
-            863435.63
+            15
           ]
         ]
       }
@@ -224,46 +211,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 293.93,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 293.93,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2019,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 293.93,
         "byYear": [
           [
             2019,
-            7,
-            293.93
+            7
           ]
         ]
       }
-    },
-    {
-      "nif": "500835012",
-      "displayName": "PSD",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6856,
-          "ongoing": true,
-          "declaredRole": "Membro da CPN",
-          "declaredStartDate": "2022-07-03T10:44:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5281,
-          "ongoing": true,
-          "declaredRole": "Membro da CPN",
-          "declaredStartDate": "2022-07-03T10:44:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -309,12 +265,34 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "500835012",
+      "displayName": "PSD",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6856,
+          "ongoing": true,
+          "declaredRole": "Membro da CPN",
+          "declaredStartDate": "2022-07-03T10:44:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5281,
+          "ongoing": true,
+          "declaredRole": "Membro da CPN",
+          "declaredStartDate": "2022-07-03T10:44:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 8535855.84
+    "companiesWithContracts": 2
   }
 }

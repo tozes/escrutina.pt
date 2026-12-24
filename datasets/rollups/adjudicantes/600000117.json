@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600000117",
   "name": "Direcção-Geral dos Serviços Prisionais",
   "lifetime": {
@@ -21,7 +21,69 @@
         "nif": "503604704",
         "name": "GILEAD SCIENCES LDA.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 222147.6
+      },
+      {
+        "nif": "500900469",
+        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 21823.78
+      },
+      {
+        "nif": "500233810",
+        "name": "ROCHE FARMACÊUTICA QUIMICA, LDA.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13300
+      },
+      {
+        "nif": "500399670",
+        "name": "Quilaban, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12592.6
+      },
+      {
+        "nif": "512046468",
+        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6770.12
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500233810",
+        "holders": [
+          {
+            "holderId": 5676,
+            "name": "Ana Margarida Pinheiro Povo"
+          }
+        ]
+      },
+      {
+        "nif": "500399670",
+        "holders": [
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          }
+        ]
+      },
+      {
+        "nif": "500900469",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "503604704",
+        "holders": [
           {
             "holderId": 4829,
             "name": "Ana Paula Mecheiro de Almeida Martins Silvestre Correia"
@@ -34,61 +96,16 @@
             "holderId": 10804,
             "name": "Cristiana Margarida Fernandes Batouxas"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 222147.6
-      },
-      {
-        "nif": "500900469",
-        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21823.78
-      },
-      {
-        "nif": "500233810",
-        "name": "ROCHE FARMACÊUTICA QUIMICA, LDA.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5676,
-            "name": "Ana Margarida Pinheiro Povo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13300
-      },
-      {
-        "nif": "500399670",
-        "name": "Quilaban, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12592.6
+        ]
       },
       {
         "nif": "512046468",
-        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6770.12
+        ]
       }
     ]
   }

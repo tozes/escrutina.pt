@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5120,
   "name": "Alexandre Damasceno da Silva Poço",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5120/declaracoes",
@@ -132,89 +132,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 362,
-        "totalValueEUR": 20195068.38,
-        "ajusteDiretoCount": 230,
-        "ajusteDiretoValueEUR": 10058553.83,
-        "distinctBuyers": 160,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 101,
-        "duringLinkValueEUR": 6778180.12,
         "byYear": [
           [
             2012,
-            21,
-            930746.02
+            21
           ],
           [
             2013,
-            15,
-            550800
+            15
           ],
           [
             2014,
-            18,
-            1413813
+            18
           ],
           [
             2015,
-            25,
-            852074.02
+            25
           ],
           [
             2016,
-            10,
-            1769769.33
+            10
           ],
           [
             2017,
-            14,
-            719623.5
+            14
           ],
           [
             2018,
-            27,
-            1229132.3
+            27
           ],
           [
             2019,
-            23,
-            1361870.97
+            23
           ],
           [
             2020,
-            14,
-            542440
+            14
           ],
           [
             2021,
-            21,
-            832930
+            21
           ],
           [
             2022,
-            23,
-            1176300
+            23
           ],
           [
             2023,
-            36,
-            2112512.89
+            36
           ],
           [
             2024,
-            48,
-            1521956
+            48
           ],
           [
             2025,
-            39,
-            2050378.32
+            39
           ],
           [
             2026,
-            28,
-            3130722.03
+            28
           ]
         ]
       }
@@ -345,52 +324,112 @@
       "tier": "C",
       "exposure": {
         "contractCount": 13,
-        "totalValueEUR": 152631.68,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 111982.13,
-        "distinctBuyers": 4,
         "firstYear": 2019,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2019,
-            1,
-            6509.44
+            1
           ],
           [
             2020,
-            2,
-            62565.56
+            2
           ],
           [
             2021,
-            2,
-            7300.41
+            2
           ],
           [
             2022,
-            2,
-            4690.01
+            2
           ],
           [
             2023,
-            2,
-            9804.63
+            2
           ],
           [
             2024,
-            2,
-            12349.68
+            2
           ],
           [
             2025,
-            2,
-            49411.95
+            2
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14640,
+          "ongoing": true,
+          "declaredRole": "Deputado à Assembleia da República",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6547,
+          "ongoing": true,
+          "declaredRole": "Deputado à Assembleia da República",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4396,
+          "ongoing": true,
+          "declaredRole": "Deputado à Assembleia da República",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4395,
+          "ongoing": true,
+          "declaredRole": "Deputado à Assembleia da República",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 3107,
+          "ongoing": true,
+          "declaredRole": "Deputado à Assembleia da República",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2743,
+          "ongoing": true,
+          "declaredRole": "Deputado à Assembleia da República",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 1000,
+          "ongoing": true,
+          "declaredRole": "Deputado à Assembleia da República",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 149,
+          "ongoing": true,
+          "declaredRole": "Deputado à Assembleia da República",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "507157613",
@@ -517,85 +556,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14640,
-          "ongoing": true,
-          "declaredRole": "Deputado à Assembleia da República",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6547,
-          "ongoing": true,
-          "declaredRole": "Deputado à Assembleia da República",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4396,
-          "ongoing": true,
-          "declaredRole": "Deputado à Assembleia da República",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4395,
-          "ongoing": true,
-          "declaredRole": "Deputado à Assembleia da República",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 3107,
-          "ongoing": true,
-          "declaredRole": "Deputado à Assembleia da República",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2743,
-          "ongoing": true,
-          "declaredRole": "Deputado à Assembleia da República",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 1000,
-          "ongoing": true,
-          "declaredRole": "Deputado à Assembleia da República",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 149,
-          "ongoing": true,
-          "declaredRole": "Deputado à Assembleia da República",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 20347700.06
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5138,
   "name": "Mara Lúcia Lagriminha Coelho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5138/declaracoes",
@@ -33,32 +33,6 @@
     "committeeCount": 10
   },
   "companies": [
-    {
-      "nif": "506722422",
-      "displayName": "Assembleia Municipal Coruche",
-      "canonicalName": "Município de Coruche",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 571,
-          "ongoing": false,
-          "declaredRole": "Senhas de Presença",
-          "declaredStartDate": "2017-10-12T17:52:00Z",
-          "declaredEndDate": "2021-10-10T17:53:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "support",
-          "declarationId": 571,
-          "ongoing": true,
-          "declaredRole": "senhas de presença",
-          "declaredStartDate": "2021-10-11T17:55:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
     {
       "nif": "508787033",
       "displayName": "Assembleia da Comunidade Intermunicipal da Lezíria do Tejo",
@@ -119,12 +93,36 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "506722422",
+      "displayName": "Assembleia Municipal Coruche",
+      "canonicalName": "Município de Coruche",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 571,
+          "ongoing": false,
+          "declaredRole": "Senhas de Presença",
+          "declaredStartDate": "2017-10-12T17:52:00Z",
+          "declaredEndDate": "2021-10-10T17:53:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "support",
+          "declarationId": 571,
+          "ongoing": true,
+          "declaredRole": "senhas de presença",
+          "declaredStartDate": "2021-10-11T17:55:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9755,
   "name": "João Eduardo Dias Madeira Gouveia",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9755/declaracoes",
@@ -45,29 +45,20 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 1568656.04,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 37409.53,
-        "distinctBuyers": 4,
         "firstYear": 2019,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2019,
-            1,
-            5474
+            1
           ],
           [
             2020,
-            5,
-            68363.96
+            5
           ],
           [
             2025,
-            1,
-            1494818.08
+            1
           ]
         ]
       }
@@ -90,53 +81,19 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 18991.78,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6159.17,
-        "distinctBuyers": 2,
         "firstYear": 2018,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 12832.61,
         "byYear": [
           [
             2018,
-            1,
-            6159.17
+            1
           ],
           [
             2025,
-            2,
-            12832.61
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "501312188",
-      "displayName": "PS Soure",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10395,
-          "ongoing": false,
-          "declaredRole": "Presidente da Comissão Politica Concelhia",
-          "declaredStartDate": "2022-10-27T23:00:00Z",
-          "declaredEndDate": "2024-10-10T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 10395,
-          "ongoing": false,
-          "declaredRole": "Membro da Comissão Nacional",
-          "declaredStartDate": "2021-08-28T23:00:00Z",
-          "declaredEndDate": "2024-01-06T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "507103742",
@@ -164,12 +121,36 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "501312188",
+      "displayName": "PS Soure",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10395,
+          "ongoing": false,
+          "declaredRole": "Presidente da Comissão Politica Concelhia",
+          "declaredStartDate": "2022-10-27T23:00:00Z",
+          "declaredEndDate": "2024-10-10T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 10395,
+          "ongoing": false,
+          "declaredRole": "Membro da Comissão Nacional",
+          "declaredStartDate": "2021-08-28T23:00:00Z",
+          "declaredEndDate": "2024-01-06T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1587647.82
+    "companiesWithContracts": 2
   }
 }

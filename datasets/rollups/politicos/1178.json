@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1178,
   "name": "Flávio Romeu de Sousa Freitas",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1178/declaracoes",
@@ -19,6 +19,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "519049381",
+      "displayName": "Junta Gandarela",
+      "canonicalName": "Freguesia de Gandarela",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8523,
+          "ongoing": true,
+          "declaredRole": "Tesoureiro",
+          "declaredStartDate": "2025-10-30T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "510836160",
       "displayName": "Uniao Freguesias Conde e Gandarela",
       "canonicalName": "União das Freguesias de Conde e Gandarela",
@@ -35,29 +52,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "519049381",
-      "displayName": "Junta Gandarela",
-      "canonicalName": "Freguesia de Gandarela",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8523,
-          "ongoing": true,
-          "declaredRole": "Tesoureiro",
-          "declaredStartDate": "2025-10-30T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

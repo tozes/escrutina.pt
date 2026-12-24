@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503939668",
   "name": "IdD - Portugal Defense, SA",
   "lifetime": {
@@ -61,7 +61,65 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 263450
+      },
+      {
+        "nif": "502829257",
+        "name": "Capgemini  Portugal - Serviços de Consultoria e Informático, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 74500
+      },
+      {
+        "nif": "503794619",
+        "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 50000
+      },
+      {
+        "nif": "500247480",
+        "name": "Siemens, S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 45380
+      },
+      {
+        "nif": "980226511",
+        "name": "Uría Menéndez Abogados, S.L.P. – Sucursal em Portugal",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 14000
+      },
+      {
+        "nif": "510342191",
+        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 11434.26
+      },
+      {
+        "nif": "508602289",
+        "name": "Wonderlevel Partners, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5890.85
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -74,28 +132,20 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 263450
+        ]
       },
       {
         "nif": "502829257",
-        "name": "Capgemini  Portugal - Serviços de Consultoria e Informático, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12568,
             "name": "José Miguel Guedes Ribeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74500
+        ]
       },
       {
         "nif": "503794619",
-        "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4361,
             "name": "Arlindo Manuel Limede de Oliveira"
@@ -104,61 +154,34 @@
             "holderId": 12333,
             "name": "José Maria de Eça de Queiroz Couceiro da Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 50000
-      },
-      {
-        "nif": "500247480",
-        "name": "Siemens, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 45380
-      },
-      {
-        "nif": "980226511",
-        "name": "Uría Menéndez Abogados, S.L.P. – Sucursal em Portugal",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5659,
-            "name": "Cláudia Maria dos Reis Duarte Melo de Carvalho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14000
-      },
-      {
-        "nif": "510342191",
-        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 11434.26
+        ]
       },
       {
         "nif": "508602289",
-        "name": "Wonderlevel Partners, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6216,
             "name": "João Manuel Varandas Fernandes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5890.85
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
+      },
+      {
+        "nif": "980226511",
+        "holders": [
+          {
+            "holderId": 5659,
+            "name": "Cláudia Maria dos Reis Duarte Melo de Carvalho"
+          }
+        ]
       }
     ]
   }

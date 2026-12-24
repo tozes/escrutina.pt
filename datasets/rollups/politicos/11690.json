@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11690,
   "name": "Sérgio Miguel Valentim Furtado",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11690/declaracoes",
@@ -35,24 +35,16 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 17315,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 17315,
-        "distinctBuyers": 1,
         "firstYear": 2021,
         "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2021,
-            1,
-            8390
+            1
           ],
           [
             2024,
-            1,
-            8925
+            1
           ]
         ]
       }
@@ -74,38 +66,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 6000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6000,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2018,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 6000,
         "byYear": [
           [
             2018,
-            1,
-            6000
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "502507993",
-      "displayName": "Instituto Maria da Paz Póvoa de Varzim",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13134,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2023-01-01T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "508417872",
@@ -122,12 +91,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "502507993",
+      "displayName": "Instituto Maria da Paz Póvoa de Varzim",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13134,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2023-01-01T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 23315
+    "companiesWithContracts": 2
   }
 }

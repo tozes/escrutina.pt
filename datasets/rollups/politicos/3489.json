@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3489,
   "name": "Carlos Augusto Almeida de Oliveira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3489/declaracoes",
@@ -19,6 +19,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "600087590",
+      "displayName": "Estrutura de Missão Recuperar Portugal",
+      "canonicalName": "Estrutura de Missão «Recuperar Portugal»",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4972,
+          "ongoing": true,
+          "declaredRole": "Chefe de Equipa da Unidade de Serviços Informáticos",
+          "declaredStartDate": "2025-02-17T17:30:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "600086631",
       "displayName": "Instituto de Gestão Financeira da Educação",
       "canonicalName": "Instituto de Gestão Financeira da Educação, IP",
@@ -35,29 +52,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600087590",
-      "displayName": "Estrutura de Missão Recuperar Portugal",
-      "canonicalName": "Estrutura de Missão «Recuperar Portugal»",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4972,
-          "ongoing": true,
-          "declaredRole": "Chefe de Equipa da Unidade de Serviços Informáticos",
-          "declaredStartDate": "2025-02-17T17:30:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

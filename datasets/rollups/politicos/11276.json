@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11276,
   "name": "Rui Miguel Imaginário Maurício",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11276/declaracoes",
@@ -18,6 +18,57 @@
   "mostRecentDeclarationId": 11327,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "507725077",
+      "displayName": "LAGOS EM FORMA, GESTÃO DESPORTIVA, E.M.,S.A.",
+      "canonicalName": "Lagos em Forma, Gestão Desportiva, EM, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11327,
+          "ongoing": true,
+          "declaredRole": "Rececionista",
+          "declaredStartDate": "2021-12-06T22:43:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 7,
+        "firstYear": 2016,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2016,
+            1
+          ],
+          [
+            2017,
+            1
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2020,
+            1
+          ],
+          [
+            2021,
+            1
+          ],
+          [
+            2022,
+            1
+          ],
+          [
+            2025,
+            1
+          ]
+        ]
+      }
+    },
     {
       "nif": "500877270",
       "displayName": "Centro de Assistência Social Lucinda Anino dos Santos",
@@ -51,97 +102,23 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 28768,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 28768,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            9461.2
+            1
           ],
           [
             2017,
-            1,
-            19306.8
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "507725077",
-      "displayName": "LAGOS EM FORMA, GESTÃO DESPORTIVA, E.M.,S.A.",
-      "canonicalName": "Lagos em Forma, Gestão Desportiva, EM, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11327,
-          "ongoing": true,
-          "declaredRole": "Rececionista",
-          "declaredStartDate": "2021-12-06T22:43:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 7,
-        "totalValueEUR": 12510.23,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 4668.28,
-        "distinctBuyers": 2,
-        "firstYear": 2016,
-        "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 8807.8,
-        "byYear": [
-          [
-            2016,
-            1,
-            804.88
-          ],
-          [
-            2017,
-            1,
-            643.9
-          ],
-          [
-            2018,
-            1,
-            643.9
-          ],
-          [
-            2020,
-            1,
-            643.9
-          ],
-          [
-            2021,
-            1,
-            965.85
-          ],
-          [
-            2022,
-            1,
-            965.85
-          ],
-          [
-            2025,
-            1,
-            7841.95
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 41278.23
+    "companiesWithContracts": 2
   }
 }

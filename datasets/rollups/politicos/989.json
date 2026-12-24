@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 989,
   "name": "Frederico Alexandre Aljustrel da Costa Rosa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-989/declaracoes",
@@ -36,68 +36,39 @@
       "tier": "B",
       "exposure": {
         "contractCount": 15,
-        "totalValueEUR": 185849.11,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 182868.18,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 1447.16,
         "byYear": [
           [
             2013,
-            6,
-            42462.62
+            6
           ],
           [
             2014,
-            1,
-            46684.69
+            1
           ],
           [
             2015,
-            1,
-            46684.69
+            1
           ],
           [
             2016,
-            1,
-            46684.69
+            1
           ],
           [
             2021,
-            4,
-            351.49
+            4
           ],
           [
             2025,
-            1,
-            1447.16
+            1
           ],
           [
             2026,
-            1,
-            1533.77
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "508752094",
-      "displayName": "SUNERGETIC, SA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 10358,
-          "ongoing": true,
-          "declaredSharePercent": 0.2118,
-          "declaredSocialValueEUR": 2268800,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "517100150",
@@ -114,12 +85,25 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "508752094",
+      "displayName": "SUNERGETIC, SA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10358,
+          "ongoing": true,
+          "declaredSharePercent": 0.2118,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 185849.11
+    "companiesWithContracts": 1
   }
 }

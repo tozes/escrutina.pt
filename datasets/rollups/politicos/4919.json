@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4919,
   "name": "Ana Rita de Sousa Veloso Barradas da Costa Pinheiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4919/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "509888801",
-      "displayName": "Montanhas de Riscos, Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13392,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "901868523",
       "displayName": "Autoridade de Gestão PDR2020",
       "canonicalName": "Autoridade de Gestão do PDR 2020",
@@ -51,12 +35,25 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "509888801",
+      "displayName": "Montanhas de Riscos, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13392,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

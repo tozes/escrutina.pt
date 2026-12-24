@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6384,
   "name": "Paulo Jorge dos Santos Lopes Mendonça Tolda",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6384/declaracoes",
@@ -19,6 +19,32 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "515554871",
+      "displayName": "Lopes & Tolda - Terras do Magriço, Lda",
+      "canonicalName": "Lopes & Tolda - Terras do Magriço, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 1103,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2025,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "515331040",
       "displayName": "Sentir Douro - Centro Psicopedagógico e Terapêutico do Douro",
       "canonicalName": "SentirDouro - Centro Psicopedagógico e Terapêutico do Douro, Lda",
@@ -35,53 +61,12 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 36000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 36000,
         "byYear": [
           [
             2026,
-            1,
-            36000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "515554871",
-      "displayName": "Lopes & Tolda - Terras do Magriço, Lda",
-      "canonicalName": "Lopes & Tolda - Terras do Magriço, Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 1103,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 10000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 19600,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19600,
-        "distinctBuyers": 1,
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 19600,
-        "byYear": [
-          [
-            2025,
-            1,
-            19600
+            1
           ]
         ]
       }
@@ -114,10 +99,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 55600
+    "companiesWithContracts": 2
   }
 }

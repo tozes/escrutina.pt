@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600025420",
   "name": "Direção-Geral da Administração e do Emprego Público",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "502829257",
         "name": "Capgemini  Portugal - Serviços de Consultoria e Informático, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12568,
-            "name": "José Miguel Guedes Ribeiro"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 262800
       },
@@ -79,12 +73,6 @@
         "nif": "505128985",
         "name": "NOESIS PORTUGAL - CONSULTADORIA EM SISTEMAS INFORMÁTICOS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8921,
-            "name": "Miguel Filipe Nunes da Silva"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 114796.21
       },
@@ -92,12 +80,6 @@
         "nif": "510342191",
         "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 22752
       },
@@ -105,12 +87,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 4958.15
       },
@@ -118,12 +94,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 2641.55
       },
@@ -131,14 +101,64 @@
         "nif": "502379707",
         "name": "SOSEL - CORRETORES DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 299.43
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "502379707",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 299.43
+        ]
+      },
+      {
+        "nif": "502829257",
+        "holders": [
+          {
+            "holderId": 12568,
+            "name": "José Miguel Guedes Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505128985",
+        "holders": [
+          {
+            "holderId": 8921,
+            "name": "Miguel Filipe Nunes da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
       }
     ]
   }

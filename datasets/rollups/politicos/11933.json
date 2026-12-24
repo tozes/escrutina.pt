@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11933,
   "name": "Helena Isabel Sequeira Costa Lança Cortes Cavaco",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11933/declaracoes",
@@ -36,34 +36,24 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 73999.5,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 20220,
-        "distinctBuyers": 1,
         "firstYear": 2021,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2021,
-            1,
-            20220
+            1
           ],
           [
             2022,
-            1,
-            16918.2
+            1
           ],
           [
             2023,
-            1,
-            25950
+            1
           ],
           [
             2026,
-            1,
-            10911.3
+            1
           ]
         ]
       }
@@ -78,6 +68,23 @@
           "ongoing": false,
           "declaredRole": "Presidente do Conselho Fiscal em representação de OLIVES FLO",
           "declaredStartDate": "2025-12-17T01:46:00Z",
+          "declaredEndDate": "2026-02-20T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "517440423",
+      "displayName": "CULTIFARM",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13704,
+          "ongoing": false,
+          "declaredRole": "Administrador em representação da OLIVES FLOWERS",
+          "declaredStartDate": "2023-04-13T23:00:00Z",
           "declaredEndDate": "2026-02-20T00:00:00Z",
           "declarationYear": 2026
         }
@@ -103,7 +110,6 @@
           "declarationId": 13704,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 300000,
           "declarationYear": 2026
         }
       ],
@@ -128,35 +134,15 @@
           "declarationId": 13704,
           "ongoing": true,
           "declaredSharePercent": 0.8,
-          "declaredSocialValueEUR": 400000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "517440423",
-      "displayName": "CULTIFARM",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13704,
-          "ongoing": false,
-          "declaredRole": "Administrador em representação da OLIVES FLOWERS",
-          "declaredStartDate": "2023-04-13T23:00:00Z",
-          "declaredEndDate": "2026-02-20T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 73999.5
+    "companiesWithContracts": 1
   }
 }

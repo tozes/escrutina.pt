@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511239076",
   "name": "Freguesia de Santa Maria Maior",
   "lifetime": {
@@ -26,7 +26,14 @@
         "nif": "511007116",
         "name": "TIIM - TRANSPORTES INTEGRADOS E INTERMODAIS DA MADEIRA, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 14,
+        "totalValueEUR": 7094.96
+      }
+    ],
+    "holders": [
+      {
+        "nif": "511007116",
+        "holders": [
           {
             "holderId": 598,
             "name": "Duarte Leovigildo de Faria Sousa"
@@ -43,9 +50,7 @@
             "holderId": 10991,
             "name": "Bruno Desidério Pinto Correia de Sousa"
           }
-        ],
-        "contractCount": 14,
-        "totalValueEUR": 7094.96
+        ]
       }
     ]
   }

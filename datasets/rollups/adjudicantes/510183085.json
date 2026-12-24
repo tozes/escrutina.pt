@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510183085",
   "name": "Unidade de Saúde da Ilha do Faial",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "500139962",
         "name": "GLAXOSMITHKLINE-PROD. FARMACÊUTICOS, LDA.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 107485.31
       },
@@ -74,7 +68,49 @@
         "nif": "500134960",
         "name": "SANOFI- PRODUTOS FARMACÊUTICOS,LDA.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 15,
+        "totalValueEUR": 83777.18
+      },
+      {
+        "nif": "500191360",
+        "name": "MERCK SHARP DOHME",
+        "tier": "C",
+        "contractCount": 9,
+        "totalValueEUR": 82093.18
+      },
+      {
+        "nif": "512012032",
+        "name": "Empresa de Electricidade dos Açores, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 17184.22
+      },
+      {
+        "nif": "502248793",
+        "name": "MYLAN, LDA.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 8738
+      },
+      {
+        "nif": "512047707",
+        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7910
+      },
+      {
+        "nif": "500220913",
+        "name": "BIAL PORTELA COMPANHIA SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 795
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500134960",
+        "holders": [
           {
             "holderId": 8099,
             "name": "Francisco Nuno Rocha Gonçalves"
@@ -83,28 +119,47 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 15,
-        "totalValueEUR": 83777.18
+        ]
       },
       {
-        "nif": "500191360",
-        "name": "MERCK SHARP DOHME",
-        "tier": "C",
-        "politicians": [
+        "nif": "500139962",
+        "holders": [
           {
             "holderId": 5047,
             "name": "Luís Andrés Amorim Alves"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 82093.18
+        ]
+      },
+      {
+        "nif": "500191360",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
+      },
+      {
+        "nif": "500220913",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
+      },
+      {
+        "nif": "502248793",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
       },
       {
         "nif": "512012032",
-        "name": "Empresa de Electricidade dos Açores, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -129,28 +184,11 @@
             "holderId": 9874,
             "name": "Luís Gabriel Madruga Magalhães"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17184.22
-      },
-      {
-        "nif": "502248793",
-        "name": "MYLAN, LDA.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 8738
+        ]
       },
       {
         "nif": "512047707",
-        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -163,22 +201,7 @@
             "holderId": 6965,
             "name": "João Carlos Santos Correia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7910
-      },
-      {
-        "nif": "500220913",
-        "name": "BIAL PORTELA COMPANHIA SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 795
+        ]
       }
     ]
   }

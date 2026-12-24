@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503518689",
   "name": "Associação de Municípios do Douro Superior de Fins Específicos",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "506554791",
         "name": "ECODEAL - Gestão Integral de Resíduos Industriais, S.A",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2549,
-            "name": "Paulo Jorge Mira Lucas Cegonho Queimado"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74260
       },
@@ -54,7 +48,44 @@
         "nif": "504475606",
         "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 53230
+      },
+      {
+        "nif": "514535466",
+        "name": "BIZFUTURE SERVICES LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 38850
+      },
+      {
+        "nif": "508626285",
+        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 11499
+      },
+      {
+        "nif": "502183772",
+        "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10621
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502183772",
+        "holders": [
+          {
+            "holderId": 6766,
+            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
+          }
+        ]
+      },
+      {
+        "nif": "504475606",
+        "holders": [
           {
             "holderId": 111,
             "name": "Maria Madalena Pereira da Silva Castro"
@@ -63,48 +94,34 @@
             "holderId": 498,
             "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 53230
+        ]
       },
       {
-        "nif": "514535466",
-        "name": "BIZFUTURE SERVICES LDA",
-        "tier": "C",
-        "politicians": [
+        "nif": "506554791",
+        "holders": [
           {
-            "holderId": 6090,
-            "name": "Hugo Manuel Ribeiro Teixeira"
+            "holderId": 2549,
+            "name": "Paulo Jorge Mira Lucas Cegonho Queimado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 38850
+        ]
       },
       {
         "nif": "508626285",
-        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9124,
             "name": "Paulo Jorge Leitão Marcelo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11499
+        ]
       },
       {
-        "nif": "502183772",
-        "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "514535466",
+        "holders": [
           {
-            "holderId": 6766,
-            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
+            "holderId": 6090,
+            "name": "Hugo Manuel Ribeiro Teixeira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10621
+        ]
       }
     ]
   }

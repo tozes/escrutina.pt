@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504538314",
   "name": "Cascais Envolvente - Gestão Social da Habitação, EM, SA",
   "lifetime": {
@@ -61,20 +61,6 @@
         "nif": "504853635",
         "name": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6251,
-            "name": "António Ribeiro Amado"
-          },
-          {
-            "holderId": 7151,
-            "name": "Beatriz Maria Marreiros Patrício Forsado Gonçalves"
-          },
-          {
-            "holderId": 8922,
-            "name": "Ana Rita Freire Coimbra"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 1009021.87
       },
@@ -82,12 +68,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 150537.29
       },
@@ -95,7 +75,51 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 68838.72
+      },
+      {
+        "nif": "516067621",
+        "name": "Anónima Empresa de Construção, Lda",
+        "tier": "A",
+        "contractCount": 3,
+        "totalValueEUR": 29796.77
+      },
+      {
+        "nif": "513766073",
+        "name": "NEWSPLEX, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19800
+      },
+      {
+        "nif": "500131210",
+        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13999
+      },
+      {
+        "nif": "502529750",
+        "name": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 4500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -108,54 +132,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 68838.72
-      },
-      {
-        "nif": "516067621",
-        "name": "Anónima Empresa de Construção, Lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 8598,
-            "name": "Francisco Morais Esteves de Barros"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 29796.77
-      },
-      {
-        "nif": "513766073",
-        "name": "NEWSPLEX, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1769,
-            "name": "Rui de Carvalho de Araújo Moreira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19800
-      },
-      {
-        "nif": "500131210",
-        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13999
+        ]
       },
       {
         "nif": "502529750",
-        "name": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1769,
             "name": "Rui de Carvalho de Araújo Moreira"
@@ -216,9 +197,51 @@
             "holderId": 7525,
             "name": "Bernardino José Torrão Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4500
+        ]
+      },
+      {
+        "nif": "504853635",
+        "holders": [
+          {
+            "holderId": 6251,
+            "name": "António Ribeiro Amado"
+          },
+          {
+            "holderId": 7151,
+            "name": "Beatriz Maria Marreiros Patrício Forsado Gonçalves"
+          },
+          {
+            "holderId": 8922,
+            "name": "Ana Rita Freire Coimbra"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "513766073",
+        "holders": [
+          {
+            "holderId": 1769,
+            "name": "Rui de Carvalho de Araújo Moreira"
+          }
+        ]
+      },
+      {
+        "nif": "516067621",
+        "holders": [
+          {
+            "holderId": 8598,
+            "name": "Francisco Morais Esteves de Barros"
+          }
+        ]
       }
     ]
   }

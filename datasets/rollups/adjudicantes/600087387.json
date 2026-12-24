@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087387",
   "name": "Secretaria Regional de Mar e Pescas",
   "lifetime": {
@@ -26,7 +26,51 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 89900
+      },
+      {
+        "nif": "503009482",
+        "name": "Abreu & Associados – Sociedade de Advogados, SP, RL",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 40000
+      },
+      {
+        "nif": "511008740",
+        "name": "ITI - Sociedade de Investimento Turístico na Ilha da Madeira, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 22500
+      },
+      {
+        "nif": "510265600",
+        "name": "Instituto Português do Mar e da Atmosfera, IP",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 15730
+      },
+      {
+        "nif": "511060408",
+        "name": "ARDITI - Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação - Associação",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13032.79
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503009482",
+        "holders": [
+          {
+            "holderId": 5645,
+            "name": "Manuel Castro de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -35,28 +79,20 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 89900
+        ]
       },
       {
-        "nif": "503009482",
-        "name": "Abreu & Associados – Sociedade de Advogados, SP, RL",
-        "tier": "C",
-        "politicians": [
+        "nif": "510265600",
+        "holders": [
           {
-            "holderId": 5645,
-            "name": "Manuel Castro de Almeida"
+            "holderId": 6334,
+            "name": "Domitília da Conceição Coutinha Matias"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 40000
+        ]
       },
       {
         "nif": "511008740",
-        "name": "ITI - Sociedade de Investimento Turístico na Ilha da Madeira, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5724,
             "name": "Micaela Gomes Camacho"
@@ -65,35 +101,16 @@
             "holderId": 7321,
             "name": "Luís Alberto Castanheira Lopes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22500
-      },
-      {
-        "nif": "510265600",
-        "name": "Instituto Português do Mar e da Atmosfera, IP",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6334,
-            "name": "Domitília da Conceição Coutinha Matias"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15730
+        ]
       },
       {
         "nif": "511060408",
-        "name": "ARDITI - Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação - Associação",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8113,
             "name": "José Sílvio Moreira Fernandes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13032.79
+        ]
       }
     ]
   }

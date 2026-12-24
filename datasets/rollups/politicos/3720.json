@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3720,
   "name": "António Manuel Correia de Paiva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3720/declaracoes",
@@ -36,38 +36,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 5985,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 5985,
-        "distinctBuyers": 1,
         "firstYear": 2016,
         "lastYear": 2016,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2016,
-            1,
-            5985
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "501433406",
-      "displayName": "Servempresas - Org. e Contabilidade, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 10866,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 374098,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "514475080",
@@ -78,7 +55,21 @@
           "declarationId": 10866,
           "ongoing": true,
           "declaredSharePercent": 0.7,
-          "declaredSocialValueEUR": 140000,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "501433406",
+      "displayName": "Servempresas - Org. e Contabilidade, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10866,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
           "declarationYear": 2025
         }
       ],
@@ -86,10 +77,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 5985
+    "companiesWithContracts": 1
   }
 }

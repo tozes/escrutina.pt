@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501791949",
   "name": "Centro de Formação Profissional para o Comércio e Afins (CECOA)",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "501469460",
         "name": "MDS - Corretor de Seguros, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 155942.32
       },
@@ -74,12 +68,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 145623.65
       },
@@ -87,12 +75,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 80746.1
       },
@@ -100,12 +82,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 25040.65
       },
@@ -113,20 +89,6 @@
         "nif": "507846044",
         "name": "SU Eletricidade, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 841,
-            "name": "Luís Manuel Prata Bernardo"
-          },
-          {
-            "holderId": 1742,
-            "name": "Maria Gracinda Lourenço Marçal"
-          },
-          {
-            "holderId": 5640,
-            "name": "Jorge Manuel de Almeida Campino"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 21750
       },
@@ -134,7 +96,64 @@
         "nif": "502801034",
         "name": "Medialivre SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 5250
+      },
+      {
+        "nif": "501903623",
+        "name": "Citeforma-C.Form.P.T.E.C.Serviços",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 4428
+      },
+      {
+        "nif": "501339612",
+        "name": "Associação Empresarial da Região de Viseu",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501339612",
+        "holders": [
+          {
+            "holderId": 11560,
+            "name": "Nuno José do Nascimento Rodrigues Madeira de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
+      },
+      {
+        "nif": "501903623",
+        "holders": [
+          {
+            "holderId": 7962,
+            "name": "Pedro Manuel Martins dos Santos"
+          }
+        ]
+      },
+      {
+        "nif": "502801034",
+        "holders": [
           {
             "holderId": 1799,
             "name": "Carlos Manuel Félix Moedas"
@@ -175,35 +194,42 @@
             "holderId": 11608,
             "name": "Paulo Alexandre Baptista Teixeira de Morais"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5250
+        ]
       },
       {
-        "nif": "501903623",
-        "name": "Citeforma-C.Form.P.T.E.C.Serviços",
-        "tier": "C",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 7962,
-            "name": "Pedro Manuel Martins dos Santos"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4428
+        ]
       },
       {
-        "nif": "501339612",
-        "name": "Associação Empresarial da Região de Viseu",
-        "tier": "B",
-        "politicians": [
+        "nif": "507846044",
+        "holders": [
           {
-            "holderId": 11560,
-            "name": "Nuno José do Nascimento Rodrigues Madeira de Almeida"
+            "holderId": 841,
+            "name": "Luís Manuel Prata Bernardo"
+          },
+          {
+            "holderId": 1742,
+            "name": "Maria Gracinda Lourenço Marçal"
+          },
+          {
+            "holderId": 5640,
+            "name": "Jorge Manuel de Almeida Campino"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1500
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501492275",
   "name": "IGESPAR IP - Instituto de Gestão do Património Arquitectónico e Arqueológico, I. P.",
   "lifetime": {
@@ -21,12 +21,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 57600
       },
@@ -34,7 +28,14 @@
         "nif": "503024554",
         "name": "Rádio Noticias, Produções e Publicidade, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7956
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503024554",
+        "holders": [
           {
             "holderId": 4979,
             "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
@@ -51,9 +52,16 @@
             "holderId": 5646,
             "name": "Pedro Miguel de Azeredo Duarte"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7956
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

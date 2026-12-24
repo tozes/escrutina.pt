@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506809307",
   "name": "Município de Aguiar da Beira",
   "lifetime": {
@@ -91,12 +91,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 17,
         "totalValueEUR": 2013588.11
       },
@@ -104,7 +98,162 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 29,
+        "totalValueEUR": 322066.21
+      },
+      {
+        "nif": "502883308",
+        "name": "Cesab - Centro de Serviços do Ambiente",
+        "tier": "B",
+        "contractCount": 16,
+        "totalValueEUR": 168616
+      },
+      {
+        "nif": "500069514",
+        "name": "Companhia de Seguros Allianz Portugal, S.A",
+        "tier": "C",
+        "contractCount": 10,
+        "totalValueEUR": 155777.15
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 8,
+        "totalValueEUR": 141103.96
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 9,
+        "totalValueEUR": 132905.63
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 100445.51
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 69479.53
+      },
+      {
+        "nif": "501345361",
+        "name": "Universidade de Trás-os-Montes e Alto Douro",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 40269.39
+      },
+      {
+        "nif": "502530863",
+        "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 15491.06
+      },
+      {
+        "nif": "503714577",
+        "name": "Associação para o Desenvolvimento e Investigação de Viseu",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9150
+      },
+      {
+        "nif": "500221103",
+        "name": "Porto Editora, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8775
+      },
+      {
+        "nif": "500906840",
+        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8256
+      },
+      {
+        "nif": "503195758",
+        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 7075
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          },
+          {
+            "holderId": 2425,
+            "name": "Manuel Lima Soares"
+          },
+          {
+            "holderId": 10478,
+            "name": "Luís Miguel Gonçalves da Paixão"
+          }
+        ]
+      },
+      {
+        "nif": "500221103",
+        "holders": [
+          {
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
+          },
+          {
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500906840",
+        "holders": [
+          {
+            "holderId": 628,
+            "name": "Pedro Pinto de Jesus"
+          },
+          {
+            "holderId": 5443,
+            "name": "Marcos Sá Rodrigues"
+          },
+          {
+            "holderId": 7951,
+            "name": "Luísa Maria Branco dos Santos Mota Delgado"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -137,82 +286,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 29,
-        "totalValueEUR": 322066.21
-      },
-      {
-        "nif": "502883308",
-        "name": "Cesab - Centro de Serviços do Ambiente",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 2509,
-            "name": "João Manuel Ventura Grilo de Melo Lobo"
-          },
-          {
-            "holderId": 2554,
-            "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
-          },
-          {
-            "holderId": 4122,
-            "name": "Marco Filipe Pessoa de Almeida"
-          }
-        ],
-        "contractCount": 16,
-        "totalValueEUR": 168616
-      },
-      {
-        "nif": "500069514",
-        "name": "Companhia de Seguros Allianz Portugal, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          },
-          {
-            "holderId": 2425,
-            "name": "Manuel Lima Soares"
-          },
-          {
-            "holderId": 10478,
-            "name": "Luís Miguel Gonçalves da Paixão"
-          }
-        ],
-        "contractCount": 10,
-        "totalValueEUR": 155777.15
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 141103.96
+        ]
       },
       {
         "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -225,57 +303,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 132905.63
-      },
-      {
-        "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 100445.51
-      },
-      {
-        "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 1806,
-            "name": "Nuno Miguel Martins Rondão Moita da Costa"
-          },
-          {
-            "holderId": 5498,
-            "name": "Paulo Martins de Almeida"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 69479.53
+        ]
       },
       {
         "nif": "501345361",
-        "name": "Universidade de Trás-os-Montes e Alto Douro",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3707,
             "name": "Emídio Ferreira dos Santos Gomes"
@@ -312,15 +344,45 @@
             "holderId": 12517,
             "name": "João Manuel Pereira Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 40269.39
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
+          {
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 1806,
+            "name": "Nuno Miguel Martins Rondão Moita da Costa"
+          },
+          {
+            "holderId": 5498,
+            "name": "Paulo Martins de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
       },
       {
         "nif": "502530863",
-        "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 628,
             "name": "Pedro Pinto de Jesus"
@@ -345,73 +407,55 @@
             "holderId": 7602,
             "name": "Inês de Drummond Ludovice Mendes Gomes"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 15491.06
+        ]
       },
       {
-        "nif": "503714577",
-        "name": "Associação para o Desenvolvimento e Investigação de Viseu",
-        "tier": "C",
-        "politicians": [
+        "nif": "502883308",
+        "holders": [
           {
-            "holderId": 3188,
-            "name": "Ivo Luís de La Cerda Garcia e Sousa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9150
-      },
-      {
-        "nif": "500221103",
-        "name": "Porto Editora, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
           },
           {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8775
-      },
-      {
-        "nif": "500906840",
-        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 628,
-            "name": "Pedro Pinto de Jesus"
+            "holderId": 2509,
+            "name": "João Manuel Ventura Grilo de Melo Lobo"
           },
           {
-            "holderId": 5443,
-            "name": "Marcos Sá Rodrigues"
+            "holderId": 2554,
+            "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
           },
           {
-            "holderId": 7951,
-            "name": "Luísa Maria Branco dos Santos Mota Delgado"
+            "holderId": 4122,
+            "name": "Marco Filipe Pessoa de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8256
+        ]
       },
       {
         "nif": "503195758",
-        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4669,
             "name": "André Miguel Ferreira Ribeiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 7075
+        ]
+      },
+      {
+        "nif": "503714577",
+        "holders": [
+          {
+            "holderId": 3188,
+            "name": "Ivo Luís de La Cerda Garcia e Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

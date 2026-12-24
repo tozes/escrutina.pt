@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506635562",
   "name": "SIMARSUL - Sistema Integrado Multimunicipal de Águas Residuais da Península de Setúbal, S. A.",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "500512884",
         "name": "Egeo Tecnologia e Ambiente, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11014,
-            "name": "Vasco Miguel Cordeiro Lopes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 585000
       },
@@ -49,7 +43,92 @@
         "nif": "501507930",
         "name": "Instituto Superior Técnico",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 45500
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 42440.32
+      },
+      {
+        "nif": "504394029",
+        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 9150.77
+      },
+      {
+        "nif": "500247480",
+        "name": "Siemens, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7220
+      },
+      {
+        "nif": "500131210",
+        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6894
+      },
+      {
+        "nif": "500197814",
+        "name": "MOTA-ENGIL - ENGENHARIA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 569.2
+      },
+      {
+        "nif": "505103800",
+        "name": "GINTEGRAL - GESTÃO AMBIENTAL, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19.13
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "500512884",
+        "holders": [
+          {
+            "holderId": 11014,
+            "name": "Vasco Miguel Cordeiro Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "501507930",
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -94,32 +173,11 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 45500
-      },
-      {
-        "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 111,
-            "name": "Maria Madalena Pereira da Silva Castro"
-          },
-          {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 42440.32
+        ]
       },
       {
         "nif": "504394029",
-        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3478,
             "name": "Marco André Fernandes Martins"
@@ -132,61 +190,29 @@
             "holderId": 12305,
             "name": "Eugénio Baptista da Cruz"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9150.77
+        ]
       },
       {
-        "nif": "500247480",
-        "name": "Siemens, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "504475606",
+        "holders": [
           {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7220
-      },
-      {
-        "nif": "500131210",
-        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
-        "tier": "C",
-        "politicians": [
+            "holderId": 111,
+            "name": "Maria Madalena Pereira da Silva Castro"
+          },
           {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6894
-      },
-      {
-        "nif": "500197814",
-        "name": "MOTA-ENGIL - ENGENHARIA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 569.2
+        ]
       },
       {
         "nif": "505103800",
-        "name": "GINTEGRAL - GESTÃO AMBIENTAL, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1080,
             "name": "Silvia Andreia Gomes da Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19.13
+        ]
       }
     ]
   }

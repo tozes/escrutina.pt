@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512021155",
   "name": "Instituto de Alimentação e Mercados Agrícolas, IP R. A.",
   "lifetime": {
@@ -61,7 +61,49 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 1208813.51
+      },
+      {
+        "nif": "512096481",
+        "name": "MUSAMI - Operações Municipais do Ambiente, EIM, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 852510
+      },
+      {
+        "nif": "509620515",
+        "name": "Teramb-Empresa Municipal de Gestão e Valorização Ambiental da Ilha Terceira, EM",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 712640.92
+      },
+      {
+        "nif": "512047707",
+        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
+        "tier": "B",
+        "contractCount": 10,
+        "totalValueEUR": 391397.03
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 57365.16
+      },
+      {
+        "nif": "512005095",
+        "name": "SATA AIR AÇORES, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 48740
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -74,15 +116,71 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 1208813.51
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "509620515",
+        "holders": [
+          {
+            "holderId": 358,
+            "name": "Ricky Joe Baptista"
+          },
+          {
+            "holderId": 3600,
+            "name": "Paulo Alexandre Silva Lima"
+          },
+          {
+            "holderId": 3610,
+            "name": "Sónia Alexandra Valadão da Silva"
+          },
+          {
+            "holderId": 4124,
+            "name": "José Gabriel do Álamo de Meneses"
+          }
+        ]
+      },
+      {
+        "nif": "512005095",
+        "holders": [
+          {
+            "holderId": 6139,
+            "name": "Teresa Mafalda Pais de Moura Gonçalves"
+          },
+          {
+            "holderId": 6750,
+            "name": "Sandro Manuel Botelho Raposo"
+          }
+        ]
+      },
+      {
+        "nif": "512047707",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          },
+          {
+            "holderId": 4343,
+            "name": "Francisco Manuel Sousa Botelho"
+          },
+          {
+            "holderId": 6965,
+            "name": "João Carlos Santos Correia"
+          }
+        ]
       },
       {
         "nif": "512096481",
-        "name": "MUSAMI - Operações Municipais do Ambiente, EIM, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1765,
             "name": "Pedro Nuno Sousa Melo"
@@ -107,85 +205,7 @@
             "holderId": 9942,
             "name": "Graça de Fátima Bolarinho Ventura Melo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 852510
-      },
-      {
-        "nif": "509620515",
-        "name": "Teramb-Empresa Municipal de Gestão e Valorização Ambiental da Ilha Terceira, EM",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 358,
-            "name": "Ricky Joe Baptista"
-          },
-          {
-            "holderId": 3600,
-            "name": "Paulo Alexandre Silva Lima"
-          },
-          {
-            "holderId": 3610,
-            "name": "Sónia Alexandra Valadão da Silva"
-          },
-          {
-            "holderId": 4124,
-            "name": "José Gabriel do Álamo de Meneses"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 712640.92
-      },
-      {
-        "nif": "512047707",
-        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          },
-          {
-            "holderId": 4343,
-            "name": "Francisco Manuel Sousa Botelho"
-          },
-          {
-            "holderId": 6965,
-            "name": "João Carlos Santos Correia"
-          }
-        ],
-        "contractCount": 10,
-        "totalValueEUR": 391397.03
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 57365.16
-      },
-      {
-        "nif": "512005095",
-        "name": "SATA AIR AÇORES, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6139,
-            "name": "Teresa Mafalda Pais de Moura Gonçalves"
-          },
-          {
-            "holderId": 6750,
-            "name": "Sandro Manuel Botelho Raposo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 48740
+        ]
       }
     ]
   }

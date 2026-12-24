@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4934,
   "name": "Carla Alexandra de Meneses Moutinho Henriques Gonçalo Catarino",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4934/declaracoes",
@@ -126,124 +126,44 @@
       "tier": "B",
       "exposure": {
         "contractCount": 22,
-        "totalValueEUR": 576980.33,
-        "ajusteDiretoCount": 15,
-        "ajusteDiretoValueEUR": 549738.63,
-        "distinctBuyers": 7,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 6.2,
         "byYear": [
           [
             2013,
-            6,
-            370481.37
+            6
           ],
           [
             2014,
-            1,
-            8000
+            1
           ],
           [
             2015,
-            2,
-            42768.76
+            2
           ],
           [
             2016,
-            4,
-            108193.3
+            4
           ],
           [
             2018,
-            1,
-            1750
+            1
           ],
           [
             2020,
-            1,
-            20289
+            1
           ],
           [
             2024,
-            1,
-            6.2
+            1
           ],
           [
             2025,
-            3,
-            14096.9
+            3
           ],
           [
             2026,
-            3,
-            11394.8
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "514738219",
-      "displayName": "Nascimento Catarino & Assoc.",
-      "canonicalName": "Nascimento Catarino & Associados - Sociedade de Advogados, SP RL",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 7223,
-          "ongoing": true,
-          "declaredSharePercent": 0.95,
-          "declaredSocialValueEUR": 450000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 4330,
-          "ongoing": true,
-          "declaredSharePercent": 0.9,
-          "declaredSocialValueEUR": 450000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 997,
-          "ongoing": true,
-          "declaredSharePercent": 0.9,
-          "declaredSocialValueEUR": 450000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 261660,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 38990,
-        "distinctBuyers": 4,
-        "firstYear": 2022,
-        "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 261660,
-        "byYear": [
-          [
-            2022,
-            1,
-            24890
-          ],
-          [
-            2024,
-            1,
-            19990
-          ],
-          [
-            2025,
-            1,
-            100800
-          ],
-          [
-            2026,
-            3,
-            115980
+            3
           ]
         ]
       }
@@ -258,7 +178,6 @@
           "declarationId": 7223,
           "ongoing": true,
           "declaredSharePercent": 0.99,
-          "declaredSocialValueEUR": 2970000,
           "declarationYear": 2025
         },
         {
@@ -275,7 +194,6 @@
           "declarationId": 4330,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 3000000,
           "declarationYear": 2025
         },
         {
@@ -283,31 +201,74 @@
           "declarationId": 997,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 3000000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 120324,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 77280,
-        "distinctBuyers": 4,
         "firstYear": 2022,
         "lastYear": 2023,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 120324,
         "byYear": [
           [
             2022,
-            5,
-            85860
+            5
           ],
           [
             2023,
-            2,
-            34464
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "514738219",
+      "displayName": "Nascimento Catarino & Assoc.",
+      "canonicalName": "Nascimento Catarino & Associados - Sociedade de Advogados, SP RL",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 7223,
+          "ongoing": true,
+          "declaredSharePercent": 0.95,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 4330,
+          "ongoing": true,
+          "declaredSharePercent": 0.9,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 997,
+          "ongoing": true,
+          "declaredSharePercent": 0.9,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 6,
+        "firstYear": 2022,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2022,
+            1
+          ],
+          [
+            2024,
+            1
+          ],
+          [
+            2025,
+            1
+          ],
+          [
+            2026,
+            3
           ]
         ]
       }
@@ -349,10 +310,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 958964.33
+    "companiesWithContracts": 3
   }
 }

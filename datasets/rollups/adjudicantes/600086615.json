@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600086615",
   "name": "Secretaria Regional de Agricultura e Desenvolvimento Rural",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "511000235",
         "name": "Diário de Noticias",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5862,
-            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 67000
       },
@@ -44,12 +38,6 @@
         "nif": "510265600",
         "name": "Instituto Português do Mar e da Atmosfera, IP",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6334,
-            "name": "Domitília da Conceição Coutinha Matias"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 10170
       },
@@ -57,14 +45,37 @@
         "nif": "500906181",
         "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7976
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500906181",
+        "holders": [
           {
             "holderId": 9674,
             "name": "Ana Catarina Martins da Cunha Monteiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7976
+        ]
+      },
+      {
+        "nif": "510265600",
+        "holders": [
+          {
+            "holderId": 6334,
+            "name": "Domitília da Conceição Coutinha Matias"
+          }
+        ]
+      },
+      {
+        "nif": "511000235",
+        "holders": [
+          {
+            "holderId": 5862,
+            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
+          }
+        ]
       }
     ]
   }

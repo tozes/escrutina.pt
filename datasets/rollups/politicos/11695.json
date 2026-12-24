@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11695,
   "name": "Gustavo Leite Gama",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11695/declaracoes",
@@ -35,83 +35,51 @@
       "tier": "C",
       "exposure": {
         "contractCount": 19,
-        "totalValueEUR": 155013.16,
-        "ajusteDiretoCount": 17,
-        "ajusteDiretoValueEUR": 90013.16,
-        "distinctBuyers": 5,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 95720.7,
         "byYear": [
           [
             2014,
-            2,
-            6918.36
+            2
           ],
           [
             2015,
-            4,
-            31727
+            4
           ],
           [
             2016,
-            2,
-            2204.44
+            2
           ],
           [
             2017,
-            2,
-            2956.22
+            2
           ],
           [
             2018,
-            1,
-            9652.5
+            1
           ],
           [
             2020,
-            1,
-            5833.94
+            1
           ],
           [
             2023,
-            2,
-            12240
+            2
           ],
           [
             2024,
-            2,
-            18462.2
+            2
           ],
           [
             2025,
-            2,
-            29518.5
+            2
           ],
           [
             2026,
-            1,
-            35500
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "516765841",
-      "displayName": "MED INSIGNE, LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13166,
-          "ongoing": true,
-          "declaredSharePercent": 0.37,
-          "declaredSocialValueEUR": 185000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "600087301",
@@ -129,12 +97,25 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "516765841",
+      "displayName": "MED INSIGNE, LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13166,
+          "ongoing": true,
+          "declaredSharePercent": 0.37,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 155013.16
+    "companiesWithContracts": 1
   }
 }

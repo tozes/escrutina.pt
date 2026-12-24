@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7202,
   "name": "Susana Antas Fernandes Videira Branco",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7202/declaracoes",
@@ -35,39 +35,28 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 51664,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 29539,
-        "distinctBuyers": 7,
         "firstYear": 2015,
         "lastYear": 2025,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 51664,
         "byYear": [
           [
             2015,
-            2,
-            14326
+            2
           ],
           [
             2016,
-            1,
-            6760
+            1
           ],
           [
             2017,
-            1,
-            2053
+            1
           ],
           [
             2023,
-            1,
-            6400
+            1
           ],
           [
             2025,
-            2,
-            22125
+            2
           ]
         ]
       }
@@ -90,19 +79,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 16000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 16000,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2013,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            16000
+            1
           ]
         ]
       }
@@ -125,23 +107,6 @@
       "exposure": null
     },
     {
-      "nif": "504669788",
-      "displayName": "Universidade Europeia",
-      "canonicalName": "ENSILIS - EDUCAÇÃO E FORMAÇÃO UNIPESSOAL LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4587,
-          "ongoing": true,
-          "declaredRole": "Professora Universitária",
-          "declaredStartDate": "2022-01-01T19:13:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "517996804",
       "displayName": "Jurisfin",
       "links": [
@@ -157,12 +122,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "504669788",
+      "displayName": "Universidade Europeia",
+      "canonicalName": "ENSILIS - EDUCAÇÃO E FORMAÇÃO UNIPESSOAL LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4587,
+          "ongoing": true,
+          "declaredRole": "Professora Universitária",
+          "declaredStartDate": "2022-01-01T19:13:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 67664
+    "companiesWithContracts": 2
   }
 }

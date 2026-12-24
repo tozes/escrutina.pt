@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501957910",
   "name": "Centro de Formação Profissional da Indústria de Fundição",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 64692
       },
@@ -49,12 +43,6 @@
         "nif": "980414555",
         "name": "MGEN - Seguros de Saúde Mutualistas",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 17487.96
       },
@@ -62,14 +50,37 @@
         "nif": "516423240",
         "name": "Rodrigo Carvalho, Virgílio Macedo e Associados, SROC, LDA",
         "tier": "A",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 17452
+      }
+    ],
+    "holders": [
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "516423240",
+        "holders": [
           {
             "holderId": 6208,
             "name": "Fernando Virgílio Cabral da Cruz Macedo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17452
+        ]
+      },
+      {
+        "nif": "980414555",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          }
+        ]
       }
     ]
   }

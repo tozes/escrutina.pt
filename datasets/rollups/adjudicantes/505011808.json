@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505011808",
   "name": "Em Diálogo - Associação Para o Desenvolvimento Social da Póvoa de Lanhoso",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "500635609",
         "name": "CARDAN - Com. de Automóveis Representações, S.A",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12092,
-            "name": "Sandra Joana Aires Conraria Aguiar"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 123695.99
       },
@@ -49,12 +43,6 @@
         "nif": "505556766",
         "name": "Sabforma - Academida de Formação, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5980,
-            "name": "Pedro Filipe dos Santos Alves"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 7375
       },
@@ -62,14 +50,37 @@
         "nif": "503583456",
         "name": "Zurich",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 425.11
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500635609",
+        "holders": [
+          {
+            "holderId": 12092,
+            "name": "Sandra Joana Aires Conraria Aguiar"
+          }
+        ]
+      },
+      {
+        "nif": "503583456",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 425.11
+        ]
+      },
+      {
+        "nif": "505556766",
+        "holders": [
+          {
+            "holderId": 5980,
+            "name": "Pedro Filipe dos Santos Alves"
+          }
+        ]
       }
     ]
   }

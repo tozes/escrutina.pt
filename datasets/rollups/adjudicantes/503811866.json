@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503811866",
   "name": "VALORLIS - Valorização e Tratamento de Resíduos Sólidos, SA",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "502310685",
         "name": "Adecco",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9963,
-            "name": "Stephen Paul da Rocha"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 74061
       },
@@ -44,12 +38,6 @@
         "nif": "513010661",
         "name": "NOVA.ID.FCT - Associação para a Inovação e Desenvolvimento da FCT",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4973,
-            "name": "Pedro Luís Ferrão Tavares"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 30000
       },
@@ -57,7 +45,59 @@
         "nif": "506971244",
         "name": "Universidade de Leiria e Oeste",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 27200
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 21166.56
+      },
+      {
+        "nif": "501804625",
+        "name": "Associação para o Desenvolvimento do Instituto Superior Técnico",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501804625",
+        "holders": [
+          {
+            "holderId": 7220,
+            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
+          },
+          {
+            "holderId": 9071,
+            "name": "Manuel Inácio Veladas Dias"
+          }
+        ]
+      },
+      {
+        "nif": "502310685",
+        "holders": [
+          {
+            "holderId": 9963,
+            "name": "Stephen Paul da Rocha"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506971244",
+        "holders": [
           {
             "holderId": 3336,
             "name": "Jorge Alexandre Barroca de Sousa Varela"
@@ -94,39 +134,16 @@
             "holderId": 11756,
             "name": "Ricardo de Jesus Gomes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 27200
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "513010661",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 4973,
+            "name": "Pedro Luís Ferrão Tavares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21166.56
-      },
-      {
-        "nif": "501804625",
-        "name": "Associação para o Desenvolvimento do Instituto Superior Técnico",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7220,
-            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
-          },
-          {
-            "holderId": 9071,
-            "name": "Manuel Inácio Veladas Dias"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9000
+        ]
       }
     ]
   }

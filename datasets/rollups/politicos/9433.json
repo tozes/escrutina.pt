@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9433,
   "name": "Manuel dos Santos Costa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9433/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "502099437",
-      "displayName": "Centro de Promoção Social do Concelho de Tabuaço",
-      "canonicalName": "Centro de Promoção Social do Concelho de Tabuaço",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9862,
-          "ongoing": true,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "2003-01-11T16:35:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "513348719",
       "displayName": "Carregosa vinhos, lda",
       "links": [
@@ -52,18 +35,32 @@
           "declarationId": 9862,
           "ongoing": true,
           "declaredSharePercent": 0.28,
-          "declaredSocialValueEUR": 378000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "502099437",
+      "displayName": "Centro de Promoção Social do Concelho de Tabuaço",
+      "canonicalName": "Centro de Promoção Social do Concelho de Tabuaço",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9862,
+          "ongoing": true,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2003-01-11T16:35:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

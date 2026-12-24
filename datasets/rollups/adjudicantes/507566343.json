@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507566343",
   "name": "Óbidos Criativa, EM",
   "lifetime": {
@@ -41,16 +41,6 @@
         "nif": "506619508",
         "name": "Grupo Pestana Pousadas - Investimentos Turísticos, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7178,
-            "name": "Miguel Tomás Cabral Gonçalves"
-          },
-          {
-            "holderId": 7321,
-            "name": "Luís Alberto Castanheira Lopes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 21411.11
       },
@@ -58,12 +48,6 @@
         "nif": "502265094",
         "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 8222
       },
@@ -71,7 +55,35 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7611.95
+      },
+      {
+        "nif": "506451453",
+        "name": "MRM - AUDIOVISUAIS, LDA",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 7500
+      },
+      {
+        "nif": "503578126",
+        "name": "Associação Musical das Beiras",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6000
+      },
+      {
+        "nif": "508509289",
+        "name": "Carbono21, Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 4023.5
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -92,28 +104,20 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7611.95
+        ]
       },
       {
-        "nif": "506451453",
-        "name": "MRM - AUDIOVISUAIS, LDA",
-        "tier": "C",
-        "politicians": [
+        "nif": "502265094",
+        "holders": [
           {
-            "holderId": 9790,
-            "name": "Octávio Manuel Matias Correia"
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 7500
+        ]
       },
       {
         "nif": "503578126",
-        "name": "Associação Musical das Beiras",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7442,
             "name": "Anabela Fernandes da Graça"
@@ -122,22 +126,38 @@
             "holderId": 8265,
             "name": "Delfim dos Santos Bismarck Álvares Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6000
+        ]
+      },
+      {
+        "nif": "506451453",
+        "holders": [
+          {
+            "holderId": 9790,
+            "name": "Octávio Manuel Matias Correia"
+          }
+        ]
+      },
+      {
+        "nif": "506619508",
+        "holders": [
+          {
+            "holderId": 7178,
+            "name": "Miguel Tomás Cabral Gonçalves"
+          },
+          {
+            "holderId": 7321,
+            "name": "Luís Alberto Castanheira Lopes"
+          }
+        ]
       },
       {
         "nif": "508509289",
-        "name": "Carbono21, Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6016,
             "name": "Telmo Henrique Correia Daniel Faria"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4023.5
+        ]
       }
     ]
   }

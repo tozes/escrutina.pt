@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501510168",
   "name": "Instituto de Higiene e Medicina Tropical",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "500139962",
         "name": "GLAXOSMITHKLINE-PROD. FARMACÊUTICOS, LDA.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 119439
       },
@@ -54,7 +48,35 @@
         "nif": "500134960",
         "name": "SANOFI- PRODUTOS FARMACÊUTICOS,LDA.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 79060
+      },
+      {
+        "nif": "502151595",
+        "name": "Faculdade Ciências Sosiais e Humanas",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12750
+      },
+      {
+        "nif": "505869721",
+        "name": "Instituto Superior de Agronomia",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12500
+      },
+      {
+        "nif": "505002892",
+        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500134960",
+        "holders": [
           {
             "holderId": 8099,
             "name": "Francisco Nuno Rocha Gonçalves"
@@ -63,15 +85,20 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 79060
+        ]
+      },
+      {
+        "nif": "500139962",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
       },
       {
         "nif": "502151595",
-        "name": "Faculdade Ciências Sosiais e Humanas",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5221,
             "name": "Rita Maria Cid Matias"
@@ -80,35 +107,25 @@
             "holderId": 5866,
             "name": "Elza Maria Henriques Deus Pais"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12750
-      },
-      {
-        "nif": "505869721",
-        "name": "Instituto Superior de Agronomia",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5017,
-            "name": "Gonçalo Pereira Fernandes Caleia Rodrigues"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12500
+        ]
       },
       {
         "nif": "505002892",
-        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5684,
             "name": "Alberto Manuel Rodrigues da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9000
+        ]
+      },
+      {
+        "nif": "505869721",
+        "holders": [
+          {
+            "holderId": 5017,
+            "name": "Gonçalo Pereira Fernandes Caleia Rodrigues"
+          }
+        ]
       }
     ]
   }

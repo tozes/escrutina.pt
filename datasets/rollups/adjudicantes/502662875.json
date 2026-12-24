@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502662875",
   "name": "Faculdade de Medicina Universidade de Lisboa",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 702088.13
       },
@@ -74,12 +68,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 286076.2
       },
@@ -87,12 +75,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 153674.5
       },
@@ -100,12 +82,6 @@
         "nif": "500987076",
         "name": "STAP, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1604,
-            "name": "Cláudio André Serrano Horta Salema"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 118750
       },
@@ -113,12 +89,6 @@
         "nif": "510780962",
         "name": "EDUARDO PAZ FERREIRA & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, RL",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 7813,
-            "name": "Francisca Eugénia da Silva Dias Van Dunem"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 75000
       },
@@ -126,12 +96,6 @@
         "nif": "500900469",
         "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 67319.52
       },
@@ -139,12 +103,6 @@
         "nif": "512106088",
         "name": "Blue Ocean Medical, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8878,
-            "name": "Luís Mendes Cabral"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 16274
       },
@@ -152,12 +110,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 9980.57
       },
@@ -165,7 +117,61 @@
         "nif": "501984046",
         "name": "IMPRESA PUBLISHING, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6500
+      },
+      {
+        "nif": "501810285",
+        "name": "El Corte Inglés Grandes Armazéns S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6015.3
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500900469",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500987076",
+        "holders": [
+          {
+            "holderId": 1604,
+            "name": "Cláudio André Serrano Horta Salema"
+          }
+        ]
+      },
+      {
+        "nif": "501810285",
+        "holders": [
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 8340,
+            "name": "Tânia Alexandra Martins Liberato"
+          }
+        ]
+      },
+      {
+        "nif": "501984046",
+        "holders": [
           {
             "holderId": 5115,
             "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
@@ -178,26 +184,52 @@
             "holderId": 5334,
             "name": "Isabel de Lima Mayer Alves Moreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6500
+        ]
       },
       {
-        "nif": "501810285",
-        "name": "El Corte Inglés Grandes Armazéns S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "503640549",
+        "holders": [
           {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 8340,
-            "name": "Tânia Alexandra Martins Liberato"
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6015.3
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "510780962",
+        "holders": [
+          {
+            "holderId": 7813,
+            "name": "Francisca Eugénia da Silva Dias Van Dunem"
+          }
+        ]
+      },
+      {
+        "nif": "512106088",
+        "holders": [
+          {
+            "holderId": 8878,
+            "name": "Luís Mendes Cabral"
+          }
+        ]
       }
     ]
   }

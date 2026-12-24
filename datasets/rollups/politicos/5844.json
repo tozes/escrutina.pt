@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5844,
   "name": "Carlos Alberto Barbosa Vieira Pinto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5844/declaracoes",
@@ -52,6 +52,40 @@
   },
   "companies": [
     {
+      "nif": "600054128",
+      "displayName": "Assembleia da Republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6893,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T16:31:00Z",
+          "declaredEndDate": "2025-06-03T10:34:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6893,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2025-06-03T10:35:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2222,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T16:31:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "515540420",
       "displayName": "Partido Chega",
       "links": [
@@ -85,46 +119,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da Republica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6893,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T16:31:00Z",
-          "declaredEndDate": "2025-06-03T10:34:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6893,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2025-06-03T10:35:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2222,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T16:31:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

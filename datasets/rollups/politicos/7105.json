@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7105,
   "name": "José Eduardo de Oliveira Figueiredo Dias",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7105/declaracoes",
@@ -36,29 +36,20 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 211000,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 211000,
-        "distinctBuyers": 4,
         "firstYear": 2019,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2019,
-            1,
-            7500
+            1
           ],
           [
             2025,
-            1,
-            135000
+            1
           ],
           [
             2026,
-            2,
-            68500
+            2
           ]
         ]
       }
@@ -72,7 +63,6 @@
           "declarationId": 2888,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 2000000,
           "declarationYear": 2024
         }
       ],
@@ -98,10 +88,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 211000
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5002,
   "name": "Ana Sofia Pedroso Lopes Antunes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5002/declaracoes",
@@ -71,49 +71,36 @@
       "tier": "C",
       "exposure": {
         "contractCount": 13,
-        "totalValueEUR": 152631.68,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 111982.13,
-        "distinctBuyers": 4,
         "firstYear": 2019,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2019,
-            1,
-            6509.44
+            1
           ],
           [
             2020,
-            2,
-            62565.56
+            2
           ],
           [
             2021,
-            2,
-            7300.41
+            2
           ],
           [
             2022,
-            2,
-            4690.01
+            2
           ],
           [
             2023,
-            2,
-            9804.63
+            2
           ],
           [
             2024,
-            2,
-            12349.68
+            2
           ],
           [
             2025,
-            2,
-            49411.95
+            2
           ]
         ]
       }
@@ -154,27 +141,62 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 12304.58,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 12304.58,
-        "distinctBuyers": 1,
         "firstYear": 2016,
         "lastYear": 2019,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 1304.58,
         "byYear": [
           [
             2016,
-            1,
-            11000
+            1
           ],
           [
             2019,
-            2,
-            1304.58
+            2
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12489,
+          "ongoing": false,
+          "declaredRole": "Deputada à XVI Legislatura",
+          "declaredStartDate": "2024-04-01T23:00:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 12489,
+          "ongoing": true,
+          "declaredRole": "Adjunta",
+          "declaredStartDate": "2025-06-02T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6784,
+          "ongoing": false,
+          "declaredRole": "Deputada à XVI Legislatura",
+          "declaredStartDate": "2024-04-01T23:00:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6784,
+          "ongoing": true,
+          "declaredRole": "Adjunta",
+          "declaredStartDate": "2025-06-02T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "514199784",
@@ -227,49 +249,6 @@
           "declaredRole": "Consulta",
           "declaredStartDate": "2024-06-27T23:00:00Z",
           "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12489,
-          "ongoing": false,
-          "declaredRole": "Deputada à XVI Legislatura",
-          "declaredStartDate": "2024-04-01T23:00:00Z",
-          "declaredEndDate": "2025-06-01T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 12489,
-          "ongoing": true,
-          "declaredRole": "Adjunta",
-          "declaredStartDate": "2025-06-02T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6784,
-          "ongoing": false,
-          "declaredRole": "Deputada à XVI Legislatura",
-          "declaredStartDate": "2024-04-01T23:00:00Z",
-          "declaredEndDate": "2025-06-01T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6784,
-          "ongoing": true,
-          "declaredRole": "Adjunta",
-          "declaredStartDate": "2025-06-02T23:00:00Z",
-          "declarationYear": 2025
         }
       ],
       "tier": "C",
@@ -329,10 +308,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 164936.26
+    "companiesWithContracts": 2
   }
 }

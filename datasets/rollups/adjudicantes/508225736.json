@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508225736",
   "name": "Associação de Desenvolvimento Rural Integrado das Terras de Santa Maria",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "508626285",
         "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 9124,
-            "name": "Paulo Jorge Leitão Marcelo"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 119716.25
       },
@@ -74,14 +68,28 @@
         "nif": "503554286",
         "name": "Cesae Digital - Centro para o Desenvolvimento de Competências Digitais",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 12150
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503554286",
+        "holders": [
           {
             "holderId": 9175,
             "name": "Marta Cristina de Oliveira Rodrigues"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12150
+        ]
+      },
+      {
+        "nif": "508626285",
+        "holders": [
+          {
+            "holderId": 9124,
+            "name": "Paulo Jorge Leitão Marcelo"
+          }
+        ]
       }
     ]
   }

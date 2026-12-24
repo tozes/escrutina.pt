@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500984573",
   "name": "CRIT - Centro de Reabilitação e Inclusão Torrejano",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 235855.33
       },
@@ -59,14 +53,28 @@
         "nif": "500906181",
         "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 41976.16
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500906181",
+        "holders": [
           {
             "holderId": 9674,
             "name": "Ana Catarina Martins da Cunha Monteiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 41976.16
+        ]
       }
     ]
   }

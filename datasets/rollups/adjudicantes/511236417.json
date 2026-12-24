@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511236417",
   "name": "Município da Ribeira Brava",
   "lifetime": {
@@ -76,20 +76,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 274299.32
       },
@@ -97,12 +83,6 @@
         "nif": "511000235",
         "name": "Diário de Noticias",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5862,
-            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 204000
       },
@@ -110,12 +90,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 195243.52
       },
@@ -123,7 +97,28 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 151161.01
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 82500
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 3747
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -132,32 +127,11 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 151161.01
-      },
-      {
-        "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 82500
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -190,9 +164,55 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 3747
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "511000235",
+        "holders": [
+          {
+            "holderId": 5862,
+            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
+          }
+        ]
       }
     ]
   }

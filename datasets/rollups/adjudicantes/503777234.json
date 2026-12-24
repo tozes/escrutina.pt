@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503777234",
   "name": "Fundação D. Luís I, FP",
   "lifetime": {
@@ -31,16 +31,6 @@
         "nif": "508371309",
         "name": "Leya, S.A",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5915,
-            "name": "José António Ribeiro de Carvalho"
-          },
-          {
-            "holderId": 6791,
-            "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19500
       },
@@ -48,7 +38,21 @@
         "nif": "506466876",
         "name": "ASSOCIAÇÃO TURISMO DE CASCAIS, VISITORS AND CONVENTION",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 12000
+      },
+      {
+        "nif": "510624138",
+        "name": "Innovarisk, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8250.22
+      }
+    ],
+    "holders": [
+      {
+        "nif": "506466876",
+        "holders": [
           {
             "holderId": 6239,
             "name": "Frederico Almeida Aguiar Nunes"
@@ -57,22 +61,29 @@
             "holderId": 7321,
             "name": "Luís Alberto Castanheira Lopes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000
+        ]
+      },
+      {
+        "nif": "508371309",
+        "holders": [
+          {
+            "holderId": 5915,
+            "name": "José António Ribeiro de Carvalho"
+          },
+          {
+            "holderId": 6791,
+            "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
+          }
+        ]
       },
       {
         "nif": "510624138",
-        "name": "Innovarisk, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8250.22
+        ]
       }
     ]
   }

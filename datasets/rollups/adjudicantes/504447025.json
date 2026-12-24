@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504447025",
   "name": "Escola Profissional de Santo Tirso, Sociedade Unipessoal, Lda",
   "lifetime": {
@@ -41,20 +41,6 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 2648.83
       },
@@ -62,12 +48,6 @@
         "nif": "980420636",
         "name": "ZURICH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 1723.27
       },
@@ -75,7 +55,28 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1235.1
+      },
+      {
+        "nif": "500221103",
+        "name": "Porto Editora, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 482.8
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 335.16
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -96,15 +97,11 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1235.1
+        ]
       },
       {
         "nif": "500221103",
-        "name": "Porto Editora, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -113,22 +110,42 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 482.8
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 335.16
+        ]
+      },
+      {
+        "nif": "980420636",
+        "holders": [
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          }
+        ]
       }
     ]
   }

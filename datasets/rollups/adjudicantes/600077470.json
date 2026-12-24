@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600077470",
   "name": "Agrupamento de Escolas Professor Carlos Teixeira, Fafe",
   "lifetime": {
@@ -26,7 +26,14 @@
         "nif": "502141999",
         "name": "Domingos Teixeira & Ca, Lda",
         "tier": "A",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 40670
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502141999",
+        "holders": [
           {
             "holderId": 2859,
             "name": "Inácio Manuel da Mota Oliveira"
@@ -39,9 +46,7 @@
             "holderId": 11215,
             "name": "Miguel Fernando Cunha Teixeira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 40670
+        ]
       }
     ]
   }

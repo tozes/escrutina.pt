@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7795,
   "name": "José Emílio Coutinho Garrido Castel-Branco",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7795/declaracoes",
@@ -37,6 +37,21 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "516338650",
+      "displayName": "Flagrante Surpresa, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 5342,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "501904077",
       "displayName": "Silopor, S.A.",
       "canonicalName": "Silopor - Empresa Silos Portuários, SA",
@@ -53,28 +68,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "516338650",
-      "displayName": "Flagrante Surpresa, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 5342,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

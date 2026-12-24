@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9283,
   "name": "Tânia Margarida Camacho Formiga",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9283/declaracoes",
@@ -19,40 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "500922292",
-      "displayName": "Cooagrical - Coop. Agrícola do Concelho de Caldas da Rainha",
-      "canonicalName": "Cooagrical - Cooperativa Agricola das Caldas da Rainha, CRL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12124,
-          "ongoing": true,
-          "declaredRole": "Administrativa",
-          "declaredStartDate": "2015-02-02T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 11174.96,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 11174.96,
-        "distinctBuyers": 1,
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 11174.96,
-        "byYear": [
-          [
-            2021,
-            1,
-            11174.96
-          ]
-        ]
-      }
-    },
-    {
       "nif": "510835317",
       "displayName": "U. Freguesias de Nª Sra do Pópulo, Coto e São Gregório",
       "canonicalName": "União das Freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório",
@@ -70,24 +36,43 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 2160,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 2160,
-        "distinctBuyers": 1,
         "firstYear": 2016,
         "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2016,
-            1,
-            1787
+            1
           ],
           [
             2017,
-            2,
-            373
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "500922292",
+      "displayName": "Cooagrical - Coop. Agrícola do Concelho de Caldas da Rainha",
+      "canonicalName": "Cooagrical - Cooperativa Agricola das Caldas da Rainha, CRL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12124,
+          "ongoing": true,
+          "declaredRole": "Administrativa",
+          "declaredStartDate": "2015-02-02T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2021,
+        "lastYear": 2021,
+        "byYear": [
+          [
+            2021,
+            1
           ]
         ]
       }
@@ -125,10 +110,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 13334.96
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508269776",
   "name": "Instituto de Infra-Estruturas Rodoviárias, I. P. - INIR I. P.",
   "lifetime": {
@@ -21,12 +21,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 15000
       },
@@ -34,12 +28,6 @@
         "nif": "600016234",
         "name": "Instituto Superior de Engenharia de Lisboa",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8152,
-            "name": "José Manuel Peixoto do Nascimento"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 10000
       },
@@ -47,14 +35,37 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 281.08
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 281.08
+        ]
+      },
+      {
+        "nif": "600016234",
+        "holders": [
+          {
+            "holderId": 8152,
+            "name": "José Manuel Peixoto do Nascimento"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085864",
   "name": "Direção Regional das Pescas",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 278415.33
       },
@@ -44,7 +38,35 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 190996.47
+      },
+      {
+        "nif": "515946150",
+        "name": "Deloitte Corporate Finance, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 59479
+      },
+      {
+        "nif": "510265600",
+        "name": "Instituto Português do Mar e da Atmosfera, IP",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 24766.79
+      },
+      {
+        "nif": "512097585",
+        "name": "Resiaçores - Gestão de Resíduos dos Açores, Lda.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -57,48 +79,43 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 190996.47
+        ]
       },
       {
-        "nif": "515946150",
-        "name": "Deloitte Corporate Finance, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 8107,
-            "name": "Miguel Laranjeira Leal de Faria"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 59479
+        ]
       },
       {
         "nif": "510265600",
-        "name": "Instituto Português do Mar e da Atmosfera, IP",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6334,
             "name": "Domitília da Conceição Coutinha Matias"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 24766.79
+        ]
       },
       {
         "nif": "512097585",
-        "name": "Resiaçores - Gestão de Resíduos dos Açores, Lda.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12297,
             "name": "Sara Maria Grácio Cerdeira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
+      },
+      {
+        "nif": "515946150",
+        "holders": [
+          {
+            "holderId": 8107,
+            "name": "Miguel Laranjeira Leal de Faria"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511035365",
   "name": "IHM - Investimentos Habitacionais da Madeira, EPERAM",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 197508.18
       },
@@ -74,12 +68,6 @@
         "nif": "500906181",
         "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 173274.1
       },
@@ -87,16 +75,6 @@
         "nif": "503794619",
         "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4361,
-            "name": "Arlindo Manuel Limede de Oliveira"
-          },
-          {
-            "holderId": 12333,
-            "name": "José Maria de Eça de Queiroz Couceiro da Costa"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 152100
       },
@@ -104,7 +82,46 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 130926.3
+      },
+      {
+        "nif": "500197814",
+        "name": "MOTA-ENGIL - ENGENHARIA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 82626.15
+      },
+      {
+        "nif": "516837141",
+        "name": "JSJ Madeira - Consultoria e Projetos de Engenharia , Lda",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 72850
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -137,35 +154,38 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 130926.3
+        ]
       },
       {
-        "nif": "500197814",
-        "name": "MOTA-ENGIL - ENGENHARIA",
-        "tier": "B",
-        "politicians": [
+        "nif": "503794619",
+        "holders": [
           {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
+            "holderId": 4361,
+            "name": "Arlindo Manuel Limede de Oliveira"
+          },
+          {
+            "holderId": 12333,
+            "name": "José Maria de Eça de Queiroz Couceiro da Costa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 82626.15
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "516837141",
-        "name": "JSJ Madeira - Consultoria e Projetos de Engenharia , Lda",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6052,
             "name": "Paulo Renato Camacho da Silva Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 72850
+        ]
       }
     ]
   }

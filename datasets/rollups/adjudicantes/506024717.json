@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506024717",
   "name": "Centro de Formação Profissional para o Sector Alimentar",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "502245816",
         "name": "Companhia de Seguros Mapfre",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9350,
-            "name": "Pedro Miguel Segura Gonçalves de Jesus"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 379761.18
       },
@@ -79,12 +73,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 107889.16
       },
@@ -92,12 +80,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 19341.96
       },
@@ -105,12 +87,6 @@
         "nif": "680009671",
         "name": "Serviços Intermunicipalizados de Águas e Resíduos dos Municípios de Loures e Odivelas",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5847,
-            "name": "Nuno Pedro Bernardo Miguel"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 9000
       },
@@ -118,12 +94,6 @@
         "nif": "501439994",
         "name": "VIBOREL DISTRIBUIÇÃO, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2851,
-            "name": "Paulo Ricardo Pereira de Melo"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 8686.61
       },
@@ -131,14 +101,64 @@
         "nif": "501630473",
         "name": "CATIM",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 3418.35
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501439994",
+        "holders": [
+          {
+            "holderId": 2851,
+            "name": "Paulo Ricardo Pereira de Melo"
+          }
+        ]
+      },
+      {
+        "nif": "501630473",
+        "holders": [
           {
             "holderId": 5776,
             "name": "Ana Catarina da Rocha Araújo"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 3418.35
+        ]
+      },
+      {
+        "nif": "502245816",
+        "holders": [
+          {
+            "holderId": 9350,
+            "name": "Pedro Miguel Segura Gonçalves de Jesus"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "680009671",
+        "holders": [
+          {
+            "holderId": 5847,
+            "name": "Nuno Pedro Bernardo Miguel"
+          }
+        ]
       }
     ]
   }

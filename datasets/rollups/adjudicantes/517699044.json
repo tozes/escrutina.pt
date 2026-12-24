@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "517699044",
   "name": "Comissão de Coordenação e Desenvolvimento Regional do Alentejo, IP",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 171619.19
       },
@@ -49,16 +43,6 @@
         "nif": "504193279",
         "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 33900
       },
@@ -66,12 +50,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 28982.52
       },
@@ -79,7 +57,65 @@
         "nif": "501201920",
         "name": "Universidade de Évora",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19900
+      },
+      {
+        "nif": "504236091",
+        "name": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19476
+      },
+      {
+        "nif": "501461108",
+        "name": "Universidade de Aveiro",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      },
+      {
+        "nif": "503095303",
+        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      },
+      {
+        "nif": "502773600",
+        "name": "Apemeta - Associação Port. Emp. e Tecnolog. Ambientais",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9800
+      },
+      {
+        "nif": "502978481",
+        "name": "FUNDAÇÃO ALENTEJO",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7655
+      },
+      {
+        "nif": "507963202",
+        "name": "KEY – Centro de Formação, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6180
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501201920",
+        "holders": [
           {
             "holderId": 2115,
             "name": "António João Coelho de Sousa"
@@ -108,36 +144,11 @@
             "holderId": 12416,
             "name": "Tiago Fernandes Teotónio Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19900
-      },
-      {
-        "nif": "504236091",
-        "name": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2095,
-            "name": "Augusta Manuel Pereira de Jesus Cachoupo"
-          },
-          {
-            "holderId": 4127,
-            "name": "João Maria Aranha Grilo"
-          },
-          {
-            "holderId": 6679,
-            "name": "Isabel Luísa Caldeira Gonçalves Ferreira Cardoso Manso Preto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19476
+        ]
       },
       {
         "nif": "501461108",
-        "name": "Universidade de Aveiro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -174,41 +185,20 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
-      },
-      {
-        "nif": "503095303",
-        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
       },
       {
         "nif": "502773600",
-        "name": "Apemeta - Associação Port. Emp. e Tecnolog. Ambientais",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8340,
             "name": "Tânia Alexandra Martins Liberato"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9800
+        ]
       },
       {
         "nif": "502978481",
-        "name": "FUNDAÇÃO ALENTEJO",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2160,
             "name": "Hélder da Costa Cabecinha"
@@ -217,22 +207,64 @@
             "holderId": 5180,
             "name": "Norberto António Lopes Patinho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7655
+        ]
+      },
+      {
+        "nif": "503095303",
+        "holders": [
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          }
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "504236091",
+        "holders": [
+          {
+            "holderId": 2095,
+            "name": "Augusta Manuel Pereira de Jesus Cachoupo"
+          },
+          {
+            "holderId": 4127,
+            "name": "João Maria Aranha Grilo"
+          },
+          {
+            "holderId": 6679,
+            "name": "Isabel Luísa Caldeira Gonçalves Ferreira Cardoso Manso Preto"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "507963202",
-        "name": "KEY – Centro de Formação, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 10355,
             "name": "Maria Gabriela Escobar Rodrigues Marques"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6180
+        ]
       }
     ]
   }

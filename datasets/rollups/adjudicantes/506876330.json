@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506876330",
   "name": "Município de Ourique",
   "lifetime": {
@@ -91,12 +91,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 760306.6
       },
@@ -104,20 +98,6 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 1806,
-            "name": "Nuno Miguel Martins Rondão Moita da Costa"
-          },
-          {
-            "holderId": 5498,
-            "name": "Paulo Martins de Almeida"
-          }
-        ],
         "contractCount": 17,
         "totalValueEUR": 332459.74
       },
@@ -125,12 +105,6 @@
         "nif": "509723560",
         "name": "WIKIBUILD SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10564,
-            "name": "João Pedro Diniz Flor de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 326924.44
       },
@@ -138,7 +112,176 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 284870.33
+      },
+      {
+        "nif": "500197814",
+        "name": "MOTA-ENGIL - ENGENHARIA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 181577
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 173074.49
+      },
+      {
+        "nif": "500844321",
+        "name": "BANCO SANTANDER TOTTA, S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 155337.83
+      },
+      {
+        "nif": "500635781",
+        "name": "Capsfil - Carlos Augusto Pinto dos Santos & Filhos SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 137593.42
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 10,
+        "totalValueEUR": 96833.72
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 45445.25
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19800
+      },
+      {
+        "nif": "505387271",
+        "name": "Universidade do Algarve",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 15690
+      },
+      {
+        "nif": "600084965",
+        "name": "Direção-Geral do Território",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8819.48
+      },
+      {
+        "nif": "517851903",
+        "name": "Evalyze Aiops, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7941.6
+      },
+      {
+        "nif": "505991527",
+        "name": "Emas Empresa Municipal de Água e Saneamento de Beja Em",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 4766.4
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
+          {
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500635781",
+        "holders": [
+          {
+            "holderId": 5868,
+            "name": "Gilberto Milton Fonseca Vieira"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500844321",
+        "holders": [
+          {
+            "holderId": 4140,
+            "name": "Bruno Alexandre Ornelas de Freitas"
+          },
+          {
+            "holderId": 9495,
+            "name": "Paulo Jorge Araújo do Vale"
+          },
+          {
+            "holderId": 9639,
+            "name": "Ricardo José Fernandes de Andrade"
+          },
+          {
+            "holderId": 9983,
+            "name": "Nuno Miguel Branco Guerreiro"
+          },
+          {
+            "holderId": 11105,
+            "name": "Amândio José Couteiro da Silva"
+          },
+          {
+            "holderId": 11462,
+            "name": "Gregória Fátima de Sousa Pereira Pita"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -171,28 +314,28 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 284870.33
+        ]
       },
       {
-        "nif": "500197814",
-        "name": "MOTA-ENGIL - ENGENHARIA",
-        "tier": "B",
-        "politicians": [
+        "nif": "501378669",
+        "holders": [
           {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 1806,
+            "name": "Nuno Miguel Martins Rondão Moita da Costa"
+          },
+          {
+            "holderId": 5498,
+            "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 181577
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -205,107 +348,11 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 173074.49
-      },
-      {
-        "nif": "500844321",
-        "name": "BANCO SANTANDER TOTTA, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4140,
-            "name": "Bruno Alexandre Ornelas de Freitas"
-          },
-          {
-            "holderId": 9495,
-            "name": "Paulo Jorge Araújo do Vale"
-          },
-          {
-            "holderId": 9639,
-            "name": "Ricardo José Fernandes de Andrade"
-          },
-          {
-            "holderId": 9983,
-            "name": "Nuno Miguel Branco Guerreiro"
-          },
-          {
-            "holderId": 11105,
-            "name": "Amândio José Couteiro da Silva"
-          },
-          {
-            "holderId": 11462,
-            "name": "Gregória Fátima de Sousa Pereira Pita"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 155337.83
-      },
-      {
-        "nif": "500635781",
-        "name": "Capsfil - Carlos Augusto Pinto dos Santos & Filhos SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5868,
-            "name": "Gilberto Milton Fonseca Vieira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 137593.42
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 10,
-        "totalValueEUR": 96833.72
-      },
-      {
-        "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
-          },
-          {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
-          },
-          {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
-          },
-          {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 45445.25
+        ]
       },
       {
         "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 111,
             "name": "Maria Madalena Pereira da Silva Castro"
@@ -314,15 +361,20 @@
             "holderId": 498,
             "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19800
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "505387271",
-        "name": "Universidade do Algarve",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 227,
             "name": "José Carlos Capucho Queimado"
@@ -367,15 +419,38 @@
             "holderId": 12336,
             "name": "Joel David Valente Guerreiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 15690
+        ]
+      },
+      {
+        "nif": "505991527",
+        "holders": [
+          {
+            "holderId": 8522,
+            "name": "Liliana Cristina Baião Cabecinha"
+          }
+        ]
+      },
+      {
+        "nif": "509723560",
+        "holders": [
+          {
+            "holderId": 10564,
+            "name": "João Pedro Diniz Flor de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "517851903",
+        "holders": [
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
       },
       {
         "nif": "600084965",
-        "name": "Direção-Geral do Território",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1355,
             "name": "Ana Cristina Raposo Freire Bordalo Ramos Preto"
@@ -384,35 +459,7 @@
             "holderId": 5461,
             "name": "José Pedro Fernandes Barroso Dias Neto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8819.48
-      },
-      {
-        "nif": "517851903",
-        "name": "Evalyze Aiops, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7941.6
-      },
-      {
-        "nif": "505991527",
-        "name": "Emas Empresa Municipal de Água e Saneamento de Beja Em",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8522,
-            "name": "Liliana Cristina Baião Cabecinha"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4766.4
+        ]
       }
     ]
   }

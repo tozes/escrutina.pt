@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500817812",
   "name": "Confederação Nacional da Agricultura - CNA",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 43465.07
       },
@@ -44,7 +38,37 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 41144.24
+      },
+      {
+        "nif": "500726477",
+        "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19060.16
+      },
+      {
+        "nif": "502183772",
+        "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 24.4
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500726477",
+        "holders": [
+          {
+            "holderId": 12762,
+            "name": "Ana Teresa Vicente Custódio de Sá"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -77,35 +101,25 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 41144.24
-      },
-      {
-        "nif": "500726477",
-        "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12762,
-            "name": "Ana Teresa Vicente Custódio de Sá"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19060.16
+        ]
       },
       {
         "nif": "502183772",
-        "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6766,
             "name": "Ricardo Gonçalves Ribeiro Gonçalves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 24.4
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

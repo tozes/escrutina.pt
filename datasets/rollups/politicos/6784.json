@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6784,
   "name": "Francisco José Pereira Pinto de Balsemão",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6784/declaracoes",
@@ -37,7 +37,6 @@
           "declarationId": 6690,
           "ongoing": true,
           "declaredSharePercent": 0.015,
-          "declaredSocialValueEUR": 126000000,
           "declarationYear": 2025
         },
         {
@@ -45,53 +44,21 @@
           "declarationId": 2526,
           "ongoing": true,
           "declaredSharePercent": 0.015,
-          "declaredSocialValueEUR": 126000000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 2632721.46,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 2632721.46,
-        "distinctBuyers": 7,
         "firstYear": 2020,
         "lastYear": 2020,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 2632721.46,
         "byYear": [
           [
             2020,
-            7,
-            2632721.46
+            7
           ]
         ]
       }
-    },
-    {
-      "nif": "501213287",
-      "displayName": "Estrelícia - Investimentos Imobiliários, Unipessoal ,Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 6690,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 33918257,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2526,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 33918257,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "509379095",
@@ -102,7 +69,6 @@
           "declarationId": 6690,
           "ongoing": true,
           "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 46474100,
           "declarationYear": 2025
         },
         {
@@ -110,7 +76,28 @@
           "declarationId": 2526,
           "ongoing": true,
           "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 46474100,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "501213287",
+      "displayName": "Estrelícia - Investimentos Imobiliários, Unipessoal ,Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 6690,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2526,
+          "ongoing": true,
+          "declaredSharePercent": 1,
           "declarationYear": 2024
         }
       ],
@@ -118,10 +105,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 2632721.46
+    "companiesWithContracts": 1
   }
 }

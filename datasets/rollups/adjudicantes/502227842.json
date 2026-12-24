@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502227842",
   "name": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, SA",
   "lifetime": {
@@ -81,7 +81,84 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 26,
+        "totalValueEUR": 867186.43
+      },
+      {
+        "nif": "510900283",
+        "name": "Pedro Apolinário, Construções Unipessoal, Lda.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 334295.59
+      },
+      {
+        "nif": "502790652",
+        "name": "TELLES DE ABREU E ASSOCIADOS SOCIEDADE DE ADVOGADOS RL",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 103050
+      },
+      {
+        "nif": "501320245",
+        "name": "Grupo Desportivo Boticas",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 90000
+      },
+      {
+        "nif": "508960886",
+        "name": "Ecomuseu - Associação de Barroso",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 80000
+      },
+      {
+        "nif": "503095303",
+        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 73500
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 21547.41
+      },
+      {
+        "nif": "508351952",
+        "name": "FLAVIFOMENTO-ASSOCIAÇÃO PARA O FOMENTO E DESENVOLVIMENTO SUSTENTÁVEL DO MUNICÍPIO DE CHAVES",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19000
+      },
+      {
+        "nif": "502535369",
+        "name": "Global Noticias - Media Group, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12000
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10584
+      },
+      {
+        "nif": "508569974",
+        "name": "COPS - Companhia Operacional de Segurança, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6840
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -114,80 +191,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 26,
-        "totalValueEUR": 867186.43
-      },
-      {
-        "nif": "510900283",
-        "name": "Pedro Apolinário, Construções Unipessoal, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1093,
-            "name": "Alexandre Gomes Araújo"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 334295.59
-      },
-      {
-        "nif": "502790652",
-        "name": "TELLES DE ABREU E ASSOCIADOS SOCIEDADE DE ADVOGADOS RL",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5696,
-            "name": "João Rodrigo Pinho de Almeida"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 103050
-      },
-      {
-        "nif": "501320245",
-        "name": "Grupo Desportivo Boticas",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 10213,
-            "name": "Hélio Romeu Monteiro Pereira Martins"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 90000
-      },
-      {
-        "nif": "508960886",
-        "name": "Ecomuseu - Associação de Barroso",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10213,
-            "name": "Hélio Romeu Monteiro Pereira Martins"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 80000
-      },
-      {
-        "nif": "503095303",
-        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 73500
+        ]
       },
       {
         "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -200,32 +208,20 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21547.41
+        ]
       },
       {
-        "nif": "508351952",
-        "name": "FLAVIFOMENTO-ASSOCIAÇÃO PARA O FOMENTO E DESENVOLVIMENTO SUSTENTÁVEL DO MUNICÍPIO DE CHAVES",
-        "tier": "B",
-        "politicians": [
+        "nif": "501320245",
+        "holders": [
           {
-            "holderId": 1807,
-            "name": "Nuno Vaz Ribeiro"
-          },
-          {
-            "holderId": 5292,
-            "name": "Fátima Liliana Fontes Correia Pinto"
+            "holderId": 10213,
+            "name": "Hélio Romeu Monteiro Pereira Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19000
+        ]
       },
       {
         "nif": "502535369",
-        "name": "Global Noticias - Media Group, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5169,
             "name": "Mariana Rodrigues Mortágua"
@@ -242,35 +238,74 @@
             "holderId": 8809,
             "name": "António José Martins Seguro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000
+        ]
+      },
+      {
+        "nif": "502790652",
+        "holders": [
+          {
+            "holderId": 5696,
+            "name": "João Rodrigo Pinho de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "503095303",
+        "holders": [
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          }
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10584
+        ]
+      },
+      {
+        "nif": "508351952",
+        "holders": [
+          {
+            "holderId": 1807,
+            "name": "Nuno Vaz Ribeiro"
+          },
+          {
+            "holderId": 5292,
+            "name": "Fátima Liliana Fontes Correia Pinto"
+          }
+        ]
       },
       {
         "nif": "508569974",
-        "name": "COPS - Companhia Operacional de Segurança, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3915,
             "name": "António Augusto de Vila Araújo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6840
+        ]
+      },
+      {
+        "nif": "508960886",
+        "holders": [
+          {
+            "holderId": 10213,
+            "name": "Hélio Romeu Monteiro Pereira Martins"
+          }
+        ]
+      },
+      {
+        "nif": "510900283",
+        "holders": [
+          {
+            "holderId": 1093,
+            "name": "Alexandre Gomes Araújo"
+          }
+        ]
       }
     ]
   }

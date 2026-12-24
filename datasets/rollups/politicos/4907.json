@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4907,
   "name": "Domingos Jacinto de Araújo e Sousa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4907/declaracoes",
@@ -28,6 +28,77 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "503494933",
+      "displayName": "IPCA",
+      "canonicalName": "Universidade Politécnica do Cávado e do Ave",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5152,
+          "ongoing": true,
+          "declaredRole": "Professor Convidado",
+          "declaredStartDate": "2022-10-09T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 25,
+          "ongoing": true,
+          "declaredRole": "Professor Convidado",
+          "declaredStartDate": "2022-10-09T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 12,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2012,
+            1
+          ],
+          [
+            2013,
+            1
+          ],
+          [
+            2014,
+            1
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2019,
+            1
+          ],
+          [
+            2020,
+            1
+          ],
+          [
+            2021,
+            2
+          ],
+          [
+            2023,
+            1
+          ],
+          [
+            2025,
+            2
+          ],
+          [
+            2026,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "503135593",
       "displayName": "ACES de Braga",
       "canonicalName": "ARS Norte - Administração Regional de Saúde do Norte, I.P.",
@@ -54,140 +125,39 @@
       "tier": "B",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 642087.25,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 642087.25,
-        "distinctBuyers": 4,
         "firstYear": 2014,
         "lastYear": 2023,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 301452.5,
         "byYear": [
           [
             2014,
-            1,
-            1098
+            1
           ],
           [
             2017,
-            1,
-            333593.56
+            1
           ],
           [
             2018,
-            1,
-            5943.19
+            1
           ],
           [
             2020,
-            1,
-            300000
+            1
           ],
           [
             2021,
-            1,
-            1245
+            1
           ],
           [
             2023,
-            1,
-            207.5
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "503494933",
-      "displayName": "IPCA",
-      "canonicalName": "Universidade Politécnica do Cávado e do Ave",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 5152,
-          "ongoing": true,
-          "declaredRole": "Professor Convidado",
-          "declaredStartDate": "2022-10-09T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 25,
-          "ongoing": true,
-          "declaredRole": "Professor Convidado",
-          "declaredStartDate": "2022-10-09T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 408344.19,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 144594.19,
-        "distinctBuyers": 9,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 199600,
-        "byYear": [
-          [
-            2012,
-            1,
-            15000
-          ],
-          [
-            2013,
-            1,
-            9500
-          ],
-          [
-            2014,
-            1,
-            38695
-          ],
-          [
-            2018,
-            1,
-            27750
-          ],
-          [
-            2019,
-            1,
-            32000
-          ],
-          [
-            2020,
-            1,
-            18699.19
-          ],
-          [
-            2021,
-            2,
-            67100
-          ],
-          [
-            2023,
-            1,
-            154100
-          ],
-          [
-            2025,
-            2,
-            39500
-          ],
-          [
-            2026,
-            1,
-            6000
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1050431.44
+    "companiesWithContracts": 2
   }
 }

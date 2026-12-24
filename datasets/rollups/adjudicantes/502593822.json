@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502593822",
   "name": "CENTIMFE - Centro Tecnológico da Indústria de Moldes, Ferramentas Especiais e Plásticos",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "506199150",
         "name": "Turitubuci - Agência de Viagens e Turismo, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10757,
-            "name": "João António Pinelas Rijo Marques Morgado"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 130000
       },
@@ -44,12 +38,6 @@
         "nif": "501469460",
         "name": "MDS - Corretor de Seguros, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19950
       },
@@ -57,12 +45,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 13800.26
       },
@@ -70,24 +52,6 @@
         "nif": "502080531",
         "name": "Associação INDEG/ISCTE - Executive Education",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2159,
-            "name": "José Miguel Morais de Azevedo Rodrigues"
-          },
-          {
-            "holderId": 5866,
-            "name": "Elza Maria Henriques Deus Pais"
-          },
-          {
-            "holderId": 6492,
-            "name": "Vítor Emanuel Marnoto Herdeiro"
-          },
-          {
-            "holderId": 7963,
-            "name": "Bernardo Xavier Alabaça"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 7500
       },
@@ -95,7 +59,30 @@
         "nif": "501507930",
         "name": "Instituto Superior Técnico",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6322
+      },
+      {
+        "nif": "501630473",
+        "name": "CATIM",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 330
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
+      },
+      {
+        "nif": "501507930",
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -140,22 +127,55 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6322
+        ]
       },
       {
         "nif": "501630473",
-        "name": "CATIM",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5776,
             "name": "Ana Catarina da Rocha Araújo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 330
+        ]
+      },
+      {
+        "nif": "502080531",
+        "holders": [
+          {
+            "holderId": 2159,
+            "name": "José Miguel Morais de Azevedo Rodrigues"
+          },
+          {
+            "holderId": 5866,
+            "name": "Elza Maria Henriques Deus Pais"
+          },
+          {
+            "holderId": 6492,
+            "name": "Vítor Emanuel Marnoto Herdeiro"
+          },
+          {
+            "holderId": 7963,
+            "name": "Bernardo Xavier Alabaça"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506199150",
+        "holders": [
+          {
+            "holderId": 10757,
+            "name": "João António Pinelas Rijo Marques Morgado"
+          }
+        ]
       }
     ]
   }

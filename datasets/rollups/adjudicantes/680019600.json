@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "680019600",
   "name": "Serviços Municipalizados de Peniche",
   "lifetime": {
@@ -91,12 +91,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 534197.38
       },
@@ -104,20 +98,6 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 294644.91
       },
@@ -125,12 +105,6 @@
         "nif": "501738916",
         "name": "NIPPON GASES PORTUGAL - UNIPESSOAL, LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1391,
-            "name": "Alexandre José Lourenço Carvalho"
-          }
-        ],
         "contractCount": 12,
         "totalValueEUR": 221312.19
       },
@@ -138,7 +112,70 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 212546.46
+      },
+      {
+        "nif": "500870578",
+        "name": "Matos & Neves",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 174937.4
+      },
+      {
+        "nif": "500906840",
+        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 140750.5
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 80010
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 36342
+      },
+      {
+        "nif": "502496878",
+        "name": "CONSTRUÇÕES PRAGOSA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 31339.72
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 29700
+      },
+      {
+        "nif": "505176300",
+        "name": "Águas do Algarve, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 9950
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -163,28 +200,29 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 212546.46
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
       },
       {
         "nif": "500870578",
-        "name": "Matos & Neves",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8470,
             "name": "Jorge Marcelo Bernardino Ferreira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 174937.4
+        ]
       },
       {
         "nif": "500906840",
-        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 628,
             "name": "Pedro Pinto de Jesus"
@@ -197,58 +235,11 @@
             "holderId": 7951,
             "name": "Luísa Maria Branco dos Santos Mota Delgado"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 140750.5
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 80010
-      },
-      {
-        "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 111,
-            "name": "Maria Madalena Pereira da Silva Castro"
-          },
-          {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 36342
-      },
-      {
-        "nif": "502496878",
-        "name": "CONSTRUÇÕES PRAGOSA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9694,
-            "name": "Paulo César da Costa Lourenço"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 31339.72
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -281,15 +272,81 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 29700
+        ]
+      },
+      {
+        "nif": "501738916",
+        "holders": [
+          {
+            "holderId": 1391,
+            "name": "Alexandre José Lourenço Carvalho"
+          }
+        ]
+      },
+      {
+        "nif": "502496878",
+        "holders": [
+          {
+            "holderId": 9694,
+            "name": "Paulo César da Costa Lourenço"
+          }
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "504475606",
+        "holders": [
+          {
+            "holderId": 111,
+            "name": "Maria Madalena Pereira da Silva Castro"
+          },
+          {
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "505176300",
-        "name": "Águas do Algarve, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3145,
             "name": "Rosa Cristina Gonçalves da Palma"
@@ -302,26 +359,7 @@
             "holderId": 6895,
             "name": "Ana Paula Fernandes Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9950
-      },
-      {
-        "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8000
+        ]
       }
     ]
   }

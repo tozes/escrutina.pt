@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5275,
   "name": "Eduardo Miguel Oliveira Alves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5275/declaracoes",
@@ -36,6 +36,33 @@
   "mostRecentDeclarationId": 8509,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8509,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-29T14:03:00Z",
+          "declaredEndDate": "2024-03-26T15:03:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 1122,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-29T14:03:00Z",
+          "declaredEndDate": "2024-03-26T15:03:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "506806456",
       "displayName": "Município de Ponte de Sor",
@@ -122,39 +149,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8509,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-29T14:03:00Z",
-          "declaredEndDate": "2024-03-26T15:03:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 1122,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-29T14:03:00Z",
-          "declaredEndDate": "2024-03-26T15:03:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

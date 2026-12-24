@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600074633",
   "name": "Agrupamento de Escolas de Aveiro",
   "lifetime": {
@@ -51,7 +51,21 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 103560.7
+      },
+      {
+        "nif": "501461108",
+        "name": "Universidade de Aveiro",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 24897
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -80,15 +94,11 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 103560.7
+        ]
       },
       {
         "nif": "501461108",
-        "name": "Universidade de Aveiro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -125,9 +135,7 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 24897
+        ]
       }
     ]
   }

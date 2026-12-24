@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511201427",
   "name": "Sociedade Metropolitana de Desenvolvimento, S.A.",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "500987076",
         "name": "STAP, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1604,
-            "name": "Cláudio André Serrano Horta Salema"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 631881.25
       },
@@ -74,12 +68,6 @@
         "nif": "503009482",
         "name": "Abreu & Associados – Sociedade de Advogados, SP, RL",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5645,
-            "name": "Manuel Castro de Almeida"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 72136
       },
@@ -87,12 +75,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 61307.74
       },
@@ -100,7 +82,39 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 39900
+      },
+      {
+        "nif": "511254334",
+        "name": "GestLíder Lda",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 1431.96
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500987076",
+        "holders": [
+          {
+            "holderId": 1604,
+            "name": "Cláudio André Serrano Horta Salema"
+          }
+        ]
+      },
+      {
+        "nif": "503009482",
+        "holders": [
+          {
+            "holderId": 5645,
+            "name": "Manuel Castro de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -109,22 +123,25 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 39900
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "511254334",
-        "name": "GestLíder Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5432,
             "name": "Maria Cristina Andrade Pedra Costa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 1431.96
+        ]
       }
     ]
   }

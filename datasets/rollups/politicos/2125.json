@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2125,
   "name": "João Carlos Izidoro Marques",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2125/declaracoes",
@@ -19,40 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "505330768",
-      "displayName": "Município da Covilhã",
-      "canonicalName": "Município da Covilhã",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 15037,
-          "ongoing": true,
-          "declaredRole": "Vereador em Permanência",
-          "declaredStartDate": "2025-11-07T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 227.6,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 227.6,
-        "distinctBuyers": 1,
-        "firstYear": 2014,
-        "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2014,
-            1,
-            227.6
-          ]
-        ]
-      }
-    },
-    {
       "nif": "507611977",
       "displayName": "ADC - Águas da Covilhã, E.M.",
       "canonicalName": "ADC - Águas da Covilhã, EM",
@@ -69,28 +35,46 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 181.25,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 181.25,
-        "distinctBuyers": 1,
         "firstYear": 2015,
         "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2015,
-            1,
-            181.25
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "505330768",
+      "displayName": "Município da Covilhã",
+      "canonicalName": "Município da Covilhã",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15037,
+          "ongoing": true,
+          "declaredRole": "Vereador em Permanência",
+          "declaredStartDate": "2025-11-07T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2014,
+        "lastYear": 2014,
+        "byYear": [
+          [
+            2014,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 408.85
+    "companiesWithContracts": 2
   }
 }

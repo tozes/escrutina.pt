@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7781,
   "name": "António José Fonseca Duarte",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7781/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "500478520",
-      "displayName": "Sociedade Imobiliaria Palacio das Aguias",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4861,
-          "ongoing": true,
-          "declaredRole": "Presidente Conselho Administação",
-          "declaredStartDate": "2000-03-31T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "505148889",
       "displayName": "Brick and Sand-Sociedade Imobiliaria",
       "links": [
@@ -49,12 +33,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "500478520",
+      "displayName": "Sociedade Imobiliaria Palacio das Aguias",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4861,
+          "ongoing": true,
+          "declaredRole": "Presidente Conselho Administação",
+          "declaredStartDate": "2000-03-31T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

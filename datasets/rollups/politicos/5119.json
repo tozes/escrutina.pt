@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5119,
   "name": "José Carlos Ribeiro Barbosa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5119/declaracoes",
@@ -95,34 +95,24 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 326480,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 11160,
-        "distinctBuyers": 2,
         "firstYear": 2020,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 326480,
         "byYear": [
           [
             2020,
-            1,
-            11160
+            1
           ],
           [
             2021,
-            1,
-            10120
+            1
           ],
           [
             2022,
-            1,
-            5200
+            1
           ],
           [
             2026,
-            1,
-            300000
+            1
           ]
         ]
       }
@@ -168,22 +158,105 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 7000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 7000,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2012,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            7000
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da Republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13603,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2025-11-29T18:18:00Z",
+          "declaredEndDate": "2029-05-17T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 8133,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2025-11-29T18:18:00Z",
+          "declaredEndDate": "2029-05-17T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "516264362",
+      "displayName": "CCF-Centro de Competências Ferroviário",
+      "canonicalName": "Associação Centro Competências Ferroviário - CCF",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13603,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-10-20T18:57:00Z",
+          "declaredEndDate": "2024-06-11T19:01:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 8133,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-10-20T18:57:00Z",
+          "declaredEndDate": "2024-06-11T19:01:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6767,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-10-20T18:57:00Z",
+          "declaredEndDate": "2024-06-11T19:01:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4296,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-10-20T18:57:00Z",
+          "declaredEndDate": "2024-06-11T19:01:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2557,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-10-20T18:57:00Z",
+          "declaredEndDate": "2024-06-11T19:01:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 649,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-10-20T18:57:00Z",
+          "declaredEndDate": "2024-06-11T19:01:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "501409955",
@@ -265,69 +338,6 @@
       "exposure": null
     },
     {
-      "nif": "516264362",
-      "displayName": "CCF-Centro de Competências Ferroviário",
-      "canonicalName": "Associação Centro Competências Ferroviário - CCF",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13603,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2021-10-20T18:57:00Z",
-          "declaredEndDate": "2024-06-11T19:01:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 8133,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2021-10-20T18:57:00Z",
-          "declaredEndDate": "2024-06-11T19:01:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6767,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2021-10-20T18:57:00Z",
-          "declaredEndDate": "2024-06-11T19:01:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4296,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2021-10-20T18:57:00Z",
-          "declaredEndDate": "2024-06-11T19:01:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2557,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2021-10-20T18:57:00Z",
-          "declaredEndDate": "2024-06-11T19:01:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 649,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2021-10-20T18:57:00Z",
-          "declaredEndDate": "2024-06-11T19:01:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "516926462",
       "displayName": "Move Beiras",
       "links": [
@@ -342,39 +352,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da Republica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13603,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2025-11-29T18:18:00Z",
-          "declaredEndDate": "2029-05-17T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 8133,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2025-11-29T18:18:00Z",
-          "declaredEndDate": "2029-05-17T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 7,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 333480
+    "companiesWithContracts": 2
   }
 }

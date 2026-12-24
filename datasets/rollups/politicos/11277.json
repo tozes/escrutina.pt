@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11277,
   "name": "Filipe António Fernandes Faria",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11277/declaracoes",
@@ -35,39 +35,30 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 10584,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 10584,
-        "distinctBuyers": 1,
         "firstYear": 2023,
         "lastYear": 2023,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2023,
-            1,
-            10584
+            1
           ]
         ]
       }
     },
     {
-      "nif": "506919501",
-      "displayName": "JUNTA DE FREGEUSIA DE CERVÃES",
-      "canonicalName": "Freguesia de Cervães",
+      "nif": "516648500",
+      "displayName": "Associação Fanáticos Das 50's",
       "links": [
         {
           "kind": "activity",
           "declarationId": 10766,
-          "ongoing": false,
-          "declaredRole": "Tesoureiro",
-          "declaredStartDate": "2021-10-10T23:00:00Z",
-          "declaredEndDate": "2025-10-22T22:54:00Z",
+          "ongoing": true,
+          "declaredRole": "Presidente da Mesa da Assembleia Geral",
+          "declaredStartDate": "2024-12-28T00:00:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "C",
+      "tier": "B",
       "exposure": null
     },
     {
@@ -87,7 +78,6 @@
           "declarationId": 10766,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         }
       ],
@@ -95,26 +85,26 @@
       "exposure": null
     },
     {
-      "nif": "516648500",
-      "displayName": "Associação Fanáticos Das 50's",
+      "nif": "506919501",
+      "displayName": "JUNTA DE FREGEUSIA DE CERVÃES",
+      "canonicalName": "Freguesia de Cervães",
       "links": [
         {
           "kind": "activity",
           "declarationId": 10766,
-          "ongoing": true,
-          "declaredRole": "Presidente da Mesa da Assembleia Geral",
-          "declaredStartDate": "2024-12-28T00:00:00Z",
+          "ongoing": false,
+          "declaredRole": "Tesoureiro",
+          "declaredStartDate": "2021-10-10T23:00:00Z",
+          "declaredEndDate": "2025-10-22T22:54:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "B",
+      "tier": "C",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 10584
+    "companiesWithContracts": 1
   }
 }

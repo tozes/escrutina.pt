@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "517246171",
   "name": "Direção Executiva do Serviço Nacional de Saúde, IP",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 288080
       },
@@ -54,20 +48,6 @@
         "nif": "509821197",
         "name": "Unidade Local de Saúde de São João, EPE",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          },
-          {
-            "holderId": 8118,
-            "name": "Maria João Magalhães Pereira Campos"
-          },
-          {
-            "holderId": 12196,
-            "name": "Helder David Ribeiro Pereira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 262160.78
       },
@@ -75,12 +55,6 @@
         "nif": "500900469",
         "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 175295.04
       },
@@ -88,7 +62,141 @@
         "nif": "501559094",
         "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 75000
+      },
+      {
+        "nif": "508188423",
+        "name": "Administração Central Sistema de Saúde, IP",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 51051
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 34162
+      },
+      {
+        "nif": "501105026",
+        "name": "AESE",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 30701.63
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 28561.31
+      },
+      {
+        "nif": "508457467",
+        "name": "Science4You, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 26250
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8166.75
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
+          {
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500792887",
+        "holders": [
+          {
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
+          },
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          },
+          {
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
+          }
+        ]
+      },
+      {
+        "nif": "500900469",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501105026",
+        "holders": [
+          {
+            "holderId": 5005,
+            "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
+          },
+          {
+            "holderId": 5775,
+            "name": "Francisco José Miranda Rodrigues"
+          },
+          {
+            "holderId": 6650,
+            "name": "Alexandra Margarida Vieira Reis"
+          },
+          {
+            "holderId": 12337,
+            "name": "Jorge Gustavo Paupério Ribeirinho Machado"
+          }
+        ]
+      },
+      {
+        "nif": "501559094",
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -209,15 +317,20 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 75000
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "508188423",
-        "name": "Administração Central Sistema de Saúde, IP",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4162,
             "name": "Tiago António da Fonseca Mendes"
@@ -230,114 +343,33 @@
             "holderId": 12337,
             "name": "Jorge Gustavo Paupério Ribeirinho Machado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 51051
-      },
-      {
-        "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
-          },
-          {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
-          },
-          {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
-          },
-          {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 34162
-      },
-      {
-        "nif": "501105026",
-        "name": "AESE",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5005,
-            "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
-          },
-          {
-            "holderId": 5775,
-            "name": "Francisco José Miranda Rodrigues"
-          },
-          {
-            "holderId": 6650,
-            "name": "Alexandra Margarida Vieira Reis"
-          },
-          {
-            "holderId": 12337,
-            "name": "Jorge Gustavo Paupério Ribeirinho Machado"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 30701.63
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 28561.31
+        ]
       },
       {
         "nif": "508457467",
-        "name": "Science4You, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5338,
             "name": "Ivan da Costa Gonçalves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 26250
+        ]
       },
       {
-        "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "509821197",
+        "holders": [
           {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
           },
           {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
+            "holderId": 8118,
+            "name": "Maria João Magalhães Pereira Campos"
           },
           {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
+            "holderId": 12196,
+            "name": "Helder David Ribeiro Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8166.75
+        ]
       }
     ]
   }

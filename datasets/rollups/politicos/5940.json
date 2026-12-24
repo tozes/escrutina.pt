@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5940,
   "name": "João Januário Tomáz Domingues Veloso de Barros",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5940/declaracoes",
@@ -36,137 +36,52 @@
       "tier": "C",
       "exposure": {
         "contractCount": 18,
-        "totalValueEUR": 141301.95,
-        "ajusteDiretoCount": 17,
-        "ajusteDiretoValueEUR": 134531.95,
-        "distinctBuyers": 4,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 28025,
         "byYear": [
           [
             2013,
-            1,
-            19000
+            1
           ],
           [
             2014,
-            1,
-            11396
+            1
           ],
           [
             2016,
-            2,
-            12884
+            2
           ],
           [
             2017,
-            4,
-            22306.95
+            4
           ],
           [
             2018,
-            2,
-            8520
+            2
           ],
           [
             2019,
-            1,
-            7170
+            1
           ],
           [
             2020,
-            1,
-            3000
+            1
           ],
           [
             2022,
-            1,
-            6000
+            1
           ],
           [
             2023,
-            2,
-            17100
+            2
           ],
           [
             2024,
-            2,
-            18925
+            2
           ],
           [
             2026,
-            1,
-            15000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "507533208",
-      "displayName": "Centro Social Vale do Homem",
-      "canonicalName": "Centro Social do Vale do Homem",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7973,
-          "ongoing": true,
-          "declaredRole": "Secretário da Assembleia Geral",
-          "declaredStartDate": "2019-03-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 49300,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 49300,
-        "distinctBuyers": 1,
-        "firstYear": 2017,
-        "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2017,
-            1,
-            49300
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "501483667",
-      "displayName": "Centro Cultural e Social de Santo Adrião",
-      "canonicalName": "Centro Cultural Social Santo Adriao",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7973,
-          "ongoing": true,
-          "declaredRole": "Presidente do Conselho Fiscal",
-          "declaredStartDate": "2021-12-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 10886.4,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 10886.4,
-        "distinctBuyers": 1,
-        "firstYear": 2017,
-        "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2017,
-            1,
-            10886.4
+            1
           ]
         ]
       }
@@ -188,24 +103,70 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 7865.62,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 7865.62,
         "byYear": [
           [
             2025,
-            2,
-            233.09
+            2
           ],
           [
             2026,
-            2,
-            7632.53
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501483667",
+      "displayName": "Centro Cultural e Social de Santo Adrião",
+      "canonicalName": "Centro Cultural Social Santo Adriao",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7973,
+          "ongoing": true,
+          "declaredRole": "Presidente do Conselho Fiscal",
+          "declaredStartDate": "2021-12-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2017,
+        "lastYear": 2017,
+        "byYear": [
+          [
+            2017,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "507533208",
+      "displayName": "Centro Social Vale do Homem",
+      "canonicalName": "Centro Social do Vale do Homem",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7973,
+          "ongoing": true,
+          "declaredRole": "Secretário da Assembleia Geral",
+          "declaredStartDate": "2019-03-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2017,
+        "lastYear": 2017,
+        "byYear": [
+          [
+            2017,
+            1
           ]
         ]
       }
@@ -227,10 +188,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 4,
-    "totalExposureEUR": 209353.97
+    "companiesWithContracts": 4
   }
 }

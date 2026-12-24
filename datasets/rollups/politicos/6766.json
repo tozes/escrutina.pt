@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6766,
   "name": "Ricardo Gonçalves Ribeiro Gonçalves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6766/declaracoes",
@@ -36,84 +36,64 @@
       "tier": "B",
       "exposure": {
         "contractCount": 103,
-        "totalValueEUR": 2734719.65,
-        "ajusteDiretoCount": 96,
-        "ajusteDiretoValueEUR": 2633292.87,
-        "distinctBuyers": 35,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 38,
-        "duringLinkValueEUR": 1019551.84,
         "byYear": [
           [
             2012,
-            5,
-            59400
+            5
           ],
           [
             2013,
-            6,
-            69206.48
+            6
           ],
           [
             2014,
-            6,
-            84642.61
+            6
           ],
           [
             2015,
-            1,
-            6000
+            1
           ],
           [
             2016,
-            5,
-            125190.64
+            5
           ],
           [
             2017,
-            4,
-            74190.64
+            4
           ],
           [
             2018,
-            5,
-            143611.43
+            5
           ],
           [
             2019,
-            8,
-            172052.23
+            8
           ],
           [
             2021,
-            6,
-            155024.4
+            6
           ],
           [
             2022,
-            8,
-            216324.19
+            8
           ],
           [
             2023,
-            15,
-            315245.9
+            15
           ],
           [
             2024,
-            9,
-            330421.75
+            9
           ],
           [
             2025,
-            13,
-            568484
+            13
           ],
           [
             2026,
-            12,
-            414925.38
+            12
           ]
         ]
       }
@@ -136,24 +116,16 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 18991.78,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6159.17,
-        "distinctBuyers": 2,
         "firstYear": 2018,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            1,
-            6159.17
+            1
           ],
           [
             2025,
-            2,
-            12832.61
+            2
           ]
         ]
       }
@@ -168,24 +140,6 @@
           "ongoing": false,
           "declaredRole": "PRESIDENTE CONSELHO FISCAL",
           "declaredStartDate": "2018-01-19T00:00:00Z",
-          "declaredEndDate": "2024-09-07T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "505941350",
-      "displayName": "MUNICÍPIO DE SANTARÉM",
-      "canonicalName": "Município de Santarém",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2880,
-          "ongoing": false,
-          "declaredRole": "PRESIDENTE",
-          "declaredStartDate": "2012-11-01T00:00:00Z",
           "declaredEndDate": "2024-09-07T23:00:00Z",
           "declarationYear": 2024
         }
@@ -210,12 +164,28 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "505941350",
+      "displayName": "MUNICÍPIO DE SANTARÉM",
+      "canonicalName": "Município de Santarém",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2880,
+          "ongoing": false,
+          "declaredRole": "PRESIDENTE",
+          "declaredStartDate": "2012-11-01T00:00:00Z",
+          "declaredEndDate": "2024-09-07T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 2753711.43
+    "companiesWithContracts": 2
   }
 }

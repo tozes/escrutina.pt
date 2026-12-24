@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1523,
   "name": "Manuel Januário dos Santos Velho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1523/declaracoes",
@@ -35,27 +35,37 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 155711,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 155711,
-        "distinctBuyers": 2,
         "firstYear": 2012,
         "lastYear": 2019,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 10000,
         "byYear": [
           [
             2012,
-            1,
-            145711
+            1
           ],
           [
             2019,
-            1,
-            10000
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "507414829",
+      "displayName": "Junta de Freguesia de Fontão",
+      "canonicalName": "Freguesia de Fontão",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12825,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-09-28T23:00:00Z",
+          "declaredEndDate": "2025-10-24T10:20:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "505723280",
@@ -74,7 +84,6 @@
           "declarationId": 12825,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 6250000,
           "declarationYear": 2026
         }
       ],
@@ -98,30 +107,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "507414829",
-      "displayName": "Junta de Freguesia de Fontão",
-      "canonicalName": "Freguesia de Fontão",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12825,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2021-09-28T23:00:00Z",
-          "declaredEndDate": "2025-10-24T10:20:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 155711
+    "companiesWithContracts": 1
   }
 }

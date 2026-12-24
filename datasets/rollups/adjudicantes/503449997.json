@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503449997",
   "name": "CTP - Confederação do Turismo Portugal",
   "lifetime": {
@@ -61,7 +61,63 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 184890
+      },
+      {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 120000
+      },
+      {
+        "nif": "506567559",
+        "name": "Cunha Vaz & Associados-Consultores em Comunicação, S.A..",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 75000
+      },
+      {
+        "nif": "600019152",
+        "name": "Instituto Superior de Ciências Sociais e Políticas",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 65000
+      },
+      {
+        "nif": "502523760",
+        "name": "ADNOVAIMS",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 58400
+      },
+      {
+        "nif": "502503661",
+        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 44600
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 41767.56
+      },
+      {
+        "nif": "501082522",
+        "name": "Universidade Católica Portuguesa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19900
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -74,189 +130,11 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 184890
-      },
-      {
-        "nif": "504193279",
-        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 120000
-      },
-      {
-        "nif": "506567559",
-        "name": "Cunha Vaz & Associados-Consultores em Comunicação, S.A..",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4965,
-            "name": "Bernardo Forjaz Vieira Ivo Cruz"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 75000
-      },
-      {
-        "nif": "600019152",
-        "name": "Instituto Superior de Ciências Sociais e Políticas",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1342,
-            "name": "João Manuel Domingos da Silva Rolo"
-          },
-          {
-            "holderId": 1345,
-            "name": "Tiago Luís Dias Joanaz de Melo"
-          },
-          {
-            "holderId": 1868,
-            "name": "Pedro Abecasis de Andrada da Costa Pereira"
-          },
-          {
-            "holderId": 2573,
-            "name": "David João Varela Xavier"
-          },
-          {
-            "holderId": 4854,
-            "name": "Ana Isabel de Bettencourt Furtado Roçadas Ramalho de Matos Almeida"
-          },
-          {
-            "holderId": 5115,
-            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
-          },
-          {
-            "holderId": 5147,
-            "name": "Maria de Fátima de Jesus Fonseca"
-          },
-          {
-            "holderId": 5662,
-            "name": "Hélder Manuel Gomes dos Reis"
-          },
-          {
-            "holderId": 5816,
-            "name": "Ana Sofia Aureliano da Silva Dias"
-          },
-          {
-            "holderId": 5837,
-            "name": "António José Cerejo Pinto Pereira"
-          },
-          {
-            "holderId": 6109,
-            "name": "António Edmundo Freire Ribeiro"
-          },
-          {
-            "holderId": 6180,
-            "name": "Avelino José Pinto de Oliveira"
-          },
-          {
-            "holderId": 6448,
-            "name": "Paulo Jorge Nogueira da Costa"
-          },
-          {
-            "holderId": 6474,
-            "name": "Fernanda Maria Duarte Nogueira"
-          },
-          {
-            "holderId": 6730,
-            "name": "Filipe Eduardo Miranda Ferreira"
-          },
-          {
-            "holderId": 7097,
-            "name": "Nilza Marília Mouzinho de Sena"
-          },
-          {
-            "holderId": 7220,
-            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
-          },
-          {
-            "holderId": 7253,
-            "name": "Andra Gaspar Nikolic"
-          },
-          {
-            "holderId": 7318,
-            "name": "Carla Carina Pardal Cardoso Freire Quaresma"
-          },
-          {
-            "holderId": 8036,
-            "name": "Sílvia Isabel Rosa de Sousa Alves"
-          },
-          {
-            "holderId": 8809,
-            "name": "António José Martins Seguro"
-          },
-          {
-            "holderId": 9269,
-            "name": "Pedro Miguel Naves Folgado"
-          },
-          {
-            "holderId": 10480,
-            "name": "Luís Manuel Francisco Filipe"
-          },
-          {
-            "holderId": 11726,
-            "name": "Sérgio Roberto Leite da Costa Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 65000
-      },
-      {
-        "nif": "502523760",
-        "name": "ADNOVAIMS",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9071,
-            "name": "Manuel Inácio Veladas Dias"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 58400
-      },
-      {
-        "nif": "502503661",
-        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 44600
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 41767.56
+        ]
       },
       {
         "nif": "501082522",
-        "name": "Universidade Católica Portuguesa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -441,9 +319,157 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19900
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
+      },
+      {
+        "nif": "502523760",
+        "holders": [
+          {
+            "holderId": 9071,
+            "name": "Manuel Inácio Veladas Dias"
+          }
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506567559",
+        "holders": [
+          {
+            "holderId": 4965,
+            "name": "Bernardo Forjaz Vieira Ivo Cruz"
+          }
+        ]
+      },
+      {
+        "nif": "600019152",
+        "holders": [
+          {
+            "holderId": 1342,
+            "name": "João Manuel Domingos da Silva Rolo"
+          },
+          {
+            "holderId": 1345,
+            "name": "Tiago Luís Dias Joanaz de Melo"
+          },
+          {
+            "holderId": 1868,
+            "name": "Pedro Abecasis de Andrada da Costa Pereira"
+          },
+          {
+            "holderId": 2573,
+            "name": "David João Varela Xavier"
+          },
+          {
+            "holderId": 4854,
+            "name": "Ana Isabel de Bettencourt Furtado Roçadas Ramalho de Matos Almeida"
+          },
+          {
+            "holderId": 5115,
+            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
+          },
+          {
+            "holderId": 5147,
+            "name": "Maria de Fátima de Jesus Fonseca"
+          },
+          {
+            "holderId": 5662,
+            "name": "Hélder Manuel Gomes dos Reis"
+          },
+          {
+            "holderId": 5816,
+            "name": "Ana Sofia Aureliano da Silva Dias"
+          },
+          {
+            "holderId": 5837,
+            "name": "António José Cerejo Pinto Pereira"
+          },
+          {
+            "holderId": 6109,
+            "name": "António Edmundo Freire Ribeiro"
+          },
+          {
+            "holderId": 6180,
+            "name": "Avelino José Pinto de Oliveira"
+          },
+          {
+            "holderId": 6448,
+            "name": "Paulo Jorge Nogueira da Costa"
+          },
+          {
+            "holderId": 6474,
+            "name": "Fernanda Maria Duarte Nogueira"
+          },
+          {
+            "holderId": 6730,
+            "name": "Filipe Eduardo Miranda Ferreira"
+          },
+          {
+            "holderId": 7097,
+            "name": "Nilza Marília Mouzinho de Sena"
+          },
+          {
+            "holderId": 7220,
+            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
+          },
+          {
+            "holderId": 7253,
+            "name": "Andra Gaspar Nikolic"
+          },
+          {
+            "holderId": 7318,
+            "name": "Carla Carina Pardal Cardoso Freire Quaresma"
+          },
+          {
+            "holderId": 8036,
+            "name": "Sílvia Isabel Rosa de Sousa Alves"
+          },
+          {
+            "holderId": 8809,
+            "name": "António José Martins Seguro"
+          },
+          {
+            "holderId": 9269,
+            "name": "Pedro Miguel Naves Folgado"
+          },
+          {
+            "holderId": 10480,
+            "name": "Luís Manuel Francisco Filipe"
+          },
+          {
+            "holderId": 11726,
+            "name": "Sérgio Roberto Leite da Costa Pereira"
+          }
+        ]
       }
     ]
   }

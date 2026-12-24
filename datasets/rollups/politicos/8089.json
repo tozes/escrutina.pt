@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8089,
   "name": "Sandra Maria Sousa Lopes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8089/declaracoes",
@@ -43,50 +43,6 @@
   },
   "companies": [
     {
-      "nif": "506271340",
-      "displayName": "Sandra Lopes Consultoria, Lda",
-      "canonicalName": "Sandra Lopes Consultoria, Lda.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14736,
-          "ongoing": false,
-          "declaredRole": "Sócia Gerente",
-          "declaredStartDate": "2002-12-05T00:00:00Z",
-          "declaredEndDate": "2025-05-11T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6771,
-          "ongoing": false,
-          "declaredRole": "Sócia Gerente",
-          "declaredStartDate": "2002-12-05T00:00:00Z",
-          "declaredEndDate": "2025-05-11T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 255000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2017,
-        "lastYear": 2017,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 255000,
-        "byYear": [
-          [
-            2017,
-            1,
-            255000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "501048383",
       "displayName": "Associação Humanitária dos Bombeiros Tirsenses",
       "canonicalName": "A. H. BOMBEIROS VOLUNT. TIRSENSES",
@@ -113,53 +69,76 @@
       "tier": "C",
       "exposure": {
         "contractCount": 44,
-        "totalValueEUR": 227639.31,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 31003.6,
-        "distinctBuyers": 5,
         "firstYear": 2018,
         "lastYear": 2026,
-        "duringLinkCount": 43,
-        "duringLinkValueEUR": 216625.71,
         "byYear": [
           [
             2018,
-            1,
-            11013.6
+            1
           ],
           [
             2022,
-            2,
-            96833.74
+            2
           ],
           [
             2023,
-            1,
-            199.04
+            1
           ],
           [
             2024,
-            2,
-            5195
+            2
           ],
           [
             2025,
-            17,
-            39937.78
+            17
           ],
           [
             2026,
-            21,
-            74460.15
+            21
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "506271340",
+      "displayName": "Sandra Lopes Consultoria, Lda",
+      "canonicalName": "Sandra Lopes Consultoria, Lda.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14736,
+          "ongoing": false,
+          "declaredRole": "Sócia Gerente",
+          "declaredStartDate": "2002-12-05T00:00:00Z",
+          "declaredEndDate": "2025-05-11T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6771,
+          "ongoing": false,
+          "declaredRole": "Sócia Gerente",
+          "declaredStartDate": "2002-12-05T00:00:00Z",
+          "declaredEndDate": "2025-05-11T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2017,
+        "lastYear": 2017,
+        "byYear": [
+          [
+            2017,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 482639.31
+    "companiesWithContracts": 2
   }
 }

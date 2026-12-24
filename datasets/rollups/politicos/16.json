@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 16,
   "name": "Marco António Rodrigues Sarmento Rebelo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-16/declaracoes",
@@ -19,24 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "600084540",
-      "displayName": "Gabinete do Secretário de Estado do Ambiente e da Energia",
-      "canonicalName": "Gabinete do Secretário de Estado Adjunto e da Energia",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 5376,
-          "ongoing": false,
-          "declaredRole": "Técnico Especialista",
-          "declaredStartDate": "2022-04-30T23:00:00Z",
-          "declaredEndDate": "2023-01-03T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600086879",
       "displayName": "Gabinete do Ministro das Infraestruturas",
       "canonicalName": "Gabinete do Ministro das Infraestruturas e da Habitação",
@@ -53,12 +35,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600084540",
+      "displayName": "Gabinete do Secretário de Estado do Ambiente e da Energia",
+      "canonicalName": "Gabinete do Secretário de Estado Adjunto e da Energia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5376,
+          "ongoing": false,
+          "declaredRole": "Técnico Especialista",
+          "declaredStartDate": "2022-04-30T23:00:00Z",
+          "declaredEndDate": "2023-01-03T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

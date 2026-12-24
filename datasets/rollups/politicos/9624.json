@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9624,
   "name": "Filipe Vicente Caetano",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9624/declaracoes",
@@ -35,84 +35,51 @@
       "tier": "C",
       "exposure": {
         "contractCount": 19,
-        "totalValueEUR": 342324.18,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 186376,
-        "distinctBuyers": 15,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 19,
-        "duringLinkValueEUR": 342324.18,
         "byYear": [
           [
             2014,
-            1,
-            16390
+            1
           ],
           [
             2017,
-            2,
-            19500
+            2
           ],
           [
             2018,
-            4,
-            27952
+            4
           ],
           [
             2020,
-            2,
-            28982
+            2
           ],
           [
             2021,
-            1,
-            9524
+            1
           ],
           [
             2022,
-            1,
-            3600
+            1
           ],
           [
             2023,
-            2,
-            106983.58
+            2
           ],
           [
             2024,
-            2,
-            52801.5
+            2
           ],
           [
             2025,
-            2,
-            64472
+            2
           ],
           [
             2026,
-            2,
-            12119.1
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "501930108",
-      "displayName": "Associação Cultura recreativa da Laranjeira e Vale Serrão",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13079,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2010-01-01T00:00:00Z",
-          "declaredEndDate": "2025-10-30T12:12:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "509457975",
@@ -130,12 +97,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501930108",
+      "displayName": "Associação Cultura recreativa da Laranjeira e Vale Serrão",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13079,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2010-01-01T00:00:00Z",
+          "declaredEndDate": "2025-10-30T12:12:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 342324.18
+    "companiesWithContracts": 1
   }
 }

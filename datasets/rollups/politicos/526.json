@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 526,
   "name": "Sara Maria Horta Nogueira Coelho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-526/declaracoes",
@@ -52,150 +52,48 @@
       "tier": "C",
       "exposure": {
         "contractCount": 43,
-        "totalValueEUR": 533460,
-        "ajusteDiretoCount": 42,
-        "ajusteDiretoValueEUR": 524460,
-        "distinctBuyers": 18,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 40,
-        "duringLinkValueEUR": 488810,
         "byYear": [
           [
             2012,
-            3,
-            44650
+            3
           ],
           [
             2017,
-            2,
-            30900
+            2
           ],
           [
             2018,
-            3,
-            45105
+            3
           ],
           [
             2019,
-            3,
-            37175
+            3
           ],
           [
             2020,
-            2,
-            9250
+            2
           ],
           [
             2022,
-            4,
-            61950
+            4
           ],
           [
             2023,
-            3,
-            29200
+            3
           ],
           [
             2024,
-            5,
-            87300
+            5
           ],
           [
             2025,
-            9,
-            88090
+            9
           ],
           [
             2026,
-            9,
-            99840
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "504821369",
-      "displayName": "Terras do Infante - Associação de Municípios",
-      "canonicalName": "Terras do Infante - Associação de Municípios",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12018,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2025-12-11T18:19:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 330000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2025,
-        "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 120000,
-        "byYear": [
-          [
-            2025,
-            2,
-            210000
-          ],
-          [
-            2026,
-            2,
-            120000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "507869923",
-      "displayName": "Centro Ciência Viva de Lagos",
-      "canonicalName": "Centro Ciência Viva de Lagos",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14316,
-          "ongoing": true,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "2016-04-21T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 12018,
-          "ongoing": true,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "2016-04-21T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 17000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 9000,
-        "distinctBuyers": 1,
-        "firstYear": 2024,
-        "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 17000,
-        "byYear": [
-          [
-            2024,
-            1,
-            9000
-          ],
-          [
-            2026,
-            1,
-            8000
+            9
           ]
         ]
       }
@@ -227,58 +125,113 @@
       "tier": "B",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 12510.23,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 4668.28,
-        "distinctBuyers": 2,
         "firstYear": 2016,
         "lastYear": 2025,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 11705.35,
         "byYear": [
           [
             2016,
-            1,
-            804.88
+            1
           ],
           [
             2017,
-            1,
-            643.9
+            1
           ],
           [
             2018,
-            1,
-            643.9
+            1
           ],
           [
             2020,
-            1,
-            643.9
+            1
           ],
           [
             2021,
-            1,
-            965.85
+            1
           ],
           [
             2022,
-            1,
-            965.85
+            1
           ],
           [
             2025,
-            1,
-            7841.95
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "504821369",
+      "displayName": "Terras do Infante - Associação de Municípios",
+      "canonicalName": "Terras do Infante - Associação de Municípios",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12018,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2025-12-11T18:19:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 4,
+        "firstYear": 2025,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2025,
+            2
+          ],
+          [
+            2026,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "507869923",
+      "displayName": "Centro Ciência Viva de Lagos",
+      "canonicalName": "Centro Ciência Viva de Lagos",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14316,
+          "ongoing": true,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2016-04-21T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 12018,
+          "ongoing": true,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2016-04-21T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2024,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2024,
+            1
+          ],
+          [
+            2026,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 4,
-    "totalExposureEUR": 892970.23
+    "companiesWithContracts": 4
   }
 }

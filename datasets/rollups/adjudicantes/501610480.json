@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501610480",
   "name": "AIRO - Assoc Industrial da Região do Oeste",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "501668454",
         "name": "AIDA Assoc Industrial Distrito de Aveiro",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9394,
-            "name": "Lígia Maria de Sá Pode da Cruz Coelho"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 324146.2
       },
@@ -39,12 +33,6 @@
         "nif": "504474170",
         "name": "FNWAY CONSULTING, LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7801,
-            "name": "João Jorge Arêde Correia Neves"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 59349.6
       },
@@ -52,14 +40,37 @@
         "nif": "506199150",
         "name": "Turitubuci - Agência de Viagens e Turismo, Lda.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1362.86
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501668454",
+        "holders": [
+          {
+            "holderId": 9394,
+            "name": "Lígia Maria de Sá Pode da Cruz Coelho"
+          }
+        ]
+      },
+      {
+        "nif": "504474170",
+        "holders": [
+          {
+            "holderId": 7801,
+            "name": "João Jorge Arêde Correia Neves"
+          }
+        ]
+      },
+      {
+        "nif": "506199150",
+        "holders": [
           {
             "holderId": 10757,
             "name": "João António Pinelas Rijo Marques Morgado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1362.86
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11797,
   "name": "Dalila do Carmo Miranda de Jesus",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11797/declaracoes",
@@ -18,6 +18,23 @@
   "mostRecentDeclarationId": 13426,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "517005212",
+      "displayName": "CosmicFlowers,lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13426,
+          "ongoing": false,
+          "declaredRole": "Atividades de consultoria para os negócios e a gestão.",
+          "declaredStartDate": "2022-05-31T23:00:00Z",
+          "declaredEndDate": "2022-07-30T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "502299525",
       "displayName": "EPAFBL",
@@ -70,29 +87,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "517005212",
-      "displayName": "CosmicFlowers,lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13426,
-          "ongoing": false,
-          "declaredRole": "Atividades de consultoria para os negócios e a gestão.",
-          "declaredStartDate": "2022-05-31T23:00:00Z",
-          "declaredEndDate": "2022-07-30T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

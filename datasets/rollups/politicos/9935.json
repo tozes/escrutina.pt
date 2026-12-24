@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9935,
   "name": "Michael de Pina Batista",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9935/declaracoes",
@@ -19,6 +19,22 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "514610379",
+      "displayName": "Chão do Grou Residências Seniores",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11319,
+          "ongoing": true,
+          "declaredRole": "Diretor Geral",
+          "declaredStartDate": "2017-06-01T13:31:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "501685456",
       "displayName": "Santa Casa da Misericórdia de Penalva do Castelo",
       "canonicalName": "Irmandade da Santa Casa da Misericórdia de Penalva do Castelo",
@@ -35,28 +51,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "514610379",
-      "displayName": "Chão do Grou Residências Seniores",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11319,
-          "ongoing": true,
-          "declaredRole": "Diretor Geral",
-          "declaredStartDate": "2017-06-01T13:31:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

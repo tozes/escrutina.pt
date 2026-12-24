@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5980,
   "name": "Pedro Filipe dos Santos Alves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5980/declaracoes",
@@ -69,87 +69,27 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 95560,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 7375,
-        "distinctBuyers": 3,
         "firstYear": 2017,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2017,
-            1,
-            7375
+            1
           ],
           [
             2019,
-            1,
-            40500
+            1
           ],
           [
             2025,
-            2,
-            18370
+            2
           ],
           [
             2026,
-            2,
-            29315
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "500835012",
-      "displayName": "Partido Social Democrata",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6864,
-          "ongoing": false,
-          "declaredRole": "Presidente da comissão política distrital PSD Viseu",
-          "declaredStartDate": "2016-07-15T23:00:00Z",
-          "declaredEndDate": "2022-09-09T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 631,
-          "ongoing": false,
-          "declaredRole": "Presidente da comissão política distrital PSD Viseu",
-          "declaredStartDate": "2016-07-15T23:00:00Z",
-          "declaredEndDate": "2022-09-09T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "501104232",
-      "displayName": "Associação de Futebol de Viseu",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6864,
-          "ongoing": true,
-          "declaredRole": "Presidente da Mesa da Assembleia Geral",
-          "declaredStartDate": "2024-05-02T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 631,
-          "ongoing": true,
-          "declaredRole": "Presidente da Mesa da Assembleia Geral",
-          "declaredStartDate": "2024-05-02T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -176,6 +116,30 @@
         }
       ],
       "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "501104232",
+      "displayName": "Associação de Futebol de Viseu",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6864,
+          "ongoing": true,
+          "declaredRole": "Presidente da Mesa da Assembleia Geral",
+          "declaredStartDate": "2024-05-02T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 631,
+          "ongoing": true,
+          "declaredRole": "Presidente da Mesa da Assembleia Geral",
+          "declaredStartDate": "2024-05-02T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
       "exposure": null
     },
     {
@@ -222,12 +186,36 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "500835012",
+      "displayName": "Partido Social Democrata",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6864,
+          "ongoing": false,
+          "declaredRole": "Presidente da comissão política distrital PSD Viseu",
+          "declaredStartDate": "2016-07-15T23:00:00Z",
+          "declaredEndDate": "2022-09-09T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 631,
+          "ongoing": false,
+          "declaredRole": "Presidente da comissão política distrital PSD Viseu",
+          "declaredStartDate": "2016-07-15T23:00:00Z",
+          "declaredEndDate": "2022-09-09T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 95560
+    "companiesWithContracts": 1
   }
 }

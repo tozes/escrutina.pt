@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8319,
   "name": "Mafalda Margarida Carvalho Moitas",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8319/declaracoes",
@@ -19,6 +19,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "507430891",
+      "displayName": "Clínica Médica JS",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9545,
+          "ongoing": false,
+          "declaredRole": "Osteopata",
+          "declaredStartDate": "2011-12-13T00:00:00Z",
+          "declaredEndDate": "2025-11-26T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "501155490",
       "displayName": "Misericórdia Nossa Senhora dos Milagres",
       "canonicalName": "Misericórdia de Nossa Senhora dos Milagres de Oliveira de Frades",
@@ -35,29 +52,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "507430891",
-      "displayName": "Clínica Médica JS",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9545,
-          "ongoing": false,
-          "declaredRole": "Osteopata",
-          "declaredStartDate": "2011-12-13T00:00:00Z",
-          "declaredEndDate": "2025-11-26T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

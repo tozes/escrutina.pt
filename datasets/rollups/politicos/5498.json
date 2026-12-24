@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5498,
   "name": "Paulo Martins de Almeida",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5498/declaracoes",
@@ -52,92 +52,86 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2319,
-        "totalValueEUR": 59474066.48,
-        "ajusteDiretoCount": 2276,
-        "ajusteDiretoValueEUR": 55358897.37,
-        "distinctBuyers": 250,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 285,
-        "duringLinkValueEUR": 7061455.41,
         "byYear": [
           [
             2012,
-            70,
-            1385858.78
+            70
           ],
           [
             2013,
-            80,
-            1220689.61
+            80
           ],
           [
             2014,
-            116,
-            2674687
+            116
           ],
           [
             2015,
-            150,
-            4682961.25
+            150
           ],
           [
             2016,
-            99,
-            1594946.8
+            99
           ],
           [
             2017,
-            121,
-            3698818.35
+            121
           ],
           [
             2018,
-            117,
-            3668288.69
+            117
           ],
           [
             2019,
-            128,
-            3256993.78
+            128
           ],
           [
             2020,
-            170,
-            4167309.19
+            170
           ],
           [
             2021,
-            174,
-            4998146.96
+            174
           ],
           [
             2022,
-            155,
-            6001572.4
+            155
           ],
           [
             2023,
-            207,
-            4768205.62
+            207
           ],
           [
             2024,
-            233,
-            5194756
+            233
           ],
           [
             2025,
-            249,
-            5849774.39
+            249
           ],
           [
             2026,
-            250,
-            6311057.66
+            250
           ]
         ]
       }
+    },
+    {
+      "nif": "513092170",
+      "displayName": "Almeida e Amaral, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14897,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "502788283",
@@ -188,28 +182,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "513092170",
-      "displayName": "Almeida e Amaral, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14897,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 59474066.48
+    "companiesWithContracts": 1
   }
 }

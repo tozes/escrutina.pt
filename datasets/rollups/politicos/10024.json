@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10024,
   "name": "Pedro Miguel Silva Vala",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10024/declaracoes",
@@ -18,6 +18,23 @@
   "mostRecentDeclarationId": 10089,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "503725099",
+      "displayName": "ADAE - Associação de Desenvolvimento da Alta Estremadura",
+      "canonicalName": "ADAE - Associação de Desenvolvimento da Alta Estremadura",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10089,
+          "ongoing": true,
+          "declaredRole": "Vogal",
+          "declaredStartDate": "2025-11-20T09:48:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
     {
       "nif": "500835012",
       "displayName": "PSD",
@@ -42,29 +59,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "503725099",
-      "displayName": "ADAE - Associação de Desenvolvimento da Alta Estremadura",
-      "canonicalName": "ADAE - Associação de Desenvolvimento da Alta Estremadura",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10089,
-          "ongoing": true,
-          "declaredRole": "Vogal",
-          "declaredStartDate": "2025-11-20T09:48:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

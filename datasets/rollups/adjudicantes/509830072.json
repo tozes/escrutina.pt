@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509830072",
   "name": "IST-ID - Associação do Instituto Superior Técnico para a Investigação e Desenvolvimento",
   "lifetime": {
@@ -61,7 +61,79 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 224000
+      },
+      {
+        "nif": "501507930",
+        "name": "Instituto Superior Técnico",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 156320
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 38951
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 16500
+      },
+      {
+        "nif": "501738916",
+        "name": "NIPPON GASES PORTUGAL - UNIPESSOAL, LDA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 1080
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
+          {
+            "holderId": 4373,
+            "name": "Nuno Alexandre de Carvalho Martins"
+          },
+          {
+            "holderId": 5218,
+            "name": "Ricardo Manuel Garrido Lino"
+          },
+          {
+            "holderId": 5964,
+            "name": "Patrícia Alexandra da Silva Bento Caixinha"
+          },
+          {
+            "holderId": 6137,
+            "name": "Manuel Domingos Rodrigues Batista"
+          },
+          {
+            "holderId": 7768,
+            "name": "Jean Paulo Gil Barroca"
+          },
+          {
+            "holderId": 8255,
+            "name": "Eduardo José Stock da Cunha"
+          },
+          {
+            "holderId": 10402,
+            "name": "Joaquim Manuel Carvalho e Silva"
+          },
+          {
+            "holderId": 11411,
+            "name": "Sérgio Barbas Afonso"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -74,15 +146,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 224000
+        ]
       },
       {
         "nif": "501507930",
-        "name": "Instituto Superior Técnico",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -127,56 +195,20 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 156320
+        ]
       },
       {
-        "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "nif": "501738916",
+        "holders": [
           {
-            "holderId": 4373,
-            "name": "Nuno Alexandre de Carvalho Martins"
-          },
-          {
-            "holderId": 5218,
-            "name": "Ricardo Manuel Garrido Lino"
-          },
-          {
-            "holderId": 5964,
-            "name": "Patrícia Alexandra da Silva Bento Caixinha"
-          },
-          {
-            "holderId": 6137,
-            "name": "Manuel Domingos Rodrigues Batista"
-          },
-          {
-            "holderId": 7768,
-            "name": "Jean Paulo Gil Barroca"
-          },
-          {
-            "holderId": 8255,
-            "name": "Eduardo José Stock da Cunha"
-          },
-          {
-            "holderId": 10402,
-            "name": "Joaquim Manuel Carvalho e Silva"
-          },
-          {
-            "holderId": 11411,
-            "name": "Sérgio Barbas Afonso"
+            "holderId": 1391,
+            "name": "Alexandre José Lourenço Carvalho"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 38951
+        ]
       },
       {
         "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -185,22 +217,7 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 16500
-      },
-      {
-        "nif": "501738916",
-        "name": "NIPPON GASES PORTUGAL - UNIPESSOAL, LDA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1391,
-            "name": "Alexandre José Lourenço Carvalho"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 1080
+        ]
       }
     ]
   }

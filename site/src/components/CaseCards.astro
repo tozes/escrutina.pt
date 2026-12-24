@@ -1,0 +1,23 @@
+---
+/** Published cases as links: who, which entity and how many contracts the case cites. */
+import type { CaseSummary } from "../../../src/analysis/lib/case-summary";
+import { formatCount } from "../lib/ui";
+import SourceStamp from "./ds/SourceStamp.astro";
+
+interface Props {
+  cases: readonly CaseSummary[];
+}
+---
+
+{
+  Astro.props.cases.map((c) => (
+    <article class="ds-cartao">
+      <h3 style="margin-top: 0;"><a class="ligacao" href={`/findings/${c.findingId}/`}>{c.title}</a></h3>
+      <p>{c.holderName} · {c.entityName}</p>
+      <p>
+        {`${formatCount(c.contracts)} ${c.contracts === 1 ? "contrato" : "contratos"} da entidade no caso${c.years ? `, ${c.years[0]}–${c.years[1]}` : ""}`}
+      </p>
+      <SourceStamp sources={["EpT", "BASE"]} date={c.extractedDate} />
+    </article>
+  ))
+}

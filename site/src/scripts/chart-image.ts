@@ -93,7 +93,7 @@ async function compose(figure: HTMLElement): Promise<{ svg: string; width: numbe
   const measure = seen<HTMLElement>(".g-frase")[0]?.dataset.nomeMedida;
   const headings = [
     { text: `[ ${text(".ds-titulo")} ]`, colour: "--tinta", ...TITLE },
-    { text: [figure.dataset.assunto, text(".g-ambito"), measure].filter(Boolean).join(" · "), colour: "--tinta2", ...BODY },
+    { text: [figure.dataset.assunto, seen(".g-ambito")[0]!.textContent, measure].filter(Boolean).join(" · "), colour: "--tinta2", ...BODY },
   ];
   const source = { text: `[${text(".ds-fonte")}] escrutina.pt`, colour: "--tinta2", ...BODY };
 
@@ -120,6 +120,8 @@ async function compose(figure: HTMLElement): Promise<{ svg: string; width: numbe
   headings.forEach(paragraph);
   y += 10;
   for (const plot of plots) {
+    const name = plot.closest("[data-painel]")?.querySelector("h4")?.textContent;
+    if (name) paragraph({ text: name.trim(), colour: "--tinta", ...BODY });
     const { height } = plot.getBoundingClientRect();
     const panel = frozen(plot);
     for (const [key, value] of Object.entries({ x: PAD, y, width: inner, height, overflow: "visible" })) panel.setAttribute(key, String(value));

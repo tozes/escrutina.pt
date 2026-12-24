@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1343,
   "name": "Maria Helena do Carmo Sanches",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1343/declaracoes",
@@ -36,33 +36,23 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 7250,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 250,
-        "distinctBuyers": 2,
         "firstYear": 2012,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 7000,
         "byYear": [
           [
             2012,
-            1,
-            250
+            1
           ],
           [
             2025,
-            1,
-            7000
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 1,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 7250
+    "companiesWithContracts": 1
   }
 }

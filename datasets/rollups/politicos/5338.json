@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5338,
   "name": "Ivan da Costa Gonçalves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5338/declaracoes",
@@ -45,89 +45,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 174,
-        "totalValueEUR": 4066162.77,
-        "ajusteDiretoCount": 109,
-        "ajusteDiretoValueEUR": 2157753.39,
-        "distinctBuyers": 89,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 274288.43,
         "byYear": [
           [
             2012,
-            2,
-            21907.81
+            2
           ],
           [
             2013,
-            1,
-            5680
+            1
           ],
           [
             2014,
-            3,
-            119025.62
+            3
           ],
           [
             2015,
-            5,
-            229202.52
+            5
           ],
           [
             2016,
-            1,
-            70064.8
+            1
           ],
           [
             2017,
-            2,
-            57155.45
+            2
           ],
           [
             2018,
-            1,
-            7315
+            1
           ],
           [
             2019,
-            4,
-            63070.4
+            4
           ],
           [
             2020,
-            28,
-            551625.59
+            28
           ],
           [
             2021,
-            32,
-            643647.4
+            32
           ],
           [
             2022,
-            22,
-            438024.9
+            22
           ],
           [
             2023,
-            25,
-            734275.55
+            25
           ],
           [
             2024,
-            18,
-            377035.05
+            18
           ],
           [
             2025,
-            12,
-            330141.43
+            12
           ],
           [
             2026,
-            18,
-            417991.25
+            18
           ]
         ]
       }
@@ -191,39 +170,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 23.15,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 23.15,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2019,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 23.15,
         "byYear": [
           [
             2019,
-            1,
-            23.15
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "000000000",
-      "displayName": "The World Bank",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8341,
-          "ongoing": false,
-          "declaredRole": "Consultor",
-          "declaredStartDate": "2024-11-01T19:31:00Z",
-          "declaredEndDate": "2025-10-29T19:31:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -278,12 +233,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "000000000",
+      "displayName": "The World Bank",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8341,
+          "ongoing": false,
+          "declaredRole": "Consultor",
+          "declaredStartDate": "2024-11-01T19:31:00Z",
+          "declaredEndDate": "2025-10-29T19:31:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 4066185.92
+    "companiesWithContracts": 2
   }
 }

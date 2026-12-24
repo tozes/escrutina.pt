@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503571172",
   "name": "Raia Historica - Associação de Desenvolvimento do Nordeste da Beira",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 59488.68
       },
@@ -39,7 +33,23 @@
         "nif": "504756117",
         "name": "ADSI - Agência para o Desenvolvimento da Sociedade de Informação e do Conhecimento",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 2975
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504756117",
+        "holders": [
           {
             "holderId": 6394,
             "name": "Eduardo António Rebelo Pinto"
@@ -48,9 +58,7 @@
             "holderId": 11093,
             "name": "Ana Carolina Cunha Videira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2975
+        ]
       }
     ]
   }

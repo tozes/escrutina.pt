@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5157,
   "name": "Maria Emília e Sousa Cerqueira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5157/declaracoes",
@@ -93,29 +93,20 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 160020,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 124992,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            54936
+            1
           ],
           [
             2015,
-            1,
-            70056
+            1
           ],
           [
             2017,
-            1,
-            35028
+            1
           ]
         ]
       }
@@ -177,27 +168,53 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 23000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 23000,
         "byYear": [
           [
             2025,
-            1,
-            15000
+            1
           ],
           [
             2026,
-            1,
-            8000
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da Republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5305,
+          "ongoing": false,
+          "declaredRole": "Deputada à Assembleia da República",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-06-02T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "support",
+          "declarationId": 2980,
+          "ongoing": true,
+          "declaredRole": "Deputada à Assembleia da República",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "support",
+          "declarationId": 2348,
+          "ongoing": true,
+          "declaredRole": "Deputada à Assembleia da República",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "207347140",
@@ -262,46 +279,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da Republica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 5305,
-          "ongoing": false,
-          "declaredRole": "Deputada à Assembleia da República",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declaredEndDate": "2025-06-02T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "support",
-          "declarationId": 2980,
-          "ongoing": true,
-          "declaredRole": "Deputada à Assembleia da República",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "support",
-          "declarationId": 2348,
-          "ongoing": true,
-          "declaredRole": "Deputada à Assembleia da República",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 183020
+    "companiesWithContracts": 2
   }
 }

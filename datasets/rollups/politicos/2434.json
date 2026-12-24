@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2434,
   "name": "Carla Alexandra Reis Lousão",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2434/declaracoes",
@@ -19,6 +19,33 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "503518689",
+      "displayName": "AMDSFE",
+      "canonicalName": "Associação de Municípios do Douro Superior de Fins Específicos",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12670,
+          "ongoing": true,
+          "declaredRole": "Técnica de cogestão PNDI",
+          "declaredStartDate": "2021-09-14T16:42:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2021,
+        "lastYear": 2021,
+        "byYear": [
+          [
+            2021,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "502237490",
       "displayName": "INE",
       "canonicalName": "Instituto Nacional de Estatística, IP",
@@ -36,62 +63,19 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 55800,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 55800,
-        "distinctBuyers": 1,
         "firstYear": 2017,
         "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2017,
-            1,
-            55800
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "503518689",
-      "displayName": "AMDSFE",
-      "canonicalName": "Associação de Municípios do Douro Superior de Fins Específicos",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12670,
-          "ongoing": true,
-          "declaredRole": "Técnica de cogestão PNDI",
-          "declaredStartDate": "2021-09-14T16:42:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 19500,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19500,
-        "distinctBuyers": 1,
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 19500,
-        "byYear": [
-          [
-            2021,
-            1,
-            19500
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 75300
+    "companiesWithContracts": 2
   }
 }

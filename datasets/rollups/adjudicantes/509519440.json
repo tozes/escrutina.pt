@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509519440",
   "name": "Basto Vida - Serviços de Ação Social e Cuidados de Saúde, CIPRL",
   "lifetime": {
@@ -71,7 +71,81 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 74802.15
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 56305.51
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 28563.31
+      },
+      {
+        "nif": "502585757",
+        "name": "Associação Universidade - Empresa para o Desenvolvimento - TecMinho",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 26600
+      },
+      {
+        "nif": "502032871",
+        "name": "Associação de Desenvolvimento Rural, Mútua de Seguros e Multi-Serviços - Mútua de Basto/Norte",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 25330
+      },
+      {
+        "nif": "507857542",
+        "name": "Goldenergy - Comercializadora de Energia SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 21524.8
+      },
+      {
+        "nif": "513281169",
+        "name": "BastoEmpreende Núcleo Associativo de Empresas",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 11900
+      },
+      {
+        "nif": "500635609",
+        "name": "CARDAN - Com. de Automóveis Representações, S.A",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7804.87
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500635609",
+        "holders": [
+          {
+            "holderId": 12092,
+            "name": "Sandra Joana Aires Conraria Aguiar"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -84,100 +158,52 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 74802.15
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 56305.51
-      },
-      {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 28563.31
-      },
-      {
-        "nif": "502585757",
-        "name": "Associação Universidade - Empresa para o Desenvolvimento - TecMinho",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2527,
-            "name": "Domingos Bragança Salgado"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 26600
+        ]
       },
       {
         "nif": "502032871",
-        "name": "Associação de Desenvolvimento Rural, Mútua de Seguros e Multi-Serviços - Mútua de Basto/Norte",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5995,
             "name": "Manuel António Ramos Pereira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 25330
+        ]
+      },
+      {
+        "nif": "502585757",
+        "holders": [
+          {
+            "holderId": 2527,
+            "name": "Domingos Bragança Salgado"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
       },
       {
         "nif": "507857542",
-        "name": "Goldenergy - Comercializadora de Energia SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11644,
             "name": "Pedro Eduardo Carrola Farinha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21524.8
+        ]
       },
       {
         "nif": "513281169",
-        "name": "BastoEmpreende Núcleo Associativo de Empresas",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8985,
             "name": "Pedro Jorge Pereira de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11900
-      },
-      {
-        "nif": "500635609",
-        "name": "CARDAN - Com. de Automóveis Representações, S.A",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12092,
-            "name": "Sandra Joana Aires Conraria Aguiar"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7804.87
+        ]
       }
     ]
   }

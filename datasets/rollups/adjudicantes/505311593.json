@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505311593",
   "name": "Águas do Oeste, S. A.",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "502496878",
         "name": "CONSTRUÇÕES PRAGOSA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9694,
-            "name": "Paulo César da Costa Lourenço"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 75148.1
       },
@@ -44,12 +38,6 @@
         "nif": "505103800",
         "name": "GINTEGRAL - GESTÃO AMBIENTAL, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1080,
-            "name": "Silvia Andreia Gomes da Costa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 48051.11
       },
@@ -57,12 +45,6 @@
         "nif": "503195758",
         "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4669,
-            "name": "André Miguel Ferreira Ribeiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 39488
       },
@@ -70,14 +52,46 @@
         "nif": "500131210",
         "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 4995
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
           {
             "holderId": 11161,
             "name": "Gustavo Henrique Ramos de Oliveira Lemos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4995
+        ]
+      },
+      {
+        "nif": "502496878",
+        "holders": [
+          {
+            "holderId": 9694,
+            "name": "Paulo César da Costa Lourenço"
+          }
+        ]
+      },
+      {
+        "nif": "503195758",
+        "holders": [
+          {
+            "holderId": 4669,
+            "name": "André Miguel Ferreira Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "505103800",
+        "holders": [
+          {
+            "holderId": 1080,
+            "name": "Silvia Andreia Gomes da Costa"
+          }
+        ]
       }
     ]
   }

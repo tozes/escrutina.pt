@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10664,
   "name": "Marco Paulo Teles Gonçalves Fernandes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10664/declaracoes",
@@ -18,6 +18,24 @@
   "mostRecentDeclarationId": 12148,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "600087220",
+      "displayName": "Autoridade de Prevenção e Combate à Violência no Desporto",
+      "canonicalName": "Autoridade para a Prevenção e o Combate à Violência no Desporto",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12148,
+          "ongoing": false,
+          "declaredRole": "Conselheiro do Conselho Consultivo - APCVD",
+          "declaredStartDate": "2019-03-31T23:00:00Z",
+          "declaredEndDate": "2024-04-03T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "510833454",
       "displayName": "Freguesia da Penha de França",
@@ -52,30 +70,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600087220",
-      "displayName": "Autoridade de Prevenção e Combate à Violência no Desporto",
-      "canonicalName": "Autoridade para a Prevenção e o Combate à Violência no Desporto",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12148,
-          "ongoing": false,
-          "declaredRole": "Conselheiro do Conselho Consultivo - APCVD",
-          "declaredStartDate": "2019-03-31T23:00:00Z",
-          "declaredEndDate": "2024-04-03T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

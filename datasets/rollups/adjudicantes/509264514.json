@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509264514",
   "name": "Polis Litoral Sudoeste - Sociedade para a Requalificação e Valorização do Sudoeste Alentejano e Costa Vicentina, S. A.",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 723005.01
       },
@@ -44,14 +38,28 @@
         "nif": "501993339",
         "name": "SOPSEC - Sociedade de Prestação de Serviços de Engenharia Civil, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 27500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "501993339",
+        "holders": [
           {
             "holderId": 11771,
             "name": "Hugo Miguel da Cunha Vieira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 27500
+        ]
       }
     ]
   }

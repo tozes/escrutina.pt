@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502510439",
   "name": "Centro de Neurociências e Biologia Celular",
   "lifetime": {
@@ -41,20 +41,6 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 43737.91
       },
@@ -62,7 +48,37 @@
         "nif": "501617582",
         "name": "Universidade de Coimbra (OE)",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 31516.78
+      },
+      {
+        "nif": "500900469",
+        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 11000
+      },
+      {
+        "nif": "600058670",
+        "name": "Registo Nacional de Pessoas Colectivas (RNPC)",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6225
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500900469",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501617582",
+        "holders": [
           {
             "holderId": 352,
             "name": "Alexandre Manuel de Oliveira Soares Tavares"
@@ -131,35 +147,33 @@
             "holderId": 11683,
             "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 31516.78
+        ]
       },
       {
-        "nif": "500900469",
-        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
-        "tier": "C",
-        "politicians": [
+        "nif": "503454109",
+        "holders": [
           {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 11000
+        ]
       },
       {
         "nif": "600058670",
-        "name": "Registo Nacional de Pessoas Colectivas (RNPC)",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11913,
             "name": "Blandina Maria da Silva Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6225
+        ]
       }
     ]
   }

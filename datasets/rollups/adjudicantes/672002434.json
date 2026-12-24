@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672002434",
   "name": "Escola Básica e Secundária de Velas",
   "lifetime": {
@@ -76,7 +76,35 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 391462.15
+      },
+      {
+        "nif": "512010609",
+        "name": "Casa de Repouso João Inácio de Sousa",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 129309.3
+      },
+      {
+        "nif": "512014086",
+        "name": "Instituto de Santa Catarina",
+        "tier": "B",
+        "contractCount": 7,
+        "totalValueEUR": 77264.24
+      },
+      {
+        "nif": "506402568",
+        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 14927.07
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -85,28 +113,29 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 391462.15
+        ]
+      },
+      {
+        "nif": "506402568",
+        "holders": [
+          {
+            "holderId": 7980,
+            "name": "António Aguiar"
+          }
+        ]
       },
       {
         "nif": "512010609",
-        "name": "Casa de Repouso João Inácio de Sousa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 957,
             "name": "Luís Virgílio de Sousa da Silveira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 129309.3
+        ]
       },
       {
         "nif": "512014086",
-        "name": "Instituto de Santa Catarina",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 957,
             "name": "Luís Virgílio de Sousa da Silveira"
@@ -115,22 +144,7 @@
             "holderId": 9678,
             "name": "Jorge Manuel Cândido da Silveira"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 77264.24
-      },
-      {
-        "nif": "506402568",
-        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7980,
-            "name": "António Aguiar"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 14927.07
+        ]
       }
     ]
   }

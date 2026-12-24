@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6635,
   "name": "Bruno Miguel Velosa de Freitas Pimenta Macedo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6635/declaracoes",
@@ -36,39 +36,28 @@
       "tier": "C",
       "exposure": {
         "contractCount": 35,
-        "totalValueEUR": 160736.41,
-        "ajusteDiretoCount": 29,
-        "ajusteDiretoValueEUR": 6538.37,
-        "distinctBuyers": 3,
         "firstYear": 2019,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 92909.28,
         "byYear": [
           [
             2019,
-            12,
-            2022.56
+            12
           ],
           [
             2021,
-            16,
-            4277.37
+            16
           ],
           [
             2024,
-            1,
-            238.44
+            1
           ],
           [
             2025,
-            3,
-            92670.84
+            3
           ],
           [
             2026,
-            3,
-            61527.2
+            3
           ]
         ]
       }
@@ -91,50 +80,27 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 26800,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 26800,
-        "distinctBuyers": 1,
         "firstYear": 2021,
         "lastYear": 2021,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 26800,
         "byYear": [
           [
             2021,
-            1,
-            26800
+            1
           ]
         ]
       }
     },
     {
-      "nif": "500835012",
-      "displayName": "PSD Madeira",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2252,
-          "ongoing": true,
-          "declaredRole": "Presidente Comssão Política São Martinho",
-          "declaredStartDate": "2020-01-17T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "510212581",
-      "displayName": "Miguel & Macedo, Lda.",
+      "nif": "513592385",
+      "displayName": "Argumentofolio, Lda",
       "links": [
         {
           "kind": "activity",
           "declarationId": 2252,
           "ongoing": false,
           "declaredRole": "Sócio-Gerente",
-          "declaredStartDate": "2012-03-09T15:00:00Z",
-          "declaredEndDate": "2023-10-27T14:01:00Z",
+          "declaredStartDate": "2016-02-18T14:58:00Z",
+          "declaredEndDate": "2022-01-04T14:58:00Z",
           "declarationYear": 2024
         }
       ],
@@ -159,16 +125,32 @@
       "exposure": null
     },
     {
-      "nif": "513592385",
-      "displayName": "Argumentofolio, Lda",
+      "nif": "510212581",
+      "displayName": "Miguel & Macedo, Lda.",
       "links": [
         {
           "kind": "activity",
           "declarationId": 2252,
           "ongoing": false,
           "declaredRole": "Sócio-Gerente",
-          "declaredStartDate": "2016-02-18T14:58:00Z",
-          "declaredEndDate": "2022-01-04T14:58:00Z",
+          "declaredStartDate": "2012-03-09T15:00:00Z",
+          "declaredEndDate": "2023-10-27T14:01:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "500835012",
+      "displayName": "PSD Madeira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2252,
+          "ongoing": true,
+          "declaredRole": "Presidente Comssão Política São Martinho",
+          "declaredStartDate": "2020-01-17T00:00:00Z",
           "declarationYear": 2024
         }
       ],
@@ -176,10 +158,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 187536.41
+    "companiesWithContracts": 2
   }
 }

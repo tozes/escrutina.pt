@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501804625",
   "name": "Associação para o Desenvolvimento do Instituto Superior Técnico",
   "lifetime": {
@@ -41,7 +41,35 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 356543.36
+      },
+      {
+        "nif": "513010661",
+        "name": "NOVA.ID.FCT - Associação para a Inovação e Desenvolvimento da FCT",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 39674.82
+      },
+      {
+        "nif": "501507930",
+        "name": "Instituto Superior Técnico",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 15659
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 15120
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -54,28 +82,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 356543.36
-      },
-      {
-        "nif": "513010661",
-        "name": "NOVA.ID.FCT - Associação para a Inovação e Desenvolvimento da FCT",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4973,
-            "name": "Pedro Luís Ferrão Tavares"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 39674.82
+        ]
       },
       {
         "nif": "501507930",
-        "name": "Instituto Superior Técnico",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -120,22 +131,25 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15659
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 15120
+        ]
+      },
+      {
+        "nif": "513010661",
+        "holders": [
+          {
+            "holderId": 4973,
+            "name": "Pedro Luís Ferrão Tavares"
+          }
+        ]
       }
     ]
   }

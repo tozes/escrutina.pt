@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600071707",
   "name": "Agrupamento de Escolas n.º 2 de Beja",
   "lifetime": {
@@ -41,14 +41,19 @@
         "nif": "503994138",
         "name": "Companhia Própria",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 202600
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503994138",
+        "holders": [
           {
             "holderId": 10355,
             "name": "Maria Gabriela Escobar Rodrigues Marques"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 202600
+        ]
       }
     ]
   }

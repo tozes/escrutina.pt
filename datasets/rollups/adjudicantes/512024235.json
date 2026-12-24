@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512024235",
   "name": "Inova - Instituto de Inovação Tecnológica dos Açores",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "510345271",
         "name": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3711,
-            "name": "Patrícia Mónica Guilherme Tavares Inácio"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 72000
       },
@@ -39,7 +33,39 @@
         "nif": "512026840",
         "name": "EDA Renováveis, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 47440
+      },
+      {
+        "nif": "505869721",
+        "name": "Instituto Superior de Agronomia",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 20000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "505869721",
+        "holders": [
+          {
+            "holderId": 5017,
+            "name": "Gonçalo Pereira Fernandes Caleia Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "510345271",
+        "holders": [
+          {
+            "holderId": 3711,
+            "name": "Patrícia Mónica Guilherme Tavares Inácio"
+          }
+        ]
+      },
+      {
+        "nif": "512026840",
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -52,22 +78,7 @@
             "holderId": 6959,
             "name": "Paulo Jorge da Costa André"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 47440
-      },
-      {
-        "nif": "505869721",
-        "name": "Instituto Superior de Agronomia",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5017,
-            "name": "Gonçalo Pereira Fernandes Caleia Rodrigues"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20000
+        ]
       }
     ]
   }

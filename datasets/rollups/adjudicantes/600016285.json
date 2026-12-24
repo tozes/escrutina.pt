@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600016285",
   "name": "Escola Secundária de Felgueiras",
   "lifetime": {
@@ -31,7 +31,14 @@
         "nif": "502141999",
         "name": "Domingos Teixeira & Ca, Lda",
         "tier": "A",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 12123.93
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502141999",
+        "holders": [
           {
             "holderId": 2859,
             "name": "Inácio Manuel da Mota Oliveira"
@@ -44,9 +51,7 @@
             "holderId": 11215,
             "name": "Miguel Fernando Cunha Teixeira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 12123.93
+        ]
       }
     ]
   }

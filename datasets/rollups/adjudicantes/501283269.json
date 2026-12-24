@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501283269",
   "name": "Associação para o Estudo e Defesa do Património Natural e Cultural do Concelho de Mértola",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "509720382",
         "name": "Media 360, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1277,
-            "name": "Sofia Bernardo das Neves"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 76200
       },
@@ -64,12 +58,6 @@
         "nif": "508977495",
         "name": "InovCluster - Associação do Cluster Agro-Industrial do Centro",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8234,
-            "name": "João Carlos Correia Leitão"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 35000
       },
@@ -77,16 +65,6 @@
         "nif": "502151595",
         "name": "Faculdade Ciências Sosiais e Humanas",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5221,
-            "name": "Rita Maria Cid Matias"
-          },
-          {
-            "holderId": 5866,
-            "name": "Elza Maria Henriques Deus Pais"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19000
       },
@@ -94,12 +72,6 @@
         "nif": "509833195",
         "name": "Centro de Biotecnologia Agrícola e Agro-Alimentar do Alentejo - CEBAL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5534,
-            "name": "João Manuel Galhardo Maurício"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 12195
       },
@@ -107,7 +79,28 @@
         "nif": "501201920",
         "name": "Universidade de Évora",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      },
+      {
+        "nif": "505314592",
+        "name": "Associação Terras do Baixo Guadiana",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8869.92
+      },
+      {
+        "nif": "504152980",
+        "name": "Universidade Politécnica de Castelo Branco",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6504.06
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501201920",
+        "holders": [
           {
             "holderId": 2115,
             "name": "António João Coelho de Sousa"
@@ -136,28 +129,24 @@
             "holderId": 12416,
             "name": "Tiago Fernandes Teotónio Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
+        ]
       },
       {
-        "nif": "505314592",
-        "name": "Associação Terras do Baixo Guadiana",
-        "tier": "B",
-        "politicians": [
+        "nif": "502151595",
+        "holders": [
           {
-            "holderId": 6410,
-            "name": "Paulo Jorge Cavaco Paulino"
+            "holderId": 5221,
+            "name": "Rita Maria Cid Matias"
+          },
+          {
+            "holderId": 5866,
+            "name": "Elza Maria Henriques Deus Pais"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8869.92
+        ]
       },
       {
         "nif": "504152980",
-        "name": "Universidade Politécnica de Castelo Branco",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1341,
             "name": "Luís Filipe Reis dos Santos"
@@ -186,9 +175,43 @@
             "holderId": 12491,
             "name": "Daniela Dias José"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6504.06
+        ]
+      },
+      {
+        "nif": "505314592",
+        "holders": [
+          {
+            "holderId": 6410,
+            "name": "Paulo Jorge Cavaco Paulino"
+          }
+        ]
+      },
+      {
+        "nif": "508977495",
+        "holders": [
+          {
+            "holderId": 8234,
+            "name": "João Carlos Correia Leitão"
+          }
+        ]
+      },
+      {
+        "nif": "509720382",
+        "holders": [
+          {
+            "holderId": 1277,
+            "name": "Sofia Bernardo das Neves"
+          }
+        ]
+      },
+      {
+        "nif": "509833195",
+        "holders": [
+          {
+            "holderId": 5534,
+            "name": "João Manuel Galhardo Maurício"
+          }
+        ]
       }
     ]
   }

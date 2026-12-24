@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9147,
   "name": "Maria Elisabete Barreto da Silva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9147/declaracoes",
@@ -19,40 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "600013855",
-      "displayName": "Ministério das Finanças",
-      "canonicalName": "Secretaria-Geral do Ministério das Finanças",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11140,
-          "ongoing": true,
-          "declaredRole": "Inspetora Tributária e Aduaneira",
-          "declaredStartDate": "2015-01-11T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 150000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2024,
-        "lastYear": 2024,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 150000,
-        "byYear": [
-          [
-            2024,
-            1,
-            150000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "505584760",
       "displayName": "Assembleia Municipal de Barcelos",
       "canonicalName": "Município de Barcelos",
@@ -70,33 +36,50 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 81.69,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 81.69,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            4,
-            46.68
+            4
           ],
           [
             2019,
-            3,
-            35.01
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "600013855",
+      "displayName": "Ministério das Finanças",
+      "canonicalName": "Secretaria-Geral do Ministério das Finanças",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11140,
+          "ongoing": true,
+          "declaredRole": "Inspetora Tributária e Aduaneira",
+          "declaredStartDate": "2015-01-11T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2024,
+        "lastYear": 2024,
+        "byYear": [
+          [
+            2024,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 150081.69
+    "companiesWithContracts": 2
   }
 }

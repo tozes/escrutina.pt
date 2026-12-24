@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510161502",
   "name": "Unidade de Saúde da Ilha de Santa Maria",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "507925173",
         "name": "Siemens Healthcare, Unipessoal Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 465000
       },
@@ -39,12 +33,6 @@
         "nif": "500191360",
         "name": "MERCK SHARP DOHME",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 25204.92
       },
@@ -52,12 +40,6 @@
         "nif": "500139962",
         "name": "GLAXOSMITHKLINE-PROD. FARMACÊUTICOS, LDA.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 13584
       },
@@ -65,7 +47,21 @@
         "nif": "500134960",
         "name": "SANOFI- PRODUTOS FARMACÊUTICOS,LDA.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 13,
+        "totalValueEUR": 13262.76
+      },
+      {
+        "nif": "502248793",
+        "name": "MYLAN, LDA.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1276.8
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500134960",
+        "holders": [
           {
             "holderId": 8099,
             "name": "Francisco Nuno Rocha Gonçalves"
@@ -74,22 +70,43 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 13,
-        "totalValueEUR": 13262.76
+        ]
       },
       {
-        "nif": "502248793",
-        "name": "MYLAN, LDA.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500139962",
+        "holders": [
           {
             "holderId": 5047,
             "name": "Luís Andrés Amorim Alves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1276.8
+        ]
+      },
+      {
+        "nif": "500191360",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
+      },
+      {
+        "nif": "502248793",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
+      },
+      {
+        "nif": "507925173",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "517097699",
   "name": "ISCTE - Associação para a Transformação Digital",
   "lifetime": {
@@ -26,7 +26,14 @@
         "nif": "501510184",
         "name": "ISCTE - Instituto Universitário de Lisboa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 41100
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501510184",
+        "holders": [
           {
             "holderId": 2154,
             "name": "Rui Pedro Soares Ferreira"
@@ -111,9 +118,7 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 41100
+        ]
       }
     ]
   }

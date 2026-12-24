@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5685,
   "name": "Rui Miguel Ladeira Pereira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5685/declaracoes",
@@ -46,6 +46,33 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "600053679",
+      "displayName": "Governo da República",
+      "canonicalName": "Gabinete do Ministro da Agricultura e Mar",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7110,
+          "ongoing": false,
+          "declaredRole": "Secretário de Estado das Florestas",
+          "declaredStartDate": "2024-04-04T23:00:00Z",
+          "declaredEndDate": "2025-06-04T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6915,
+          "ongoing": false,
+          "declaredRole": "Secretário de Estado das Florestas",
+          "declaredStartDate": "2024-04-04T23:00:00Z",
+          "declaredEndDate": "2025-06-04T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "506770664",
       "displayName": "Município de Vouzela",
       "canonicalName": "Município de Vouzela",
@@ -80,39 +107,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600053679",
-      "displayName": "Governo da República",
-      "canonicalName": "Gabinete do Ministro da Agricultura e Mar",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7110,
-          "ongoing": false,
-          "declaredRole": "Secretário de Estado das Florestas",
-          "declaredStartDate": "2024-04-04T23:00:00Z",
-          "declaredEndDate": "2025-06-04T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6915,
-          "ongoing": false,
-          "declaredRole": "Secretário de Estado das Florestas",
-          "declaredStartDate": "2024-04-04T23:00:00Z",
-          "declaredEndDate": "2025-06-04T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

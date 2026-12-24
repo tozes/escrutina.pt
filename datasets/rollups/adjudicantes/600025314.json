@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600025314",
   "name": "Direção Regional de Cultura do Centro",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 51840.93
       },
@@ -54,12 +48,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 26195.67
       },
@@ -67,7 +55,32 @@
         "nif": "510928374",
         "name": "Agência para o Desenvolvimento e Coesão, IP",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 21912
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "510928374",
+        "holders": [
           {
             "holderId": 6723,
             "name": "Rui Alexandre dos Santos Inácio"
@@ -76,9 +89,7 @@
             "holderId": 10643,
             "name": "Gonçalo Marques Pereira Soares Barbosa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21912
+        ]
       }
     ]
   }

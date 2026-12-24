@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10491,
   "name": "Ana Luíza Cândido da Silva Rodrigues Serrão Arrais",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10491/declaracoes",
@@ -35,19 +35,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 9000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 9000,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            9000
+            1
           ]
         ]
       }
@@ -69,38 +62,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 862.5,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 862.5,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2013,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            862.5
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "504229214",
-      "displayName": "GimnoClube de Santarem",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12912,
-          "ongoing": true,
-          "declaredRole": "Treinadora",
-          "declaredStartDate": "1997-09-01T09:44:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600085565",
@@ -117,12 +87,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "504229214",
+      "displayName": "GimnoClube de Santarem",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12912,
+          "ongoing": true,
+          "declaredRole": "Treinadora",
+          "declaredStartDate": "1997-09-01T09:44:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 9862.5
+    "companiesWithContracts": 2
   }
 }

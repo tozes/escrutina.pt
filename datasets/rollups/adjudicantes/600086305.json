@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600086305",
   "name": "TEATRO MUNICIPAL DE FARO-SM",
   "lifetime": {
@@ -56,16 +56,6 @@
         "nif": "506034585",
         "name": "Associação Musical do Algarve",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 526,
-            "name": "Sara Maria Horta Nogueira Coelho"
-          },
-          {
-            "holderId": 6895,
-            "name": "Ana Paula Fernandes Martins"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 89325
       },
@@ -73,20 +63,6 @@
         "nif": "508180457",
         "name": "OPART - Organismo de Produção Artística, EPE",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5607,
-            "name": "Joana Maria Amaro da Costa Luz Carneiro"
-          },
-          {
-            "holderId": 7484,
-            "name": "Jorge Manuel Bonito Santos"
-          },
-          {
-            "holderId": 7798,
-            "name": "Sara Alexandra Gonçalves Gil Perestrello de Vasconcellos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 32500
       },
@@ -94,12 +70,6 @@
         "nif": "501058834",
         "name": "Teatro Nacional D. Maria II, EPE",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2576,
-            "name": "Susana Isabel da Silva Ribeiro de Melo"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 23055.42
       },
@@ -107,12 +77,6 @@
         "nif": "504418955",
         "name": "ASSOCIAÇÃO ORQUESTRA JAZZ DE MATOSINHOS",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5152,
-            "name": "Maria do Rosário Gamboa Lopes de Carvalho"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 7500
       },
@@ -120,7 +84,30 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6399
+      },
+      {
+        "nif": "508666236",
+        "name": "Instituto do Turismo de Portugal, IP",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 4500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501058834",
+        "holders": [
+          {
+            "holderId": 2576,
+            "name": "Susana Isabel da Silva Ribeiro de Melo"
+          }
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -133,15 +120,50 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6399
+        ]
+      },
+      {
+        "nif": "504418955",
+        "holders": [
+          {
+            "holderId": 5152,
+            "name": "Maria do Rosário Gamboa Lopes de Carvalho"
+          }
+        ]
+      },
+      {
+        "nif": "506034585",
+        "holders": [
+          {
+            "holderId": 526,
+            "name": "Sara Maria Horta Nogueira Coelho"
+          },
+          {
+            "holderId": 6895,
+            "name": "Ana Paula Fernandes Martins"
+          }
+        ]
+      },
+      {
+        "nif": "508180457",
+        "holders": [
+          {
+            "holderId": 5607,
+            "name": "Joana Maria Amaro da Costa Luz Carneiro"
+          },
+          {
+            "holderId": 7484,
+            "name": "Jorge Manuel Bonito Santos"
+          },
+          {
+            "holderId": 7798,
+            "name": "Sara Alexandra Gonçalves Gil Perestrello de Vasconcellos"
+          }
+        ]
       },
       {
         "nif": "508666236",
-        "name": "Instituto do Turismo de Portugal, IP",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2080,
             "name": "Maria do Carmo Passos Coelho Ribeiro"
@@ -158,9 +180,7 @@
             "holderId": 12272,
             "name": "Rodrigo Nuno Almeida Rosado Borges de Freitas"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4500
+        ]
       }
     ]
   }

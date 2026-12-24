@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6661,
   "name": "Lino Miguel Lopes do Nascimento",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6661/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "508652650",
-      "displayName": "Soluções Apuradas, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8480,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2008-06-30T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "514893958",
       "displayName": "Soluções Apuradas Consultores de Seguros, Lda",
       "links": [
@@ -49,12 +33,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "508652650",
+      "displayName": "Soluções Apuradas, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8480,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2008-06-30T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

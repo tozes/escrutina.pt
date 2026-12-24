@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500906475",
   "name": "Empresa Pública de Urbanização de Lisboa, E. P.",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 196767
       },
@@ -39,7 +33,53 @@
         "nif": "504193279",
         "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
         "tier": "A",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 95000
+      },
+      {
+        "nif": "508569974",
+        "name": "COPS - Companhia Operacional de Segurança, Lda.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 46471.14
+      },
+      {
+        "nif": "503095303",
+        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19000
+      },
+      {
+        "nif": "500247480",
+        "name": "Siemens, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1200
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "503095303",
+        "holders": [
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          }
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
           {
             "holderId": 5120,
             "name": "Alexandre Damasceno da Silva Poço"
@@ -48,48 +88,25 @@
             "holderId": 11630,
             "name": "Joana Cristina Veiga Carvalho Barbosa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 95000
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "508569974",
-        "name": "COPS - Companhia Operacional de Segurança, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3915,
             "name": "António Augusto de Vila Araújo"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 46471.14
-      },
-      {
-        "nif": "503095303",
-        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19000
-      },
-      {
-        "nif": "500247480",
-        "name": "Siemens, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1200
+        ]
       }
     ]
   }

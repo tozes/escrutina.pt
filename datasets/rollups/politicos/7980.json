@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7980,
   "name": "António Aguiar",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7980/declaracoes",
@@ -35,108 +35,71 @@
       "tier": "B",
       "exposure": {
         "contractCount": 159,
-        "totalValueEUR": 3108971.11,
-        "ajusteDiretoCount": 155,
-        "ajusteDiretoValueEUR": 2693593.71,
-        "distinctBuyers": 23,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 150,
-        "duringLinkValueEUR": 2828943.65,
         "byYear": [
           [
             2012,
-            4,
-            120430.8
+            4
           ],
           [
             2013,
-            3,
-            97260.68
+            3
           ],
           [
             2014,
-            3,
-            95893.9
+            3
           ],
           [
             2015,
-            5,
-            168067.44
+            5
           ],
           [
             2016,
-            8,
-            193230.81
+            8
           ],
           [
             2017,
-            12,
-            266487.43
+            12
           ],
           [
             2018,
-            8,
-            162277.25
+            8
           ],
           [
             2019,
-            11,
-            202421.98
+            11
           ],
           [
             2020,
-            17,
-            226529.73
+            17
           ],
           [
             2021,
-            10,
-            287520.5
+            10
           ],
           [
             2022,
-            10,
-            141124.58
+            10
           ],
           [
             2023,
-            16,
-            530994.4
+            16
           ],
           [
             2024,
-            19,
-            237857.3
+            19
           ],
           [
             2025,
-            21,
-            214156.46
+            21
           ],
           [
             2026,
-            12,
-            164717.85
+            12
           ]
         ]
       }
-    },
-    {
-      "nif": "512021520",
-      "displayName": "UNIQUEIJO, UCRL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 5380,
-          "ongoing": true,
-          "declaredRole": "Presidente Conselho de Administração",
-          "declaredStartDate": "2014-09-29T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "512048746",
@@ -170,12 +133,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "512021520",
+      "displayName": "UNIQUEIJO, UCRL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5380,
+          "ongoing": true,
+          "declaredRole": "Presidente Conselho de Administração",
+          "declaredStartDate": "2014-09-29T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 3108971.11
+    "companiesWithContracts": 1
   }
 }

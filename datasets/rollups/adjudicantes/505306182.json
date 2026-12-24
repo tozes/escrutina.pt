@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505306182",
   "name": "ADP - Águas de Portugal Internacional - Serviços Ambientais, SA",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "501469460",
         "name": "MDS - Corretor de Seguros, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
-          }
-        ],
         "contractCount": 25,
         "totalValueEUR": 297307.9
       },
@@ -84,7 +78,89 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 225228.19
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 200769.15
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 85358.53
+      },
+      {
+        "nif": "500912645",
+        "name": "Ernst & Young, S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 35375
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 22349.36
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 20000
+      },
+      {
+        "nif": "505988283",
+        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8693
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
+          {
+            "holderId": 8784,
+            "name": "Mariana Campos Carvalho Coelho"
+          },
+          {
+            "holderId": 9270,
+            "name": "Bruno Manuel Curto Marques"
+          },
+          {
+            "holderId": 12184,
+            "name": "Carla Cristina Martins de Sá Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -117,113 +193,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 225228.19
-      },
-      {
-        "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 200769.15
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 85358.53
-      },
-      {
-        "nif": "500912645",
-        "name": "Ernst & Young, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8784,
-            "name": "Mariana Campos Carvalho Coelho"
-          },
-          {
-            "holderId": 9270,
-            "name": "Bruno Manuel Curto Marques"
-          },
-          {
-            "holderId": 12184,
-            "name": "Carla Cristina Martins de Sá Pereira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 35375
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22349.36
-      },
-      {
-        "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20000
-      },
-      {
-        "nif": "505988283",
-        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5249,
-            "name": "Susana Isabel Quintal Barroso"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8693
+        ]
       },
       {
         "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -236,9 +210,64 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505988283",
+        "holders": [
+          {
+            "holderId": 5249,
+            "name": "Susana Isabel Quintal Barroso"
+          }
+        ]
       }
     ]
   }

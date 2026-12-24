@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "513010661",
   "name": "NOVA.ID.FCT - Associação para a Inovação e Desenvolvimento da FCT",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "501738916",
         "name": "NIPPON GASES PORTUGAL - UNIPESSOAL, LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1391,
-            "name": "Alexandre José Lourenço Carvalho"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 41893.69
       },
@@ -49,7 +43,37 @@
         "nif": "502110660",
         "name": "Universidade Aberta",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      },
+      {
+        "nif": "518022145",
+        "name": "NOTÍCIAS ILIMITADAS, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 52.2
+      },
+      {
+        "nif": "503003808",
+        "name": "Auchan Retail Portugal, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 48.73
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501738916",
+        "holders": [
+          {
+            "holderId": 1391,
+            "name": "Alexandre José Lourenço Carvalho"
+          }
+        ]
+      },
+      {
+        "nif": "502110660",
+        "holders": [
           {
             "holderId": 5206,
             "name": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
@@ -66,15 +90,20 @@
             "holderId": 8806,
             "name": "Sónia Isabel Leal Maurício Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
+      },
+      {
+        "nif": "503003808",
+        "holders": [
+          {
+            "holderId": 9653,
+            "name": "Rui Miguel Faria de Jesus Fazenda"
+          }
+        ]
       },
       {
         "nif": "518022145",
-        "name": "NOTÍCIAS ILIMITADAS, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9010,
             "name": "Delmino Albano Magalhães Pereira"
@@ -83,22 +112,7 @@
             "holderId": 10754,
             "name": "Miguel Pedro Pires Ribeiro Antunes Guimarães"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 52.2
-      },
-      {
-        "nif": "503003808",
-        "name": "Auchan Retail Portugal, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9653,
-            "name": "Rui Miguel Faria de Jesus Fazenda"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 48.73
+        ]
       }
     ]
   }

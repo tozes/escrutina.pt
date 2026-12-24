@@ -2,18 +2,9 @@
 import Base from "../../../layouts/Base.astro";
 import EmpresasTable from "../../../components/EmpresasTable.astro";
 import { getSearchIndex } from "../../../lib/data";
-import { tierRank } from "../../../lib/ui";
 
 export async function getStaticPaths({ paginate }: { paginate: any }) {
-  // Same ordering as /empresas: strongest declared link first, then EUR.
-  const all = (getSearchIndex()?.e ?? [])
-    .slice()
-    .sort(
-      (a, b) =>
-        tierRank(a[4]) - tierRank(b[4]) ||
-        (b[2] || 0) - (a[2] || 0) ||
-        a[1].localeCompare(b[1], "pt"),
-    );
+  const all = getSearchIndex().e;
   // Page 1 lives at /empresas.
   return paginate(all, { pageSize: 100 }).slice(1);
 }

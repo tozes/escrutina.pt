@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510837794",
   "name": "União das Freguesias de Marrazes e Barosa",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "500870578",
         "name": "Matos & Neves",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8470,
-            "name": "Jorge Marcelo Bernardino Ferreira"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 468551.99
       },
@@ -59,14 +53,28 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7138.8
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500870578",
+        "holders": [
+          {
+            "holderId": 8470,
+            "name": "Jorge Marcelo Bernardino Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7138.8
+        ]
       }
     ]
   }

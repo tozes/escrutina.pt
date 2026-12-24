@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2199,
   "name": "Sophie Matias",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2199/declaracoes",
@@ -36,19 +36,12 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 121650,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2025,
-            1,
-            121650
+            1
           ]
         ]
       }
@@ -62,7 +55,6 @@
           "declarationId": 8908,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         }
       ],
@@ -70,10 +62,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 121650
+    "companiesWithContracts": 1
   }
 }

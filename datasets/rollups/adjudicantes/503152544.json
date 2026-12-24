@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503152544",
   "name": "ESTAMO - Participações Imobiliárias, SA",
   "lifetime": {
@@ -26,16 +26,6 @@
         "nif": "504475606",
         "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 111,
-            "name": "Maria Madalena Pereira da Silva Castro"
-          },
-          {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 300000
       },
@@ -43,7 +33,58 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 171248.12
+      },
+      {
+        "nif": "503859486",
+        "name": "MACEDO VITORINO - SOCIEDADE DE ADVOGADOS, SP, RL",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 73800
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 57000
+      },
+      {
+        "nif": "503095303",
+        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 25000
+      },
+      {
+        "nif": "502857145",
+        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 9690
+      },
+      {
+        "nif": "502325631",
+        "name": "UON CONSULTING SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 4000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -56,54 +97,20 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 171248.12
+        ]
       },
       {
-        "nif": "503859486",
-        "name": "MACEDO VITORINO - SOCIEDADE DE ADVOGADOS, SP, RL",
-        "tier": "C",
-        "politicians": [
+        "nif": "502325631",
+        "holders": [
           {
-            "holderId": 5501,
-            "name": "Marco Henriques Claudino"
+            "holderId": 5263,
+            "name": "António Hermínio Carvalho Monteirinho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 73800
-      },
-      {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 57000
-      },
-      {
-        "nif": "503095303",
-        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25000
+        ]
       },
       {
         "nif": "502857145",
-        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4905,
             "name": "Nuno Filipe Morais Pimentel Gomes"
@@ -116,22 +123,38 @@
             "holderId": 7963,
             "name": "Bernardo Xavier Alabaça"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9690
+        ]
       },
       {
-        "nif": "502325631",
-        "name": "UON CONSULTING SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "503095303",
+        "holders": [
           {
-            "holderId": 5263,
-            "name": "António Hermínio Carvalho Monteirinho"
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4000
+        ]
+      },
+      {
+        "nif": "503859486",
+        "holders": [
+          {
+            "holderId": 5501,
+            "name": "Marco Henriques Claudino"
+          }
+        ]
+      },
+      {
+        "nif": "504475606",
+        "holders": [
+          {
+            "holderId": 111,
+            "name": "Maria Madalena Pereira da Silva Castro"
+          },
+          {
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
+          }
+        ]
       }
     ]
   }

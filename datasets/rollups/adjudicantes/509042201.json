@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509042201",
   "name": "PERM - Parque Empresarial Recuperação Materiais",
   "lifetime": {
@@ -26,7 +26,21 @@
         "nif": "504193279",
         "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
         "tier": "A",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 56405
+      },
+      {
+        "nif": "508626285",
+        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 17200
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504193279",
+        "holders": [
           {
             "holderId": 5120,
             "name": "Alexandre Damasceno da Silva Poço"
@@ -35,22 +49,16 @@
             "holderId": 11630,
             "name": "Joana Cristina Veiga Carvalho Barbosa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 56405
+        ]
       },
       {
         "nif": "508626285",
-        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9124,
             "name": "Paulo Jorge Leitão Marcelo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17200
+        ]
       }
     ]
   }

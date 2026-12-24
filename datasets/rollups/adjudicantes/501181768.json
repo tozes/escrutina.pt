@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501181768",
   "name": "Freguesia de Quarteira",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "502877472",
         "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 1718792
       },
@@ -59,7 +53,28 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 108348.22
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 82424.74
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 51236.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -72,28 +87,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 108348.22
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 82424.74
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -106,9 +104,25 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 51236.25
+        ]
+      },
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

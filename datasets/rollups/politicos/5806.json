@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5806,
   "name": "Tiago Meneses Moutinho Macieirinha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5806/declaracoes",
@@ -108,89 +108,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 619,
-        "totalValueEUR": 28726354.23,
-        "ajusteDiretoCount": 542,
-        "ajusteDiretoValueEUR": 23937564.9,
-        "distinctBuyers": 194,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 24,
-        "duringLinkValueEUR": 1125805.52,
         "byYear": [
           [
             2012,
-            15,
-            454457.8
+            15
           ],
           [
             2013,
-            22,
-            852000
+            22
           ],
           [
             2014,
-            17,
-            686771.5
+            17
           ],
           [
             2015,
-            28,
-            1419700
+            28
           ],
           [
             2016,
-            21,
-            841932
+            21
           ],
           [
             2017,
-            30,
-            822400
+            30
           ],
           [
             2018,
-            49,
-            1691760
+            49
           ],
           [
             2019,
-            55,
-            2768685
+            55
           ],
           [
             2020,
-            38,
-            1605240
+            38
           ],
           [
             2021,
-            52,
-            2316875.96
+            52
           ],
           [
             2022,
-            57,
-            2226328.92
+            57
           ],
           [
             2023,
-            53,
-            2517545.75
+            53
           ],
           [
             2024,
-            53,
-            3004602.38
+            53
           ],
           [
             2025,
-            64,
-            3415286.61
+            64
           ],
           [
             2026,
-            65,
-            4102768.31
+            65
           ]
         ]
       }
@@ -292,116 +271,71 @@
       "tier": "B",
       "exposure": {
         "contractCount": 364,
-        "totalValueEUR": 12735136.98,
-        "ajusteDiretoCount": 278,
-        "ajusteDiretoValueEUR": 7526445.49,
-        "distinctBuyers": 164,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 356,
-        "duringLinkValueEUR": 12670208.32,
         "byYear": [
           [
             2012,
-            8,
-            551984.97
+            8
           ],
           [
             2013,
-            13,
-            556731.04
+            13
           ],
           [
             2014,
-            29,
-            1689334
+            29
           ],
           [
             2015,
-            23,
-            1066616.76
+            23
           ],
           [
             2016,
-            17,
-            485238
+            17
           ],
           [
             2017,
-            42,
-            931673.09
+            42
           ],
           [
             2018,
-            19,
-            359779
+            19
           ],
           [
             2019,
-            28,
-            584616.52
+            28
           ],
           [
             2020,
-            16,
-            335103.99
+            16
           ],
           [
             2021,
-            33,
-            683271.5
+            33
           ],
           [
             2022,
-            22,
-            2335491.16
+            22
           ],
           [
             2023,
-            21,
-            297583.58
+            21
           ],
           [
             2024,
-            29,
-            1332178.53
+            29
           ],
           [
             2025,
-            35,
-            882239.05
+            35
           ],
           [
             2026,
-            29,
-            643295.79
+            29
           ]
         ]
       }
-    },
-    {
-      "nif": "503693189",
-      "displayName": "Dario Macieirinha & Filhos Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14541,
-          "ongoing": true,
-          "declaredSharePercent": 0.2,
-          "declaredSocialValueEUR": 149639,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 726,
-          "ongoing": true,
-          "declaredSharePercent": 0.2,
-          "declaredSocialValueEUR": 149639,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "508840309",
@@ -443,12 +377,32 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "503693189",
+      "displayName": "Dario Macieirinha & Filhos Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14541,
+          "ongoing": true,
+          "declaredSharePercent": 0.2,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 726,
+          "ongoing": true,
+          "declaredSharePercent": 0.2,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 41461491.21
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "671000217",
   "name": "Escola Básica dos 1º, 2º e 3º ciclos com Pré-Escolar Bartolomeu Perestrelo",
   "lifetime": {
@@ -91,7 +91,35 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 8,
+        "totalValueEUR": 1226846.61
+      },
+      {
+        "nif": "511026340",
+        "name": "Horários do Funchal - Transportes Públicos, SA",
+        "tier": "B",
+        "contractCount": 12,
+        "totalValueEUR": 258973.98
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 7,
+        "totalValueEUR": 41833.61
+      },
+      {
+        "nif": "511254334",
+        "name": "GestLíder Lda",
+        "tier": "A",
+        "contractCount": 7,
+        "totalValueEUR": 27291.09
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -100,15 +128,20 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 1226846.61
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "511026340",
-        "name": "Horários do Funchal - Transportes Públicos, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 599,
             "name": "Ricardo Nuno Pestana Abreu"
@@ -121,35 +154,16 @@
             "holderId": 1263,
             "name": "Susana Maria Florença Pinto Correia"
           }
-        ],
-        "contractCount": 12,
-        "totalValueEUR": 258973.98
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 41833.61
+        ]
       },
       {
         "nif": "511254334",
-        "name": "GestLíder Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5432,
             "name": "Maria Cristina Andrade Pedra Costa"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 27291.09
+        ]
       }
     ]
   }

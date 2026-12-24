@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501462244",
   "name": "ALTERNÂNCIA - Ensino e Formação Profissional, C. R. L.",
   "lifetime": {
@@ -66,20 +66,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 320502.9
       },
@@ -87,7 +73,28 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 179278
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 149998
+      },
+      {
+        "nif": "980420636",
+        "name": "ZURICH",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 62400
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -120,35 +127,42 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 179278
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
       },
       {
         "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 149998
+        ]
       },
       {
         "nif": "980420636",
-        "name": "ZURICH",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2355,
             "name": "Luís Filipe dos Santos Alberto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 62400
+        ]
       }
     ]
   }

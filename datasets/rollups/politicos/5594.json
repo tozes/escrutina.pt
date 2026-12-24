@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5594,
   "name": "Aurélio Vieira de Gouveia",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5594/declaracoes",
@@ -35,29 +35,20 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 183310.47,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 12000,
-        "distinctBuyers": 2,
         "firstYear": 2021,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 79155.16,
         "byYear": [
           [
             2021,
-            1,
-            12000
+            1
           ],
           [
             2025,
-            1,
-            92155.31
+            1
           ],
           [
             2026,
-            2,
-            79155.16
+            2
           ]
         ]
       }
@@ -81,10 +72,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 183310.47
+    "companiesWithContracts": 1
   }
 }

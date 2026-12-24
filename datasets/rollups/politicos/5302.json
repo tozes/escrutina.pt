@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5302,
   "name": "Firmino Jorge Anjos Pereira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5302/declaracoes",
@@ -37,7 +37,6 @@
           "declarationId": 10194,
           "ongoing": true,
           "declaredSharePercent": 0.3,
-          "declaredSocialValueEUR": 150000,
           "declarationYear": 2025
         },
         {
@@ -45,58 +44,25 @@
           "declarationId": 633,
           "ongoing": true,
           "declaredSharePercent": 0.003,
-          "declaredSocialValueEUR": 150000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 36189.1,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 36189.1,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2020,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 36189.1,
         "byYear": [
           [
             2019,
-            1,
-            17191.68
+            1
           ],
           [
             2020,
-            1,
-            18997.42
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "513495657",
-      "displayName": "Hostel Oporto das Artes, Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 10194,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 125000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 633,
-          "ongoing": true,
-          "declaredSharePercent": 0.0025,
-          "declaredSocialValueEUR": 125000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -132,12 +98,32 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "513495657",
+      "displayName": "Hostel Oporto das Artes, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10194,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 633,
+          "ongoing": true,
+          "declaredSharePercent": 0.0025,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 36189.1
+    "companiesWithContracts": 1
   }
 }

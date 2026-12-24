@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8755,
   "name": "Andreia Sofia Aleixo Pintassilgo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8755/declaracoes",
@@ -18,22 +18,6 @@
   "mostRecentDeclarationId": 8866,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "500655014",
-      "displayName": "NOVA TERRA - COOPERATIVA DE HABITAÇÃO E CONSTRUÇÃO ECONÓMICA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8866,
-          "ongoing": true,
-          "declaredRole": "Auxiliar de Educação",
-          "declaredStartDate": "2024-02-12T10:32:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
     {
       "nif": "500847711",
       "displayName": "AAPACDM",
@@ -85,12 +69,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "500655014",
+      "displayName": "NOVA TERRA - COOPERATIVA DE HABITAÇÃO E CONSTRUÇÃO ECONÓMICA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8866,
+          "ongoing": true,
+          "declaredRole": "Auxiliar de Educação",
+          "declaredStartDate": "2024-02-12T10:32:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500440131",
   "name": "IP ENGENHARIA, SA",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "501884955",
         "name": "NRV - Consultores de Engenharia S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5810,
-            "name": "Luís Manuel Madureira de Almeida"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 348695
       },
@@ -59,7 +53,28 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 237851.2
+      },
+      {
+        "nif": "504527380",
+        "name": "TIS PT - CONSULTORES EM TRANSPORTES, INOVAÇÃO E SISTEMAS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 49530
+      },
+      {
+        "nif": "509683908",
+        "name": "Next Level - Consultoria e Serviços",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 9800
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -92,35 +107,34 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 237851.2
+        ]
+      },
+      {
+        "nif": "501884955",
+        "holders": [
+          {
+            "holderId": 5810,
+            "name": "Luís Manuel Madureira de Almeida"
+          }
+        ]
       },
       {
         "nif": "504527380",
-        "name": "TIS PT - CONSULTORES EM TRANSPORTES, INOVAÇÃO E SISTEMAS, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4956,
             "name": "Frederico André Branco dos Reis Francisco"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 49530
+        ]
       },
       {
         "nif": "509683908",
-        "name": "Next Level - Consultoria e Serviços",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8758,
             "name": "Rodrigo Maria Santos de Mello Gonçalves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9800
+        ]
       }
     ]
   }

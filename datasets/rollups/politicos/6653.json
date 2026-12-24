@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6653,
   "name": "Vítor Manuel Gaspar Monteiro Lima Moreira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6653/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506387127",
-      "displayName": "Gesmarca - Consultoria em Marcas e Patentes, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 2345,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "509766234",
       "displayName": "Geslicensing, Unipessoal, Lda",
       "links": [
@@ -43,7 +27,21 @@
           "declarationId": 2345,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 100000,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "506387127",
+      "displayName": "Gesmarca - Consultoria em Marcas e Patentes, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 2345,
+          "ongoing": true,
+          "declaredSharePercent": 1,
           "declarationYear": 2024
         }
       ],
@@ -51,10 +49,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

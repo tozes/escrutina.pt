@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509202560",
   "name": "SIMDOURO - Saneamento do Grande Porto, S. A.",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 498000
       },
@@ -49,12 +43,6 @@
         "nif": "501993339",
         "name": "SOPSEC - Sociedade de Prestação de Serviços de Engenharia Civil, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11771,
-            "name": "Hugo Miguel da Cunha Vieira"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 210600
       },
@@ -62,12 +50,6 @@
         "nif": "505103800",
         "name": "GINTEGRAL - GESTÃO AMBIENTAL, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1080,
-            "name": "Silvia Andreia Gomes da Costa"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 141753.15
       },
@@ -75,12 +57,6 @@
         "nif": "501469460",
         "name": "MDS - Corretor de Seguros, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 112227
       },
@@ -88,12 +64,6 @@
         "nif": "502095857",
         "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11565,
-            "name": "Ricardo Filipe Carvalho de Figueiredo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 69297.84
       },
@@ -101,12 +71,6 @@
         "nif": "500247480",
         "name": "Siemens, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 10754.71
       },
@@ -114,12 +78,6 @@
         "nif": "503075736",
         "name": "A2O - Água, Ambiente e Organização, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12222,
-            "name": "Joana da Costa Baptista Gomes Barrocas"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 9980
       },
@@ -127,7 +85,84 @@
         "nif": "504763202",
         "name": "Águas de Gaia, EM, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 8664.96
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3032
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
+      },
+      {
+        "nif": "501993339",
+        "holders": [
+          {
+            "holderId": 11771,
+            "name": "Hugo Miguel da Cunha Vieira"
+          }
+        ]
+      },
+      {
+        "nif": "502095857",
+        "holders": [
+          {
+            "holderId": 11565,
+            "name": "Ricardo Filipe Carvalho de Figueiredo"
+          }
+        ]
+      },
+      {
+        "nif": "503075736",
+        "holders": [
+          {
+            "holderId": 12222,
+            "name": "Joana da Costa Baptista Gomes Barrocas"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504763202",
+        "holders": [
           {
             "holderId": 4301,
             "name": "João Pedro Teixeira Brito da Silva"
@@ -140,22 +175,16 @@
             "holderId": 12405,
             "name": "Joana Dourado Assoreira Almendra"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8664.96
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "505103800",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 1080,
+            "name": "Silvia Andreia Gomes da Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3032
+        ]
       }
     ]
   }

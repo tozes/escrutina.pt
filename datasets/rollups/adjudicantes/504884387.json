@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504884387",
   "name": "ADICE - Associação para o Desenvolvimento Integrado da Cidade de Ermesinde",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 69837.12
       },
@@ -49,7 +43,14 @@
         "nif": "501679529",
         "name": "COFAC - Cooperativa de Formação e Animação Cultural, Crl.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 2032.52
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501679529",
+        "holders": [
           {
             "holderId": 4408,
             "name": "Carlos Manuel dos Reis Alves Pereira"
@@ -118,9 +119,16 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2032.52
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

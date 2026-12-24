@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503203580",
   "name": "Associação para o Desenvolvimento Integrado de Matosinhos- ADEIMA",
   "lifetime": {
@@ -61,20 +61,6 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 133057.52
       },
@@ -82,12 +68,6 @@
         "nif": "507636295",
         "name": "Fundação Casa da Música",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3666,
-            "name": "Rui Manuel de Sá Morais"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 102000
       },
@@ -95,12 +75,6 @@
         "nif": "507130090",
         "name": "Cepcom - Comercio de Equipamentos e Telecomunicações, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9507,
-            "name": "Ângelo Miguel Ferreira Marques"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 66255.4
       },
@@ -108,16 +82,6 @@
         "nif": "507827414",
         "name": "EPIS",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2065,
-            "name": "Paulo José de Ribeiro Moita de Macedo"
-          },
-          {
-            "holderId": 7292,
-            "name": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 14210.99
       },
@@ -125,7 +89,14 @@
         "nif": "501413197",
         "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 14178
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501413197",
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -282,9 +253,55 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 14178
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
+      },
+      {
+        "nif": "507130090",
+        "holders": [
+          {
+            "holderId": 9507,
+            "name": "Ângelo Miguel Ferreira Marques"
+          }
+        ]
+      },
+      {
+        "nif": "507636295",
+        "holders": [
+          {
+            "holderId": 3666,
+            "name": "Rui Manuel de Sá Morais"
+          }
+        ]
+      },
+      {
+        "nif": "507827414",
+        "holders": [
+          {
+            "holderId": 2065,
+            "name": "Paulo José de Ribeiro Moita de Macedo"
+          },
+          {
+            "holderId": 7292,
+            "name": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
+          }
+        ]
       }
     ]
   }

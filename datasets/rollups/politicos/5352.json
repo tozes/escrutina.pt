@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5352,
   "name": "João Manuel Gomes Marques",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5352/declaracoes",
@@ -18,6 +18,23 @@
   "mostRecentDeclarationId": 10739,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10739,
+          "ongoing": true,
+          "declaredRole": "Deputado à Assembleia da República",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "503568848",
       "displayName": "Centro Académico D. Pedro V",
@@ -49,29 +66,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10739,
-          "ongoing": true,
-          "declaredRole": "Deputado à Assembleia da República",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

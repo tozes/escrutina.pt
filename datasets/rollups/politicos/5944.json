@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5944,
   "name": "Maria Manuela Pereira Tender",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5944/declaracoes",
@@ -70,47 +70,6 @@
   },
   "companies": [
     {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13845,
-          "ongoing": true,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2024-03-26T09:42:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7764,
-          "ongoing": true,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2024-03-26T09:42:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6440,
-          "ongoing": true,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2024-03-26T09:42:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2223,
-          "ongoing": true,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2024-03-26T09:42:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600085503",
       "displayName": "Agrupamento de Escolas Fernão de Magalhães",
       "canonicalName": "Agrupamento de Escolas Fernão de Magalhães, Chaves",
@@ -154,12 +113,51 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13845,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2024-03-26T09:42:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7764,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2024-03-26T09:42:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6440,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2024-03-26T09:42:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2223,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2024-03-26T09:42:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

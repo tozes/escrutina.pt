@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5323,
   "name": "Helga Alexandra Freire Correia",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5323/declaracoes",
@@ -96,92 +96,98 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1282,
-        "totalValueEUR": 134679850.51,
-        "ajusteDiretoCount": 367,
-        "ajusteDiretoValueEUR": 20304835.08,
-        "distinctBuyers": 405,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 376203.54,
         "byYear": [
           [
             2012,
-            12,
-            1069196.16
+            12
           ],
           [
             2013,
-            22,
-            871356.88
+            22
           ],
           [
             2014,
-            26,
-            1548015.49
+            26
           ],
           [
             2015,
-            25,
-            1729527.93
+            25
           ],
           [
             2016,
-            41,
-            1631808.23
+            41
           ],
           [
             2017,
-            81,
-            10558775.21
+            81
           ],
           [
             2018,
-            68,
-            14507668.59
+            68
           ],
           [
             2019,
-            134,
-            18865066.71
+            134
           ],
           [
             2020,
-            137,
-            9690929.56
+            137
           ],
           [
             2021,
-            126,
-            10917361.34
+            126
           ],
           [
             2022,
-            117,
-            9113327.15
+            117
           ],
           [
             2023,
-            215,
-            14218871.69
+            215
           ],
           [
             2024,
-            98,
-            11533051.31
+            98
           ],
           [
             2025,
-            99,
-            16849724.3
+            99
           ],
           [
             2026,
-            81,
-            11575169.96
+            81
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14029,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2015-10-22T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14028,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2015-10-22T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "506302970",
@@ -291,39 +297,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14029,
-          "ongoing": false,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2015-10-22T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14028,
-          "ongoing": false,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2015-10-22T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 134679850.51
+    "companiesWithContracts": 1
   }
 }

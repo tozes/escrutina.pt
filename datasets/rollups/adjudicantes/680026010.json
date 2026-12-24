@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "680026010",
   "name": "Teatro José Lúcio da Silva",
   "lifetime": {
@@ -61,16 +61,6 @@
         "nif": "503578126",
         "name": "Associação Musical das Beiras",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7442,
-            "name": "Anabela Fernandes da Graça"
-          },
-          {
-            "holderId": 8265,
-            "name": "Delfim dos Santos Bismarck Álvares Ferreira"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 109750
       },
@@ -78,7 +68,37 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 52517.5
+      },
+      {
+        "nif": "501533303",
+        "name": "Bertrand Editora, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8850
+      },
+      {
+        "nif": "502010401",
+        "name": "Jorlis, Edições e Publicações, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3300
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501533303",
+        "holders": [
+          {
+            "holderId": 5173,
+            "name": "Miguel de Oliveira Pires da Costa de Matos"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -91,35 +111,29 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 52517.5
-      },
-      {
-        "nif": "501533303",
-        "name": "Bertrand Editora, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5173,
-            "name": "Miguel de Oliveira Pires da Costa de Matos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8850
+        ]
       },
       {
         "nif": "502010401",
-        "name": "Jorlis, Edições e Publicações, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6043,
             "name": "Rui Alípio Fernandes Brites Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3300
+        ]
+      },
+      {
+        "nif": "503578126",
+        "holders": [
+          {
+            "holderId": 7442,
+            "name": "Anabela Fernandes da Graça"
+          },
+          {
+            "holderId": 8265,
+            "name": "Delfim dos Santos Bismarck Álvares Ferreira"
+          }
+        ]
       }
     ]
   }

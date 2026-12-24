@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5854,
   "name": "Sónia Isabel Anjos Numão Lopes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5854/declaracoes",
@@ -19,6 +19,29 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "515686239",
+      "displayName": "FRUCEPO, SOC AGRICOLA LDA.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10444,
+          "ongoing": true,
+          "declaredRole": "SÓCIA GERENTE",
+          "declaredStartDate": "2019-03-01T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 10444,
+          "ongoing": true,
+          "declaredSharePercent": 0.3333,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "507278828",
       "displayName": "GEMEAS NUMAO, LDA.",
       "links": [
@@ -35,7 +58,6 @@
           "declarationId": 10444,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 400000,
           "declarationYear": 2025
         }
       ],
@@ -59,31 +81,6 @@
           "declarationId": 10444,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "515686239",
-      "displayName": "FRUCEPO, SOC AGRICOLA LDA.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10444,
-          "ongoing": true,
-          "declaredRole": "SÓCIA GERENTE",
-          "declaredStartDate": "2019-03-01T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 10444,
-          "ongoing": true,
-          "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 17000,
           "declarationYear": 2025
         }
       ],
@@ -91,10 +88,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

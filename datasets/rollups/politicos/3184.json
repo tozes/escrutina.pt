@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3184,
   "name": "José Rodrigues Paredes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3184/declaracoes",
@@ -19,24 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "502459417",
-      "displayName": "AMVDN",
-      "canonicalName": "Associação de Municípios do Vale do Douro-Norte",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10368,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2024-12-27T15:17:00Z",
-          "declaredEndDate": "2025-12-31T15:18:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "510288510",
       "displayName": "ADRVT",
       "canonicalName": "Agência de Desenvolvimento Regional do Vale do Tua - Associação ADRVT",
@@ -53,12 +35,28 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "502459417",
+      "displayName": "AMVDN",
+      "canonicalName": "Associação de Municípios do Vale do Douro-Norte",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10368,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2024-12-27T15:17:00Z",
+          "declaredEndDate": "2025-12-31T15:18:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

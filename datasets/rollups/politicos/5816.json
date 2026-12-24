@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5816,
   "name": "Ana Sofia Aureliano da Silva Dias",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5816/declaracoes",
@@ -69,79 +69,60 @@
       "tier": "C",
       "exposure": {
         "contractCount": 48,
-        "totalValueEUR": 1550805.45,
-        "ajusteDiretoCount": 30,
-        "ajusteDiretoValueEUR": 613331.88,
-        "distinctBuyers": 30,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 34,
-        "duringLinkValueEUR": 1075632.47,
         "byYear": [
           [
             2013,
-            2,
-            81164.23
+            2
           ],
           [
             2014,
-            4,
-            209460
+            4
           ],
           [
             2015,
-            7,
-            174468.75
+            7
           ],
           [
             2016,
-            1,
-            10080
+            1
           ],
           [
             2017,
-            3,
-            50800
+            3
           ],
           [
             2019,
-            2,
-            84500
+            2
           ],
           [
             2020,
-            6,
-            161820.3
+            6
           ],
           [
             2021,
-            3,
-            128698
+            3
           ],
           [
             2022,
-            5,
-            171579.84
+            5
           ],
           [
             2023,
-            1,
-            40000
+            1
           ],
           [
             2024,
-            4,
-            48692.02
+            4
           ],
           [
             2025,
-            8,
-            370557.26
+            8
           ],
           [
             2026,
-            2,
-            18985.05
+            2
           ]
         ]
       }
@@ -182,57 +163,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 10200,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 10200,
-        "distinctBuyers": 1,
         "firstYear": 2020,
         "lastYear": 2020,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 10200,
         "byYear": [
           [
             2020,
-            1,
-            10200
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "513792635",
-      "displayName": "Highlights Comunicação",
-      "links": [
-        {
-          "kind": "other_activity",
-          "declarationId": 6438,
-          "ongoing": false,
-          "declaredRole": "Consultoria em Comunicação",
-          "declaredStartDate": "2022-06-01T11:23:00Z",
-          "declaredEndDate": "2023-01-25T12:23:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "other_activity",
-          "declarationId": 6437,
-          "ongoing": false,
-          "declaredRole": "Consultoria em Comunicação",
-          "declaredStartDate": "2022-06-01T11:23:00Z",
-          "declaredEndDate": "2023-01-25T12:23:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "other_activity",
-          "declarationId": 670,
-          "ongoing": false,
-          "declaredRole": "Consultoria em Comunicação",
-          "declaredStartDate": "2022-06-01T11:23:00Z",
-          "declaredEndDate": "2023-01-25T12:23:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -269,12 +208,45 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "513792635",
+      "displayName": "Highlights Comunicação",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 6438,
+          "ongoing": false,
+          "declaredRole": "Consultoria em Comunicação",
+          "declaredStartDate": "2022-06-01T11:23:00Z",
+          "declaredEndDate": "2023-01-25T12:23:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "other_activity",
+          "declarationId": 6437,
+          "ongoing": false,
+          "declaredRole": "Consultoria em Comunicação",
+          "declaredStartDate": "2022-06-01T11:23:00Z",
+          "declaredEndDate": "2023-01-25T12:23:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "other_activity",
+          "declarationId": 670,
+          "ongoing": false,
+          "declaredRole": "Consultoria em Comunicação",
+          "declaredStartDate": "2022-06-01T11:23:00Z",
+          "declaredEndDate": "2023-01-25T12:23:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1561005.45
+    "companiesWithContracts": 2
   }
 }

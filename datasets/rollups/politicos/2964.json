@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2964,
   "name": "Sónia Cristina Brunheta Campos Alagoa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2964/declaracoes",
@@ -19,6 +19,22 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "514159723",
+      "displayName": "Campos & Alagoa - Supermercados, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10163,
+          "ongoing": true,
+          "declaredRole": "Socio-Gerente",
+          "declaredStartDate": "2016-10-19T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "507344448",
       "displayName": "Junta Freguesia Fontes",
       "canonicalName": "Freguesia de Fontes",
@@ -34,28 +50,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "514159723",
-      "displayName": "Campos & Alagoa - Supermercados, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10163,
-          "ongoing": true,
-          "declaredRole": "Socio-Gerente",
-          "declaredStartDate": "2016-10-19T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

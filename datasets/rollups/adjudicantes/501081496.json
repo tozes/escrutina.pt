@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501081496",
   "name": "Associação Comercial e Empresarial de Abrantes, Constância, Sardoal, Mação e Vila de Rei",
   "lifetime": {
@@ -21,12 +21,6 @@
         "nif": "501632085",
         "name": "Profiforma - Gabinete de Consultadoria e Formação Profissional, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2559,
-            "name": "Fernando Eirão Queiroga"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 372596.14
       },
@@ -34,14 +28,28 @@
         "nif": "504052241",
         "name": "CH BUSINESS CONSULTING",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 64947.07
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501632085",
+        "holders": [
+          {
+            "holderId": 2559,
+            "name": "Fernando Eirão Queiroga"
+          }
+        ]
+      },
+      {
+        "nif": "504052241",
+        "holders": [
           {
             "holderId": 5802,
             "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 64947.07
+        ]
       }
     ]
   }

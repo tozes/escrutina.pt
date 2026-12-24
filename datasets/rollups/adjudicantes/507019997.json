@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507019997",
   "name": "Freguesia de Fiães",
   "lifetime": {
@@ -31,14 +31,19 @@
         "nif": "505253739",
         "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 29280
+      }
+    ],
+    "holders": [
+      {
+        "nif": "505253739",
+        "holders": [
           {
             "holderId": 6113,
             "name": "Márcia Isabel Duarte Passos Resende"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 29280
+        ]
       }
     ]
   }

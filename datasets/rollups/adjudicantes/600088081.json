@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600088081",
   "name": "Estrutura de Missão para o Licenciamento de Projetos de Energias Renováveis 2030",
   "lifetime": {
@@ -26,7 +26,90 @@
         "nif": "501507930",
         "name": "Instituto Superior Técnico",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 793367
+      },
+      {
+        "nif": "501461108",
+        "name": "Universidade de Aveiro",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 650000
+      },
+      {
+        "nif": "501804625",
+        "name": "Associação para o Desenvolvimento do Instituto Superior Técnico",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 213149
+      },
+      {
+        "nif": "501617582",
+        "name": "Universidade de Coimbra (OE)",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 16000
+      },
+      {
+        "nif": "510342191",
+        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 15350
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6300
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501461108",
+        "holders": [
+          {
+            "holderId": 1316,
+            "name": "Eduardo Elísio Silva Peralta Feio"
+          },
+          {
+            "holderId": 2065,
+            "name": "Paulo José de Ribeiro Moita de Macedo"
+          },
+          {
+            "holderId": 5640,
+            "name": "Jorge Manuel de Almeida Campino"
+          },
+          {
+            "holderId": 6758,
+            "name": "Sónia Maria da Silva Barbosa"
+          },
+          {
+            "holderId": 8029,
+            "name": "Sónia Marina Luiz da Silva Bastos"
+          },
+          {
+            "holderId": 9746,
+            "name": "Luís Manuel Souto de Miranda"
+          },
+          {
+            "holderId": 10136,
+            "name": "Luís Miguel Ferreira Nunes"
+          },
+          {
+            "holderId": 12326,
+            "name": "Mara Guadalupe Freire Martins"
+          },
+          {
+            "holderId": 12328,
+            "name": "Pedro Xavier Freitas de Jesus"
+          }
+        ]
+      },
+      {
+        "nif": "501507930",
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -71,77 +154,11 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 793367
-      },
-      {
-        "nif": "501461108",
-        "name": "Universidade de Aveiro",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1316,
-            "name": "Eduardo Elísio Silva Peralta Feio"
-          },
-          {
-            "holderId": 2065,
-            "name": "Paulo José de Ribeiro Moita de Macedo"
-          },
-          {
-            "holderId": 5640,
-            "name": "Jorge Manuel de Almeida Campino"
-          },
-          {
-            "holderId": 6758,
-            "name": "Sónia Maria da Silva Barbosa"
-          },
-          {
-            "holderId": 8029,
-            "name": "Sónia Marina Luiz da Silva Bastos"
-          },
-          {
-            "holderId": 9746,
-            "name": "Luís Manuel Souto de Miranda"
-          },
-          {
-            "holderId": 10136,
-            "name": "Luís Miguel Ferreira Nunes"
-          },
-          {
-            "holderId": 12326,
-            "name": "Mara Guadalupe Freire Martins"
-          },
-          {
-            "holderId": 12328,
-            "name": "Pedro Xavier Freitas de Jesus"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 650000
-      },
-      {
-        "nif": "501804625",
-        "name": "Associação para o Desenvolvimento do Instituto Superior Técnico",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7220,
-            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
-          },
-          {
-            "holderId": 9071,
-            "name": "Manuel Inácio Veladas Dias"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 213149
+        ]
       },
       {
         "nif": "501617582",
-        "name": "Universidade de Coimbra (OE)",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 352,
             "name": "Alexandre Manuel de Oliveira Soares Tavares"
@@ -210,35 +227,38 @@
             "holderId": 11683,
             "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16000
+        ]
       },
       {
-        "nif": "510342191",
-        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
-        "tier": "B",
-        "politicians": [
+        "nif": "501804625",
+        "holders": [
           {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
+            "holderId": 7220,
+            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
+          },
+          {
+            "holderId": 9071,
+            "name": "Manuel Inácio Veladas Dias"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15350
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6300
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
       }
     ]
   }

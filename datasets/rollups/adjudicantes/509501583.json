@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509501583",
   "name": "Entidade Reguladora dos Serviços de Águas e Resíduos dos Açores",
   "lifetime": {
@@ -31,7 +31,35 @@
         "nif": "501559094",
         "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 116050
+      },
+      {
+        "nif": "507267354",
+        "name": "Associação Nacional para a Qualidade nas Instalações Prediais",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 43180
+      },
+      {
+        "nif": "508122996",
+        "name": "FUNDEC - AssociaçãoFormação e Desenvolvimento de Engenharia Civil e Arquitetura",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19680
+      },
+      {
+        "nif": "510780962",
+        "name": "EDUARDO PAZ FERREIRA & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, RL",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501559094",
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -152,48 +180,34 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 116050
+        ]
       },
       {
         "nif": "507267354",
-        "name": "Associação Nacional para a Qualidade nas Instalações Prediais",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5012,
             "name": "Maria Fernanda da Silva Rodrigues"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 43180
+        ]
       },
       {
         "nif": "508122996",
-        "name": "FUNDEC - AssociaçãoFormação e Desenvolvimento de Engenharia Civil e Arquitetura",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8299,
             "name": "João Miranda de Sousa Rego"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19680
+        ]
       },
       {
         "nif": "510780962",
-        "name": "EDUARDO PAZ FERREIRA & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, RL",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7813,
             "name": "Francisca Eugénia da Silva Dias Van Dunem"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 259,
   "name": "Tiago Manuel de Sá Carvalho Rocha Pimentel",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-259/declaracoes",
@@ -19,6 +19,21 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "518120430",
+      "displayName": "Doc Engenho Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 245,
+          "ongoing": true,
+          "declaredSharePercent": 0.3,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "501718656",
       "displayName": "ETE SGPS",
       "links": [
@@ -33,22 +48,6 @@
         }
       ],
       "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "518120430",
-      "displayName": "Doc Engenho Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 245,
-          "ongoing": true,
-          "declaredSharePercent": 0.3,
-          "declaredSocialValueEUR": 150000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
       "exposure": null
     },
     {
@@ -96,10 +95,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

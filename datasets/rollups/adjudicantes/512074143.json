@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512074143",
   "name": "Município das Lajes do Pico",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "502503661",
         "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
         "contractCount": 13,
         "totalValueEUR": 598900
       },
@@ -79,20 +73,6 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 1806,
-            "name": "Nuno Miguel Martins Rondão Moita da Costa"
-          },
-          {
-            "holderId": 5498,
-            "name": "Paulo Martins de Almeida"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 209756
       },
@@ -100,12 +80,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 95471.89
       },
@@ -113,16 +87,6 @@
         "nif": "512029393",
         "name": "Sata Internacional - Azores Airlines, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6139,
-            "name": "Teresa Mafalda Pais de Moura Gonçalves"
-          },
-          {
-            "holderId": 6750,
-            "name": "Sandro Manuel Botelho Raposo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 30304
       },
@@ -130,7 +94,37 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 17150.88
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 3888
+      },
+      {
+        "nif": "512047707",
+        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1200
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -143,15 +137,37 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17150.88
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
+          {
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 1806,
+            "name": "Nuno Miguel Martins Rondão Moita da Costa"
+          },
+          {
+            "holderId": 5498,
+            "name": "Paulo Martins de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
       },
       {
         "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 111,
             "name": "Maria Madalena Pereira da Silva Castro"
@@ -160,15 +176,24 @@
             "holderId": 498,
             "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3888
+        ]
+      },
+      {
+        "nif": "512029393",
+        "holders": [
+          {
+            "holderId": 6139,
+            "name": "Teresa Mafalda Pais de Moura Gonçalves"
+          },
+          {
+            "holderId": 6750,
+            "name": "Sandro Manuel Botelho Raposo"
+          }
+        ]
       },
       {
         "nif": "512047707",
-        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -181,9 +206,7 @@
             "holderId": 6965,
             "name": "João Carlos Santos Correia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1200
+        ]
       }
     ]
   }

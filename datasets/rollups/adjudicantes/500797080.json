@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500797080",
   "name": "C. E. C. D. Mira Sintra - Centro de Educação para o Cidadão Deficiente, CRL",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 514430.02
       },
@@ -59,20 +53,6 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 175197.83
       },
@@ -80,12 +60,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 74577.25
       },
@@ -93,12 +67,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 35876.59
       },
@@ -106,16 +74,6 @@
         "nif": "504617990",
         "name": "Fundação \"O Século\" ao Serviço da Infância Desprotegida",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6240,
-            "name": "Frederico Manuel Pinho de Almeida"
-          },
-          {
-            "holderId": 7140,
-            "name": "Luís Filipe Bruno da Costa de Morais Sarmento"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 4737.6
       },
@@ -123,7 +81,21 @@
         "nif": "500122237",
         "name": "Fundação INATEL",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 3967.12
+      },
+      {
+        "nif": "502530863",
+        "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1606.66
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500122237",
+        "holders": [
           {
             "holderId": 866,
             "name": "Armindo Manuel Costa Vilas Boas"
@@ -136,15 +108,37 @@
             "holderId": 9859,
             "name": "Paulo Alexandre Ribeiro Sabino"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3967.12
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
       },
       {
         "nif": "502530863",
-        "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 628,
             "name": "Pedro Pinto de Jesus"
@@ -169,9 +163,38 @@
             "holderId": 7602,
             "name": "Inês de Drummond Ludovice Mendes Gomes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1606.66
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504617990",
+        "holders": [
+          {
+            "holderId": 6240,
+            "name": "Frederico Manuel Pinho de Almeida"
+          },
+          {
+            "holderId": 7140,
+            "name": "Luís Filipe Bruno da Costa de Morais Sarmento"
+          }
+        ]
       }
     ]
   }

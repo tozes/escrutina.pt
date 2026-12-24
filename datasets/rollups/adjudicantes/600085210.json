@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085210",
   "name": "Agrupamento de Escolas Soares Basto, Oliveira de Azeméis",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 522206
       },
@@ -39,7 +33,21 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 12,
+        "totalValueEUR": 1325.92
+      },
+      {
+        "nif": "504374400",
+        "name": "Centro Ciência Viva de Estremoz",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 345
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -60,22 +68,25 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 12,
-        "totalValueEUR": 1325.92
+        ]
       },
       {
         "nif": "504374400",
-        "name": "Centro Ciência Viva de Estremoz",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5879,
             "name": "Luís Filipe Borralho Capitão Pardal"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 345
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

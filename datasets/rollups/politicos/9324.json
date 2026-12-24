@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9324,
   "name": "Andy Rodrigues",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9324/declaracoes",
@@ -19,6 +19,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "512044899",
+      "displayName": "Santa Catarina - Indústria Conserveira, SA",
+      "canonicalName": "SANTA CATARINA - INDÚSTRIA CONSERVEIRA, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9178,
+          "ongoing": true,
+          "declaredRole": "Membro da Mesa da Assembleia",
+          "declaredStartDate": "2021-07-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "510183085",
       "displayName": "Unidade de Saúde de Ilha do Faial",
       "canonicalName": "Unidade de Saúde da Ilha do Faial",
@@ -35,29 +52,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "512044899",
-      "displayName": "Santa Catarina - Indústria Conserveira, SA",
-      "canonicalName": "SANTA CATARINA - INDÚSTRIA CONSERVEIRA, S.A.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9178,
-          "ongoing": true,
-          "declaredRole": "Membro da Mesa da Assembleia",
-          "declaredStartDate": "2021-07-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

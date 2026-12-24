@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4762,
   "name": "Manuel Emílio Fonseca João",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4762/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506627888",
-      "displayName": "Câmara Municipal de Vimioso",
-      "canonicalName": "Município de Vimioso",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7515,
-          "ongoing": true,
-          "declaredRole": "Assistente Técnico",
-          "declaredStartDate": "2011-12-01T16:34:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "507708016",
       "displayName": "Autarquia Local",
       "canonicalName": "Freguesia de Vilar Seco",
@@ -51,12 +34,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "506627888",
+      "displayName": "Câmara Municipal de Vimioso",
+      "canonicalName": "Município de Vimioso",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7515,
+          "ongoing": true,
+          "declaredRole": "Assistente Técnico",
+          "declaredStartDate": "2011-12-01T16:34:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

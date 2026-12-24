@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511047380",
   "name": "Casa do Povo de Ponta Delgada",
   "lifetime": {
@@ -15,12 +15,6 @@
         "nif": "511254725",
         "name": "Gest Líder II - Contabilidade, Informática e Gestão, Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5432,
-            "name": "Maria Cristina Andrade Pedra Costa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 16465
       },
@@ -28,12 +22,6 @@
         "nif": "511039433",
         "name": "Gestlíder - Gestão, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5432,
-            "name": "Maria Cristina Andrade Pedra Costa"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 1100
       },
@@ -41,14 +29,37 @@
         "nif": "511254334",
         "name": "GestLíder Lda",
         "tier": "A",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 370.56
+      }
+    ],
+    "holders": [
+      {
+        "nif": "511039433",
+        "holders": [
           {
             "holderId": 5432,
             "name": "Maria Cristina Andrade Pedra Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 370.56
+        ]
+      },
+      {
+        "nif": "511254334",
+        "holders": [
+          {
+            "holderId": 5432,
+            "name": "Maria Cristina Andrade Pedra Costa"
+          }
+        ]
+      },
+      {
+        "nif": "511254725",
+        "holders": [
+          {
+            "holderId": 5432,
+            "name": "Maria Cristina Andrade Pedra Costa"
+          }
+        ]
       }
     ]
   }

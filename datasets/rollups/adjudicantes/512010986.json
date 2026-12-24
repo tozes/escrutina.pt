@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512010986",
   "name": "Santa Casa da Misericórdia de Nordeste",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "512022798",
         "name": "José de Simas Moniz & Filhos, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2235,
-            "name": "António José Pacheco Dutra"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 4856360.09
       },
@@ -44,14 +38,28 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 71845.1
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 71845.1
+        ]
+      },
+      {
+        "nif": "512022798",
+        "holders": [
+          {
+            "holderId": 2235,
+            "name": "António José Pacheco Dutra"
+          }
+        ]
       }
     ]
   }

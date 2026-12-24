@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501064494",
   "name": "Associação Empresarial de Amarante",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "503785814",
         "name": "Consultâmega - Consultoria e Formação, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 3178,
-            "name": "José Luís Gaspar Jorge"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 784980
       },
@@ -44,12 +38,6 @@
         "nif": "509720382",
         "name": "Media 360, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1277,
-            "name": "Sofia Bernardo das Neves"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 21860
       },
@@ -57,7 +45,14 @@
         "nif": "503606251",
         "name": "Universidade Técnica do Porto",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19100
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503606251",
+        "holders": [
           {
             "holderId": 4151,
             "name": "Francisco José Pereira de Assis Miranda"
@@ -86,9 +81,25 @@
             "holderId": 6560,
             "name": "Gabriela Maria Azevedo Pinheiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19100
+        ]
+      },
+      {
+        "nif": "503785814",
+        "holders": [
+          {
+            "holderId": 3178,
+            "name": "José Luís Gaspar Jorge"
+          }
+        ]
+      },
+      {
+        "nif": "509720382",
+        "holders": [
+          {
+            "holderId": 1277,
+            "name": "Sofia Bernardo das Neves"
+          }
+        ]
       }
     ]
   }

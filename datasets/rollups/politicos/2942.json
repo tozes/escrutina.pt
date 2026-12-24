@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2942,
   "name": "Manuel Branco Aires",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2942/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506998878",
-      "displayName": "Junta de Freguesia de Granja do Ulmeiro",
-      "canonicalName": "Freguesia de Granja do Ulmeiro",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2337,
-          "ongoing": true,
-          "declaredRole": "Presidente de Junta",
-          "declaredStartDate": "2021-10-01T15:13:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "507103742",
       "displayName": "Câmara Municipal de Soure",
       "canonicalName": "Município de Soure",
@@ -51,12 +34,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "506998878",
+      "displayName": "Junta de Freguesia de Granja do Ulmeiro",
+      "canonicalName": "Freguesia de Granja do Ulmeiro",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2337,
+          "ongoing": true,
+          "declaredRole": "Presidente de Junta",
+          "declaredStartDate": "2021-10-01T15:13:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

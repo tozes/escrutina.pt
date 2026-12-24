@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12291,
   "name": "Ana Rita Baião Matos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12291/declaracoes",
@@ -28,120 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "500792887",
-      "displayName": "INCM - Imprensa Nacional Casa da Moeda, SA",
-      "canonicalName": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14360,
-          "ongoing": false,
-          "declaredRole": "Planning and Management Controlling Director",
-          "declaredStartDate": "2019-03-07T15:50:00Z",
-          "declaredEndDate": "2023-08-15T15:12:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14298,
-          "ongoing": false,
-          "declaredRole": "Planning and Management Controlling Director",
-          "declaredStartDate": "2019-03-07T15:50:00Z",
-          "declaredEndDate": "2023-08-15T15:12:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1121,
-        "totalValueEUR": 283258216.42,
-        "ajusteDiretoCount": 901,
-        "ajusteDiretoValueEUR": 157095472.54,
-        "distinctBuyers": 194,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 205,
-        "duringLinkValueEUR": 2745242.72,
-        "byYear": [
-          [
-            2012,
-            64,
-            1482027.55
-          ],
-          [
-            2013,
-            82,
-            19115629.87
-          ],
-          [
-            2014,
-            96,
-            42739695.77
-          ],
-          [
-            2015,
-            89,
-            83323585.62
-          ],
-          [
-            2016,
-            83,
-            1312756.52
-          ],
-          [
-            2017,
-            108,
-            5258496.3
-          ],
-          [
-            2018,
-            41,
-            632740.96
-          ],
-          [
-            2019,
-            47,
-            710643.81
-          ],
-          [
-            2020,
-            42,
-            239904.6
-          ],
-          [
-            2021,
-            80,
-            414298.54
-          ],
-          [
-            2022,
-            55,
-            882454.16
-          ],
-          [
-            2023,
-            37,
-            1636453.5
-          ],
-          [
-            2024,
-            86,
-            9891984.2
-          ],
-          [
-            2025,
-            114,
-            79292784.03
-          ],
-          [
-            2026,
-            97,
-            36324760.99
-          ]
-        ]
-      }
-    },
-    {
       "nif": "500399670",
       "displayName": "Quilaban - Química Laboratorial Analítica, SA",
       "canonicalName": "Quilaban, S.A",
@@ -168,89 +54,161 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4454,
-        "totalValueEUR": 144210677.01,
-        "ajusteDiretoCount": 2584,
-        "ajusteDiretoValueEUR": 78151580.67,
-        "distinctBuyers": 120,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 281,
-        "duringLinkValueEUR": 20174796.7,
         "byYear": [
           [
             2012,
-            70,
-            1456625.54
+            70
           ],
           [
             2013,
-            134,
-            5541782.16
+            134
           ],
           [
             2014,
-            267,
-            3884763.81
+            267
           ],
           [
             2015,
-            238,
-            3596380.9
+            238
           ],
           [
             2016,
-            213,
-            4598249.98
+            213
           ],
           [
             2017,
-            255,
-            4781279.78
+            255
           ],
           [
             2018,
-            282,
-            5434805.98
+            282
           ],
           [
             2019,
-            378,
-            6826114.02
+            378
           ],
           [
             2020,
-            496,
-            24740417.34
+            496
           ],
           [
             2021,
-            464,
-            12615918.97
+            464
           ],
           [
             2022,
-            361,
-            12581475.41
+            361
           ],
           [
             2023,
-            359,
-            10140390.02
+            359
           ],
           [
             2024,
-            338,
-            12495669.92
+            338
           ],
           [
             2025,
-            333,
-            17153188.86
+            333
           ],
           [
             2026,
-            266,
-            18363614.32
+            266
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "500792887",
+      "displayName": "INCM - Imprensa Nacional Casa da Moeda, SA",
+      "canonicalName": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14360,
+          "ongoing": false,
+          "declaredRole": "Planning and Management Controlling Director",
+          "declaredStartDate": "2019-03-07T15:50:00Z",
+          "declaredEndDate": "2023-08-15T15:12:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14298,
+          "ongoing": false,
+          "declaredRole": "Planning and Management Controlling Director",
+          "declaredStartDate": "2019-03-07T15:50:00Z",
+          "declaredEndDate": "2023-08-15T15:12:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1121,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2012,
+            64
+          ],
+          [
+            2013,
+            82
+          ],
+          [
+            2014,
+            96
+          ],
+          [
+            2015,
+            89
+          ],
+          [
+            2016,
+            83
+          ],
+          [
+            2017,
+            108
+          ],
+          [
+            2018,
+            41
+          ],
+          [
+            2019,
+            47
+          ],
+          [
+            2020,
+            42
+          ],
+          [
+            2021,
+            80
+          ],
+          [
+            2022,
+            55
+          ],
+          [
+            2023,
+            37
+          ],
+          [
+            2024,
+            86
+          ],
+          [
+            2025,
+            114
+          ],
+          [
+            2026,
+            97
           ]
         ]
       }
@@ -309,10 +267,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 427468893.43
+    "companiesWithContracts": 2
   }
 }

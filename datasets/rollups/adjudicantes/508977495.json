@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508977495",
   "name": "InovCluster - Associação do Cluster Agro-Industrial do Centro",
   "lifetime": {
@@ -36,7 +36,65 @@
         "nif": "501082522",
         "name": "Universidade Católica Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 42390
+      },
+      {
+        "nif": "500401608",
+        "name": "Rendiconta-Gabinete Técnico de Economia e Contabilidade, Lda.",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 18642.3
+      },
+      {
+        "nif": "504152980",
+        "name": "Universidade Politécnica de Castelo Branco",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 17719.47
+      },
+      {
+        "nif": "504441361",
+        "name": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 13460
+      },
+      {
+        "nif": "501155350",
+        "name": "Confederação dos Agricultores de Portugal",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12500
+      },
+      {
+        "nif": "501283269",
+        "name": "Associação para o Estudo e Defesa do Património Natural e Cultural do Concelho de Mértola",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5250
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2008.54
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500401608",
+        "holders": [
+          {
+            "holderId": 9657,
+            "name": "Luís Manuel dos Santos Correia"
+          }
+        ]
+      },
+      {
+        "nif": "501082522",
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -221,28 +279,37 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 42390
+        ]
       },
       {
-        "nif": "500401608",
-        "name": "Rendiconta-Gabinete Técnico de Economia e Contabilidade, Lda.",
-        "tier": "A",
-        "politicians": [
+        "nif": "501155350",
+        "holders": [
           {
-            "holderId": 9657,
-            "name": "Luís Manuel dos Santos Correia"
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          },
+          {
+            "holderId": 5864,
+            "name": "Eduardo Manuel Drummond de Oliveira e Sousa"
+          },
+          {
+            "holderId": 7314,
+            "name": "Vítor Miguel do Amaral Figueiredo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 18642.3
+        ]
+      },
+      {
+        "nif": "501283269",
+        "holders": [
+          {
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
+          }
+        ]
       },
       {
         "nif": "504152980",
-        "name": "Universidade Politécnica de Castelo Branco",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1341,
             "name": "Luís Filipe Reis dos Santos"
@@ -271,69 +338,25 @@
             "holderId": 12491,
             "name": "Daniela Dias José"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17719.47
+        ]
       },
       {
         "nif": "504441361",
-        "name": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6717,
             "name": "Ana Paula de Sousa Freitas Madureira Serra"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13460
-      },
-      {
-        "nif": "501155350",
-        "name": "Confederação dos Agricultores de Portugal",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
-          },
-          {
-            "holderId": 5864,
-            "name": "Eduardo Manuel Drummond de Oliveira e Sousa"
-          },
-          {
-            "holderId": 7314,
-            "name": "Vítor Miguel do Amaral Figueiredo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12500
-      },
-      {
-        "nif": "501283269",
-        "name": "Associação para o Estudo e Defesa do Património Natural e Cultural do Concelho de Mértola",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5250
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2008.54
+        ]
       }
     ]
   }

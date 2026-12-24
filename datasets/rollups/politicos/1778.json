@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1778,
   "name": "Luís Miguel Marques Grossinho Coutinho Albuquerque",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1778/declaracoes",
@@ -19,46 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "515545236",
-      "displayName": "Tejo Ambiente EIM",
-      "canonicalName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, EIM, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9596,
-          "ongoing": false,
-          "declaredRole": "Vogal Conselho Administração",
-          "declaredStartDate": "2025-12-05T00:00:00Z",
-          "declaredEndDate": "2029-12-05T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 367000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
-        "firstYear": 2025,
-        "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 187000,
-        "byYear": [
-          [
-            2025,
-            1,
-            180000
-          ],
-          [
-            2026,
-            2,
-            187000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "502964685",
       "displayName": "Insignare",
       "canonicalName": "INSIGNARE - Associação de Ensino e Formação",
@@ -76,29 +36,52 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 72083.7,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 72083.7,
-        "distinctBuyers": 2,
         "firstYear": 2019,
         "lastYear": 2021,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 72083.7,
         "byYear": [
           [
             2019,
-            1,
-            17482.5
+            1
           ],
           [
             2020,
-            1,
-            17482.5
+            1
           ],
           [
             2021,
-            2,
-            37118.7
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "515545236",
+      "displayName": "Tejo Ambiente EIM",
+      "canonicalName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, EIM, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9596,
+          "ongoing": false,
+          "declaredRole": "Vogal Conselho Administração",
+          "declaredStartDate": "2025-12-05T00:00:00Z",
+          "declaredEndDate": "2029-12-05T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2025,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2025,
+            1
+          ],
+          [
+            2026,
+            2
           ]
         ]
       }
@@ -121,19 +104,12 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 19995,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19995,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            1,
-            19995
+            1
           ]
         ]
       }
@@ -165,7 +141,6 @@
           "declarationId": 9596,
           "ongoing": true,
           "declaredSharePercent": 0.2981,
-          "declaredSocialValueEUR": 1520320,
           "declarationYear": 2025
         },
         {
@@ -173,7 +148,6 @@
           "declarationId": 9596,
           "ongoing": true,
           "declaredSharePercent": 0.0323,
-          "declaredSocialValueEUR": 164893,
           "declarationYear": 2025
         }
       ],
@@ -181,10 +155,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 459078.7
+    "companiesWithContracts": 3
   }
 }

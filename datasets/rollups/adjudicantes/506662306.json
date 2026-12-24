@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506662306",
   "name": "APCC - Associação de Paralisia Cerebral de Coimbra",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 236320.64
       },
@@ -79,12 +73,6 @@
         "nif": "500131210",
         "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 137342
       },
@@ -92,12 +80,6 @@
         "nif": "512103380",
         "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3629,
-            "name": "Miguel Ângelo Couto Bernardo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 42072.97
       },
@@ -105,7 +87,76 @@
         "nif": "500825840",
         "name": "Centro de Estudos Sociais",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 31600
+      },
+      {
+        "nif": "501525882",
+        "name": "Banco Comercial Português S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12220
+      },
+      {
+        "nif": "508274087",
+        "name": "VIVISOL PORTUGAL - Cuidados Domiciliários, Unipessoal, LDA.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6674.64
+      },
+      {
+        "nif": "500512884",
+        "name": "Egeo Tecnologia e Ambiente, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3300
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 0
+      },
+      {
+        "nif": "501469460",
+        "name": "MDS - Corretor de Seguros, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "500512884",
+        "holders": [
+          {
+            "holderId": 11014,
+            "name": "Vasco Miguel Cordeiro Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500825840",
+        "holders": [
           {
             "holderId": 6448,
             "name": "Paulo Jorge Nogueira da Costa"
@@ -118,15 +169,29 @@
             "holderId": 11913,
             "name": "Blandina Maria da Silva Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 31600
+        ]
+      },
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
       },
       {
         "nif": "501525882",
-        "name": "Banco Comercial Português S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4592,
             "name": "Francisco Alves Laranjeira"
@@ -147,61 +212,25 @@
             "holderId": 8672,
             "name": "Rui Manuel Estrela da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12220
+        ]
       },
       {
         "nif": "508274087",
-        "name": "VIVISOL PORTUGAL - Cuidados Domiciliários, Unipessoal, LDA.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1391,
             "name": "Alexandre José Lourenço Carvalho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6674.64
+        ]
       },
       {
-        "nif": "500512884",
-        "name": "Egeo Tecnologia e Ambiente, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "512103380",
+        "holders": [
           {
-            "holderId": 11014,
-            "name": "Vasco Miguel Cordeiro Lopes"
+            "holderId": 3629,
+            "name": "Miguel Ângelo Couto Bernardo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3300
-      },
-      {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 0
-      },
-      {
-        "nif": "501469460",
-        "name": "MDS - Corretor de Seguros, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 0
+        ]
       }
     ]
   }

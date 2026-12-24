@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506836860",
   "name": "Naturtejo Empresa de Turismo, EIM",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "502139978",
         "name": "Filarmónica Idanhense",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9418,
-            "name": "Carla Maria Afonso Perquilhas da Costa"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 315000
       },
@@ -39,12 +33,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 141455
       },
@@ -52,16 +40,6 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19950
       },
@@ -69,7 +47,28 @@
         "nif": "501385169",
         "name": "Santa Casa da Misericórdia de Idanha-a-Nova",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 18000
+      },
+      {
+        "nif": "517252627",
+        "name": "SFgo, Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      },
+      {
+        "nif": "502183772",
+        "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7564
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501385169",
+        "holders": [
           {
             "holderId": 2753,
             "name": "Victor Manuel de Jesus Mascarenhas"
@@ -78,35 +77,56 @@
             "holderId": 9418,
             "name": "Carla Maria Afonso Perquilhas da Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18000
+        ]
       },
       {
-        "nif": "517252627",
-        "name": "SFgo, Lda",
-        "tier": "A",
-        "politicians": [
+        "nif": "502139978",
+        "holders": [
           {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
+            "holderId": 9418,
+            "name": "Carla Maria Afonso Perquilhas da Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
       },
       {
         "nif": "502183772",
-        "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6766,
             "name": "Ricardo Gonçalves Ribeiro Gonçalves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7564
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "517252627",
+        "holders": [
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
       }
     ]
   }

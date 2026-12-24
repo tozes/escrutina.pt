@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1796,
   "name": "José António Gomes de Jesus",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1796/declaracoes",
@@ -19,38 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "500201269",
-      "displayName": "Conservas Portugal Norte Lda",
-      "links": [
-        {
-          "kind": "other_activity",
-          "declarationId": 10834,
-          "ongoing": true,
-          "declaredRole": "Consultor",
-          "declaredStartDate": "2025-02-06T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "502247398",
-      "displayName": "Briosa Conservas de Pescado Lda",
-      "links": [
-        {
-          "kind": "other_activity",
-          "declarationId": 10834,
-          "ongoing": true,
-          "declaredRole": "Consultor",
-          "declaredStartDate": "2025-02-06T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "502788283",
       "displayName": "Associação Municípios região Planalto Beirão",
       "canonicalName": "Associação de Municípios da Região do Planalto Beirão",
@@ -69,15 +37,15 @@
       "exposure": null
     },
     {
-      "nif": "503018520",
-      "displayName": "Gialmar SA",
+      "nif": "502247398",
+      "displayName": "Briosa Conservas de Pescado Lda",
       "links": [
         {
           "kind": "other_activity",
           "declarationId": 10834,
           "ongoing": true,
           "declaredRole": "Consultor",
-          "declaredStartDate": "2023-01-01T00:00:00Z",
+          "declaredStartDate": "2025-02-06T00:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -99,12 +67,42 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "500201269",
+      "displayName": "Conservas Portugal Norte Lda",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 10834,
+          "ongoing": true,
+          "declaredRole": "Consultor",
+          "declaredStartDate": "2025-02-06T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "503018520",
+      "displayName": "Gialmar SA",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 10834,
+          "ongoing": true,
+          "declaredRole": "Consultor",
+          "declaredStartDate": "2023-01-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

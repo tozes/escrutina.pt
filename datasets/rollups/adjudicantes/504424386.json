@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504424386",
   "name": "Consultua, Ensino e Formação Profissional, Lda.",
   "lifetime": {
@@ -31,7 +31,14 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 91692.9
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -44,9 +51,7 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 91692.9
+        ]
       }
     ]
   }

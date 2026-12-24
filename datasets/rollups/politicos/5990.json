@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5990,
   "name": "Raul Gabriel Palha de Bessa Melo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5990/declaracoes",
@@ -78,27 +78,53 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 223214285.62,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 18874410.63,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 204339874.99,
         "byYear": [
           [
             2018,
-            1,
-            204339874.99
+            1
           ],
           [
             2025,
-            1,
-            18874410.63
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da Republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6759,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T12:37:00Z",
+          "declaredEndDate": "2025-06-02T10:06:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6759,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2025-06-03T10:08:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2871,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T12:37:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "515540420",
@@ -139,46 +165,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da Republica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6759,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T12:37:00Z",
-          "declaredEndDate": "2025-06-02T10:06:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6759,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2025-06-03T10:08:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2871,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T12:37:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 223214285.62
+    "companiesWithContracts": 1
   }
 }

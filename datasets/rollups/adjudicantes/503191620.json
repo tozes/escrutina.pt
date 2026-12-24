@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503191620",
   "name": "Fundo para as Relações Internacionais, I. P.",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 461798.78
       },
@@ -44,14 +38,28 @@
         "nif": "500987076",
         "name": "STAP, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 148478.12
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500987076",
+        "holders": [
           {
             "holderId": 1604,
             "name": "Cláudio André Serrano Horta Salema"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 148478.12
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

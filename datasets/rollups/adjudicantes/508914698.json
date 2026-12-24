@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508914698",
   "name": "RiaViva e Litoral da Região de Aveiro, S.A",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "508668050",
         "name": "Blueticket – Serviços de Bilhética, S.A",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7225,
-            "name": "Eugénio Alexandre Ratinho de Oliveira"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 41153.88
       },
@@ -59,7 +53,61 @@
         "nif": "502535369",
         "name": "Global Noticias - Media Group, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9990
+      },
+      {
+        "nif": "508296129",
+        "name": "First Five Consulting Sa",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7000
+      },
+      {
+        "nif": "502379707",
+        "name": "SOSEL - CORRETORES DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6021.88
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5533.01
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "502379707",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "502535369",
+        "holders": [
           {
             "holderId": 5169,
             "name": "Mariana Rodrigues Mortágua"
@@ -76,56 +124,25 @@
             "holderId": 8809,
             "name": "António José Martins Seguro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9990
+        ]
       },
       {
         "nif": "508296129",
-        "name": "First Five Consulting Sa",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5605,
             "name": "Vítor Manuel Alvares Escária"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7000
+        ]
       },
       {
-        "nif": "502379707",
-        "name": "SOSEL - CORRETORES DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "508668050",
+        "holders": [
           {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
+            "holderId": 7225,
+            "name": "Eugénio Alexandre Ratinho de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6021.88
-      },
-      {
-        "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5533.01
+        ]
       }
     ]
   }

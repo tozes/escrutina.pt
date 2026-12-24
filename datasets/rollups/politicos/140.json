@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 140,
   "name": "Hélio José Madureira Aires",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-140/declaracoes",
@@ -19,6 +19,22 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "902043722",
+      "displayName": "associação baldios gebelim",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14104,
+          "ongoing": true,
+          "declaredRole": "presidente",
+          "declaredStartDate": "2025-03-24T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "506647498",
       "displayName": "camara municipal alfandega da fe",
       "canonicalName": "Município de Alfândega da Fé",
@@ -34,28 +50,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "902043722",
-      "displayName": "associação baldios gebelim",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14104,
-          "ongoing": true,
-          "declaredRole": "presidente",
-          "declaredStartDate": "2025-03-24T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4983,
   "name": "Júlio Manuel Pires de Azevedo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4983/declaracoes",
@@ -45,89 +45,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 154,
-        "totalValueEUR": 5275457.83,
-        "ajusteDiretoCount": 129,
-        "ajusteDiretoValueEUR": 2921770.33,
-        "distinctBuyers": 81,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 10,
-        "duringLinkValueEUR": 178895,
         "byYear": [
           [
             2012,
-            6,
-            461450
+            6
           ],
           [
             2013,
-            8,
-            205238.66
+            8
           ],
           [
             2014,
-            15,
-            465452.46
+            15
           ],
           [
             2015,
-            11,
-            237446.87
+            11
           ],
           [
             2016,
-            12,
-            167352.2
+            12
           ],
           [
             2017,
-            10,
-            996767.17
+            10
           ],
           [
             2018,
-            10,
-            259972
+            10
           ],
           [
             2019,
-            13,
-            1129496.39
+            13
           ],
           [
             2020,
-            8,
-            85150
+            8
           ],
           [
             2021,
-            11,
-            181051.4
+            11
           ],
           [
             2022,
-            9,
-            147675
+            9
           ],
           [
             2023,
-            22,
-            530696.93
+            22
           ],
           [
             2024,
-            6,
-            117610
+            6
           ],
           [
             2025,
-            9,
-            149592.75
+            9
           ],
           [
             2026,
-            4,
-            140506
+            4
           ]
         ]
       }
@@ -158,42 +137,47 @@
       "tier": "B",
       "exposure": {
         "contractCount": 9,
-        "totalValueEUR": 117610.24,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 42086,
-        "distinctBuyers": 5,
         "firstYear": 2020,
         "lastYear": 2026,
-        "duringLinkCount": 9,
-        "duringLinkValueEUR": 117610.24,
         "byYear": [
           [
             2020,
-            1,
-            16385.84
+            1
           ],
           [
             2021,
-            2,
-            16750.16
+            2
           ],
           [
             2024,
-            1,
-            700
+            1
           ],
           [
             2025,
-            4,
-            67874.24
+            4
           ],
           [
             2026,
-            1,
-            15900
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "515759104",
+      "displayName": "Associação de Ajuda a doente oncológicos da Mama",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12077,
+          "ongoing": true,
+          "declaredRole": "Presidente do Conselho Fiscal",
+          "declaredStartDate": "2019-12-26T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "510833861",
@@ -230,22 +214,6 @@
       "exposure": null
     },
     {
-      "nif": "515759104",
-      "displayName": "Associação de Ajuda a doente oncológicos da Mama",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12077,
-          "ongoing": true,
-          "declaredRole": "Presidente do Conselho Fiscal",
-          "declaredStartDate": "2019-12-26T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "516928953",
       "displayName": "Varandas D`Sorriso",
       "links": [
@@ -254,7 +222,6 @@
           "declarationId": 12077,
           "ongoing": true,
           "declaredSharePercent": 0.3,
-          "declaredSocialValueEUR": 15000,
           "declarationYear": 2026
         }
       ],
@@ -262,10 +229,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 5393068.07
+    "companiesWithContracts": 2
   }
 }

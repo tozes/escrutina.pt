@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506919056",
   "name": "PsiPorto - Centro de Psicologia, Lda.",
   "lifetime": {
@@ -26,14 +26,19 @@
         "nif": "980420636",
         "name": "ZURICH",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 34500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "980420636",
+        "holders": [
           {
             "holderId": 2355,
             "name": "Luís Filipe dos Santos Alberto"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 34500
+        ]
       }
     ]
   }

@@ -1,51 +1,18 @@
 ---
 import Base from "../layouts/Base.astro";
-import Badge from "../components/Badge.astro";
+import CaseCards from "../components/CaseCards.astro";
+import Disclaimer from "../components/ds/Disclaimer.astro";
+import SourceStamp from "../components/ds/SourceStamp.astro";
 import StatPanel from "../components/StatPanel.astro";
 import ClusterCards from "../components/viz/ClusterCards.astro";
-import PairStrip from "../components/viz/PairStrip.astro";
 import RhythmChart from "../components/viz/RhythmChart.astro";
-import {
-  getCorpusStats,
-  getSiteStats,
-  listFindings,
-  formatEUR,
-  formatDate,
-} from "../lib/data";
-import {
-  shortProcedure,
-  formatCompactEUR,
-  formatCount,
-  tierVariant,
-} from "../lib/ui";
+import { dataStamp, formatDate, getSiteStats, listFindings } from "../lib/data";
+import { formatCompactEUR, formatCount, shortProcedure } from "../lib/ui";
 
-const stats = getCorpusStats();
-const site = getSiteStats();
-const allFindings = listFindings();
-const recentFindings = allFindings.slice(0, 6);
-const spotlight = allFindings[0] ?? null;
-
-const recentContracts = (site?.feeds?.recentTrackedContracts ?? []).slice(0, 8);
-const topPairs = (site?.feeds?.topPairsAllTime ?? []).slice(0, 8);
-const topPairs365 = (site?.feeds?.topPairs365d ?? []).slice(0, 8);
-const tierAPairs = site?.viz?.tierAPairs ?? [];
-const monthly = site?.viz?.monthlyTracked ?? [];
-
-// Extracted structure for the section lede: shared companies and
-// multi-company holders are the actual network signal.
-const polCount = new Map<number, number>();
-const compCount = new Map<string, number>();
-for (const p of tierAPairs) {
-  polCount.set(p.holderId, (polCount.get(p.holderId) ?? 0) + 1);
-  compCount.set(p.companyNif, (compCount.get(p.companyNif) ?? 0) + 1);
-}
-const sharedCompanies = [...compCount.values()].filter((n) => n >= 2).length;
-const multiPoliticians = [...polCount.values()].filter((n) => n >= 2).length;
-
-const maxValue = allFindings.reduce(
-  (a, f) => Math.max(a, f.supplierValueEUR),
-  0,
-);
+const { corpus, feeds, viz } = getSiteStats();
+const cases = listFindings();
+const recentContracts = feeds.recentTrackedContracts.slice(0, 8);
+const { tierAPairs, monthlyTracked: monthly } = viz;
 ---
 
 <Base
@@ -55,24 +22,20 @@ const maxValue = allFindings.reduce(
   <section class="hero" data-reveal>
     <p class="eyebrow with-dot">
       <span class="live-dot" aria-hidden="true"></span>
-      Escrutínio público · Portugal
-      {stats.asOf && (
-        <>
-          <span class="sep" aria-hidden="true">·</span>
-          dados até <time datetime={stats.asOf}>{stats.asOf}</time>
-        </>
-      )}
+      Dados públicos · Portugal
+      <span class="sep" aria-hidden="true">·</span>
+      contratos até <time datetime={corpus.lastContractDate}>{corpus.lastContractDate}</time>
     </p>
 
     <h1 class="display">
-      Quem declara um interesse,<br />
-      <em>e que contratos recebe do Estado.</em>
+      O que os titulares declaram,<br />
+      <em>e os contratos públicos das mesmas entidades.</em>
     </h1>
 
     <p class="deck">
       Cruzamos as declarações dos titulares de cargos políticos com os
-      contratos públicos adjudicados desde 2012. Pesquise um político, uma
-      empresa ou um NIF — cada página é datada, nomeada e auditável.
+      contratos públicos adjudicados desde 2012. Pesquise um titular, uma
+      entidade ou um NIF: cada página diz a fonte e a data dos dados.
     </p>
 
     <p class="tiny muted" style="margin-bottom: 0;">
@@ -86,258 +49,93 @@ const maxValue = allFindings.reduce(
       items={[
         {
           label: "Contratos públicos",
-          value: formatCount(stats.contractRowCount),
-          note: `Portal BASE · ${stats.contractYears[0]}–${stats.contractYears.at(-1)}`,
+          value: formatCount(corpus.contracts),
+          note: `Portal BASE · ${corpus.contractYears[0]}–${corpus.contractYears[1]}`,
         },
         {
           label: "Titulares",
-          value: formatCount(site?.corpus?.politicos ?? stats.politicos),
-          note: site?.corpus?.politicosWithLinks
-            ? `${formatCount(site.corpus.politicosWithLinks)} com empresas declaradas`
-            : "declarações EpT decodificadas",
+          value: formatCount(corpus.politicos),
+          note: `${formatCount(corpus.politicosWithLinks)} com entidades declaradas`,
         },
         {
-          label: "Empresas seguidas",
-          value: formatCount(site?.corpus?.companiesTracked ?? 0),
-          note: site?.corpus?.companiesWithContracts
-            ? `${formatCount(site.corpus.companiesWithContracts)} com contratos públicos`
-            : "NIFs declarados por titulares",
+          label: "Entidades declaradas",
+          value: formatCount(corpus.companiesTracked),
+          note: `${formatCount(corpus.companiesWithContracts)} com contratos públicos`,
         },
         {
-          label: "Valor sob escrutínio",
-          value: formatCompactEUR(
-            site?.corpus?.totalTrackedSupplierEUR ?? stats.totalSupplierValueEUR,
-          ),
-          note: "contratos de empresas declaradas, lado fornecedor",
+          label: "Valor dos contratos",
+          value: formatCompactEUR(corpus.totalTrackedSupplierEUR),
+          note: "das entidades declaradas, como fornecedoras",
         },
       ]}
     />
+    <SourceStamp {...dataStamp("EpT", "BASE")} />
   </section>
 
-  {(recentContracts.length > 0 || topPairs.length > 0) && (
+  {recentContracts.length > 0 && (
     <section data-reveal>
-      <div
-        style="display:grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1rem;"
-      >
-        {recentContracts.length > 0 && (
-          <div class="feed">
-            <div class="feed-head">
-              <h3>Contratos recentes · empresas seguidas</h3>
-              <a href="/empresas" class="subtle-link">ver empresas →</a>
-            </div>
-            {recentContracts.map((c: any) => (
-              <a class="feed-row" href={`/empresas/${c.companyNif}`}>
-                <span class="feed-icon" aria-hidden="true">TX</span>
-                <span class="feed-main">
-                  <span class="feed-title">{c.companyName}</span>
-                  <span class="feed-meta">
-                    {formatDate(c.date)} · {shortProcedure(c.procedureType)} ·{" "}
-                    {c.buyerName}
-                  </span>
-                </span>
-                <span class="feed-value">{formatCompactEUR(c.valueEUR)}</span>
-              </a>
-            ))}
-          </div>
-        )}
-
-        {topPairs.length > 0 && (
-          <div class="feed">
-            <div class="feed-head">
-              <h3>Maiores exposições · participações declaradas</h3>
-              <a href="/politicos" class="subtle-link">ver políticos →</a>
-            </div>
-            {topPairs.map((p: any) => (
-              <a class="feed-row" href={`/politicos/${p.holderId}`}>
-                <span class="feed-icon" aria-hidden="true">P×E</span>
-                <span class="feed-main">
-                  <span class="feed-title">{p.politicoName}</span>
-                  <span class="feed-meta">
-                    <Badge variant={tierVariant(p.tier)} label={`tier ${p.tier}`} />{" "}
-                    {p.companyName} · {formatCount(p.contractCount)} contratos
-                  </span>
-                </span>
-                <span class="feed-value">{formatCompactEUR(p.totalValueEUR)}</span>
-              </a>
-            ))}
-          </div>
-        )}
-
-        {topPairs365.length > 0 && (
-          <div class="feed">
-            <div class="feed-head">
-              <h3>Movimentos · últimos 12 meses</h3>
-            </div>
-            {topPairs365.map((p: any) => (
-              <a class="feed-row" href={`/politicos/${p.holderId}`}>
-                <span class="feed-icon" aria-hidden="true">↑</span>
-                <span class="feed-main">
-                  <span class="feed-title">{p.politicoName}</span>
-                  <span class="feed-meta">
-                    <Badge variant={tierVariant(p.tier)} label={`tier ${p.tier}`} />{" "}
-                    {p.companyName} · {formatCount(p.contractCount)} contratos
-                  </span>
-                </span>
-                <span class="feed-value">{formatCompactEUR(p.totalValueEUR)}</span>
-              </a>
-            ))}
-          </div>
-        )}
+      <div class="feed">
+        <div class="feed-head">
+          <h3>Contratos recentes · entidades declaradas</h3>
+          <a href="/empresas" class="subtle-link">ver entidades →</a>
+        </div>
+        {recentContracts.map((c) => (
+          <a class="feed-row" href={`/empresas/${c.companyNif}`}>
+            <span class="feed-icon" aria-hidden="true">C</span>
+            <span class="feed-main">
+              <span class="feed-title">{c.companyName}</span>
+              <span class="feed-meta">
+                {formatDate(c.date)} · {shortProcedure(c.procedureType)} ·{" "}
+                {c.buyerName}
+              </span>
+            </span>
+            <span class="feed-value">{formatCompactEUR(c.valueEUR)}</span>
+          </a>
+        ))}
       </div>
+      <SourceStamp {...dataStamp("BASE")} />
     </section>
   )}
 
   {tierAPairs.length > 0 && (
     <section data-reveal>
       <div class="section-head">
-        <h2>Grupos · participações declaradas</h2>
-        <span class="mono tiny muted">{tierAPairs.length} pares tier A</span>
+        <h2>Participações sociais declaradas em comum</h2>
       </div>
       <p class="small muted" style="max-width:68ch;">
-        A maioria dos pares é uma ligação simples titular↔empresa. O sinal
-        está nos grupos: {multiPoliticians} titulares declaram participações
-        em mais do que uma empresa com contratos, e {sharedCompanies}{" "}
-        empresas são declaradas por mais do que um titular. Quadrados =
-        empresas, círculos = titulares; clique para abrir.
+        Grupos de três ou mais, entre as {formatCount(tierAPairs.length)}{" "}
+        participações sociais declaradas em entidades com contratos.
+        Quadrados: entidades. Círculos: titulares. Uma linha é uma
+        participação declarada.
       </p>
       <ClusterCards pairs={tierAPairs} max={8} />
-
-      <h3 style="margin-top:2rem;">Todos os pares, por valor</h3>
-      <p class="tiny muted" style="max-width:62ch;">
-        Cada ponto é um par titular × empresa (escala logarítmica). A
-        coexistência não constitui, por si, uma acusação — é o mapa do que
-        merece escrutínio.
-      </p>
-      <PairStrip pairs={tierAPairs} />
+      <SourceStamp {...dataStamp("EpT", "BASE")} />
     </section>
   )}
 
   {monthly.length > 0 && (
     <section data-reveal>
       <div class="section-head">
-        <h2>Ritmo mensal · empresas seguidas</h2>
+        <h2>Contratos por mês · entidades declaradas</h2>
       </div>
       <p class="small muted" style="max-width:68ch;">
-        Contratos adjudicados por mês às empresas declaradas por titulares,
+        Contratos adjudicados por mês às entidades declaradas por titulares,
         com as eleições assinaladas.
       </p>
       <RhythmChart monthly={monthly} />
-    </section>
-  )}
-
-  {spotlight && (
-    <section data-reveal>
-      <p class="eyebrow">Em destaque</p>
-      <a href={`/findings/${spotlight.findingId}`} class="card plain spotlight" data-reveal>
-        <div class="spotlight-meta">
-          {spotlight.hasParliamentary && (
-            <span class="pill deputy">
-              deputado · {spotlight.parliamentaryParties.join("/")}
-            </span>
-          )}
-          {spotlight.politicoRole && (
-            <span class="pill">{spotlight.politicoRole.toLowerCase()}</span>
-          )}
-        </div>
-        <h2 class="spotlight-title">
-          {spotlight.headline ?? spotlight.politicoName}
-        </h2>
-        {spotlight.headline && (
-          <p class="spotlight-sub">
-            {spotlight.politicoName} · {spotlight.companyNames[0] ?? spotlight.companyNif}
-          </p>
-        )}
-        <div class="spotlight-foot">
-          <div class="spotlight-num">
-            <span class="stat" style="font-size:1.6rem;">
-              {formatEUR(spotlight.supplierValueEUR)}
-            </span>
-            <span class="stat-label">
-              {spotlight.supplierCount} contratos
-              {spotlight.yearRange && ` · ${spotlight.yearRange[0]}–${spotlight.yearRange[1]}`}
-            </span>
-          </div>
-          <span class="mono small arrow">abrir caso →</span>
-        </div>
-      </a>
+      <SourceStamp {...dataStamp("BASE")} />
     </section>
   )}
 
   <section data-reveal>
     <div class="section-head">
-      <h2>Casos recentes</h2>
+      <h2>Casos publicados</h2>
       <a href="/findings" class="mono small subtle-link">
         ver todos →
       </a>
     </div>
-
-    {recentFindings.length === 0 ? (
-      <p class="muted">Sem casos ainda.</p>
-    ) : (
-      <div class="bento" style="grid-template-columns: repeat(2, 1fr);">
-        {recentFindings.map((f) => (
-          <a
-            href={`/findings/${f.findingId}`}
-            class="card plain finding-card"
-            data-reveal
-          >
-            <div>
-              <div class="finding-tags">
-                {f.hasParliamentary && (
-                  <span class="pill deputy">
-                    deputado · {f.parliamentaryParties.join("/")}
-                  </span>
-                )}
-                {!f.hasParliamentary && f.politicoRole && (
-                  <span class="pill">{f.politicoRole.toLowerCase()}</span>
-                )}
-              </div>
-              <div class="finding-title">
-                {f.headline ?? f.politicoName}
-              </div>
-              <div class="small muted">
-                {f.headline ? (
-                  <>{f.politicoName} · {f.companyNames[0] ?? f.companyNif}</>
-                ) : (
-                  f.companyNames[0] ?? f.companyNif
-                )}
-              </div>
-            </div>
-
-            <div class="finding-bar" aria-hidden="true">
-              <span
-                style={`width: ${
-                  maxValue > 0
-                    ? Math.max(4, (f.supplierValueEUR / maxValue) * 100)
-                    : 0
-                }%;`}
-              ></span>
-            </div>
-
-            <div class="finding-foot">
-              <span class="mono tiny foot-meta">
-                {f.yearRange ? `${f.yearRange[0]}–${f.yearRange[1]}` : "—"} · {f.supplierCount} contratos
-              </span>
-              <span class="mono foot-value">
-                {formatEUR(f.supplierValueEUR)}
-              </span>
-            </div>
-          </a>
-        ))}
-      </div>
-    )}
+    {cases.length === 0 ? <p class="muted">Sem casos ainda.</p> : <CaseCards cases={cases.slice(0, 6)} />}
   </section>
 
-  <section data-reveal>
-    <blockquote class="disclaimer">
-      <p>
-        Todos os factos apresentados são retirados de fontes públicas
-        oficiais (Entidade para a Transparência, Portal BASE, Assembleia
-        da República). A sobreposição entre interesses declarados e
-        contratos celebrados não constitui, por si só, uma acusação de
-        ilegalidade — destina-se a triagem e escrutínio público por
-        cidadãos, jornalistas e autoridades competentes.
-      </p>
-    </blockquote>
-  </section>
+  <Disclaimer />
 </Base>

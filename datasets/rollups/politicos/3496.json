@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3496,
   "name": "Manuel Henriques Nogueira Matos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3496/declaracoes",
@@ -36,46 +36,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 7800,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 7800,
-        "distinctBuyers": 1,
         "firstYear": 2024,
         "lastYear": 2024,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 7800,
         "byYear": [
           [
             2024,
-            1,
-            7800
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "502571411",
-      "displayName": "Nogueira Matos, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12080,
-          "ongoing": true,
-          "declaredRole": "Socio gerente",
-          "declaredStartDate": "1991-05-07T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 12080,
-          "ongoing": true,
-          "declaredSharePercent": 0.9,
-          "declaredSocialValueEUR": 17956724,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "503129712",
@@ -94,7 +63,29 @@
           "declarationId": 12080,
           "ongoing": true,
           "declaredSharePercent": 0.625,
-          "declaredSocialValueEUR": 7793717,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "502571411",
+      "displayName": "Nogueira Matos, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12080,
+          "ongoing": true,
+          "declaredRole": "Socio gerente",
+          "declaredStartDate": "1991-05-07T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 12080,
+          "ongoing": true,
+          "declaredSharePercent": 0.9,
           "declarationYear": 2026
         }
       ],
@@ -120,10 +111,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 7800
+    "companiesWithContracts": 1
   }
 }

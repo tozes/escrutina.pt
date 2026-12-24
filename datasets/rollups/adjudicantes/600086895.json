@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600086895",
   "name": "Unidade Nacional de Gestão do Mecanismo Financeiro do Espaço Económico Europeu",
   "lifetime": {
@@ -26,7 +26,28 @@
         "nif": "502857145",
         "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 14745
+      },
+      {
+        "nif": "515166081",
+        "name": "WY - LISBON DIGITAL SCHOOL, LDA.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8800
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 7631.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502857145",
+        "holders": [
           {
             "holderId": 4905,
             "name": "Nuno Filipe Morais Pimentel Gomes"
@@ -39,35 +60,25 @@
             "holderId": 7963,
             "name": "Bernardo Xavier Alabaça"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14745
-      },
-      {
-        "nif": "515166081",
-        "name": "WY - LISBON DIGITAL SCHOOL, LDA.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4973,
-            "name": "Pedro Luís Ferrão Tavares"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8800
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 7631.25
+        ]
+      },
+      {
+        "nif": "515166081",
+        "holders": [
+          {
+            "holderId": 4973,
+            "name": "Pedro Luís Ferrão Tavares"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7931,
   "name": "Ricardo César Ribeiro Ventura Ferreira Reis",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7931/declaracoes",
@@ -28,32 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "510030890",
-      "displayName": "Ricardo Ferreira Reis, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14483,
-          "ongoing": false,
-          "declaredRole": "Sócio Gerente",
-          "declaredStartDate": "2012-08-31T23:00:00Z",
-          "declaredEndDate": "2025-02-28T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5117,
-          "ongoing": false,
-          "declaredRole": "Sócio Gerente",
-          "declaredStartDate": "2012-08-31T23:00:00Z",
-          "declaredEndDate": "2025-02-28T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "516240366",
       "displayName": "Instituto Mais Liberdade",
       "links": [
@@ -78,12 +52,36 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "510030890",
+      "displayName": "Ricardo Ferreira Reis, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14483,
+          "ongoing": false,
+          "declaredRole": "Sócio Gerente",
+          "declaredStartDate": "2012-08-31T23:00:00Z",
+          "declaredEndDate": "2025-02-28T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5117,
+          "ongoing": false,
+          "declaredRole": "Sócio Gerente",
+          "declaredStartDate": "2012-08-31T23:00:00Z",
+          "declaredEndDate": "2025-02-28T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

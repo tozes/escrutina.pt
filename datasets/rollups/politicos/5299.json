@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5299,
   "name": "Fernando Miguel Catarino José",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5299/declaracoes",
@@ -46,47 +46,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501294104",
-      "displayName": "Câmara Municipal de Setúbal",
-      "canonicalName": "Município de Setúbal",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11934,
-          "ongoing": true,
-          "declaredRole": "Vereador",
-          "declaredStartDate": "2021-10-07T15:09:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7373,
-          "ongoing": true,
-          "declaredRole": "Vereador",
-          "declaredStartDate": "2021-10-07T15:09:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2221,
-          "ongoing": true,
-          "declaredRole": "Vereador",
-          "declaredStartDate": "2021-10-07T15:09:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2220,
-          "ongoing": true,
-          "declaredRole": "Vereador",
-          "declaredStartDate": "2021-10-07T15:09:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600054128",
       "displayName": "Assembleia da República",
       "canonicalName": "Assembleia da República",
@@ -132,6 +91,47 @@
       "exposure": null
     },
     {
+      "nif": "501294104",
+      "displayName": "Câmara Municipal de Setúbal",
+      "canonicalName": "Município de Setúbal",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11934,
+          "ongoing": true,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2021-10-07T15:09:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7373,
+          "ongoing": true,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2021-10-07T15:09:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2221,
+          "ongoing": true,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2021-10-07T15:09:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2220,
+          "ongoing": true,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2021-10-07T15:09:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "600073270",
       "displayName": "DGERT",
       "canonicalName": "Direção-Geral do Emprego e das Relações de Trabalho",
@@ -150,10 +150,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

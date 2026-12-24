@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "515957631",
   "name": "Águas Públicas da Serra da Estrela, E.I.M. SA",
   "lifetime": {
@@ -46,20 +46,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 328446.32
       },
@@ -67,7 +53,56 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 8,
+        "totalValueEUR": 326643.19
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 7,
+        "totalValueEUR": 232193.86
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 5,
+        "totalValueEUR": 129291
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 62779.7
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 53592
+      },
+      {
+        "nif": "503195758",
+        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 53000
+      },
+      {
+        "nif": "501525882",
+        "name": "Banco Comercial Português S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 30481.48
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -92,15 +127,20 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 326643.19
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -133,15 +173,28 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 232193.86
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
       },
       {
         "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -154,54 +207,11 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 129291
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 62779.7
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 53592
-      },
-      {
-        "nif": "503195758",
-        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4669,
-            "name": "André Miguel Ferreira Ribeiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 53000
+        ]
       },
       {
         "nif": "501525882",
-        "name": "Banco Comercial Português S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4592,
             "name": "Francisco Alves Laranjeira"
@@ -222,9 +232,25 @@
             "holderId": 8672,
             "name": "Rui Manuel Estrela da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 30481.48
+        ]
+      },
+      {
+        "nif": "503195758",
+        "holders": [
+          {
+            "holderId": 4669,
+            "name": "André Miguel Ferreira Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

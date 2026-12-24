@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9600,
   "name": "Nuno Manuel Pedro Barreta",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9600/declaracoes",
@@ -35,19 +35,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 8000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 8000,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 8000,
         "byYear": [
           [
             2026,
-            1,
-            8000
+            1
           ]
         ]
       }
@@ -69,10 +62,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 8000
+    "companiesWithContracts": 1
   }
 }

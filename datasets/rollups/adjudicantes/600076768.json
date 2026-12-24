@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600076768",
   "name": "Agrupamento de Escolas Marinha Grande Poente",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "503994138",
         "name": "Companhia Própria",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10355,
-            "name": "Maria Gabriela Escobar Rodrigues Marques"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 195160
       },
@@ -79,12 +73,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 22180.79
       },
@@ -92,12 +80,6 @@
         "nif": "502010401",
         "name": "Jorlis, Edições e Publicações, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6043,
-            "name": "Rui Alípio Fernandes Brites Pereira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 1100
       },
@@ -105,7 +87,14 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 844.54
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -138,9 +127,34 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 844.54
+        ]
+      },
+      {
+        "nif": "502010401",
+        "holders": [
+          {
+            "holderId": 6043,
+            "name": "Rui Alípio Fernandes Brites Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "503994138",
+        "holders": [
+          {
+            "holderId": 10355,
+            "name": "Maria Gabriela Escobar Rodrigues Marques"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

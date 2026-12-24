@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10134,
   "name": "Sandra Cardoso Mendes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10134/declaracoes",
@@ -36,78 +36,41 @@
           "declarationId": 10829,
           "ongoing": true,
           "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 150000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 13,
-        "totalValueEUR": 243105.18,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 60673.14,
-        "distinctBuyers": 7,
         "firstYear": 2019,
         "lastYear": 2026,
-        "duringLinkCount": 10,
-        "duringLinkValueEUR": 222378.98,
         "byYear": [
           [
             2019,
-            1,
-            8340.31
+            1
           ],
           [
             2020,
-            3,
-            20726.2
+            3
           ],
           [
             2022,
-            2,
-            15708.14
+            2
           ],
           [
             2023,
-            2,
-            35375
+            2
           ],
           [
             2025,
-            3,
-            127205.53
+            3
           ],
           [
             2026,
-            2,
-            35750
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "501096477",
-      "displayName": "Madifoz Fábrica de Urnas Paionense, Lda.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10829,
-          "ongoing": true,
-          "declaredRole": "Responsável Administrativo-Financeira",
-          "declaredStartDate": "2013-01-02T19:45:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 10829,
-          "ongoing": true,
-          "declaredSharePercent": 0.1875,
-          "declaredSocialValueEUR": 942728,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "505998823",
@@ -126,7 +89,29 @@
           "declarationId": 10829,
           "ongoing": true,
           "declaredSharePercent": 0.21,
-          "declaredSocialValueEUR": 210000,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "501096477",
+      "displayName": "Madifoz Fábrica de Urnas Paionense, Lda.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10829,
+          "ongoing": true,
+          "declaredRole": "Responsável Administrativo-Financeira",
+          "declaredStartDate": "2013-01-02T19:45:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 10829,
+          "ongoing": true,
+          "declaredSharePercent": 0.1875,
           "declarationYear": 2025
         }
       ],
@@ -134,10 +119,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 243105.18
+    "companiesWithContracts": 1
   }
 }

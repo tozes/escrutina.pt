@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087891",
   "name": "Estrutura de Missão para a Gestão do Plano Estratégico da Política Agrícola Comum no Continente",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "509144110",
         "name": "Abbey Road,Ld.ª",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11848,
-            "name": "Isabel Margarida Afonso da Silva Baptista"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 253622
       },
@@ -49,12 +43,6 @@
         "nif": "502183772",
         "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6766,
-            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 88500
       },
@@ -62,12 +50,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 21180.6
       },
@@ -75,14 +57,46 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9808.52
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "502183772",
+        "holders": [
+          {
+            "holderId": 6766,
+            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9808.52
+        ]
+      },
+      {
+        "nif": "509144110",
+        "holders": [
+          {
+            "holderId": 11848,
+            "name": "Isabel Margarida Afonso da Silva Baptista"
+          }
+        ]
       }
     ]
   }

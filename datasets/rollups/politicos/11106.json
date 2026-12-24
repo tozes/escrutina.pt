@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11106,
   "name": "Tomás Perestrelo de Vasconcelos Cardoso Pereira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11106/declaracoes",
@@ -117,87 +117,39 @@
       "tier": "C",
       "exposure": {
         "contractCount": 13,
-        "totalValueEUR": 152631.68,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 111982.13,
-        "distinctBuyers": 4,
         "firstYear": 2019,
         "lastYear": 2025,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 76256.27,
         "byYear": [
           [
             2019,
-            1,
-            6509.44
+            1
           ],
           [
             2020,
-            2,
-            62565.56
+            2
           ],
           [
             2021,
-            2,
-            7300.41
+            2
           ],
           [
             2022,
-            2,
-            4690.01
+            2
           ],
           [
             2023,
-            2,
-            9804.63
+            2
           ],
           [
             2024,
-            2,
-            12349.68
+            2
           ],
           [
             2025,
-            2,
-            49411.95
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Grupo Parlamentar do LIVRE/Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14816,
-          "ongoing": false,
-          "declaredRole": "Chefe de Gabinete",
-          "declaredStartDate": "2022-03-29T15:55:00Z",
-          "declaredEndDate": "2026-03-11T16:56:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14815,
-          "ongoing": false,
-          "declaredRole": "Chefe de Gabinete",
-          "declaredStartDate": "2022-03-29T16:04:00Z",
-          "declaredEndDate": "2026-03-11T17:04:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14815,
-          "ongoing": true,
-          "declaredRole": "Chefe de Gabinete",
-          "declaredStartDate": "2026-04-11T16:05:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "902015486",
@@ -303,12 +255,45 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Grupo Parlamentar do LIVRE/Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14816,
+          "ongoing": false,
+          "declaredRole": "Chefe de Gabinete",
+          "declaredStartDate": "2022-03-29T15:55:00Z",
+          "declaredEndDate": "2026-03-11T16:56:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14815,
+          "ongoing": false,
+          "declaredRole": "Chefe de Gabinete",
+          "declaredStartDate": "2022-03-29T16:04:00Z",
+          "declaredEndDate": "2026-03-11T17:04:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14815,
+          "ongoing": true,
+          "declaredRole": "Chefe de Gabinete",
+          "declaredStartDate": "2026-04-11T16:05:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 152631.68
+    "companiesWithContracts": 1
   }
 }

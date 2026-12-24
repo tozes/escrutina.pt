@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12026,
   "name": "Miguel Luís de Silva Tabosa Vaz",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12026/declaracoes",
@@ -35,47 +35,51 @@
       "tier": "B",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 61296,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 61296,
-        "distinctBuyers": 1,
         "firstYear": 2016,
         "lastYear": 2023,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 44000,
         "byYear": [
           [
             2016,
-            1,
-            8648
+            1
           ],
           [
             2017,
-            1,
-            8648
+            1
           ],
           [
             2019,
-            1,
-            8460
+            1
           ],
           [
             2020,
-            1,
-            8460
+            1
           ],
           [
             2021,
-            1,
-            11880
+            1
           ],
           [
             2023,
-            1,
-            15200
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "516680307",
+      "displayName": "distancia afirmativa Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14141,
+          "ongoing": true,
+          "declaredRole": "gerente",
+          "declaredStartDate": "2026-06-24T09:51:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "503102997",
@@ -110,34 +114,15 @@
           "declarationId": 14141,
           "ongoing": true,
           "declaredSharePercent": 0.6,
-          "declaredSocialValueEUR": 1197115,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "516680307",
-      "displayName": "distancia afirmativa Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14141,
-          "ongoing": true,
-          "declaredRole": "gerente",
-          "declaredStartDate": "2026-06-24T09:51:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 61296
+    "companiesWithContracts": 1
   }
 }

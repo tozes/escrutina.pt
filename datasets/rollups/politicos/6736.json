@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6736,
   "name": "Armindo Telmo Antunes Ferreira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6736/declaracoes",
@@ -46,88 +46,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "510724906",
-      "displayName": "ADS - AGÊNCIA PARA O DESENVOLVIMENTO SUSTENTÁVEL, LDA",
-      "canonicalName": "ADS - Agência para o Desenvolvimento Sustentável, Lda",
-      "links": [
-        {
-          "kind": "other_activity",
-          "declarationId": 4881,
-          "ongoing": false,
-          "declaredRole": "Consultoria",
-          "declaredStartDate": "2023-11-01T15:56:00Z",
-          "declaredEndDate": "2023-12-29T15:56:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "other_activity",
-          "declarationId": 3089,
-          "ongoing": false,
-          "declaredRole": "Consultoria",
-          "declaredStartDate": "2023-11-01T15:56:00Z",
-          "declaredEndDate": "2023-12-29T15:56:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "other_activity",
-          "declarationId": 3088,
-          "ongoing": false,
-          "declaredRole": "Consultoria",
-          "declaredStartDate": "2023-11-01T15:56:00Z",
-          "declaredEndDate": "2023-12-29T15:56:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "other_activity",
-          "declarationId": 2610,
-          "ongoing": false,
-          "declaredRole": "Consultoria",
-          "declaredStartDate": "2023-11-01T15:56:00Z",
-          "declaredEndDate": "2023-12-29T15:56:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 14,
-        "totalValueEUR": 732765.61,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 42978,
-        "distinctBuyers": 11,
-        "firstYear": 2014,
-        "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2014,
-            1,
-            9348
-          ],
-          [
-            2018,
-            8,
-            531307.28
-          ],
-          [
-            2021,
-            2,
-            119000
-          ],
-          [
-            2024,
-            1,
-            32370.33
-          ],
-          [
-            2026,
-            2,
-            40740
-          ]
-        ]
-      }
-    },
-    {
       "nif": "513793380",
       "displayName": "VISEU MARCA - ASSOCIAÇÃO DE CULTURA, EVENTOS E PROMOÇÃO",
       "canonicalName": "Viseu Marca - Associação de Cultura, Eventos e Promoção",
@@ -172,64 +90,119 @@
       "tier": "B",
       "exposure": {
         "contractCount": 38,
-        "totalValueEUR": 601506.17,
-        "ajusteDiretoCount": 20,
-        "ajusteDiretoValueEUR": 475526.59,
-        "distinctBuyers": 2,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 29977,
         "byYear": [
           [
             2016,
-            1,
-            6799
+            1
           ],
           [
             2017,
-            2,
-            52409
+            2
           ],
           [
             2018,
-            2,
-            35997.08
+            2
           ],
           [
             2019,
-            6,
-            28481.59
+            6
           ],
           [
             2020,
-            4,
-            27480
+            4
           ],
           [
             2021,
-            9,
-            37252.5
+            9
           ],
           [
             2023,
-            1,
-            8080
+            1
           ],
           [
             2024,
-            3,
-            29977
+            3
           ],
           [
             2025,
-            6,
-            123380
+            6
           ],
           [
             2026,
-            4,
-            251650
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "510724906",
+      "displayName": "ADS - AGÊNCIA PARA O DESENVOLVIMENTO SUSTENTÁVEL, LDA",
+      "canonicalName": "ADS - Agência para o Desenvolvimento Sustentável, Lda",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 4881,
+          "ongoing": false,
+          "declaredRole": "Consultoria",
+          "declaredStartDate": "2023-11-01T15:56:00Z",
+          "declaredEndDate": "2023-12-29T15:56:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "other_activity",
+          "declarationId": 3089,
+          "ongoing": false,
+          "declaredRole": "Consultoria",
+          "declaredStartDate": "2023-11-01T15:56:00Z",
+          "declaredEndDate": "2023-12-29T15:56:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "other_activity",
+          "declarationId": 3088,
+          "ongoing": false,
+          "declaredRole": "Consultoria",
+          "declaredStartDate": "2023-11-01T15:56:00Z",
+          "declaredEndDate": "2023-12-29T15:56:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "other_activity",
+          "declarationId": 2610,
+          "ongoing": false,
+          "declaredRole": "Consultoria",
+          "declaredStartDate": "2023-11-01T15:56:00Z",
+          "declaredEndDate": "2023-12-29T15:56:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 14,
+        "firstYear": 2014,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2014,
+            1
+          ],
+          [
+            2018,
+            8
+          ],
+          [
+            2021,
+            2
+          ],
+          [
+            2024,
+            1
+          ],
+          [
+            2026,
+            2
           ]
         ]
       }
@@ -329,7 +302,6 @@
           "declarationId": 4881,
           "ongoing": true,
           "declaredSharePercent": 0.0075,
-          "declaredSocialValueEUR": 375000,
           "declarationYear": 2025
         },
         {
@@ -337,7 +309,6 @@
           "declarationId": 3089,
           "ongoing": true,
           "declaredSharePercent": 0.0075,
-          "declaredSocialValueEUR": 375000,
           "declarationYear": 2024
         },
         {
@@ -345,7 +316,6 @@
           "declarationId": 3088,
           "ongoing": true,
           "declaredSharePercent": 0.0075,
-          "declaredSocialValueEUR": 375000,
           "declarationYear": 2024
         },
         {
@@ -353,7 +323,6 @@
           "declarationId": 2610,
           "ongoing": true,
           "declaredSharePercent": 0.0075,
-          "declaredSocialValueEUR": 375000,
           "declarationYear": 2024
         }
       ],
@@ -361,10 +330,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1334271.78
+    "companiesWithContracts": 2
   }
 }

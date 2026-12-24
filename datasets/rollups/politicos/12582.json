@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12582,
   "name": "José Eduardo Russo Moreira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12582/declaracoes",
@@ -35,92 +35,86 @@
       "tier": "B",
       "exposure": {
         "contractCount": 69,
-        "totalValueEUR": 68015779.81,
-        "ajusteDiretoCount": 61,
-        "ajusteDiretoValueEUR": 5279723.92,
-        "distinctBuyers": 28,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 19568,
         "byYear": [
           [
             2012,
-            7,
-            339700.41
+            7
           ],
           [
             2013,
-            13,
-            247847.25
+            13
           ],
           [
             2014,
-            3,
-            60803.79
+            3
           ],
           [
             2015,
-            2,
-            20933.36
+            2
           ],
           [
             2016,
-            5,
-            97032.74
+            5
           ],
           [
             2017,
-            2,
-            70065.21
+            2
           ],
           [
             2018,
-            2,
-            42879.2
+            2
           ],
           [
             2019,
-            1,
-            58514
+            1
           ],
           [
             2020,
-            9,
-            4314100
+            9
           ],
           [
             2021,
-            2,
-            6950.87
+            2
           ],
           [
             2022,
-            4,
-            41557.09
+            4
           ],
           [
             2023,
-            4,
-            127842.14
+            4
           ],
           [
             2024,
-            5,
-            64010.11
+            5
           ],
           [
             2025,
-            2,
-            1020
+            2
           ],
           [
             2026,
-            8,
-            62522523.64
+            8
           ]
         ]
       }
+    },
+    {
+      "nif": "516732196",
+      "displayName": "Joint Solutions LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 15032,
+          "ongoing": true,
+          "declaredSharePercent": 0.7,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "502030879",
@@ -137,28 +131,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "516732196",
-      "displayName": "Joint Solutions LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 15032,
-          "ongoing": true,
-          "declaredSharePercent": 0.7,
-          "declaredSocialValueEUR": 5250000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 68015779.81
+    "companiesWithContracts": 1
   }
 }

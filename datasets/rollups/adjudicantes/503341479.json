@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503341479",
   "name": "ADL - Associação de Desenvolvimento do Litoral Alentejano",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "503571172",
         "name": "Raia Historica - Associação de Desenvolvimento do Nordeste da Beira",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3174,
-            "name": "Carlos Manuel Martins Condesso"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 20288.62
       },
@@ -49,20 +43,6 @@
         "nif": "507846044",
         "name": "SU Eletricidade, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 841,
-            "name": "Luís Manuel Prata Bernardo"
-          },
-          {
-            "holderId": 1742,
-            "name": "Maria Gracinda Lourenço Marçal"
-          },
-          {
-            "holderId": 5640,
-            "name": "Jorge Manuel de Almeida Campino"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 12000
       },
@@ -70,12 +50,6 @@
         "nif": "506199150",
         "name": "Turitubuci - Agência de Viagens e Turismo, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10757,
-            "name": "João António Pinelas Rijo Marques Morgado"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 11190
       },
@@ -83,7 +57,21 @@
         "nif": "501201920",
         "name": "Universidade de Évora",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6500
+      },
+      {
+        "nif": "510345271",
+        "name": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 3999.8
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501201920",
+        "holders": [
           {
             "holderId": 2115,
             "name": "António João Coelho de Sousa"
@@ -112,22 +100,51 @@
             "holderId": 12416,
             "name": "Tiago Fernandes Teotónio Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6500
+        ]
+      },
+      {
+        "nif": "503571172",
+        "holders": [
+          {
+            "holderId": 3174,
+            "name": "Carlos Manuel Martins Condesso"
+          }
+        ]
+      },
+      {
+        "nif": "506199150",
+        "holders": [
+          {
+            "holderId": 10757,
+            "name": "João António Pinelas Rijo Marques Morgado"
+          }
+        ]
+      },
+      {
+        "nif": "507846044",
+        "holders": [
+          {
+            "holderId": 841,
+            "name": "Luís Manuel Prata Bernardo"
+          },
+          {
+            "holderId": 1742,
+            "name": "Maria Gracinda Lourenço Marçal"
+          },
+          {
+            "holderId": 5640,
+            "name": "Jorge Manuel de Almeida Campino"
+          }
+        ]
       },
       {
         "nif": "510345271",
-        "name": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3711,
             "name": "Patrícia Mónica Guilherme Tavares Inácio"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3999.8
+        ]
       }
     ]
   }

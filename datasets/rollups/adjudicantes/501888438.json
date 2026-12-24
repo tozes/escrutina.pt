@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501888438",
   "name": "Associação Comercial e Industrial do Concelho de Miranda do Douro",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "501632085",
         "name": "Profiforma - Gabinete de Consultadoria e Formação Profissional, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2559,
-            "name": "Fernando Eirão Queiroga"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 164723.51
       },
@@ -54,12 +48,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 1589.28
       },
@@ -67,7 +55,14 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -88,9 +83,25 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1500
+        ]
+      },
+      {
+        "nif": "501632085",
+        "holders": [
+          {
+            "holderId": 2559,
+            "name": "Fernando Eirão Queiroga"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
       }
     ]
   }

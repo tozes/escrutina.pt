@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504703129",
   "name": "Ambisousa - Empresa Intermunicipal de Tratamento e Gestão de Resíduos Sólidos, EIM",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "500247480",
         "name": "Siemens, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 4695000
       },
@@ -84,7 +78,67 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 2753408.19
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 772650
+      },
+      {
+        "nif": "505988283",
+        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 85615.6
+      },
+      {
+        "nif": "505234084",
+        "name": "Rima - Residuos Industriais e Meio Ambiente, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 75000
+      },
+      {
+        "nif": "508979404",
+        "name": "RESIFLUXO, LDA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 74500
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 74466
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -97,74 +151,43 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 2753408.19
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 772650
-      },
-      {
-        "nif": "505988283",
-        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5249,
-            "name": "Susana Isabel Quintal Barroso"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 85615.6
-      },
-      {
-        "nif": "505234084",
-        "name": "Rima - Residuos Industriais e Meio Ambiente, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9440,
-            "name": "Manuel António da Mota Nunes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 75000
-      },
-      {
-        "nif": "508979404",
-        "name": "RESIFLUXO, LDA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9671,
-            "name": "Joaquim Adriano Neves Carvalho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74500
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74466
+        ]
+      },
+      {
+        "nif": "505234084",
+        "holders": [
+          {
+            "holderId": 9440,
+            "name": "Manuel António da Mota Nunes"
+          }
+        ]
+      },
+      {
+        "nif": "505988283",
+        "holders": [
+          {
+            "holderId": 5249,
+            "name": "Susana Isabel Quintal Barroso"
+          }
+        ]
+      },
+      {
+        "nif": "508979404",
+        "holders": [
+          {
+            "holderId": 9671,
+            "name": "Joaquim Adriano Neves Carvalho"
+          }
+        ]
       }
     ]
   }

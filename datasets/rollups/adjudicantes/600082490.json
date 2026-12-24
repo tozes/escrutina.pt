@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600082490",
   "name": "Autoridade Nacional de Emergência e Proteção Civil",
   "lifetime": {
@@ -81,12 +81,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 19,
         "totalValueEUR": 6884973.87
       },
@@ -94,12 +88,6 @@
         "nif": "511057822",
         "name": "EuroAtlanticAirways - Transportes Aéreos, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9883,
-            "name": "Eugénio de Campos Ferreira Fernandes"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 1441666.66
       },
@@ -107,7 +95,154 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 1124341.25
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 13,
+        "totalValueEUR": 996541.5
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 11,
+        "totalValueEUR": 634046.73
+      },
+      {
+        "nif": "505002892",
+        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 399665
+      },
+      {
+        "nif": "505869721",
+        "name": "Instituto Superior de Agronomia",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 140000
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 139525.8
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 139509.08
+      },
+      {
+        "nif": "500156646",
+        "name": "Galucho - Indústrias Metalomecânicas, S. A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 120553.22
+      },
+      {
+        "nif": "504813480",
+        "name": "Wavecom - Soluções Rádio, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 117475.73
+      },
+      {
+        "nif": "513989447",
+        "name": "INSIGNEPLUSHOTEL, Unipessoal, Lda",
+        "tier": "B",
+        "contractCount": 5,
+        "totalValueEUR": 85356.24
+      },
+      {
+        "nif": "500247480",
+        "name": "Siemens, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 43875
+      },
+      {
+        "nif": "503431397",
+        "name": "Acciona Facilty Services S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 41239.8
+      },
+      {
+        "nif": "506804917",
+        "name": "SIRESP - Gestão de Redes Digitais de Segurança e Emergência, SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 38240
+      },
+      {
+        "nif": "500278725",
+        "name": "TAP AIR PORTUGAL",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 38000
+      },
+      {
+        "nif": "502095857",
+        "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 36763.2
+      },
+      {
+        "nif": "500900469",
+        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 26186.4
+      },
+      {
+        "nif": "507857542",
+        "name": "Goldenergy - Comercializadora de Energia SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      },
+      {
+        "nif": "600021610",
+        "name": "Estado-Maior do Exército",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 14648.26
+      },
+      {
+        "nif": "501461108",
+        "name": "Universidade de Aveiro",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12100
+      },
+      {
+        "nif": "501136827",
+        "name": "Movex S.A.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 11911
+      },
+      {
+        "nif": "505729903",
+        "name": "Proençatorno - Tornearia, Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 75
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -132,187 +267,29 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 1124341.25
-      },
-      {
-        "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
-        "contractCount": 13,
-        "totalValueEUR": 996541.5
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 11,
-        "totalValueEUR": 634046.73
-      },
-      {
-        "nif": "505002892",
-        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5684,
-            "name": "Alberto Manuel Rodrigues da Silva"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 399665
-      },
-      {
-        "nif": "505869721",
-        "name": "Instituto Superior de Agronomia",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5017,
-            "name": "Gonçalo Pereira Fernandes Caleia Rodrigues"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 140000
-      },
-      {
-        "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 139525.8
-      },
-      {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 139509.08
+        ]
       },
       {
         "nif": "500156646",
-        "name": "Galucho - Indústrias Metalomecânicas, S. A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2159,
             "name": "José Miguel Morais de Azevedo Rodrigues"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 120553.22
-      },
-      {
-        "nif": "504813480",
-        "name": "Wavecom - Soluções Rádio, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5973,
-            "name": "Paulo César Lima Cavaleiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 117475.73
-      },
-      {
-        "nif": "513989447",
-        "name": "INSIGNEPLUSHOTEL, Unipessoal, Lda",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8502,
-            "name": "Purificação Pereira Reis"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 85356.24
+        ]
       },
       {
         "nif": "500247480",
-        "name": "Siemens, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5857,
             "name": "Daniel Madeira Caetano Batista Teixeira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 43875
-      },
-      {
-        "nif": "503431397",
-        "name": "Acciona Facilty Services S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9304,
-            "name": "Diogo Domingues Louro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 41239.8
-      },
-      {
-        "nif": "506804917",
-        "name": "SIRESP - Gestão de Redes Digitais de Segurança e Emergência, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2559,
-            "name": "Fernando Eirão Queiroga"
-          },
-          {
-            "holderId": 5149,
-            "name": "Manuel Mateus Costa da Silva Couto"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 38240
+        ]
       },
       {
         "nif": "500278725",
-        "name": "TAP AIR PORTUGAL",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7602,
             "name": "Inês de Drummond Ludovice Mendes Gomes"
@@ -325,87 +302,64 @@
             "holderId": 12582,
             "name": "José Eduardo Russo Moreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 38000
+        ]
       },
       {
-        "nif": "502095857",
-        "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 11565,
-            "name": "Ricardo Filipe Carvalho de Figueiredo"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 36763.2
+        ]
       },
       {
         "nif": "500900469",
-        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2710,
             "name": "Ponciano Manuel Castanheira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 26186.4
+        ]
       },
       {
-        "nif": "507857542",
-        "name": "Goldenergy - Comercializadora de Energia SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "500906181",
+        "holders": [
           {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
       },
       {
-        "nif": "600021610",
-        "name": "Estado-Maior do Exército",
-        "tier": "B",
-        "politicians": [
+        "nif": "500940231",
+        "holders": [
           {
-            "holderId": 3414,
-            "name": "Paulo Fernando Viegas Nunes"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
           },
           {
-            "holderId": 3499,
-            "name": "José António de Oliveira Carreira"
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
           },
           {
-            "holderId": 5852,
-            "name": "Carlos Nuno Gomes e Simões de Melo"
-          },
-          {
-            "holderId": 6553,
-            "name": "Sérgio Agostinho Dias Janeiro"
-          },
-          {
-            "holderId": 8017,
-            "name": "Eduardo Manuel Braga da Cruz Mendes Ferrão"
-          },
-          {
-            "holderId": 8854,
-            "name": "Ricardo Manuel de Carvalho Varandas dos Santos"
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 14648.26
+        ]
+      },
+      {
+        "nif": "501136827",
+        "holders": [
+          {
+            "holderId": 8924,
+            "name": "António Manuel Pereira Caldas de Castro Henriques"
+          }
+        ]
       },
       {
         "nif": "501461108",
-        "name": "Universidade de Aveiro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -442,35 +396,152 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12100
+        ]
       },
       {
-        "nif": "501136827",
-        "name": "Movex S.A.",
-        "tier": "A",
-        "politicians": [
+        "nif": "502095857",
+        "holders": [
           {
-            "holderId": 8924,
-            "name": "António Manuel Pereira Caldas de Castro Henriques"
+            "holderId": 11565,
+            "name": "Ricardo Filipe Carvalho de Figueiredo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11911
+        ]
+      },
+      {
+        "nif": "503431397",
+        "holders": [
+          {
+            "holderId": 9304,
+            "name": "Diogo Domingues Louro"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504813480",
+        "holders": [
+          {
+            "holderId": 5973,
+            "name": "Paulo César Lima Cavaleiro"
+          }
+        ]
+      },
+      {
+        "nif": "505002892",
+        "holders": [
+          {
+            "holderId": 5684,
+            "name": "Alberto Manuel Rodrigues da Silva"
+          }
+        ]
       },
       {
         "nif": "505729903",
-        "name": "Proençatorno - Tornearia, Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9439,
             "name": "Custódio Francisco Lopes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 75
+        ]
+      },
+      {
+        "nif": "505869721",
+        "holders": [
+          {
+            "holderId": 5017,
+            "name": "Gonçalo Pereira Fernandes Caleia Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "506804917",
+        "holders": [
+          {
+            "holderId": 2559,
+            "name": "Fernando Eirão Queiroga"
+          },
+          {
+            "holderId": 5149,
+            "name": "Manuel Mateus Costa da Silva Couto"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "511057822",
+        "holders": [
+          {
+            "holderId": 9883,
+            "name": "Eugénio de Campos Ferreira Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "513989447",
+        "holders": [
+          {
+            "holderId": 8502,
+            "name": "Purificação Pereira Reis"
+          }
+        ]
+      },
+      {
+        "nif": "600021610",
+        "holders": [
+          {
+            "holderId": 3414,
+            "name": "Paulo Fernando Viegas Nunes"
+          },
+          {
+            "holderId": 3499,
+            "name": "José António de Oliveira Carreira"
+          },
+          {
+            "holderId": 5852,
+            "name": "Carlos Nuno Gomes e Simões de Melo"
+          },
+          {
+            "holderId": 6553,
+            "name": "Sérgio Agostinho Dias Janeiro"
+          },
+          {
+            "holderId": 8017,
+            "name": "Eduardo Manuel Braga da Cruz Mendes Ferrão"
+          },
+          {
+            "holderId": 8854,
+            "name": "Ricardo Manuel de Carvalho Varandas dos Santos"
+          }
+        ]
       }
     ]
   }

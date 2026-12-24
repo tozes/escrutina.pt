@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "516033727",
   "name": "Associação BIOPOLIS",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "501993339",
         "name": "SOPSEC - Sociedade de Prestação de Serviços de Engenharia Civil, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11771,
-            "name": "Hugo Miguel da Cunha Vieira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 188805
       },
@@ -59,12 +53,6 @@
         "nif": "502265094",
         "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 180000
       },
@@ -72,12 +60,6 @@
         "nif": "500399670",
         "name": "Quilaban, S.A",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 116671.47
       },
@@ -85,12 +67,6 @@
         "nif": "503095303",
         "name": "Morais Leitão, Galvão Teles, Soares da Silva",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 85280
       },
@@ -98,12 +74,6 @@
         "nif": "510495230",
         "name": "ORTOGONAL - Engenharia e Gestão, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5903,
-            "name": "Ricardo Manuel Coelho Videira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19500
       },
@@ -111,12 +81,6 @@
         "nif": "517466899",
         "name": "Associação Instituto para a Construção Sustentável (ICS)",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12484,
-            "name": "Bruno Alexandre Silva Pedrosa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 17500
       },
@@ -124,20 +88,6 @@
         "nif": "504689878",
         "name": "CEIIA - Centro para Excelência e Inovação para a Indústria Automóvel",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4418,
-            "name": "Rui Ribeiro Rei"
-          },
-          {
-            "holderId": 4833,
-            "name": "João Paulo Salazar Dias"
-          },
-          {
-            "holderId": 6821,
-            "name": "José Pedro e Silva Rodrigues"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 16515.78
       },
@@ -145,32 +95,6 @@
         "nif": "502266643",
         "name": "Fundação de Serralves",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2523,
-            "name": "Gonçalo Nuno Bertolo Gordalina Lopes"
-          },
-          {
-            "holderId": 7533,
-            "name": "Emílio Rui da Veiga Peixoto Vilar"
-          },
-          {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 9124,
-            "name": "Paulo Jorge Leitão Marcelo"
-          },
-          {
-            "holderId": 9338,
-            "name": "Tiago Raúl de Almeida Correia"
-          },
-          {
-            "holderId": 11945,
-            "name": "Rui Manuel Oliveira Costa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 11254.8
       },
@@ -178,7 +102,23 @@
         "nif": "501413197",
         "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 5973.24
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500399670",
+        "holders": [
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          }
+        ]
+      },
+      {
+        "nif": "501413197",
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -335,9 +275,98 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5973.24
+        ]
+      },
+      {
+        "nif": "501993339",
+        "holders": [
+          {
+            "holderId": 11771,
+            "name": "Hugo Miguel da Cunha Vieira"
+          }
+        ]
+      },
+      {
+        "nif": "502265094",
+        "holders": [
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "502266643",
+        "holders": [
+          {
+            "holderId": 2523,
+            "name": "Gonçalo Nuno Bertolo Gordalina Lopes"
+          },
+          {
+            "holderId": 7533,
+            "name": "Emílio Rui da Veiga Peixoto Vilar"
+          },
+          {
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
+          },
+          {
+            "holderId": 9124,
+            "name": "Paulo Jorge Leitão Marcelo"
+          },
+          {
+            "holderId": 9338,
+            "name": "Tiago Raúl de Almeida Correia"
+          },
+          {
+            "holderId": 11945,
+            "name": "Rui Manuel Oliveira Costa"
+          }
+        ]
+      },
+      {
+        "nif": "503095303",
+        "holders": [
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          }
+        ]
+      },
+      {
+        "nif": "504689878",
+        "holders": [
+          {
+            "holderId": 4418,
+            "name": "Rui Ribeiro Rei"
+          },
+          {
+            "holderId": 4833,
+            "name": "João Paulo Salazar Dias"
+          },
+          {
+            "holderId": 6821,
+            "name": "José Pedro e Silva Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "510495230",
+        "holders": [
+          {
+            "holderId": 5903,
+            "name": "Ricardo Manuel Coelho Videira"
+          }
+        ]
+      },
+      {
+        "nif": "517466899",
+        "holders": [
+          {
+            "holderId": 12484,
+            "name": "Bruno Alexandre Silva Pedrosa"
+          }
+        ]
       }
     ]
   }

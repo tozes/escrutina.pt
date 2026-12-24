@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600078051",
   "name": "Agrupamento de Escolas de Valongo do Vouga, Águeda",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "502046511",
         "name": "António Ezequiel Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11370,
-            "name": "Alexandra Gonçalves Morais"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 8322.33
       },
@@ -49,7 +43,30 @@
         "nif": "501461108",
         "name": "Universidade de Aveiro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 5585.58
+      },
+      {
+        "nif": "501073353",
+        "name": "CASA DO POVO DE VALONGO DO VOUGA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10.24
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501073353",
+        "holders": [
+          {
+            "holderId": 9830,
+            "name": "Daniela Alexandra Pereira Herculano"
+          }
+        ]
+      },
+      {
+        "nif": "501461108",
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -86,22 +103,16 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 5585.58
+        ]
       },
       {
-        "nif": "501073353",
-        "name": "CASA DO POVO DE VALONGO DO VOUGA",
-        "tier": "B",
-        "politicians": [
+        "nif": "502046511",
+        "holders": [
           {
-            "holderId": 9830,
-            "name": "Daniela Alexandra Pereira Herculano"
+            "holderId": 11370,
+            "name": "Alexandra Gonçalves Morais"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10.24
+        ]
       }
     ]
   }

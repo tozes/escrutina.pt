@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510835635",
   "name": "União das Freguesias de Carcavelos e Parede",
   "lifetime": {
@@ -46,7 +46,35 @@
         "nif": "504853635",
         "name": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 61971.04
+      },
+      {
+        "nif": "507396081",
+        "name": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 34999.84
+      },
+      {
+        "nif": "515941433",
+        "name": "Dr. João Carlos Pinto Correia",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 11000
+      },
+      {
+        "nif": "508457467",
+        "name": "Science4You, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9006.6
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504853635",
+        "holders": [
           {
             "holderId": 6251,
             "name": "António Ribeiro Amado"
@@ -59,15 +87,11 @@
             "holderId": 8922,
             "name": "Ana Rita Freire Coimbra"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 61971.04
+        ]
       },
       {
         "nif": "507396081",
-        "name": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5660,
             "name": "João Alexandre da Silva Lopes"
@@ -76,35 +100,25 @@
             "holderId": 11812,
             "name": "Ana Maria Loureiro Raimundo"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 34999.84
-      },
-      {
-        "nif": "515941433",
-        "name": "Dr. João Carlos Pinto Correia",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6741,
-            "name": "Áliyah Bhikha"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11000
+        ]
       },
       {
         "nif": "508457467",
-        "name": "Science4You, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5338,
             "name": "Ivan da Costa Gonçalves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9006.6
+        ]
+      },
+      {
+        "nif": "515941433",
+        "holders": [
+          {
+            "holderId": 6741,
+            "name": "Áliyah Bhikha"
+          }
+        ]
       }
     ]
   }

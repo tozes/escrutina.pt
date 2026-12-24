@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510857043",
   "name": "Freguesia de Santa Maria Maior (Lisboa)",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 227326.21
       },
@@ -84,12 +78,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 223717
       },
@@ -97,7 +85,108 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 12,
+        "totalValueEUR": 155324.8
+      },
+      {
+        "nif": "505065630",
+        "name": "IP Telecom - Serviços de Telecomunicações, SA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 52448
+      },
+      {
+        "nif": "503003808",
+        "name": "Auchan Retail Portugal, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 41434.73
+      },
+      {
+        "nif": "501810285",
+        "name": "El Corte Inglés Grandes Armazéns S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 34280
+      },
+      {
+        "nif": "501559094",
+        "name": "Universidade Nova de Lisboa - Reitoria",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 18641.84
+      },
+      {
+        "nif": "502503661",
+        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 18000
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 11265.22
+      },
+      {
+        "nif": "514452820",
+        "name": "Fundação FEFAL-Fundação Estudos e Form. Aut. Locais",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6850
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
+          {
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -110,62 +199,11 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 12,
-        "totalValueEUR": 155324.8
-      },
-      {
-        "nif": "505065630",
-        "name": "IP Telecom - Serviços de Telecomunicações, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2182,
-            "name": "Gina Maria dos Santos Pimentel"
-          },
-          {
-            "holderId": 12290,
-            "name": "Rui Miguel Alves de Oliveira Coutinho"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 52448
-      },
-      {
-        "nif": "503003808",
-        "name": "Auchan Retail Portugal, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9653,
-            "name": "Rui Miguel Faria de Jesus Fazenda"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 41434.73
-      },
-      {
-        "nif": "501810285",
-        "name": "El Corte Inglés Grandes Armazéns S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 8340,
-            "name": "Tânia Alexandra Martins Liberato"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 34280
+        ]
       },
       {
         "nif": "501559094",
-        "name": "Universidade Nova de Lisboa - Reitoria",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -286,61 +324,73 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18641.84
+        ]
+      },
+      {
+        "nif": "501810285",
+        "holders": [
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 8340,
+            "name": "Tânia Alexandra Martins Liberato"
+          }
+        ]
       },
       {
         "nif": "502503661",
-        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2668,
             "name": "Joana Taveira Almodovar"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18000
+        ]
       },
       {
-        "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
+        "nif": "503003808",
+        "holders": [
           {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
-          },
-          {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
-          },
-          {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
-          },
-          {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
+            "holderId": 9653,
+            "name": "Rui Miguel Faria de Jesus Fazenda"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11265.22
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505065630",
+        "holders": [
+          {
+            "holderId": 2182,
+            "name": "Gina Maria dos Santos Pimentel"
+          },
+          {
+            "holderId": 12290,
+            "name": "Rui Miguel Alves de Oliveira Coutinho"
+          }
+        ]
       },
       {
         "nif": "514452820",
-        "name": "Fundação FEFAL-Fundação Estudos e Form. Aut. Locais",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2554,
             "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
@@ -365,22 +415,7 @@
             "holderId": 7558,
             "name": "Eugénio Manuel de Lima Antunes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6850
-      },
-      {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 0
+        ]
       }
     ]
   }

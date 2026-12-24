@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506865517",
   "name": "Município de Gavião",
   "lifetime": {
@@ -91,12 +91,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 18,
         "totalValueEUR": 3329417.43
       },
@@ -104,12 +98,6 @@
         "nif": "500340030",
         "name": "Damião & Belo, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9601,
-            "name": "Pedro Filipe Ruivo Fernandes"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 677209.93
       },
@@ -117,7 +105,139 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 435000
+      },
+      {
+        "nif": "503899550",
+        "name": "Senpapor - Construções e Obras Públicas, Lda.",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 319949.01
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 8,
+        "totalValueEUR": 186424.5
+      },
+      {
+        "nif": "505839067",
+        "name": "AREANATEJO - AGÊNCIA REGIONAL DE ENERGIA E AMBIENTE DO NORTE ALENTEJANO E TEJO",
+        "tier": "B",
+        "contractCount": 8,
+        "totalValueEUR": 150412.02
+      },
+      {
+        "nif": "502877472",
+        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 143570.16
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 73813.17
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 52305
+      },
+      {
+        "nif": "509295967",
+        "name": "Edubox, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 39030.08
+      },
+      {
+        "nif": "504085840",
+        "name": "A.LOGOS - ASSOCIAÇÃO PARA O DESENVOLVIMENTO DE ASSESSORIA E ENSAIOS TÉCNICOS",
+        "tier": "B",
+        "contractCount": 5,
+        "totalValueEUR": 34165.2
+      },
+      {
+        "nif": "507566343",
+        "name": "Óbidos Criativa, EM",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 25000
+      },
+      {
+        "nif": "505255090",
+        "name": "VALNOR - Valorização e Tratamento de Resíduos Sólidos, SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 21250
+      },
+      {
+        "nif": "510474357",
+        "name": "MOBINTEG - SOLUÇÕES EMPRESARIAIS DE MOBILIDADE, LDA.",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 20550
+      },
+      {
+        "nif": "512106088",
+        "name": "Blue Ocean Medical, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 15660
+      },
+      {
+        "nif": "513606130",
+        "name": "Águas do Vale do Tejo, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8540
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7937.6
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500340030",
+        "holders": [
+          {
+            "holderId": 9601,
+            "name": "Pedro Filipe Ruivo Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -150,28 +270,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 435000
-      },
-      {
-        "nif": "503899550",
-        "name": "Senpapor - Construções e Obras Públicas, Lda.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1113,
-            "name": "Bruno José Marchão Calha"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 319949.01
+        ]
       },
       {
         "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -184,80 +287,29 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 186424.5
-      },
-      {
-        "nif": "505839067",
-        "name": "AREANATEJO - AGÊNCIA REGIONAL DE ENERGIA E AMBIENTE DO NORTE ALENTEJANO E TEJO",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3170,
-            "name": "José Fernando da Silva Pio"
-          }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 150412.02
+        ]
       },
       {
         "nif": "502877472",
-        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8252,
             "name": "João Pedro Cortez de Morais Rodrigues"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 143570.16
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "503899550",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 1113,
+            "name": "Bruno José Marchão Calha"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 73813.17
-      },
-      {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 52305
-      },
-      {
-        "nif": "509295967",
-        "name": "Edubox, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11823,
-            "name": "Sérgio Bruno da Graça Quintaneiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 39030.08
+        ]
       },
       {
         "nif": "504085840",
-        "name": "A.LOGOS - ASSOCIAÇÃO PARA O DESENVOLVIMENTO DE ASSESSORIA E ENSAIOS TÉCNICOS",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2516,
             "name": "Vasco António Mendonça Sequeira Estrela"
@@ -266,32 +318,33 @@
             "holderId": 12062,
             "name": "Pedro José Lopes Pereira"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 34165.2
+        ]
       },
       {
-        "nif": "507566343",
-        "name": "Óbidos Criativa, EM",
-        "tier": "B",
-        "politicians": [
+        "nif": "504475606",
+        "holders": [
           {
-            "holderId": 3900,
-            "name": "Ricardo Miguel Pereira Duque"
+            "holderId": 111,
+            "name": "Maria Madalena Pereira da Silva Castro"
           },
           {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25000
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "505255090",
-        "name": "VALNOR - Valorização e Tratamento de Resíduos Sólidos, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2516,
             "name": "Vasco António Mendonça Sequeira Estrela"
@@ -300,41 +353,60 @@
             "holderId": 3141,
             "name": "Manuel Joaquim Silva Valério"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21250
+        ]
+      },
+      {
+        "nif": "505839067",
+        "holders": [
+          {
+            "holderId": 3170,
+            "name": "José Fernando da Silva Pio"
+          }
+        ]
+      },
+      {
+        "nif": "507566343",
+        "holders": [
+          {
+            "holderId": 3900,
+            "name": "Ricardo Miguel Pereira Duque"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "509295967",
+        "holders": [
+          {
+            "holderId": 11823,
+            "name": "Sérgio Bruno da Graça Quintaneiro"
+          }
+        ]
       },
       {
         "nif": "510474357",
-        "name": "MOBINTEG - SOLUÇÕES EMPRESARIAIS DE MOBILIDADE, LDA.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5637,
             "name": "Cláudia Sofia Gomes Monteiro de Aguiar"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 20550
+        ]
       },
       {
         "nif": "512106088",
-        "name": "Blue Ocean Medical, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8878,
             "name": "Luís Mendes Cabral"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 15660
+        ]
       },
       {
         "nif": "513606130",
-        "name": "Águas do Vale do Tejo, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3174,
             "name": "Carlos Manuel Martins Condesso"
@@ -347,26 +419,7 @@
             "holderId": 8199,
             "name": "José Manuel Leitão Sardinha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8540
-      },
-      {
-        "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 111,
-            "name": "Maria Madalena Pereira da Silva Castro"
-          },
-          {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7937.6
+        ]
       }
     ]
   }

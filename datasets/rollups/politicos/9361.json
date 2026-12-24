@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9361,
   "name": "Gonçalo Filipe Piteira Simões",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9361/declaracoes",
@@ -44,49 +44,23 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 210394,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 112894,
-        "distinctBuyers": 3,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 210394,
         "byYear": [
           [
             2012,
-            1,
-            12894
+            1
           ],
           [
             2018,
-            1,
-            100000
+            1
           ],
           [
             2026,
-            1,
-            97500
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "500452590",
-      "displayName": "Universidade de Évora",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9305,
-          "ongoing": false,
-          "declaredRole": "Professor Assistente Convidado",
-          "declaredStartDate": "2019-09-16T14:13:00Z",
-          "declaredEndDate": "2024-02-29T15:14:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "501685448",
@@ -105,12 +79,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "500452590",
+      "displayName": "Universidade de Évora",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9305,
+          "ongoing": false,
+          "declaredRole": "Professor Assistente Convidado",
+          "declaredStartDate": "2019-09-16T14:13:00Z",
+          "declaredEndDate": "2024-02-29T15:14:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 210394
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505993082",
   "name": "Vimágua - Empresa de Água e Saneamento de Guimarães e Vizela, EIM, SA",
   "lifetime": {
@@ -86,12 +86,6 @@
         "nif": "508979404",
         "name": "RESIFLUXO, LDA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9671,
-            "name": "Joaquim Adriano Neves Carvalho"
-          }
-        ],
         "contractCount": 15,
         "totalValueEUR": 488976
       },
@@ -99,12 +93,6 @@
         "nif": "503075736",
         "name": "A2O - Água, Ambiente e Organização, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12222,
-            "name": "Joana da Costa Baptista Gomes Barrocas"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 397443.5
       },
@@ -112,12 +100,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 388229.29
       },
@@ -125,12 +107,6 @@
         "nif": "501489126",
         "name": "Domingos da Silva teixeira, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5371,
-            "name": "João Diogo da Silva Semedo"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 385470.73
       },
@@ -138,12 +114,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 126382.97
       },
@@ -151,20 +121,6 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8784,
-            "name": "Mariana Campos Carvalho Coelho"
-          },
-          {
-            "holderId": 9270,
-            "name": "Bruno Manuel Curto Marques"
-          },
-          {
-            "holderId": 12184,
-            "name": "Carla Cristina Martins de Sá Pereira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 89370
       },
@@ -172,7 +128,28 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 30555
+      },
+      {
+        "nif": "510013635",
+        "name": "Citidy Bus, S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 5350
+      },
+      {
+        "nif": "503888460",
+        "name": "Tabique - Engenharia, Lda.",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 4785
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -197,35 +174,87 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 30555
+        ]
       },
       {
-        "nif": "510013635",
-        "name": "Citidy Bus, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 9278,
-            "name": "Álvaro Fernando Monteiro Pereira"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 5350
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
+          {
+            "holderId": 8784,
+            "name": "Mariana Campos Carvalho Coelho"
+          },
+          {
+            "holderId": 9270,
+            "name": "Bruno Manuel Curto Marques"
+          },
+          {
+            "holderId": 12184,
+            "name": "Carla Cristina Martins de Sá Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "501489126",
+        "holders": [
+          {
+            "holderId": 5371,
+            "name": "João Diogo da Silva Semedo"
+          }
+        ]
+      },
+      {
+        "nif": "503075736",
+        "holders": [
+          {
+            "holderId": 12222,
+            "name": "Joana da Costa Baptista Gomes Barrocas"
+          }
+        ]
       },
       {
         "nif": "503888460",
-        "name": "Tabique - Engenharia, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12072,
             "name": "Fernando Manuel de Almeida Santos"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 4785
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508979404",
+        "holders": [
+          {
+            "holderId": 9671,
+            "name": "Joaquim Adriano Neves Carvalho"
+          }
+        ]
+      },
+      {
+        "nif": "510013635",
+        "holders": [
+          {
+            "holderId": 9278,
+            "name": "Álvaro Fernando Monteiro Pereira"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504899651",
   "name": "Gondhumanis - Educação e Formação, Lda",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "980420636",
         "name": "ZURICH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 42389.21
       },
@@ -84,20 +78,6 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 26725.92
       },
@@ -105,7 +85,42 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 17,
+        "totalValueEUR": 16968.75
+      },
+      {
+        "nif": "503431397",
+        "name": "Acciona Facilty Services S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12330.72
+      },
+      {
+        "nif": "507846044",
+        "name": "SU Eletricidade, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9900
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2797.2
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1290
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -126,62 +141,37 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 17,
-        "totalValueEUR": 16968.75
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
       },
       {
         "nif": "503431397",
-        "name": "Acciona Facilty Services S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9304,
             "name": "Diogo Domingues Louro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12330.72
-      },
-      {
-        "nif": "507846044",
-        "name": "SU Eletricidade, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 841,
-            "name": "Luís Manuel Prata Bernardo"
-          },
-          {
-            "holderId": 1742,
-            "name": "Maria Gracinda Lourenço Marçal"
-          },
-          {
-            "holderId": 5640,
-            "name": "Jorge Manuel de Almeida Campino"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9900
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2797.2
+        ]
       },
       {
         "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -194,9 +184,42 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1290
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507846044",
+        "holders": [
+          {
+            "holderId": 841,
+            "name": "Luís Manuel Prata Bernardo"
+          },
+          {
+            "holderId": 1742,
+            "name": "Maria Gracinda Lourenço Marçal"
+          },
+          {
+            "holderId": 5640,
+            "name": "Jorge Manuel de Almeida Campino"
+          }
+        ]
+      },
+      {
+        "nif": "980420636",
+        "holders": [
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          }
+        ]
       }
     ]
   }

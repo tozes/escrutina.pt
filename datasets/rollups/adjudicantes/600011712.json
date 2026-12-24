@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600011712",
   "name": "Polícia Judiciária",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 37,
         "totalValueEUR": 15588082.58
       },
@@ -89,12 +83,6 @@
         "nif": "501489126",
         "name": "Domingos da Silva teixeira, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5371,
-            "name": "João Diogo da Silva Semedo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 5864651.11
       },
@@ -102,12 +90,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 1361117.63
       },
@@ -115,12 +97,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 1206180
       },
@@ -128,12 +104,6 @@
         "nif": "501469460",
         "name": "MDS - Corretor de Seguros, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 722044.07
       },
@@ -141,7 +111,137 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 564280.68
+      },
+      {
+        "nif": "502877472",
+        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 127946
+      },
+      {
+        "nif": "505002892",
+        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 121240
+      },
+      {
+        "nif": "510342191",
+        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 117200
+      },
+      {
+        "nif": "507857542",
+        "name": "Goldenergy - Comercializadora de Energia SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 104123.82
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 69690.18
+      },
+      {
+        "nif": "504547593",
+        "name": "INESC ID - Instituto de Engenharia de Sistemas e Computadores, Investigação e Desenvolvimento em Lisboa",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 67000
+      },
+      {
+        "nif": "500069514",
+        "name": "Companhia de Seguros Allianz Portugal, S.A",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 40984.24
+      },
+      {
+        "nif": "516480430",
+        "name": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 28600
+      },
+      {
+        "nif": "507347447",
+        "name": "SPJ BUSINESS TECHNOLOGY, LDA.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 26901.16
+      },
+      {
+        "nif": "501510184",
+        "name": "ISCTE - Instituto Universitário de Lisboa",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 25911.1
+      },
+      {
+        "nif": "501082522",
+        "name": "Universidade Católica Portuguesa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12000
+      },
+      {
+        "nif": "505065630",
+        "name": "IP Telecom - Serviços de Telecomunicações, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 11772
+      },
+      {
+        "nif": "509479600",
+        "name": "Valorsul - Valorização e Tratamento de Residuos Solidos das Regiões de Lisboa e do Oeste, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 11475
+      },
+      {
+        "nif": "508440246",
+        "name": "CSPSaúde,",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 10150.24
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          },
+          {
+            "holderId": 2425,
+            "name": "Manuel Lima Soares"
+          },
+          {
+            "holderId": 10478,
+            "name": "Luís Miguel Gonçalves da Paixão"
+          }
+        ]
+      },
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -166,67 +266,20 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 564280.68
+        ]
       },
       {
-        "nif": "502877472",
-        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 127946
-      },
-      {
-        "nif": "505002892",
-        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5684,
-            "name": "Alberto Manuel Rodrigues da Silva"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 121240
-      },
-      {
-        "nif": "510342191",
-        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 117200
-      },
-      {
-        "nif": "507857542",
-        "name": "Goldenergy - Comercializadora de Energia SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 104123.82
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -259,220 +312,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 69690.18
-      },
-      {
-        "nif": "504547593",
-        "name": "INESC ID - Instituto de Engenharia de Sistemas e Computadores, Investigação e Desenvolvimento em Lisboa",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4361,
-            "name": "Arlindo Manuel Limede de Oliveira"
-          },
-          {
-            "holderId": 5675,
-            "name": "Ana Maria Severino de Almeida e Paiva"
-          },
-          {
-            "holderId": 5684,
-            "name": "Alberto Manuel Rodrigues da Silva"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 67000
-      },
-      {
-        "nif": "500069514",
-        "name": "Companhia de Seguros Allianz Portugal, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          },
-          {
-            "holderId": 2425,
-            "name": "Manuel Lima Soares"
-          },
-          {
-            "holderId": 10478,
-            "name": "Luís Miguel Gonçalves da Paixão"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 40984.24
-      },
-      {
-        "nif": "516480430",
-        "name": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1050,
-            "name": "Mário Manuel Leal Monteiro"
-          },
-          {
-            "holderId": 1052,
-            "name": "Filipe Jorge Dores Lopes Alves"
-          },
-          {
-            "holderId": 1055,
-            "name": "Joaquim Fernando Ribeiro Muxagata"
-          },
-          {
-            "holderId": 1342,
-            "name": "João Manuel Domingos da Silva Rolo"
-          },
-          {
-            "holderId": 1345,
-            "name": "Tiago Luís Dias Joanaz de Melo"
-          },
-          {
-            "holderId": 1909,
-            "name": "Maria Luísa Alves da Silva Neto Teixeira Botelho"
-          },
-          {
-            "holderId": 4854,
-            "name": "Ana Isabel de Bettencourt Furtado Roçadas Ramalho de Matos Almeida"
-          },
-          {
-            "holderId": 6448,
-            "name": "Paulo Jorge Nogueira da Costa"
-          },
-          {
-            "holderId": 7220,
-            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
-          },
-          {
-            "holderId": 8260,
-            "name": "António Pedro da Fonseca Delicado"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 28600
-      },
-      {
-        "nif": "507347447",
-        "name": "SPJ BUSINESS TECHNOLOGY, LDA.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 26901.16
-      },
-      {
-        "nif": "501510184",
-        "name": "ISCTE - Instituto Universitário de Lisboa",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2154,
-            "name": "Rui Pedro Soares Ferreira"
-          },
-          {
-            "holderId": 2159,
-            "name": "José Miguel Morais de Azevedo Rodrigues"
-          },
-          {
-            "holderId": 4370,
-            "name": "Maria João Martins Ferreira Major"
-          },
-          {
-            "holderId": 4857,
-            "name": "António Bob Moura Santos"
-          },
-          {
-            "holderId": 4966,
-            "name": "Maria Helena Chaves Carreiras"
-          },
-          {
-            "holderId": 4990,
-            "name": "Pedro Adão e Silva Cardoso Pereira"
-          },
-          {
-            "holderId": 5092,
-            "name": "Eunice Isabel do Nascimento Carrapiço"
-          },
-          {
-            "holderId": 5147,
-            "name": "Maria de Fátima de Jesus Fonseca"
-          },
-          {
-            "holderId": 5169,
-            "name": "Mariana Rodrigues Mortágua"
-          },
-          {
-            "holderId": 5176,
-            "name": "Miguel Filipe Pardal Cabrita"
-          },
-          {
-            "holderId": 5264,
-            "name": "Diogo Feijóo Leão Campos Rodrigues"
-          },
-          {
-            "holderId": 5668,
-            "name": "Ana Isabel Marques Xavier"
-          },
-          {
-            "holderId": 6095,
-            "name": "Duarte Nuno Fernandes Lopes"
-          },
-          {
-            "holderId": 6465,
-            "name": "Lia Andreia Cristóvão Ferreira"
-          },
-          {
-            "holderId": 6791,
-            "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
-          },
-          {
-            "holderId": 7224,
-            "name": "António Miguel Pinto de Oliveira Gomes Rua"
-          },
-          {
-            "holderId": 7381,
-            "name": "Pedro Nogueira Serrasqueiro"
-          },
-          {
-            "holderId": 7848,
-            "name": "David Alexandre Correia Ferraz"
-          },
-          {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 8335,
-            "name": "Daniel Alexandre Teixeira Salgueiro da Silva"
-          },
-          {
-            "holderId": 12703,
-            "name": "Nuno Caetano Lopes de Barros Poiares"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 25911.1
+        ]
       },
       {
         "nif": "501082522",
-        "name": "Universidade Católica Portuguesa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -657,15 +501,171 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
+      },
+      {
+        "nif": "501489126",
+        "holders": [
+          {
+            "holderId": 5371,
+            "name": "João Diogo da Silva Semedo"
+          }
+        ]
+      },
+      {
+        "nif": "501510184",
+        "holders": [
+          {
+            "holderId": 2154,
+            "name": "Rui Pedro Soares Ferreira"
+          },
+          {
+            "holderId": 2159,
+            "name": "José Miguel Morais de Azevedo Rodrigues"
+          },
+          {
+            "holderId": 4370,
+            "name": "Maria João Martins Ferreira Major"
+          },
+          {
+            "holderId": 4857,
+            "name": "António Bob Moura Santos"
+          },
+          {
+            "holderId": 4966,
+            "name": "Maria Helena Chaves Carreiras"
+          },
+          {
+            "holderId": 4990,
+            "name": "Pedro Adão e Silva Cardoso Pereira"
+          },
+          {
+            "holderId": 5092,
+            "name": "Eunice Isabel do Nascimento Carrapiço"
+          },
+          {
+            "holderId": 5147,
+            "name": "Maria de Fátima de Jesus Fonseca"
+          },
+          {
+            "holderId": 5169,
+            "name": "Mariana Rodrigues Mortágua"
+          },
+          {
+            "holderId": 5176,
+            "name": "Miguel Filipe Pardal Cabrita"
+          },
+          {
+            "holderId": 5264,
+            "name": "Diogo Feijóo Leão Campos Rodrigues"
+          },
+          {
+            "holderId": 5668,
+            "name": "Ana Isabel Marques Xavier"
+          },
+          {
+            "holderId": 6095,
+            "name": "Duarte Nuno Fernandes Lopes"
+          },
+          {
+            "holderId": 6465,
+            "name": "Lia Andreia Cristóvão Ferreira"
+          },
+          {
+            "holderId": 6791,
+            "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
+          },
+          {
+            "holderId": 7224,
+            "name": "António Miguel Pinto de Oliveira Gomes Rua"
+          },
+          {
+            "holderId": 7381,
+            "name": "Pedro Nogueira Serrasqueiro"
+          },
+          {
+            "holderId": 7848,
+            "name": "David Alexandre Correia Ferraz"
+          },
+          {
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
+          },
+          {
+            "holderId": 8335,
+            "name": "Daniel Alexandre Teixeira Salgueiro da Silva"
+          },
+          {
+            "holderId": 12703,
+            "name": "Nuno Caetano Lopes de Barros Poiares"
+          }
+        ]
+      },
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504547593",
+        "holders": [
+          {
+            "holderId": 4361,
+            "name": "Arlindo Manuel Limede de Oliveira"
+          },
+          {
+            "holderId": 5675,
+            "name": "Ana Maria Severino de Almeida e Paiva"
+          },
+          {
+            "holderId": 5684,
+            "name": "Alberto Manuel Rodrigues da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505002892",
+        "holders": [
+          {
+            "holderId": 5684,
+            "name": "Alberto Manuel Rodrigues da Silva"
+          }
+        ]
       },
       {
         "nif": "505065630",
-        "name": "IP Telecom - Serviços de Telecomunicações, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2182,
             "name": "Gina Maria dos Santos Pimentel"
@@ -674,15 +674,38 @@
             "holderId": 12290,
             "name": "Rui Miguel Alves de Oliveira Coutinho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11772
+        ]
+      },
+      {
+        "nif": "507347447",
+        "holders": [
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "508440246",
+        "holders": [
+          {
+            "holderId": 9703,
+            "name": "José Miguel de Vasconcelos Aguiar Soares"
+          }
+        ]
       },
       {
         "nif": "509479600",
-        "name": "Valorsul - Valorização e Tratamento de Residuos Solidos das Regiões de Lisboa e do Oeste, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 606,
             "name": "Pedro Manuel Amaro Martins Vaz"
@@ -703,22 +726,61 @@
             "holderId": 10633,
             "name": "Tiago Artur Damas de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11475
+        ]
       },
       {
-        "nif": "508440246",
-        "name": "CSPSaúde,",
-        "tier": "B",
-        "politicians": [
+        "nif": "510342191",
+        "holders": [
           {
-            "holderId": 9703,
-            "name": "José Miguel de Vasconcelos Aguiar Soares"
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 10150.24
+        ]
+      },
+      {
+        "nif": "516480430",
+        "holders": [
+          {
+            "holderId": 1050,
+            "name": "Mário Manuel Leal Monteiro"
+          },
+          {
+            "holderId": 1052,
+            "name": "Filipe Jorge Dores Lopes Alves"
+          },
+          {
+            "holderId": 1055,
+            "name": "Joaquim Fernando Ribeiro Muxagata"
+          },
+          {
+            "holderId": 1342,
+            "name": "João Manuel Domingos da Silva Rolo"
+          },
+          {
+            "holderId": 1345,
+            "name": "Tiago Luís Dias Joanaz de Melo"
+          },
+          {
+            "holderId": 1909,
+            "name": "Maria Luísa Alves da Silva Neto Teixeira Botelho"
+          },
+          {
+            "holderId": 4854,
+            "name": "Ana Isabel de Bettencourt Furtado Roçadas Ramalho de Matos Almeida"
+          },
+          {
+            "holderId": 6448,
+            "name": "Paulo Jorge Nogueira da Costa"
+          },
+          {
+            "holderId": 7220,
+            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
+          },
+          {
+            "holderId": 8260,
+            "name": "António Pedro da Fonseca Delicado"
+          }
+        ]
       }
     ]
   }

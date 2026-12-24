@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600084175",
   "name": "Agrupamento de Escolas Gil Eanes, Lagos",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "503199699",
         "name": "Panicongelados - Massas Congeladas S.A",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11323,
-            "name": "Sílvio Manuel Pedrosa Cabecinhas"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 24711.98
       },
@@ -49,12 +43,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 19813.44
       },
@@ -62,7 +50,14 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 118.84
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -95,9 +90,25 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 118.84
+        ]
+      },
+      {
+        "nif": "503199699",
+        "holders": [
+          {
+            "holderId": 11323,
+            "name": "Sílvio Manuel Pedrosa Cabecinhas"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

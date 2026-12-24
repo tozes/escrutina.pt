@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5355,
   "name": "João Miguel Maçarico Nicolau",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5355/declaracoes",
@@ -78,86 +78,53 @@
       "tier": "B",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 42828.58,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 24672.28,
-        "distinctBuyers": 1,
         "firstYear": 2015,
         "lastYear": 2019,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 42828.58,
         "byYear": [
           [
             2015,
-            1,
-            7928.88
+            1
           ],
           [
             2016,
-            1,
-            8371.7
+            1
           ],
           [
             2017,
-            1,
-            8371.7
+            1
           ],
           [
             2018,
-            1,
-            8130.87
+            1
           ],
           [
             2019,
-            2,
-            10025.43
+            2
           ]
         ]
       }
     },
     {
-      "nif": "501312188",
-      "displayName": "Partido Socialista",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10635,
-          "ongoing": true,
-          "declaredRole": "Membro da Comissão Nacional",
-          "declaredStartDate": "2021-08-28T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2398,
-          "ongoing": true,
-          "declaredRole": "Membro da Comissão Nacional",
-          "declaredStartDate": "2021-08-28T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "501349545",
-      "displayName": "EXIDE TECHNOLOGIES RECYCLING II",
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
       "links": [
         {
           "kind": "activity",
           "declarationId": 10635,
           "ongoing": false,
-          "declaredRole": "EHS & Quality",
-          "declaredStartDate": "2024-03-31T23:00:00Z",
-          "declaredEndDate": "2025-11-28T12:07:00Z",
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declaredEndDate": "2024-03-26T00:00:00Z",
           "declarationYear": 2025
         },
         {
           "kind": "activity",
           "declarationId": 2398,
-          "ongoing": true,
-          "declaredRole": "EHS & Quality",
-          "declaredStartDate": "2024-03-31T23:00:00Z",
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declaredEndDate": "2024-03-26T00:00:00Z",
           "declarationYear": 2024
         }
       ],
@@ -189,26 +156,48 @@
       "exposure": null
     },
     {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
+      "nif": "501349545",
+      "displayName": "EXIDE TECHNOLOGIES RECYCLING II",
       "links": [
         {
           "kind": "activity",
           "declarationId": 10635,
           "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declaredEndDate": "2024-03-26T00:00:00Z",
+          "declaredRole": "EHS & Quality",
+          "declaredStartDate": "2024-03-31T23:00:00Z",
+          "declaredEndDate": "2025-11-28T12:07:00Z",
           "declarationYear": 2025
         },
         {
           "kind": "activity",
           "declarationId": 2398,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declaredEndDate": "2024-03-26T00:00:00Z",
+          "ongoing": true,
+          "declaredRole": "EHS & Quality",
+          "declaredStartDate": "2024-03-31T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "501312188",
+      "displayName": "Partido Socialista",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10635,
+          "ongoing": true,
+          "declaredRole": "Membro da Comissão Nacional",
+          "declaredStartDate": "2021-08-28T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2398,
+          "ongoing": true,
+          "declaredRole": "Membro da Comissão Nacional",
+          "declaredStartDate": "2021-08-28T23:00:00Z",
           "declarationYear": 2024
         }
       ],
@@ -216,10 +205,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 42828.58
+    "companiesWithContracts": 1
   }
 }

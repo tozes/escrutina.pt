@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5135,
   "name": "Alexandre Tiedtke Quintanilha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5135/declaracoes",
@@ -36,79 +36,60 @@
       "tier": "B",
       "exposure": {
         "contractCount": 345,
-        "totalValueEUR": 28742848.52,
-        "ajusteDiretoCount": 217,
-        "ajusteDiretoValueEUR": 10873602.89,
-        "distinctBuyers": 164,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 190,
-        "duringLinkValueEUR": 12226799.2,
         "byYear": [
           [
             2014,
-            2,
-            5921
+            2
           ],
           [
             2015,
-            1,
-            240
+            1
           ],
           [
             2016,
-            1,
-            470785
+            1
           ],
           [
             2017,
-            21,
-            1742522.84
+            21
           ],
           [
             2018,
-            35,
-            1151854.23
+            35
           ],
           [
             2019,
-            25,
-            1203785.15
+            25
           ],
           [
             2020,
-            27,
-            2668669.98
+            27
           ],
           [
             2021,
-            31,
-            2517448.67
+            31
           ],
           [
             2022,
-            25,
-            1480097.95
+            25
           ],
           [
             2023,
-            28,
-            1211314.38
+            28
           ],
           [
             2024,
-            33,
-            1395849.17
+            33
           ],
           [
             2025,
-            60,
-            7958148.13
+            60
           ],
           [
             2026,
-            56,
-            6936212.02
+            56
           ]
         ]
       }
@@ -131,59 +112,31 @@
       "tier": "B",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 86679.61,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 86679.61,
-        "distinctBuyers": 2,
         "firstYear": 2012,
         "lastYear": 2017,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 59759.61,
         "byYear": [
           [
             2012,
-            1,
-            8280
+            1
           ],
           [
             2013,
-            1,
-            8640
+            1
           ],
           [
             2014,
-            1,
-            10000
+            1
           ],
           [
             2015,
-            1,
-            13996.65
+            1
           ],
           [
             2017,
-            1,
-            45762.96
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "191585440",
-      "displayName": "Autarquias",
-      "links": [
-        {
-          "kind": "other_activity",
-          "declarationId": 2308,
-          "ongoing": false,
-          "declaredRole": "Criação Literária",
-          "declaredStartDate": "2023-01-01T15:11:00Z",
-          "declaredEndDate": "2023-12-31T15:11:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -211,12 +164,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "191585440",
+      "displayName": "Autarquias",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 2308,
+          "ongoing": false,
+          "declaredRole": "Criação Literária",
+          "declaredStartDate": "2023-01-01T15:11:00Z",
+          "declaredEndDate": "2023-12-31T15:11:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 28829528.13
+    "companiesWithContracts": 2
   }
 }

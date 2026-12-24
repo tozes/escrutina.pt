@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672000636",
   "name": "Escola Secundária Manuel de Arriaga, Horta",
   "lifetime": {
@@ -36,7 +36,14 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 1034045.63
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -45,9 +52,7 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 1034045.63
+        ]
       }
     ]
   }

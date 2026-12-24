@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500100527",
   "name": "ESTALEIROS NAVAIS DE VIANA DO CASTELO",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "501385932",
         "name": "BANCO ESPIRITO SANTO DE INVESTIMENTO, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3211,
-            "name": "José Manuel Silva Rocha"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 149999
       },
@@ -54,12 +48,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 142178.2
       },
@@ -67,7 +55,48 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 40000
+      },
+      {
+        "nif": "503095303",
+        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501385932",
+        "holders": [
+          {
+            "holderId": 3211,
+            "name": "José Manuel Silva Rocha"
+          }
+        ]
+      },
+      {
+        "nif": "503095303",
+        "holders": [
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -76,22 +105,7 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 40000
-      },
-      {
-        "nif": "503095303",
-        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000
+        ]
       }
     ]
   }

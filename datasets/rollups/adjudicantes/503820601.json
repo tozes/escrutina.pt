@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503820601",
   "name": "Kerigma - Instituto de Inovação e Desenvolvimento Social de Barcelos",
   "lifetime": {
@@ -41,7 +41,28 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 23716.01
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 14613.24
+      },
+      {
+        "nif": "502133570",
+        "name": "Publicelos - Publicidade de Barcelos, Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 11400
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -54,15 +75,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 23716.01
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -75,22 +92,16 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 14613.24
+        ]
       },
       {
         "nif": "502133570",
-        "name": "Publicelos - Publicidade de Barcelos, Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7329,
             "name": "José Gomes dos Santos Novais"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11400
+        ]
       }
     ]
   }

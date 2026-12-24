@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502973544",
   "name": "Dolmen - Desenvolvimento Local e Regional, CRL",
   "lifetime": {
@@ -31,20 +31,6 @@
         "nif": "503761877",
         "name": "Instituto Politécnico de Viana do Castelo",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 346,
-            "name": "David Paulo Torres Macário"
-          },
-          {
-            "holderId": 5110,
-            "name": "Jorge Manuel Salgueiro Mendes"
-          },
-          {
-            "holderId": 10466,
-            "name": "Álvaro José da Silva"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 47319
       },
@@ -52,12 +38,6 @@
         "nif": "502723157",
         "name": "Associação para o Museu dos Transportes e Comunicações",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5776,
-            "name": "Ana Catarina da Rocha Araújo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 10800
       },
@@ -65,7 +45,14 @@
         "nif": "501345361",
         "name": "Universidade de Trás-os-Montes e Alto Douro",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9570
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501345361",
+        "holders": [
           {
             "holderId": 3707,
             "name": "Emídio Ferreira dos Santos Gomes"
@@ -102,9 +89,33 @@
             "holderId": 12517,
             "name": "João Manuel Pereira Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9570
+        ]
+      },
+      {
+        "nif": "502723157",
+        "holders": [
+          {
+            "holderId": 5776,
+            "name": "Ana Catarina da Rocha Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "503761877",
+        "holders": [
+          {
+            "holderId": 346,
+            "name": "David Paulo Torres Macário"
+          },
+          {
+            "holderId": 5110,
+            "name": "Jorge Manuel Salgueiro Mendes"
+          },
+          {
+            "holderId": 10466,
+            "name": "Álvaro José da Silva"
+          }
+        ]
       }
     ]
   }

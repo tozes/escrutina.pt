@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12260,
   "name": "Mário Raúl Santiago do Céu",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12260/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "197024955",
-      "displayName": "Empresário em Nome Individual",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14185,
-          "ongoing": true,
-          "declaredRole": "Empresário em Nome Individual – atividade agrícola",
-          "declaredStartDate": "2014-04-02T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "503791814",
       "displayName": "100% TT - Núcleo de Cicloturismo de Alpiarça",
       "links": [
@@ -49,12 +33,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "197024955",
+      "displayName": "Empresário em Nome Individual",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14185,
+          "ongoing": true,
+          "declaredRole": "Empresário em Nome Individual – atividade agrícola",
+          "declaredStartDate": "2014-04-02T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

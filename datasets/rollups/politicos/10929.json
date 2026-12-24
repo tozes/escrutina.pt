@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10929,
   "name": "Hélder Manuel Faria Martins",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10929/declaracoes",
@@ -52,19 +52,12 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 10000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 10000,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            1,
-            10000
+            1
           ]
         ]
       }
@@ -78,7 +71,6 @@
           "declarationId": 13607,
           "ongoing": true,
           "declaredSharePercent": 0.26,
-          "declaredSocialValueEUR": 130000,
           "declarationYear": 2026
         },
         {
@@ -86,7 +78,6 @@
           "declarationId": 13117,
           "ongoing": true,
           "declaredSharePercent": 0.26,
-          "declaredSocialValueEUR": 130000,
           "declarationYear": 2026
         }
       ],
@@ -94,10 +85,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 10000
+    "companiesWithContracts": 1
   }
 }

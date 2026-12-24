@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "671001264",
   "name": "Escola Básica com Pré-Escolar de Santo António e Curral das Freiras",
   "lifetime": {
@@ -81,7 +81,42 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 8,
+        "totalValueEUR": 1312503.15
+      },
+      {
+        "nif": "511026340",
+        "name": "Horários do Funchal - Transportes Públicos, SA",
+        "tier": "B",
+        "contractCount": 10,
+        "totalValueEUR": 663280.39
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 9,
+        "totalValueEUR": 78327.65
+      },
+      {
+        "nif": "511007116",
+        "name": "TIIM - TRANSPORTES INTEGRADOS E INTERMODAIS DA MADEIRA, S.A.",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 37071.3
+      },
+      {
+        "nif": "511254334",
+        "name": "GestLíder Lda",
+        "tier": "A",
+        "contractCount": 3,
+        "totalValueEUR": 25960.35
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -90,49 +125,20 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 1312503.15
-      },
-      {
-        "nif": "511026340",
-        "name": "Horários do Funchal - Transportes Públicos, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 599,
-            "name": "Ricardo Nuno Pestana Abreu"
-          },
-          {
-            "holderId": 1259,
-            "name": "Alejandro Marcelino Gonçalves Gonçalves"
-          },
-          {
-            "holderId": 1263,
-            "name": "Susana Maria Florença Pinto Correia"
-          }
-        ],
-        "contractCount": 10,
-        "totalValueEUR": 663280.39
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 78327.65
+        ]
       },
       {
         "nif": "511007116",
-        "name": "TIIM - TRANSPORTES INTEGRADOS E INTERMODAIS DA MADEIRA, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 598,
             "name": "Duarte Leovigildo de Faria Sousa"
@@ -149,22 +155,33 @@
             "holderId": 10991,
             "name": "Bruno Desidério Pinto Correia de Sousa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 37071.3
+        ]
+      },
+      {
+        "nif": "511026340",
+        "holders": [
+          {
+            "holderId": 599,
+            "name": "Ricardo Nuno Pestana Abreu"
+          },
+          {
+            "holderId": 1259,
+            "name": "Alejandro Marcelino Gonçalves Gonçalves"
+          },
+          {
+            "holderId": 1263,
+            "name": "Susana Maria Florença Pinto Correia"
+          }
+        ]
       },
       {
         "nif": "511254334",
-        "name": "GestLíder Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5432,
             "name": "Maria Cristina Andrade Pedra Costa"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 25960.35
+        ]
       }
     ]
   }

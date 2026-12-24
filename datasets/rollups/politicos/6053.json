@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6053,
   "name": "Carla Maria Gomes Barros",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6053/declaracoes",
@@ -114,82 +114,27 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 21724.27,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 21724.27,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            3,
-            4835.35
+            3
           ],
           [
             2015,
-            1,
-            6267.68
+            1
           ],
           [
             2016,
-            1,
-            4476.31
+            1
           ],
           [
             2017,
-            1,
-            6144.93
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "517713233",
-      "displayName": "CCDR-NORTE, I.P",
-      "canonicalName": "Comissão de Coordenação e Desenvolvimento Regional do Norte, IP",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9712,
-          "ongoing": false,
-          "declaredRole": "Coordenadora Centro/Programa Qualifica AP - PRR",
-          "declaredStartDate": "2022-04-17T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6661,
-          "ongoing": false,
-          "declaredRole": "Coordenadora Centro/Programa Qualifica AP - PRR",
-          "declaredStartDate": "2022-04-17T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4759,
-          "ongoing": false,
-          "declaredRole": "Coordenadora Centro/Programa Qualifica AP - PRR",
-          "declaredStartDate": "2022-04-17T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2926,
-          "ongoing": false,
-          "declaredRole": "Coordenadora Centro/Programa Qualifica AP - PRR",
-          "declaredStartDate": "2022-04-18T08:26:00Z",
-          "declaredEndDate": "2024-03-25T09:26:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -285,12 +230,55 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "517713233",
+      "displayName": "CCDR-NORTE, I.P",
+      "canonicalName": "Comissão de Coordenação e Desenvolvimento Regional do Norte, IP",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9712,
+          "ongoing": false,
+          "declaredRole": "Coordenadora Centro/Programa Qualifica AP - PRR",
+          "declaredStartDate": "2022-04-17T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6661,
+          "ongoing": false,
+          "declaredRole": "Coordenadora Centro/Programa Qualifica AP - PRR",
+          "declaredStartDate": "2022-04-17T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4759,
+          "ongoing": false,
+          "declaredRole": "Coordenadora Centro/Programa Qualifica AP - PRR",
+          "declaredStartDate": "2022-04-17T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2926,
+          "ongoing": false,
+          "declaredRole": "Coordenadora Centro/Programa Qualifica AP - PRR",
+          "declaredStartDate": "2022-04-18T08:26:00Z",
+          "declaredEndDate": "2024-03-25T09:26:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 21724.27
+    "companiesWithContracts": 1
   }
 }

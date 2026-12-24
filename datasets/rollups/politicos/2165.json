@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2165,
   "name": "Luís David Trindade de Moreira Testa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2165/declaracoes",
@@ -61,7 +61,6 @@
           "declarationId": 14650,
           "ongoing": true,
           "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 1875000,
           "declarationYear": 2026
         },
         {
@@ -69,7 +68,6 @@
           "declarationId": 14256,
           "ongoing": true,
           "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 1875000,
           "declarationYear": 2026
         },
         {
@@ -77,63 +75,21 @@
           "declarationId": 6847,
           "ongoing": true,
           "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 1875000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 297193.19,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 13414.63,
-        "distinctBuyers": 3,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 297193.19,
         "byYear": [
           [
             2026,
-            3,
-            297193.19
+            3
           ]
         ]
       }
-    },
-    {
-      "nif": "501143718",
-      "displayName": "Município de Portalegre",
-      "canonicalName": "Município de Portalegre",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14650,
-          "ongoing": true,
-          "declaredRole": "Vereador sem regime de permanência",
-          "declaredStartDate": "2021-10-07T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14256,
-          "ongoing": false,
-          "declaredRole": "Vereador sem regime de permanência",
-          "declaredStartDate": "2021-10-07T23:00:00Z",
-          "declaredEndDate": "2025-10-29T14:20:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6847,
-          "ongoing": true,
-          "declaredRole": "Vereador sem regime de permanência",
-          "declaredStartDate": "2021-10-07T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "504510436",
@@ -152,7 +108,6 @@
           "declarationId": 14650,
           "ongoing": true,
           "declaredSharePercent": 0.0002,
-          "declaredSocialValueEUR": 84830,
           "declarationYear": 2026
         },
         {
@@ -168,7 +123,6 @@
           "declarationId": 14256,
           "ongoing": true,
           "declaredSharePercent": 0.0002,
-          "declaredSocialValueEUR": 84830,
           "declarationYear": 2026
         },
         {
@@ -184,7 +138,6 @@
           "declarationId": 6847,
           "ongoing": true,
           "declaredSharePercent": 0.0002,
-          "declaredSocialValueEUR": 84830,
           "declarationYear": 2025
         }
       ],
@@ -232,7 +185,6 @@
           "declarationId": 14650,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 50000,
           "declarationYear": 2026
         },
         {
@@ -240,7 +192,6 @@
           "declarationId": 14256,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 50000,
           "declarationYear": 2026
         },
         {
@@ -248,18 +199,49 @@
           "declarationId": 6847,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 50000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "501143718",
+      "displayName": "Município de Portalegre",
+      "canonicalName": "Município de Portalegre",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14650,
+          "ongoing": true,
+          "declaredRole": "Vereador sem regime de permanência",
+          "declaredStartDate": "2021-10-07T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14256,
+          "ongoing": false,
+          "declaredRole": "Vereador sem regime de permanência",
+          "declaredStartDate": "2021-10-07T23:00:00Z",
+          "declaredEndDate": "2025-10-29T14:20:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6847,
+          "ongoing": true,
+          "declaredRole": "Vereador sem regime de permanência",
+          "declaredStartDate": "2021-10-07T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 297193.19
+    "companiesWithContracts": 1
   }
 }

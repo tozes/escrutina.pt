@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505351064",
   "name": "Oeiras Viva - Gestão de Equipamentos Culturais e Desportivos, EM",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 938629.29
       },
@@ -69,12 +63,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 320000
       },
@@ -82,12 +70,6 @@
         "nif": "505323184",
         "name": "Espalha Ideias - Actividades de Tempos Livres, L.da",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11055,
-            "name": "Regina Marisa Farinha Fernandes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 190000
       },
@@ -95,12 +77,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 38173.44
       },
@@ -108,12 +84,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 16200
       },
@@ -121,7 +91,30 @@
         "nif": "501507930",
         "name": "Instituto Superior Técnico",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 8117.5
+      },
+      {
+        "nif": "507797400",
+        "name": "MicroChem - Ensaios e Análises Técnicas Lda.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5356
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501507930",
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -166,22 +159,52 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8117.5
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505323184",
+        "holders": [
+          {
+            "holderId": 11055,
+            "name": "Regina Marisa Farinha Fernandes"
+          }
+        ]
       },
       {
         "nif": "507797400",
-        "name": "MicroChem - Ensaios e Análises Técnicas Lda.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9703,
             "name": "José Miguel de Vasconcelos Aguiar Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5356
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
       }
     ]
   }

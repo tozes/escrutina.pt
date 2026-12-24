@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501966218",
   "name": "Campo Arqueológico de Mértola",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "501283269",
         "name": "Associação para o Estudo e Defesa do Património Natural e Cultural do Concelho de Mértola",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 96000
       },
@@ -49,7 +43,14 @@
         "nif": "501201920",
         "name": "Universidade de Évora",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501201920",
+        "holders": [
           {
             "holderId": 2115,
             "name": "António João Coelho de Sousa"
@@ -78,9 +79,16 @@
             "holderId": 12416,
             "name": "Tiago Fernandes Teotónio Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
+      },
+      {
+        "nif": "501283269",
+        "holders": [
+          {
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
+          }
+        ]
       }
     ]
   }

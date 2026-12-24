@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11354,
   "name": "Cláudio André dos Santos Curto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11354/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "502718749",
-      "displayName": "Comissão de Melhoramentos da Vila de Sorães",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11093,
-          "ongoing": false,
-          "declaredRole": "Vice Presidente",
-          "declaredStartDate": "2024-03-23T00:00:00Z",
-          "declaredEndDate": "2026-03-23T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "507857909",
       "displayName": "Associação Cultural e Social de Vagos",
       "links": [
@@ -51,12 +34,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "502718749",
+      "displayName": "Comissão de Melhoramentos da Vila de Sorães",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11093,
+          "ongoing": false,
+          "declaredRole": "Vice Presidente",
+          "declaredStartDate": "2024-03-23T00:00:00Z",
+          "declaredEndDate": "2026-03-23T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

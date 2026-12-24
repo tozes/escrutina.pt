@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502176482",
   "name": "Associação Nacional de Freguesias",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "502829257",
         "name": "Capgemini  Portugal - Serviços de Consultoria e Informático, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12568,
-            "name": "José Miguel Guedes Ribeiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 72000
       },
@@ -49,16 +43,6 @@
         "nif": "504807706",
         "name": "IB - Agência para a Dinamização Económica, EM",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 986,
-            "name": "Ricardo Bruno Antunes Machado Rio"
-          },
-          {
-            "holderId": 7705,
-            "name": "João Vasconcelos Barros Rodrigues"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 42312.1
       },
@@ -66,16 +50,6 @@
         "nif": "506619508",
         "name": "Grupo Pestana Pousadas - Investimentos Turísticos, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7178,
-            "name": "Miguel Tomás Cabral Gonçalves"
-          },
-          {
-            "holderId": 7321,
-            "name": "Luís Alberto Castanheira Lopes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 11840
       },
@@ -83,7 +57,14 @@
         "nif": "501559094",
         "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9600
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501559094",
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -204,9 +185,42 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9600
+        ]
+      },
+      {
+        "nif": "502829257",
+        "holders": [
+          {
+            "holderId": 12568,
+            "name": "José Miguel Guedes Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "504807706",
+        "holders": [
+          {
+            "holderId": 986,
+            "name": "Ricardo Bruno Antunes Machado Rio"
+          },
+          {
+            "holderId": 7705,
+            "name": "João Vasconcelos Barros Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "506619508",
+        "holders": [
+          {
+            "holderId": 7178,
+            "name": "Miguel Tomás Cabral Gonçalves"
+          },
+          {
+            "holderId": 7321,
+            "name": "Luís Alberto Castanheira Lopes"
+          }
+        ]
       }
     ]
   }

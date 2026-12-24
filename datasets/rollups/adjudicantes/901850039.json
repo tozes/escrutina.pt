@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "901850039",
   "name": "ACIDI, I. P. - Gestor do Programa Escolhas",
   "lifetime": {
@@ -31,7 +31,30 @@
         "nif": "501082522",
         "name": "Universidade Católica Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 90850
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 21883.05
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501082522",
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -216,22 +239,7 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 90850
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21883.05
+        ]
       }
     ]
   }

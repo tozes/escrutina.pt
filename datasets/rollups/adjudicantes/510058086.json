@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510058086",
   "name": "Côa Parque - Fundação para a Salvaguarda e Valorização do Vale do Côa",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 39383.96
       },
@@ -54,16 +48,6 @@
         "nif": "502885955",
         "name": "Associacao Norte Cultural",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8079,
-            "name": "Paulo Rui Lopes Pereira da Silva"
-          },
-          {
-            "holderId": 8108,
-            "name": "João Miguel Castro de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 34140
       },
@@ -71,7 +55,37 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 29195.9
+      },
+      {
+        "nif": "600013758",
+        "name": "Universidade Politécnica de Bragança",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19990
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 16777.1
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -84,15 +98,33 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 29195.9
+        ]
+      },
+      {
+        "nif": "502885955",
+        "holders": [
+          {
+            "holderId": 8079,
+            "name": "Paulo Rui Lopes Pereira da Silva"
+          },
+          {
+            "holderId": 8108,
+            "name": "João Miguel Castro de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "600013758",
-        "name": "Universidade Politécnica de Bragança",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1328,
             "name": "Aida Maria Oliveira Carvalho"
@@ -109,22 +141,7 @@
             "holderId": 8832,
             "name": "Márcio Manuel Rebelo Félix"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19990
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16777.1
+        ]
       }
     ]
   }

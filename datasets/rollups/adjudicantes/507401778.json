@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507401778",
   "name": "Freguesia do Beato",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "502877472",
         "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 186891
       },
@@ -69,20 +63,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 121221.83
       },
@@ -90,20 +70,6 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
         "contractCount": 12,
         "totalValueEUR": 118447.74
       },
@@ -111,12 +77,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 16581.09
       },
@@ -124,7 +84,35 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 14690.53
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 13393.41
+      },
+      {
+        "nif": "503888460",
+        "name": "Tabique - Engenharia, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 11300
+      },
+      {
+        "nif": "501597395",
+        "name": "Carristur - Inovação em Transportes Urbanos e Regionais, Lda",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 655
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -149,15 +137,11 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 14690.53
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -190,28 +174,28 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 13393.41
+        ]
       },
       {
-        "nif": "503888460",
-        "name": "Tabique - Engenharia, Lda.",
-        "tier": "A",
-        "politicians": [
+        "nif": "500940231",
+        "holders": [
           {
-            "holderId": 12072,
-            "name": "Fernando Manuel de Almeida Santos"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11300
+        ]
       },
       {
         "nif": "501597395",
-        "name": "Carristur - Inovação em Transportes Urbanos e Regionais, Lda",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7900,
             "name": "Pedro Gonçalo de Brito Aleixo Bogas"
@@ -220,9 +204,51 @@
             "holderId": 7901,
             "name": "Maria de Albuquerque Rodrigues da Silva Lopes Duarte"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 655
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
+      },
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "503888460",
+        "holders": [
+          {
+            "holderId": 12072,
+            "name": "Fernando Manuel de Almeida Santos"
+          }
+        ]
       }
     ]
   }

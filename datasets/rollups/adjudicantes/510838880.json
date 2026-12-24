@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510838880",
   "name": "União das Freguesias de Pontinha e Famões",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "500512884",
         "name": "Egeo Tecnologia e Ambiente, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11014,
-            "name": "Vasco Miguel Cordeiro Lopes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 78990
       },
@@ -44,12 +38,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 33763.56
       },
@@ -57,14 +45,37 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 29415.36
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500512884",
+        "holders": [
+          {
+            "holderId": 11014,
+            "name": "Vasco Miguel Cordeiro Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 29415.36
+        ]
       }
     ]
   }

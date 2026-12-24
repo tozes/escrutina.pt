@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1427,
   "name": "Tiago José Carrilho Martins Pereira Nabais",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1427/declaracoes",
@@ -19,51 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506811662",
-      "displayName": "Município do Sabugal",
-      "canonicalName": "Município do Sabugal",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10074,
-          "ongoing": false,
-          "declaredRole": "Adjunto",
-          "declaredStartDate": "2021-10-13T23:00:00Z",
-          "declaredEndDate": "2023-06-29T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 49915.8,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 49915.8,
-        "distinctBuyers": 2,
-        "firstYear": 2019,
-        "lastYear": 2021,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2019,
-            1,
-            6825
-          ],
-          [
-            2020,
-            1,
-            14635.8
-          ],
-          [
-            2021,
-            1,
-            28455
-          ]
-        ]
-      }
-    },
-    {
       "nif": "515158895",
       "displayName": "MBTN Unipessoal, Lda.",
       "canonicalName": "MBT, Lda",
@@ -81,55 +36,65 @@
           "declarationId": 10074,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 5000000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 48985,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 14890,
-        "distinctBuyers": 1,
         "firstYear": 2022,
         "lastYear": 2025,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 48985,
         "byYear": [
           [
             2022,
-            1,
-            19975
+            1
           ],
           [
             2024,
-            1,
-            14120
+            1
           ],
           [
             2025,
-            1,
-            14890
+            1
           ]
         ]
       }
     },
     {
-      "nif": "503389803",
-      "displayName": "Resicôa",
+      "nif": "506811662",
+      "displayName": "Município do Sabugal",
+      "canonicalName": "Município do Sabugal",
       "links": [
         {
-          "kind": "shareholding",
+          "kind": "activity",
           "declarationId": 10074,
-          "ongoing": true,
-          "declaredSharePercent": 0.1667,
-          "declaredSocialValueEUR": 833333,
+          "ongoing": false,
+          "declaredRole": "Adjunto",
+          "declaredStartDate": "2021-10-13T23:00:00Z",
+          "declaredEndDate": "2023-06-29T23:00:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "A",
-      "exposure": null
+      "tier": "C",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2019,
+        "lastYear": 2021,
+        "byYear": [
+          [
+            2019,
+            1
+          ],
+          [
+            2020,
+            1
+          ],
+          [
+            2021,
+            1
+          ]
+        ]
+      }
     },
     {
       "nif": "506938158",
@@ -163,12 +128,25 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "503389803",
+      "displayName": "Resicôa",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10074,
+          "ongoing": true,
+          "declaredSharePercent": 0.1667,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 98900.8
+    "companiesWithContracts": 2
   }
 }

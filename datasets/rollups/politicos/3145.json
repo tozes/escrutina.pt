@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3145,
   "name": "Rosa Cristina Gonçalves da Palma",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3145/declaracoes",
@@ -36,44 +36,32 @@
       "tier": "B",
       "exposure": {
         "contractCount": 17,
-        "totalValueEUR": 4078144.49,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 134989.26,
-        "distinctBuyers": 3,
         "firstYear": 2016,
         "lastYear": 2025,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 3717305.23,
         "byYear": [
           [
             2016,
-            10,
-            94802.2
+            10
           ],
           [
             2017,
-            1,
-            20687.06
+            1
           ],
           [
             2018,
-            1,
-            19500
+            1
           ],
           [
             2019,
-            1,
-            9950
+            1
           ],
           [
             2023,
-            1,
-            190199.45
+            1
           ],
           [
             2025,
-            3,
-            3743005.78
+            3
           ]
         ]
       }
@@ -96,24 +84,16 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 3924685.4,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 7772.29,
-        "distinctBuyers": 3,
         "firstYear": 2016,
         "lastYear": 2025,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 3924685.4,
         "byYear": [
           [
             2016,
-            1,
-            7772.29
+            1
           ],
           [
             2025,
-            3,
-            3916913.11
+            3
           ]
         ]
       }
@@ -145,45 +125,19 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 78137.28,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 61308,
         "byYear": [
           [
             2025,
-            1,
-            61308
+            1
           ],
           [
             2026,
-            1,
-            16829.28
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "517638827",
-      "displayName": "CCDR- Algarve",
-      "canonicalName": "Comissão de Coordenação e Desenvolvimento Regional do Algarve, IP",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9095,
-          "ongoing": false,
-          "declaredRole": "Comissão de acompanhamento- Programa Regional Algarve",
-          "declaredStartDate": "2015-11-20T00:00:00Z",
-          "declaredEndDate": "2025-11-04T11:26:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "517879913",
@@ -202,12 +156,28 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "517638827",
+      "displayName": "CCDR- Algarve",
+      "canonicalName": "Comissão de Coordenação e Desenvolvimento Regional do Algarve, IP",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9095,
+          "ongoing": false,
+          "declaredRole": "Comissão de acompanhamento- Programa Regional Algarve",
+          "declaredStartDate": "2015-11-20T00:00:00Z",
+          "declaredEndDate": "2025-11-04T11:26:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 8080967.17
+    "companiesWithContracts": 3
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500638870",
   "name": "Cerciespinho - Cooperativa de Educação e Reabilitação do Cidadão Inadaptado, CRL",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 103950
       },
@@ -54,12 +48,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 51000
       },
@@ -67,14 +55,37 @@
         "nif": "510852270",
         "name": "Coopérnico - Cooperativa de Desenvolvimento Sustentável Crl",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 46546
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "510852270",
+        "holders": [
           {
             "holderId": 5565,
             "name": "Carla Alexandra Orvalho da Silva Castelo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 46546
+        ]
       }
     ]
   }

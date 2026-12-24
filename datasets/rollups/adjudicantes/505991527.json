@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505991527",
   "name": "Emas Empresa Municipal de Água e Saneamento de Beja Em",
   "lifetime": {
@@ -86,20 +86,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 840244.88
       },
@@ -107,7 +93,105 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 243031.05
+      },
+      {
+        "nif": "500906840",
+        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
+        "tier": "B",
+        "contractCount": 5,
+        "totalValueEUR": 236020
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 221813.45
+      },
+      {
+        "nif": "501525882",
+        "name": "Banco Comercial Português S.A.",
+        "tier": "B",
+        "contractCount": 6,
+        "totalValueEUR": 191177.52
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 171237.18
+      },
+      {
+        "nif": "504874128",
+        "name": "Sendys-Tecnologias de informação Lda",
+        "tier": "B",
+        "contractCount": 5,
+        "totalValueEUR": 127684
+      },
+      {
+        "nif": "503075736",
+        "name": "A2O - Água, Ambiente e Organização, Lda.",
+        "tier": "A",
+        "contractCount": 6,
+        "totalValueEUR": 82358.23
+      },
+      {
+        "nif": "501136827",
+        "name": "Movex S.A.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 73500
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 58392.72
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 48577.46
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 27878.4
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 26200.23
+      },
+      {
+        "nif": "504813480",
+        "name": "Wavecom - Soluções Rádio, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19946.47
+      },
+      {
+        "nif": "509833195",
+        "name": "Centro de Biotecnologia Agrícola e Agro-Alimentar do Alentejo - CEBAL",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8160
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -128,15 +212,11 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 243031.05
+        ]
       },
       {
         "nif": "500906840",
-        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 628,
             "name": "Pedro Pinto de Jesus"
@@ -149,15 +229,11 @@
             "holderId": 7951,
             "name": "Luísa Maria Branco dos Santos Mota Delgado"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 236020
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -190,15 +266,37 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 221813.45
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "501136827",
+        "holders": [
+          {
+            "holderId": 8924,
+            "name": "António Manuel Pereira Caldas de Castro Henriques"
+          }
+        ]
       },
       {
         "nif": "501525882",
-        "name": "Banco Comercial Português S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4592,
             "name": "Francisco Alves Laranjeira"
@@ -219,118 +317,11 @@
             "holderId": 8672,
             "name": "Rui Manuel Estrela da Silva"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 191177.52
-      },
-      {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 171237.18
-      },
-      {
-        "nif": "504874128",
-        "name": "Sendys-Tecnologias de informação Lda",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 10191,
-            "name": "Fernando Manuel Farinha Amaral"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 127684
-      },
-      {
-        "nif": "503075736",
-        "name": "A2O - Água, Ambiente e Organização, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12222,
-            "name": "Joana da Costa Baptista Gomes Barrocas"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 82358.23
-      },
-      {
-        "nif": "501136827",
-        "name": "Movex S.A.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 8924,
-            "name": "António Manuel Pereira Caldas de Castro Henriques"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 73500
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 58392.72
-      },
-      {
-        "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 48577.46
-      },
-      {
-        "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 111,
-            "name": "Maria Madalena Pereira da Silva Castro"
-          },
-          {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 27878.4
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -343,35 +334,91 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 26200.23
+        ]
+      },
+      {
+        "nif": "503075736",
+        "holders": [
+          {
+            "holderId": 12222,
+            "name": "Joana da Costa Baptista Gomes Barrocas"
+          }
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504475606",
+        "holders": [
+          {
+            "holderId": 111,
+            "name": "Maria Madalena Pereira da Silva Castro"
+          },
+          {
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "504813480",
-        "name": "Wavecom - Soluções Rádio, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5973,
             "name": "Paulo César Lima Cavaleiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19946.47
+        ]
+      },
+      {
+        "nif": "504874128",
+        "holders": [
+          {
+            "holderId": 10191,
+            "name": "Fernando Manuel Farinha Amaral"
+          }
+        ]
       },
       {
         "nif": "509833195",
-        "name": "Centro de Biotecnologia Agrícola e Agro-Alimentar do Alentejo - CEBAL",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5534,
             "name": "João Manuel Galhardo Maurício"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8160
+        ]
       }
     ]
   }

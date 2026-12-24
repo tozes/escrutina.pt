@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5345,
   "name": "Joana Rodrigues Mortágua",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5345/declaracoes",
@@ -54,22 +54,42 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 23.15,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 23.15,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2019,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 23.15,
         "byYear": [
           [
             2019,
-            1,
-            23.15
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "assembleia da republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4412,
+          "ongoing": false,
+          "declaredRole": "deputada XV legislatura",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2024-03-16T11:28:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 818,
+          "ongoing": false,
+          "declaredRole": "deputada V legislatura",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2024-03-16T11:28:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "504486721",
@@ -110,39 +130,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "assembleia da republica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4412,
-          "ongoing": false,
-          "declaredRole": "deputada XV legislatura",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2024-03-16T11:28:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 818,
-          "ongoing": false,
-          "declaredRole": "deputada V legislatura",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2024-03-16T11:28:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 23.15
+    "companiesWithContracts": 1
   }
 }

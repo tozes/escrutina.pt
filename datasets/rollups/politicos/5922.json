@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5922,
   "name": "José Miguel Ribeiro de Castro Guimarães",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5922/declaracoes",
@@ -93,89 +93,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 451,
-        "totalValueEUR": 18734807.36,
-        "ajusteDiretoCount": 334,
-        "ajusteDiretoValueEUR": 7816368.45,
-        "distinctBuyers": 162,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 188,
-        "duringLinkValueEUR": 11068378.45,
         "byYear": [
           [
             2012,
-            22,
-            643908.64
+            22
           ],
           [
             2013,
-            27,
-            837275.07
+            27
           ],
           [
             2014,
-            27,
-            635472.02
+            27
           ],
           [
             2015,
-            37,
-            1011524.03
+            37
           ],
           [
             2016,
-            25,
-            678318.44
+            25
           ],
           [
             2017,
-            33,
-            1107813.66
+            33
           ],
           [
             2018,
-            23,
-            1108531.75
+            23
           ],
           [
             2019,
-            26,
-            811100.19
+            26
           ],
           [
             2020,
-            23,
-            582330.6
+            23
           ],
           [
             2021,
-            32,
-            708189.86
+            32
           ],
           [
             2022,
-            47,
-            1402861.31
+            47
           ],
           [
             2023,
-            25,
-            394015.24
+            25
           ],
           [
             2024,
-            30,
-            860863.85
+            30
           ],
           [
             2025,
-            40,
-            6449256.63
+            40
           ],
           [
             2026,
-            34,
-            1503346.07
+            34
           ]
         ]
       }
@@ -216,62 +195,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 243.9,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 243.9,
-        "distinctBuyers": 1,
         "firstYear": 2015,
         "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2015,
-            1,
-            243.9
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "505769212",
-      "displayName": "JMF, Serviços Médicos, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14230,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6839,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 3171,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 676,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "600034380",
@@ -309,7 +241,6 @@
           "kind": "support",
           "declarationId": 3171,
           "ongoing": false,
-          "declaredRole": "753,44 €",
           "declaredStartDate": "2022-05-11T16:29:00Z",
           "declaredEndDate": "2023-03-23T17:29:00Z",
           "declarationYear": 2024
@@ -353,12 +284,46 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "505769212",
+      "displayName": "JMF, Serviços Médicos, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14230,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6839,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 3171,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 676,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 18735051.26
+    "companiesWithContracts": 2
   }
 }

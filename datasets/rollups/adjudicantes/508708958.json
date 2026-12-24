@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508708958",
   "name": "Animaforum - Associação para o Desenvolvimento da Agro-Indústria",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504052241",
         "name": "CH BUSINESS CONSULTING",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5802,
-            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 123341
       },
@@ -44,12 +38,6 @@
         "nif": "502183772",
         "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6766,
-            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 24500
       },
@@ -57,14 +45,37 @@
         "nif": "600023265",
         "name": "Universidade Politécnica da Guarda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 17500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502183772",
+        "holders": [
+          {
+            "holderId": 6766,
+            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
+          }
+        ]
+      },
+      {
+        "nif": "504052241",
+        "holders": [
+          {
+            "holderId": 5802,
+            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
+          }
+        ]
+      },
+      {
+        "nif": "600023265",
+        "holders": [
           {
             "holderId": 11356,
             "name": "Carlos Eduardo dos Santos Fonseca"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17500
+        ]
       }
     ]
   }

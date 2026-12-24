@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600078140",
   "name": "Agrupamento de Escolas Aver-o-Mar",
   "lifetime": {
@@ -26,7 +26,41 @@
         "nif": "501559094",
         "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6000
+      },
+      {
+        "nif": "503994138",
+        "name": "Companhia Própria",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5816.36
+      },
+      {
+        "nif": "500731179",
+        "name": "PPIISD-ESCOLA SUPERIOR EDUC PAULA FRASSINETTI",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 2032.52
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500731179",
+        "holders": [
+          {
+            "holderId": 6341,
+            "name": "Vítor Patrício Rodrigues Ribeiro"
+          },
+          {
+            "holderId": 6754,
+            "name": "Maria Teresa da Fonseca Madeira Cunha Albuquerque Vaz"
+          }
+        ]
+      },
+      {
+        "nif": "501559094",
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -147,39 +181,16 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6000
+        ]
       },
       {
         "nif": "503994138",
-        "name": "Companhia Própria",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 10355,
             "name": "Maria Gabriela Escobar Rodrigues Marques"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5816.36
-      },
-      {
-        "nif": "500731179",
-        "name": "PPIISD-ESCOLA SUPERIOR EDUC PAULA FRASSINETTI",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6341,
-            "name": "Vítor Patrício Rodrigues Ribeiro"
-          },
-          {
-            "holderId": 6754,
-            "name": "Maria Teresa da Fonseca Madeira Cunha Albuquerque Vaz"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2032.52
+        ]
       }
     ]
   }

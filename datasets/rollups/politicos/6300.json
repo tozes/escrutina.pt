@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6300,
   "name": "Maria Luísa de Aguiar Aldim",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6300/declaracoes",
@@ -52,29 +52,55 @@
           "declarationId": 12166,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500100,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 7850,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2019,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 7850,
         "byYear": [
           [
             2019,
-            1,
-            7850
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "514964405",
+      "displayName": "All2BC - Associação da Aliança Portuguesa de Blockchain",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12166,
+          "ongoing": false,
+          "declaredRole": "Membro da Direcção",
+          "declaredStartDate": "2019-10-18T14:38:00Z",
+          "declaredEndDate": "2025-10-30T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "516418548",
+      "displayName": "ANIPE",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12166,
+          "ongoing": false,
+          "declaredRole": "Secretária-Geral",
+          "declaredStartDate": "2023-08-01T14:25:00Z",
+          "declaredEndDate": "2025-04-30T14:26:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "500854190",
@@ -86,7 +112,6 @@
           "declarationId": 12166,
           "ongoing": true,
           "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 1000000,
           "declarationYear": 2026
         }
       ],
@@ -108,40 +133,6 @@
         }
       ],
       "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "514897912",
-      "displayName": "Virgula Decisiva Unipessoal Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12166,
-          "ongoing": false,
-          "declaredRole": "Sócia Gerente",
-          "declaredStartDate": "2018-04-20T14:49:00Z",
-          "declaredEndDate": "2025-11-10T15:49:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "514964405",
-      "displayName": "All2BC - Associação da Aliança Portuguesa de Blockchain",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12166,
-          "ongoing": false,
-          "declaredRole": "Membro da Direcção",
-          "declaredStartDate": "2019-10-18T14:38:00Z",
-          "declaredEndDate": "2025-10-30T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
       "exposure": null
     },
     {
@@ -179,27 +170,25 @@
       "exposure": null
     },
     {
-      "nif": "516418548",
-      "displayName": "ANIPE",
+      "nif": "514897912",
+      "displayName": "Virgula Decisiva Unipessoal Lda",
       "links": [
         {
           "kind": "activity",
           "declarationId": 12166,
           "ongoing": false,
-          "declaredRole": "Secretária-Geral",
-          "declaredStartDate": "2023-08-01T14:25:00Z",
-          "declaredEndDate": "2025-04-30T14:26:00Z",
+          "declaredRole": "Sócia Gerente",
+          "declaredStartDate": "2018-04-20T14:49:00Z",
+          "declaredEndDate": "2025-11-10T15:49:00Z",
           "declarationYear": 2026
         }
       ],
-      "tier": "C",
+      "tier": "B",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 8,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 7850
+    "companiesWithContracts": 1
   }
 }

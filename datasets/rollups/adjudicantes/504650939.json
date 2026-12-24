@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504650939",
   "name": "Centro Social de Santa Maria de Sardoura",
   "lifetime": {
@@ -56,7 +56,21 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 458945.67
+      },
+      {
+        "nif": "506620581",
+        "name": "Junta de Freguesia de Santa Maria de Sardoura",
+        "tier": "B",
+        "contractCount": 6,
+        "totalValueEUR": 31200
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -69,22 +83,16 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 458945.67
+        ]
       },
       {
         "nif": "506620581",
-        "name": "Junta de Freguesia de Santa Maria de Sardoura",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1718,
             "name": "Ricardo Jorge Mendes Cardoso"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 31200
+        ]
       }
     ]
   }

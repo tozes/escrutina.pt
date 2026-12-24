@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9149,
   "name": "Pedro Miguel Baptista Pereira Ferreira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9149/declaracoes",
@@ -35,34 +35,24 @@
       "tier": "C",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 397580.87,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 145730.87,
-        "distinctBuyers": 4,
         "firstYear": 2018,
         "lastYear": 2026,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 397580.87,
         "byYear": [
           [
             2018,
-            1,
-            13000
+            1
           ],
           [
             2022,
-            1,
-            105330.87
+            1
           ],
           [
             2025,
-            2,
-            27400
+            2
           ],
           [
             2026,
-            1,
-            251850
+            1
           ]
         ]
       }
@@ -84,34 +74,24 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 183730,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 183730,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2024,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 183730,
         "byYear": [
           [
             2013,
-            1,
-            74880
+            1
           ],
           [
             2022,
-            1,
-            50000
+            1
           ],
           [
             2023,
-            1,
-            32100
+            1
           ],
           [
             2024,
-            1,
-            26750
+            1
           ]
         ]
       }
@@ -134,42 +114,33 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 19500,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 19500,
-        "distinctBuyers": 1,
         "firstYear": 2024,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 6500,
         "byYear": [
           [
             2024,
-            1,
-            6500
+            1
           ],
           [
             2026,
-            1,
-            13000
+            1
           ]
         ]
       }
     },
     {
-      "nif": "193155362",
-      "displayName": "Profissional Liberal",
+      "nif": "505816695",
+      "displayName": "Agência Funerária Barcelense, Lda.",
       "links": [
         {
-          "kind": "activity",
+          "kind": "shareholding",
           "declarationId": 11632,
           "ongoing": true,
-          "declaredRole": "Advogado",
-          "declaredStartDate": "2025-12-23T00:00:00Z",
+          "declaredSharePercent": 0.1,
           "declarationYear": 2026
         }
       ],
-      "tier": "C",
+      "tier": "A",
       "exposure": null
     },
     {
@@ -189,26 +160,24 @@
       "exposure": null
     },
     {
-      "nif": "505816695",
-      "displayName": "Agência Funerária Barcelense, Lda.",
+      "nif": "193155362",
+      "displayName": "Profissional Liberal",
       "links": [
         {
-          "kind": "shareholding",
+          "kind": "activity",
           "declarationId": 11632,
           "ongoing": true,
-          "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 50000,
+          "declaredRole": "Advogado",
+          "declaredStartDate": "2025-12-23T00:00:00Z",
           "declarationYear": 2026
         }
       ],
-      "tier": "A",
+      "tier": "C",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 600810.87
+    "companiesWithContracts": 3
   }
 }

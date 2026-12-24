@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8759,
   "name": "Vasco Nunes da Ponte Moreira Rato",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8759/declaracoes",
@@ -54,111 +54,67 @@
       "tier": "C",
       "exposure": {
         "contractCount": 80,
-        "totalValueEUR": 3511694.56,
-        "ajusteDiretoCount": 39,
-        "ajusteDiretoValueEUR": 770521.32,
-        "distinctBuyers": 40,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 23,
-        "duringLinkValueEUR": 582315.75,
         "byYear": [
           [
             2012,
-            4,
-            21509.31
+            4
           ],
           [
             2013,
-            3,
-            28589.1
+            3
           ],
           [
             2014,
-            2,
-            35219.52
+            2
           ],
           [
             2015,
-            3,
-            47659.23
+            3
           ],
           [
             2016,
-            5,
-            160859.75
+            5
           ],
           [
             2017,
-            2,
-            60984.19
+            2
           ],
           [
             2018,
-            1,
-            6056.49
+            1
           ],
           [
             2019,
-            8,
-            303996.14
+            8
           ],
           [
             2020,
-            3,
-            7656.1
+            3
           ],
           [
             2021,
-            1,
-            7423.05
+            1
           ],
           [
             2023,
-            1,
-            12574.8
+            1
           ],
           [
             2024,
-            14,
-            409554.82
+            14
           ],
           [
             2025,
-            16,
-            292545.71
+            16
           ],
           [
             2026,
-            17,
-            2117066.35
+            17
           ]
         ]
       }
-    },
-    {
-      "nif": "518827992",
-      "displayName": "MMR-Mariana Moreira Rato Academia Equestre, Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13734,
-          "ongoing": true,
-          "declaredSharePercent": 0.2,
-          "declaredSocialValueEUR": 20000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 10804,
-          "ongoing": true,
-          "declaredSharePercent": 0.2,
-          "declaredSocialValueEUR": 20000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "519101111",
@@ -169,7 +125,6 @@
           "declarationId": 13734,
           "ongoing": true,
           "declaredSharePercent": 0.8,
-          "declaredSocialValueEUR": 80000,
           "declarationYear": 2026
         },
         {
@@ -177,7 +132,28 @@
           "declarationId": 10804,
           "ongoing": true,
           "declaredSharePercent": 0.8,
-          "declaredSocialValueEUR": 80000,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "518827992",
+      "displayName": "MMR-Mariana Moreira Rato Academia Equestre, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13734,
+          "ongoing": true,
+          "declaredSharePercent": 0.2,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 10804,
+          "ongoing": true,
+          "declaredSharePercent": 0.2,
           "declarationYear": 2025
         }
       ],
@@ -185,10 +161,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 3511694.56
+    "companiesWithContracts": 1
   }
 }

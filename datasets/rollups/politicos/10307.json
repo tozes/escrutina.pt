@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10307,
   "name": "João Paulo Carvalho Oliveira e Sousa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10307/declaracoes",
@@ -18,22 +18,6 @@
   "mostRecentDeclarationId": 12784,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "500862560",
-      "displayName": "Santa Casa da Misericórdia de Loulé",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12784,
-          "ongoing": true,
-          "declaredRole": "vice provedor",
-          "declaredStartDate": "2016-01-07T18:07:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
     {
       "nif": "502030021",
       "displayName": "Associação Turismo do Algarve",
@@ -75,18 +59,31 @@
           "declarationId": 12784,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "500862560",
+      "displayName": "Santa Casa da Misericórdia de Loulé",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12784,
+          "ongoing": true,
+          "declaredRole": "vice provedor",
+          "declaredStartDate": "2016-01-07T18:07:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

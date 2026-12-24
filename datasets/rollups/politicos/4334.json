@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4334,
   "name": "José Alexandre da Silva Almeida",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4334/declaracoes",
@@ -19,6 +19,36 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "509712738",
+      "displayName": "Alexandre Almeida- Consultores Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 12740,
+          "ongoing": true,
+          "declaredSharePercent": 0.75,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "514758767",
+      "displayName": "Alexandre Almeida, A Costa & Ass. SROC",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 12740,
+          "ongoing": true,
+          "declaredSharePercent": 0.945,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "504703129",
       "displayName": "Ambisousa",
       "canonicalName": "Ambisousa - Empresa Intermunicipal de Tratamento e Gestão de Resíduos Sólidos, EIM",
@@ -37,22 +67,6 @@
       "exposure": null
     },
     {
-      "nif": "509712738",
-      "displayName": "Alexandre Almeida- Consultores Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 12740,
-          "ongoing": true,
-          "declaredSharePercent": 0.75,
-          "declaredSocialValueEUR": 1500000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "510930123",
       "displayName": "DIDALMA, lda",
       "links": [
@@ -61,7 +75,6 @@
           "declarationId": 12740,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2026
         }
       ],
@@ -85,28 +98,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "514758767",
-      "displayName": "Alexandre Almeida, A Costa & Ass. SROC",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 12740,
-          "ongoing": true,
-          "declaredSharePercent": 0.945,
-          "declaredSocialValueEUR": 1890000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

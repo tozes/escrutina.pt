@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6222,
   "name": "Graciete Manuela Alves Lourenço",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6222/declaracoes",
@@ -19,6 +19,69 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "508142156",
+      "displayName": "Unidade Local de Saúde de Gaia e Espinho, E.P.E.",
+      "canonicalName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10978,
+          "ongoing": true,
+          "declaredRole": "Técnica Superior das Áreas de Diagnóstico e Terapêutica",
+          "declaredStartDate": "2024-01-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 19,
+        "firstYear": 2014,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2014,
+            2
+          ],
+          [
+            2015,
+            4
+          ],
+          [
+            2016,
+            2
+          ],
+          [
+            2017,
+            2
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2020,
+            1
+          ],
+          [
+            2023,
+            2
+          ],
+          [
+            2024,
+            2
+          ],
+          [
+            2025,
+            2
+          ],
+          [
+            2026,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "503135593",
       "displayName": "Administração Regional de Saúde do Norte, I. P",
       "canonicalName": "ARS Norte - Administração Regional de Saúde do Norte, I.P.",
@@ -36,132 +99,39 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 642087.25,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 642087.25,
-        "distinctBuyers": 4,
         "firstYear": 2014,
         "lastYear": 2023,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 642087.25,
         "byYear": [
           [
             2014,
-            1,
-            1098
+            1
           ],
           [
             2017,
-            1,
-            333593.56
+            1
           ],
           [
             2018,
-            1,
-            5943.19
+            1
           ],
           [
             2020,
-            1,
-            300000
+            1
           ],
           [
             2021,
-            1,
-            1245
+            1
           ],
           [
             2023,
-            1,
-            207.5
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "508142156",
-      "displayName": "Unidade Local de Saúde de Gaia e Espinho, E.P.E.",
-      "canonicalName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10978,
-          "ongoing": true,
-          "declaredRole": "Técnica Superior das Áreas de Diagnóstico e Terapêutica",
-          "declaredStartDate": "2024-01-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 19,
-        "totalValueEUR": 155013.16,
-        "ajusteDiretoCount": 17,
-        "ajusteDiretoValueEUR": 90013.16,
-        "distinctBuyers": 5,
-        "firstYear": 2014,
-        "lastYear": 2026,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 83480.7,
-        "byYear": [
-          [
-            2014,
-            2,
-            6918.36
-          ],
-          [
-            2015,
-            4,
-            31727
-          ],
-          [
-            2016,
-            2,
-            2204.44
-          ],
-          [
-            2017,
-            2,
-            2956.22
-          ],
-          [
-            2018,
-            1,
-            9652.5
-          ],
-          [
-            2020,
-            1,
-            5833.94
-          ],
-          [
-            2023,
-            2,
-            12240
-          ],
-          [
-            2024,
-            2,
-            18462.2
-          ],
-          [
-            2025,
-            2,
-            29518.5
-          ],
-          [
-            2026,
-            1,
-            35500
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 797100.41
+    "companiesWithContracts": 2
   }
 }

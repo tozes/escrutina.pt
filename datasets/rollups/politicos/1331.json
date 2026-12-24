@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1331,
   "name": "João Filipe Fernandes Roseta dos Reis",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1331/declaracoes",
@@ -19,15 +19,35 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "500928045",
-      "displayName": "SPAC-Sindicato dos Pilotos da Aviação Civil",
+      "nif": "509266614",
+      "displayName": "CASES -Cooperativa António Sérgio para a Economia Social",
+      "canonicalName": "Cooperativa António Sérgio para a Economia Social",
       "links": [
         {
           "kind": "activity",
           "declarationId": 7932,
-          "ongoing": true,
-          "declaredRole": "Assessor da Direção",
-          "declaredStartDate": "2024-10-01T08:27:00Z",
+          "ongoing": false,
+          "declaredRole": "Representante do Estado",
+          "declaredStartDate": "2022-05-18T08:34:00Z",
+          "declaredEndDate": "2024-04-01T08:35:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "600084620",
+      "displayName": "Gab. Ministra do Trabalho, Solidariedade e Segurança Social",
+      "canonicalName": "Gabinete da Ministra do Trabalho, Solidariedade e Segurança Social",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7932,
+          "ongoing": false,
+          "declaredRole": "Adjunto de Gabinete",
+          "declaredStartDate": "2022-04-01T08:25:00Z",
+          "declaredEndDate": "2024-04-01T08:25:00Z",
           "declarationYear": 2025
         }
       ],
@@ -70,35 +90,15 @@
       "exposure": null
     },
     {
-      "nif": "509266614",
-      "displayName": "CASES -Cooperativa António Sérgio para a Economia Social",
-      "canonicalName": "Cooperativa António Sérgio para a Economia Social",
+      "nif": "500928045",
+      "displayName": "SPAC-Sindicato dos Pilotos da Aviação Civil",
       "links": [
         {
           "kind": "activity",
           "declarationId": 7932,
-          "ongoing": false,
-          "declaredRole": "Representante do Estado",
-          "declaredStartDate": "2022-05-18T08:34:00Z",
-          "declaredEndDate": "2024-04-01T08:35:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "600084620",
-      "displayName": "Gab. Ministra do Trabalho, Solidariedade e Segurança Social",
-      "canonicalName": "Gabinete da Ministra do Trabalho, Solidariedade e Segurança Social",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7932,
-          "ongoing": false,
-          "declaredRole": "Adjunto de Gabinete",
-          "declaredStartDate": "2022-04-01T08:25:00Z",
-          "declaredEndDate": "2024-04-01T08:25:00Z",
+          "ongoing": true,
+          "declaredRole": "Assessor da Direção",
+          "declaredStartDate": "2024-10-01T08:27:00Z",
           "declarationYear": 2025
         }
       ],
@@ -106,10 +106,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

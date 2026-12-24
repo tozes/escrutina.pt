@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6231,
   "name": "Alexandra Santos Domingos Carvalho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6231/declaracoes",
@@ -36,39 +36,28 @@
       "tier": "C",
       "exposure": {
         "contractCount": 28,
-        "totalValueEUR": 692724,
-        "ajusteDiretoCount": 17,
-        "ajusteDiretoValueEUR": 308799,
-        "distinctBuyers": 20,
         "firstYear": 2022,
         "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 110099,
         "byYear": [
           [
             2022,
-            1,
-            77000
+            1
           ],
           [
             2023,
-            4,
-            92650
+            4
           ],
           [
             2024,
-            5,
-            81300
+            5
           ],
           [
             2025,
-            5,
-            82099
+            5
           ],
           [
             2026,
-            13,
-            359675
+            13
           ]
         ]
       }
@@ -91,24 +80,16 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 573739,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 67665,
-        "distinctBuyers": 4,
         "firstYear": 2020,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 30000,
         "byYear": [
           [
             2020,
-            3,
-            543739
+            3
           ],
           [
             2025,
-            1,
-            30000
+            1
           ]
         ]
       }
@@ -131,27 +112,51 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 29700,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 29700,
-        "distinctBuyers": 2,
         "firstYear": 2024,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 29700,
         "byYear": [
           [
             2024,
-            1,
-            19900
+            1
           ],
           [
             2025,
-            1,
-            9800
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600028984",
+      "displayName": "Gabinete do Ministro do Ambiente e da Ação Climática",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10496,
+          "ongoing": false,
+          "declaredRole": "Técnica Especialista",
+          "declaredStartDate": "2023-03-24T00:00:00Z",
+          "declaredEndDate": "2024-04-01T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "518253031",
+      "displayName": "GPGestPME",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10496,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "504669788",
@@ -170,45 +175,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "518253031",
-      "displayName": "GPGestPME",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 10496,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "600028984",
-      "displayName": "Gabinete do Ministro do Ambiente e da Ação Climática",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10496,
-          "ongoing": false,
-          "declaredRole": "Técnica Especialista",
-          "declaredStartDate": "2023-03-24T00:00:00Z",
-          "declaredEndDate": "2024-04-01T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 1296163
+    "companiesWithContracts": 3
   }
 }

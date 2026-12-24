@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 612,
   "name": "João Pedro Pereira e Sousa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-612/declaracoes",
@@ -19,34 +19,24 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "205655645",
-      "displayName": "Por conta própria",
+      "nif": "514000570",
+      "displayName": "Ativo Fixo, Unipessoal Lda.",
       "links": [
         {
           "kind": "activity",
           "declarationId": 5418,
-          "ongoing": false,
-          "declaredRole": "Engenheiro Civil, perito avaliador de imóveis",
-          "declaredStartDate": "2011-10-09T23:00:00Z",
-          "declaredEndDate": "2021-03-16T00:00:00Z",
+          "ongoing": true,
+          "declaredRole": "Sócio",
+          "declaredStartDate": "2016-05-29T23:00:00Z",
           "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "511035365",
-      "displayName": "IHM - Investimentos Habitacionais da Madeira, EPERAM",
-      "canonicalName": "IHM - Investimentos Habitacionais da Madeira, EPERAM",
-      "links": [
+        },
         {
           "kind": "activity",
           "declarationId": 5418,
           "ongoing": false,
-          "declaredRole": "Presidente do Conselho de Administração",
-          "declaredStartDate": "2021-10-20T23:00:00Z",
-          "declaredEndDate": "2025-04-22T23:00:00Z",
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2016-05-29T23:00:00Z",
+          "declaredEndDate": "2021-09-26T23:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -80,35 +70,43 @@
       "exposure": null
     },
     {
-      "nif": "514000570",
-      "displayName": "Ativo Fixo, Unipessoal Lda.",
+      "nif": "511035365",
+      "displayName": "IHM - Investimentos Habitacionais da Madeira, EPERAM",
+      "canonicalName": "IHM - Investimentos Habitacionais da Madeira, EPERAM",
       "links": [
         {
           "kind": "activity",
           "declarationId": 5418,
-          "ongoing": true,
-          "declaredRole": "Sócio",
-          "declaredStartDate": "2016-05-29T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5418,
           "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2016-05-29T23:00:00Z",
-          "declaredEndDate": "2021-09-26T23:00:00Z",
+          "declaredRole": "Presidente do Conselho de Administração",
+          "declaredStartDate": "2021-10-20T23:00:00Z",
+          "declaredEndDate": "2025-04-22T23:00:00Z",
           "declarationYear": 2025
         }
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "205655645",
+      "displayName": "Por conta própria",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5418,
+          "ongoing": false,
+          "declaredRole": "Engenheiro Civil, perito avaliador de imóveis",
+          "declaredStartDate": "2011-10-09T23:00:00Z",
+          "declaredEndDate": "2021-03-16T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1341,
   "name": "Luís Filipe Reis dos Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1341/declaracoes",
@@ -36,108 +36,56 @@
       "tier": "C",
       "exposure": {
         "contractCount": 41,
-        "totalValueEUR": 677428.31,
-        "ajusteDiretoCount": 31,
-        "ajusteDiretoValueEUR": 269575.86,
-        "distinctBuyers": 21,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            2,
-            27709.47
+            2
           ],
           [
             2016,
-            9,
-            32320.45
+            9
           ],
           [
             2017,
-            3,
-            35682.4
+            3
           ],
           [
             2018,
-            1,
-            15850
+            1
           ],
           [
             2019,
-            4,
-            73396.98
+            4
           ],
           [
             2020,
-            3,
-            52780
+            3
           ],
           [
             2021,
-            6,
-            89146.5
+            6
           ],
           [
             2022,
-            1,
-            6135.95
+            1
           ],
           [
             2023,
-            3,
-            38360
+            3
           ],
           [
             2024,
-            4,
-            203600
+            4
           ],
           [
             2025,
-            3,
-            65342.5
+            3
           ],
           [
             2026,
-            2,
-            37104.06
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "600084892",
-      "displayName": "Direção-Geral do Livro, Arquivos e Bibliotecas",
-      "canonicalName": "Direção-Geral do Livro, dos Arquivos e das Bibliotecas",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14546,
-          "ongoing": true,
-          "declaredRole": "Diretor-Geral",
-          "declaredStartDate": "2025-02-03T15:16:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 6750,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6750,
-        "distinctBuyers": 1,
-        "firstYear": 2015,
-        "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2015,
-            1,
-            6750
+            2
           ]
         ]
       }
@@ -159,37 +107,72 @@
       "tier": "C",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 292.2,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 292.2,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2016,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            69.3
+            1
           ],
           [
             2014,
-            1,
-            69.3
+            1
           ],
           [
             2015,
-            1,
-            69.3
+            1
           ],
           [
             2016,
-            2,
-            84.3
+            2
           ]
         ]
       }
+    },
+    {
+      "nif": "600084892",
+      "displayName": "Direção-Geral do Livro, Arquivos e Bibliotecas",
+      "canonicalName": "Direção-Geral do Livro, dos Arquivos e das Bibliotecas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14546,
+          "ongoing": true,
+          "declaredRole": "Diretor-Geral",
+          "declaredStartDate": "2025-02-03T15:16:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2015,
+        "lastYear": 2015,
+        "byYear": [
+          [
+            2015,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "600086860",
+      "displayName": "Gabinete da Ministra da Cultura",
+      "canonicalName": "Gabinete da Ministra da Cultura",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14546,
+          "ongoing": false,
+          "declaredRole": "Técnico Especialista",
+          "declaredStartDate": "2024-08-26T14:15:00Z",
+          "declaredEndDate": "2025-01-31T15:15:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "500835012",
@@ -240,30 +223,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600086860",
-      "displayName": "Gabinete da Ministra da Cultura",
-      "canonicalName": "Gabinete da Ministra da Cultura",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14546,
-          "ongoing": false,
-          "declaredRole": "Técnico Especialista",
-          "declaredStartDate": "2024-08-26T14:15:00Z",
-          "declaredEndDate": "2025-01-31T15:15:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 684470.51
+    "companiesWithContracts": 3
   }
 }

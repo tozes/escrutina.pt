@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512028273",
   "name": "Serviço Regional de Protecção Civil e de Bombeiros dos Açores",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 1881302
       },
@@ -69,7 +63,60 @@
         "nif": "512029393",
         "name": "Sata Internacional - Azores Airlines, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 381000
+      },
+      {
+        "nif": "512013632",
+        "name": "Nova Gráfica - Artes Gráficas",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 142944.96
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 61793.59
+      },
+      {
+        "nif": "512047707",
+        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 49189.14
+      },
+      {
+        "nif": "600016234",
+        "name": "Instituto Superior de Engenharia de Lisboa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 14750
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "512013632",
+        "holders": [
+          {
+            "holderId": 2226,
+            "name": "Pedro Miguel da Silva Melo"
+          }
+        ]
+      },
+      {
+        "nif": "512029393",
+        "holders": [
           {
             "holderId": 6139,
             "name": "Teresa Mafalda Pais de Moura Gonçalves"
@@ -78,41 +125,20 @@
             "holderId": 6750,
             "name": "Sandro Manuel Botelho Raposo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 381000
+        ]
       },
       {
-        "nif": "512013632",
-        "name": "Nova Gráfica - Artes Gráficas",
-        "tier": "C",
-        "politicians": [
+        "nif": "512046468",
+        "holders": [
           {
-            "holderId": 2226,
-            "name": "Pedro Miguel da Silva Melo"
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 142944.96
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 61793.59
+        ]
       },
       {
         "nif": "512047707",
-        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -125,22 +151,16 @@
             "holderId": 6965,
             "name": "João Carlos Santos Correia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 49189.14
+        ]
       },
       {
         "nif": "600016234",
-        "name": "Instituto Superior de Engenharia de Lisboa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8152,
             "name": "José Manuel Peixoto do Nascimento"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14750
+        ]
       }
     ]
   }

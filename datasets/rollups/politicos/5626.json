@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5626,
   "name": "José Manuel Pombinho Barreira Soares",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5626/declaracoes",
@@ -117,89 +117,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 73500,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 73500,
         "byYear": [
           [
             2025,
-            1,
-            73500
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "510327796",
-      "displayName": "Prodigioveloz Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6488,
-          "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2012-09-18T23:00:00Z",
-          "declaredEndDate": "2024-03-15T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6488,
-          "ongoing": true,
-          "declaredSharePercent": 0.9,
-          "declaredSocialValueEUR": 450000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4408,
-          "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2012-09-18T23:00:00Z",
-          "declaredEndDate": "2024-03-15T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 4408,
-          "ongoing": true,
-          "declaredSharePercent": 0.9,
-          "declaredSocialValueEUR": 450000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2214,
-          "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2012-09-18T23:00:00Z",
-          "declaredEndDate": "2024-03-15T00:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2214,
-          "ongoing": true,
-          "declaredSharePercent": 0.9,
-          "declaredSocialValueEUR": 450000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "support",
-          "declarationId": 177,
-          "ongoing": true,
-          "declaredRole": "Senhas de Presença",
-          "declaredStartDate": "2021-09-25T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -233,12 +159,74 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "510327796",
+      "displayName": "Prodigioveloz Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6488,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2012-09-18T23:00:00Z",
+          "declaredEndDate": "2024-03-15T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6488,
+          "ongoing": true,
+          "declaredSharePercent": 0.9,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4408,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2012-09-18T23:00:00Z",
+          "declaredEndDate": "2024-03-15T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 4408,
+          "ongoing": true,
+          "declaredSharePercent": 0.9,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2214,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2012-09-18T23:00:00Z",
+          "declaredEndDate": "2024-03-15T00:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2214,
+          "ongoing": true,
+          "declaredSharePercent": 0.9,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "support",
+          "declarationId": 177,
+          "ongoing": true,
+          "declaredRole": "Senhas de Presença",
+          "declaredStartDate": "2021-09-25T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 73500
+    "companiesWithContracts": 1
   }
 }

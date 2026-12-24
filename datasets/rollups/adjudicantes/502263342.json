@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502263342",
   "name": "Fundação da Juventude",
   "lifetime": {
@@ -46,7 +46,89 @@
         "nif": "502772271",
         "name": "APCTP - Associação do Parque de Ciência e Tecnologia do Porto",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 83250
+      },
+      {
+        "nif": "503606251",
+        "name": "Universidade Técnica do Porto",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 42486
+      },
+      {
+        "nif": "502530863",
+        "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7905.5
+      },
+      {
+        "nif": "501775501",
+        "name": "ANJE",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1219.5
+      },
+      {
+        "nif": "502245816",
+        "name": "Companhia de Seguros Mapfre",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 606.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501775501",
+        "holders": [
+          {
+            "holderId": 11701,
+            "name": "Hélio Jorge Ferreira dos Anjos"
+          }
+        ]
+      },
+      {
+        "nif": "502245816",
+        "holders": [
+          {
+            "holderId": 9350,
+            "name": "Pedro Miguel Segura Gonçalves de Jesus"
+          }
+        ]
+      },
+      {
+        "nif": "502530863",
+        "holders": [
+          {
+            "holderId": 628,
+            "name": "Pedro Pinto de Jesus"
+          },
+          {
+            "holderId": 4408,
+            "name": "Carlos Manuel dos Reis Alves Pereira"
+          },
+          {
+            "holderId": 6308,
+            "name": "Filipa Nunes Rúben Amaral e Almeida"
+          },
+          {
+            "holderId": 6350,
+            "name": "Carlos Manuel Soares Nunes"
+          },
+          {
+            "holderId": 7239,
+            "name": "Luís Miguel Bernardo Farrajota"
+          },
+          {
+            "holderId": 7602,
+            "name": "Inês de Drummond Ludovice Mendes Gomes"
+          }
+        ]
+      },
+      {
+        "nif": "502772271",
+        "holders": [
           {
             "holderId": 985,
             "name": "Hernâni Dinis Venâncio Dias"
@@ -59,15 +141,11 @@
             "holderId": 8108,
             "name": "João Miguel Castro de Oliveira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 83250
+        ]
       },
       {
         "nif": "503606251",
-        "name": "Universidade Técnica do Porto",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4151,
             "name": "Francisco José Pereira de Assis Miranda"
@@ -96,68 +174,7 @@
             "holderId": 6560,
             "name": "Gabriela Maria Azevedo Pinheiro"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 42486
-      },
-      {
-        "nif": "502530863",
-        "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 628,
-            "name": "Pedro Pinto de Jesus"
-          },
-          {
-            "holderId": 4408,
-            "name": "Carlos Manuel dos Reis Alves Pereira"
-          },
-          {
-            "holderId": 6308,
-            "name": "Filipa Nunes Rúben Amaral e Almeida"
-          },
-          {
-            "holderId": 6350,
-            "name": "Carlos Manuel Soares Nunes"
-          },
-          {
-            "holderId": 7239,
-            "name": "Luís Miguel Bernardo Farrajota"
-          },
-          {
-            "holderId": 7602,
-            "name": "Inês de Drummond Ludovice Mendes Gomes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7905.5
-      },
-      {
-        "nif": "501775501",
-        "name": "ANJE",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11701,
-            "name": "Hélio Jorge Ferreira dos Anjos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1219.5
-      },
-      {
-        "nif": "502245816",
-        "name": "Companhia de Seguros Mapfre",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9350,
-            "name": "Pedro Miguel Segura Gonçalves de Jesus"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 606.25
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503632104",
   "name": "Dueceira - Associação de Desenvolvimento do Ceira e Dueça",
   "lifetime": {
@@ -36,7 +36,35 @@
         "nif": "501617582",
         "name": "Universidade de Coimbra (OE)",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 39890
+      },
+      {
+        "nif": "508407613",
+        "name": "Activar - Associação de Cooperação da Lousã",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5863.66
+      },
+      {
+        "nif": "507488954",
+        "name": "Carlos Raleiras PGM - Projectos Globais de Média, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 4989.75
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 4140
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501617582",
+        "holders": [
           {
             "holderId": 352,
             "name": "Alexandre Manuel de Oliveira Soares Tavares"
@@ -105,48 +133,34 @@
             "holderId": 11683,
             "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 39890
-      },
-      {
-        "nif": "508407613",
-        "name": "Activar - Associação de Cooperação da Lousã",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7282,
-            "name": "Luiz Rodolfo Simões Alves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5863.66
-      },
-      {
-        "nif": "507488954",
-        "name": "Carlos Raleiras PGM - Projectos Globais de Média, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11934,
-            "name": "José Luís da Costa Mendes Ribeiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4989.75
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4140
+        ]
+      },
+      {
+        "nif": "507488954",
+        "holders": [
+          {
+            "holderId": 11934,
+            "name": "José Luís da Costa Mendes Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "508407613",
+        "holders": [
+          {
+            "holderId": 7282,
+            "name": "Luiz Rodolfo Simões Alves"
+          }
+        ]
       }
     ]
   }

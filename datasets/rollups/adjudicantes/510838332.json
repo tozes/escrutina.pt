@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510838332",
   "name": "União das Freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias",
   "lifetime": {
@@ -41,14 +41,19 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 126116.93
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
           {
             "holderId": 9839,
             "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 126116.93
+        ]
       }
     ]
   }

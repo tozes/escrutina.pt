@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502423943",
   "name": "Instituto Português do Sangue e da Transplantação, IP",
   "lifetime": {
@@ -91,12 +91,6 @@
         "nif": "500900469",
         "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
         "contractCount": 23,
         "totalValueEUR": 2987820.23
       },
@@ -104,12 +98,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 2826523.65
       },
@@ -117,7 +105,125 @@
         "nif": "500792887",
         "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 11,
+        "totalValueEUR": 1978842
+      },
+      {
+        "nif": "500399670",
+        "name": "Quilaban, S.A",
+        "tier": "C",
+        "contractCount": 28,
+        "totalValueEUR": 370445.86
+      },
+      {
+        "nif": "507857542",
+        "name": "Goldenergy - Comercializadora de Energia SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 358110
+      },
+      {
+        "nif": "507925173",
+        "name": "Siemens Healthcare, Unipessoal Lda.",
+        "tier": "C",
+        "contractCount": 22,
+        "totalValueEUR": 312429.77
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 9,
+        "totalValueEUR": 231770.25
+      },
+      {
+        "nif": "501738916",
+        "name": "NIPPON GASES PORTUGAL - UNIPESSOAL, LDA",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 178061.96
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 11,
+        "totalValueEUR": 167217.27
+      },
+      {
+        "nif": "503904040",
+        "name": "Fundação para a Ciência e a Tecnologia I.P.",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 127398
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 48982.96
+      },
+      {
+        "nif": "508440246",
+        "name": "CSPSaúde,",
+        "tier": "B",
+        "contractCount": 6,
+        "totalValueEUR": 15424.06
+      },
+      {
+        "nif": "502857145",
+        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 9835
+      },
+      {
+        "nif": "516480430",
+        "name": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6500
+      },
+      {
+        "nif": "500012032",
+        "name": "Águas de Carvalhelhos S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2121.6
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500012032",
+        "holders": [
+          {
+            "holderId": 2029,
+            "name": "Camilo Anes Pires"
+          }
+        ]
+      },
+      {
+        "nif": "500399670",
+        "holders": [
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500792887",
+        "holders": [
           {
             "holderId": 7864,
             "name": "Vítor Hugo Miranda Faria"
@@ -130,80 +236,20 @@
             "holderId": 12350,
             "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 11,
-        "totalValueEUR": 1978842
+        ]
       },
       {
-        "nif": "500399670",
-        "name": "Quilaban, S.A",
-        "tier": "C",
-        "politicians": [
+        "nif": "500900469",
+        "holders": [
           {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
           }
-        ],
-        "contractCount": 28,
-        "totalValueEUR": 370445.86
-      },
-      {
-        "nif": "507857542",
-        "name": "Goldenergy - Comercializadora de Energia SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 358110
-      },
-      {
-        "nif": "507925173",
-        "name": "Siemens Healthcare, Unipessoal Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
-        "contractCount": 22,
-        "totalValueEUR": 312429.77
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 231770.25
-      },
-      {
-        "nif": "501738916",
-        "name": "NIPPON GASES PORTUGAL - UNIPESSOAL, LDA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1391,
-            "name": "Alexandre José Lourenço Carvalho"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 178061.96
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -236,15 +282,54 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 11,
-        "totalValueEUR": 167217.27
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
+      },
+      {
+        "nif": "501738916",
+        "holders": [
+          {
+            "holderId": 1391,
+            "name": "Alexandre José Lourenço Carvalho"
+          }
+        ]
+      },
+      {
+        "nif": "502857145",
+        "holders": [
+          {
+            "holderId": 4905,
+            "name": "Nuno Filipe Morais Pimentel Gomes"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 7963,
+            "name": "Bernardo Xavier Alabaça"
+          }
+        ]
       },
       {
         "nif": "503904040",
-        "name": "Fundação para a Ciência e a Tecnologia I.P.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1328,
             "name": "Aida Maria Oliveira Carvalho"
@@ -293,70 +378,47 @@
             "holderId": 12508,
             "name": "João Carlos Simões Gonçalves Loureiro"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 127398
+        ]
       },
       {
-        "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 48982.96
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "507925173",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
       },
       {
         "nif": "508440246",
-        "name": "CSPSaúde,",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9703,
             "name": "José Miguel de Vasconcelos Aguiar Soares"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 15424.06
-      },
-      {
-        "nif": "502857145",
-        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4905,
-            "name": "Nuno Filipe Morais Pimentel Gomes"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 7963,
-            "name": "Bernardo Xavier Alabaça"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9835
+        ]
       },
       {
         "nif": "516480430",
-        "name": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1050,
             "name": "Mário Manuel Leal Monteiro"
@@ -397,22 +459,7 @@
             "holderId": 8260,
             "name": "António Pedro da Fonseca Delicado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6500
-      },
-      {
-        "nif": "500012032",
-        "name": "Águas de Carvalhelhos S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2029,
-            "name": "Camilo Anes Pires"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2121.6
+        ]
       }
     ]
   }

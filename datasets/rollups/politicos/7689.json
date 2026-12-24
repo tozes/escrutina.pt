@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7689,
   "name": "António Jorge Vieira Ricardo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7689/declaracoes",
@@ -46,31 +46,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "503990698",
-      "displayName": "Eixo Atlântico do Noroeste Peninsular",
-      "canonicalName": "Associação do Eixo Atlântico do Noroeste Peninsular",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10340,
-          "ongoing": true,
-          "declaredRole": "VOGAL COMISSÃO EXECUTIVA",
-          "declaredStartDate": "2025-02-23T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5217,
-          "ongoing": true,
-          "declaredRole": "VOGAL COMISSÃO EXECUTIVA",
-          "declaredStartDate": "2025-02-23T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "509896448",
       "displayName": "COMISSÃO DIRETIVA PAISAGEM PROTEGIDA REGIONAL SERRA ABOREIRA",
       "canonicalName": "Associação de Municípios do Douro e Tâmega",
@@ -102,12 +77,35 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "503990698",
+      "displayName": "Eixo Atlântico do Noroeste Peninsular",
+      "canonicalName": "Associação do Eixo Atlântico do Noroeste Peninsular",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10340,
+          "ongoing": true,
+          "declaredRole": "VOGAL COMISSÃO EXECUTIVA",
+          "declaredStartDate": "2025-02-23T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5217,
+          "ongoing": true,
+          "declaredRole": "VOGAL COMISSÃO EXECUTIVA",
+          "declaredStartDate": "2025-02-23T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5640,
   "name": "Jorge Manuel de Almeida Campino",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5640/declaracoes",
@@ -55,142 +55,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "507846044",
-      "displayName": "SU Eletricidade",
-      "canonicalName": "SU Eletricidade, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 5130,
-          "ongoing": true,
-          "declaredRole": "Microgeração electricidade",
-          "declaredStartDate": "2011-05-10T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4708,
-          "ongoing": true,
-          "declaredRole": "Microgeração electricidade",
-          "declaredStartDate": "2011-05-10T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4397,
-          "ongoing": true,
-          "declaredRole": "Microgeração electricidade",
-          "declaredStartDate": "2011-05-10T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2506,
-          "ongoing": true,
-          "declaredRole": "Microgeração electricidade",
-          "declaredStartDate": "2011-05-10T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 661,
-          "ongoing": true,
-          "declaredRole": "Microgeração electricidade",
-          "declaredStartDate": "2011-05-10T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 231,
-        "totalValueEUR": 42966263.99,
-        "ajusteDiretoCount": 183,
-        "ajusteDiretoValueEUR": 12056990.8,
-        "distinctBuyers": 66,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 229,
-        "duringLinkValueEUR": 42877263.99,
-        "byYear": [
-          [
-            2012,
-            26,
-            4724554.75
-          ],
-          [
-            2013,
-            36,
-            1224963.68
-          ],
-          [
-            2014,
-            35,
-            1719870.48
-          ],
-          [
-            2015,
-            26,
-            1065871.95
-          ],
-          [
-            2016,
-            13,
-            406833.42
-          ],
-          [
-            2017,
-            8,
-            339458.08
-          ],
-          [
-            2018,
-            6,
-            47985.13
-          ],
-          [
-            2019,
-            6,
-            26824.77
-          ],
-          [
-            2020,
-            3,
-            87848
-          ],
-          [
-            2021,
-            3,
-            47022.98
-          ],
-          [
-            2022,
-            13,
-            11086759.25
-          ],
-          [
-            2023,
-            9,
-            1803128.46
-          ],
-          [
-            2024,
-            7,
-            2379896.28
-          ],
-          [
-            2025,
-            18,
-            3317701.53
-          ],
-          [
-            2026,
-            22,
-            14687545.23
-          ]
-        ]
-      }
-    },
-    {
       "nif": "501461108",
       "displayName": "Universidade de Aveiro",
       "canonicalName": "Universidade de Aveiro",
@@ -244,89 +108,183 @@
       "tier": "C",
       "exposure": {
         "contractCount": 278,
-        "totalValueEUR": 17317066.14,
-        "ajusteDiretoCount": 188,
-        "ajusteDiretoValueEUR": 6249966.5,
-        "distinctBuyers": 144,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 210,
-        "duringLinkValueEUR": 9545720.33,
         "byYear": [
           [
             2012,
-            12,
-            466361.44
+            12
           ],
           [
             2013,
-            11,
-            213726
+            11
           ],
           [
             2014,
-            14,
-            441810.84
+            14
           ],
           [
             2015,
-            13,
-            291071.3
+            13
           ],
           [
             2016,
-            16,
-            434983.8
+            16
           ],
           [
             2017,
-            19,
-            949784.3
+            19
           ],
           [
             2018,
-            18,
-            935106.93
+            18
           ],
           [
             2019,
-            22,
-            1782995.81
+            22
           ],
           [
             2020,
-            21,
-            993595.15
+            21
           ],
           [
             2021,
-            22,
-            1506363.59
+            22
           ],
           [
             2022,
-            14,
-            525553.03
+            14
           ],
           [
             2023,
-            25,
-            797704.14
+            25
           ],
           [
             2024,
-            12,
-            676764.03
+            12
           ],
           [
             2025,
-            35,
-            1773285.75
+            35
           ],
           [
             2026,
-            24,
-            5527960.03
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "507846044",
+      "displayName": "SU Eletricidade",
+      "canonicalName": "SU Eletricidade, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5130,
+          "ongoing": true,
+          "declaredRole": "Microgeração electricidade",
+          "declaredStartDate": "2011-05-10T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4708,
+          "ongoing": true,
+          "declaredRole": "Microgeração electricidade",
+          "declaredStartDate": "2011-05-10T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4397,
+          "ongoing": true,
+          "declaredRole": "Microgeração electricidade",
+          "declaredStartDate": "2011-05-10T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2506,
+          "ongoing": true,
+          "declaredRole": "Microgeração electricidade",
+          "declaredStartDate": "2011-05-10T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 661,
+          "ongoing": true,
+          "declaredRole": "Microgeração electricidade",
+          "declaredStartDate": "2011-05-10T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 231,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2012,
+            26
+          ],
+          [
+            2013,
+            36
+          ],
+          [
+            2014,
+            35
+          ],
+          [
+            2015,
+            26
+          ],
+          [
+            2016,
+            13
+          ],
+          [
+            2017,
+            8
+          ],
+          [
+            2018,
+            6
+          ],
+          [
+            2019,
+            6
+          ],
+          [
+            2020,
+            3
+          ],
+          [
+            2021,
+            3
+          ],
+          [
+            2022,
+            13
+          ],
+          [
+            2023,
+            9
+          ],
+          [
+            2024,
+            7
+          ],
+          [
+            2025,
+            18
+          ],
+          [
+            2026,
+            22
           ]
         ]
       }
@@ -385,89 +343,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 76,
-        "totalValueEUR": 3315907,
-        "ajusteDiretoCount": 51,
-        "ajusteDiretoValueEUR": 826561.77,
-        "distinctBuyers": 42,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 27,
-        "duringLinkValueEUR": 644858.47,
         "byYear": [
           [
             2012,
-            2,
-            21000
+            2
           ],
           [
             2013,
-            3,
-            203700.01
+            3
           ],
           [
             2014,
-            3,
-            49728.8
+            3
           ],
           [
             2015,
-            5,
-            154538.5
+            5
           ],
           [
             2016,
-            4,
-            77250
+            4
           ],
           [
             2017,
-            4,
-            44700
+            4
           ],
           [
             2018,
-            9,
-            202621.07
+            9
           ],
           [
             2019,
-            2,
-            76900
+            2
           ],
           [
             2020,
-            6,
-            200800
+            6
           ],
           [
             2021,
-            2,
-            42550
+            2
           ],
           [
             2022,
-            2,
-            19578.3
+            2
           ],
           [
             2023,
-            6,
-            102409.1
+            6
           ],
           [
             2024,
-            5,
-            46710
+            5
           ],
           [
             2025,
-            10,
-            390100
+            10
           ],
           [
             2026,
-            13,
-            1683321.22
+            13
           ]
         ]
       }
@@ -482,7 +419,6 @@
           "declarationId": 5130,
           "ongoing": true,
           "declaredSharePercent": 0.0714,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2025
         },
         {
@@ -490,7 +426,6 @@
           "declarationId": 4708,
           "ongoing": true,
           "declaredSharePercent": 0.0714,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2025
         },
         {
@@ -498,7 +433,6 @@
           "declarationId": 4397,
           "ongoing": true,
           "declaredSharePercent": 0.0714,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2025
         },
         {
@@ -506,7 +440,6 @@
           "declarationId": 2506,
           "ongoing": true,
           "declaredSharePercent": 0.0714,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2024
         },
         {
@@ -514,96 +447,74 @@
           "declarationId": 661,
           "ongoing": true,
           "declaredSharePercent": 0.0714,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 54,
-        "totalValueEUR": 876166.83,
-        "ajusteDiretoCount": 38,
-        "ajusteDiretoValueEUR": 407859.66,
-        "distinctBuyers": 19,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 54,
-        "duringLinkValueEUR": 876166.83,
         "byYear": [
           [
             2012,
-            2,
-            27200
+            2
           ],
           [
             2013,
-            1,
-            5512.5
+            1
           ],
           [
             2014,
-            2,
-            34038
+            2
           ],
           [
             2015,
-            1,
-            7128
+            1
           ],
           [
             2016,
-            2,
-            31899.96
+            2
           ],
           [
             2017,
-            4,
-            57872.46
+            4
           ],
           [
             2018,
-            2,
-            20000
+            2
           ],
           [
             2019,
-            6,
-            106850
+            6
           ],
           [
             2020,
-            6,
-            52374.76
+            6
           ],
           [
             2021,
-            7,
-            94844.96
+            7
           ],
           [
             2022,
-            4,
-            86920
+            4
           ],
           [
             2023,
-            3,
-            20919.02
+            3
           ],
           [
             2024,
-            3,
-            34408.17
+            3
           ],
           [
             2025,
-            5,
-            140410
+            5
           ],
           [
             2026,
-            6,
-            155789
+            6
           ]
         ]
       }
@@ -633,39 +544,28 @@
       "tier": "C",
       "exposure": {
         "contractCount": 10,
-        "totalValueEUR": 224672.97,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 224672.97,
-        "distinctBuyers": 2,
         "firstYear": 2012,
         "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            2,
-            125458
+            2
           ],
           [
             2013,
-            3,
-            66207
+            3
           ],
           [
             2014,
-            3,
-            24298.51
+            3
           ],
           [
             2015,
-            1,
-            5323.89
+            1
           ],
           [
             2018,
-            1,
-            3385.57
+            1
           ]
         ]
       }
@@ -715,34 +615,24 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 90214.54,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 90214.54,
-        "distinctBuyers": 1,
         "firstYear": 2020,
         "lastYear": 2024,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 60214.54,
         "byYear": [
           [
             2020,
-            1,
-            2200
+            1
           ],
           [
             2021,
-            1,
-            27134.3
+            1
           ],
           [
             2023,
-            1,
-            30880.24
+            1
           ],
           [
             2024,
-            1,
-            30000
+            1
           ]
         ]
       }
@@ -855,10 +745,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 8,
-    "companiesWithContracts": 6,
-    "totalExposureEUR": 64790291.47
+    "companiesWithContracts": 6
   }
 }

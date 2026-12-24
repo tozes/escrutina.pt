@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9832,
   "name": "Marlene Domingues Gaio",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9832/declaracoes",
@@ -27,23 +27,6 @@
           "declarationId": 10777,
           "ongoing": true,
           "declaredSharePercent": 0.0833,
-          "declaredSocialValueEUR": 625000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "500680779",
-      "displayName": "Jamarcol, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 10777,
-          "ongoing": true,
-          "declaredSharePercent": 0.0833,
-          "declaredSocialValueEUR": 2500000,
           "declarationYear": 2025
         }
       ],
@@ -69,6 +52,21 @@
       "exposure": null
     },
     {
+      "nif": "500680779",
+      "displayName": "Jamarcol, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10777,
+          "ongoing": true,
+          "declaredSharePercent": 0.0833,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "502384948",
       "displayName": "Rijomotor, Lda",
       "links": [
@@ -77,7 +75,6 @@
           "declarationId": 10777,
           "ongoing": true,
           "declaredSharePercent": 0.0833,
-          "declaredSocialValueEUR": 750000,
           "declarationYear": 2025
         }
       ],
@@ -85,10 +82,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

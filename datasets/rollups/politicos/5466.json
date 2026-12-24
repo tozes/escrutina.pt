@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5466,
   "name": "Ricardo Miguel Medeiros dos Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5466/declaracoes",
@@ -28,70 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501202021",
-      "displayName": "Administração do Porto de Lisboa, APL, SA",
-      "canonicalName": "APL - Administração do Porto de Lisboa, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 82,
-          "ongoing": false,
-          "declaredRole": "Vogal do Conselho de Administração",
-          "declaredStartDate": "2016-05-22T23:00:00Z",
-          "declaredEndDate": "2022-10-25T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 81,
-          "ongoing": false,
-          "declaredRole": "Vogal do Conselho de Administração",
-          "declaredStartDate": "2016-05-22T23:00:00Z",
-          "declaredEndDate": "2022-10-25T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 10,
-        "totalValueEUR": 338285.04,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 79535.04,
-        "distinctBuyers": 5,
-        "firstYear": 2014,
-        "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 65000,
-        "byYear": [
-          [
-            2014,
-            1,
-            7319
-          ],
-          [
-            2017,
-            1,
-            65000
-          ],
-          [
-            2024,
-            3,
-            82240
-          ],
-          [
-            2025,
-            3,
-            167510
-          ],
-          [
-            2026,
-            2,
-            16216.04
-          ]
-        ]
-      }
-    },
-    {
       "nif": "502256869",
       "displayName": "Administração dos Portos de Setúbal e Sesimbra, APSS, SA",
       "canonicalName": "APSS - Administração dos Portos de Setúbal e Sesimbra, SA",
@@ -118,38 +54,80 @@
       "tier": "B",
       "exposure": {
         "contractCount": 13,
-        "totalValueEUR": 36900.06,
-        "ajusteDiretoCount": 9,
-        "ajusteDiretoValueEUR": 3648.36,
-        "distinctBuyers": 2,
         "firstYear": 2019,
         "lastYear": 2026,
-        "duringLinkCount": 9,
-        "duringLinkValueEUR": 3648.36,
         "byYear": [
           [
             2019,
-            9,
-            3648.36
+            9
           ],
           [
             2025,
-            1,
-            6000
+            1
           ],
           [
             2026,
-            3,
-            27251.7
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501202021",
+      "displayName": "Administração do Porto de Lisboa, APL, SA",
+      "canonicalName": "APL - Administração do Porto de Lisboa, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 82,
+          "ongoing": false,
+          "declaredRole": "Vogal do Conselho de Administração",
+          "declaredStartDate": "2016-05-22T23:00:00Z",
+          "declaredEndDate": "2022-10-25T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 81,
+          "ongoing": false,
+          "declaredRole": "Vogal do Conselho de Administração",
+          "declaredStartDate": "2016-05-22T23:00:00Z",
+          "declaredEndDate": "2022-10-25T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 10,
+        "firstYear": 2014,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2014,
+            1
+          ],
+          [
+            2017,
+            1
+          ],
+          [
+            2024,
+            3
+          ],
+          [
+            2025,
+            3
+          ],
+          [
+            2026,
+            2
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 375185.1
+    "companiesWithContracts": 2
   }
 }

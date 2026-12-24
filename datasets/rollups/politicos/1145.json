@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1145,
   "name": "Pedro Manuel Marques Margarido",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1145/declaracoes",
@@ -36,44 +36,32 @@
       "tier": "C",
       "exposure": {
         "contractCount": 24,
-        "totalValueEUR": 207509.47,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 34303.12,
-        "distinctBuyers": 3,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 18,
-        "duringLinkValueEUR": 168190.48,
         "byYear": [
           [
             2014,
-            1,
-            8337.48
+            1
           ],
           [
             2016,
-            2,
-            13002.43
+            2
           ],
           [
             2019,
-            2,
-            12963.21
+            2
           ],
           [
             2024,
-            3,
-            19369.4
+            3
           ],
           [
             2025,
-            10,
-            102509.3
+            10
           ],
           [
             2026,
-            6,
-            51327.65
+            6
           ]
         ]
       }
@@ -96,44 +84,19 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 10203.6,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 10203.6,
-        "distinctBuyers": 2,
         "firstYear": 2014,
         "lastYear": 2020,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            203.6
+            1
           ],
           [
             2020,
-            1,
-            10000
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "501397329",
-      "displayName": "Sporting Clube Lourinhanense",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9204,
-          "ongoing": false,
-          "declaredRole": "Presidente Mesa Assembleia Geral",
-          "declaredStartDate": "2024-07-10T11:56:00Z",
-          "declaredEndDate": "2026-05-10T11:57:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "501843396",
@@ -202,12 +165,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "501397329",
+      "displayName": "Sporting Clube Lourinhanense",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9204,
+          "ongoing": false,
+          "declaredRole": "Presidente Mesa Assembleia Geral",
+          "declaredStartDate": "2024-07-10T11:56:00Z",
+          "declaredEndDate": "2026-05-10T11:57:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 7,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 217713.07
+    "companiesWithContracts": 2
   }
 }

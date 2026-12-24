@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11786,
   "name": "Carlos Filipe da Silva Ferreira Farinha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11786/declaracoes",
@@ -36,65 +36,52 @@
       "tier": "C",
       "exposure": {
         "contractCount": 14,
-        "totalValueEUR": 1527410.54,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 310815.54,
-        "distinctBuyers": 9,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 871083.35,
         "byYear": [
           [
             2012,
-            1,
-            47500
+            1
           ],
           [
             2019,
-            2,
-            45361
+            2
           ],
           [
             2022,
-            5,
-            973195.99
+            5
           ],
           [
             2023,
-            3,
-            227400
+            3
           ],
           [
             2024,
-            1,
-            199999
+            1
           ],
           [
             2025,
-            1,
-            16684.35
+            1
           ],
           [
             2026,
-            1,
-            17270.2
+            1
           ]
         ]
       }
     },
     {
-      "nif": "504190407",
-      "displayName": "Ordem dos Enfermeiros",
-      "canonicalName": "Ordem dos Enfermeiros",
+      "nif": "672002574",
+      "displayName": "Direção Regional da Ciência, Inovação e Desenvolvimento",
+      "canonicalName": "Direção Regional da Ciência e Tecnologia",
       "links": [
         {
-          "kind": "activity",
+          "kind": "support",
           "declarationId": 13388,
           "ongoing": false,
-          "declaredRole": "Técnico de Comunicação",
-          "declaredStartDate": "2020-10-19T00:00:00Z",
-          "declaredEndDate": "2025-12-14T01:00:00Z",
+          "declaredRole": "Bolsa",
+          "declaredStartDate": "2022-11-07T01:00:00Z",
+          "declaredEndDate": "2025-11-07T01:00:00Z",
           "declarationYear": 2026
         }
       ],
@@ -120,17 +107,17 @@
       "exposure": null
     },
     {
-      "nif": "672002574",
-      "displayName": "Direção Regional da Ciência, Inovação e Desenvolvimento",
-      "canonicalName": "Direção Regional da Ciência e Tecnologia",
+      "nif": "504190407",
+      "displayName": "Ordem dos Enfermeiros",
+      "canonicalName": "Ordem dos Enfermeiros",
       "links": [
         {
-          "kind": "support",
+          "kind": "activity",
           "declarationId": 13388,
           "ongoing": false,
-          "declaredRole": "Bolsa",
-          "declaredStartDate": "2022-11-07T01:00:00Z",
-          "declaredEndDate": "2025-11-07T01:00:00Z",
+          "declaredRole": "Técnico de Comunicação",
+          "declaredStartDate": "2020-10-19T00:00:00Z",
+          "declaredEndDate": "2025-12-14T01:00:00Z",
           "declarationYear": 2026
         }
       ],
@@ -138,10 +125,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 1527410.54
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501146253",
   "name": "Confederação Nacional das Instituições de Solidariedade",
   "lifetime": {
@@ -46,36 +46,6 @@
         "nif": "501201920",
         "name": "Universidade de Évora",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2115,
-            "name": "António João Coelho de Sousa"
-          },
-          {
-            "holderId": 2592,
-            "name": "António Henriques Martins Guerreiro"
-          },
-          {
-            "holderId": 6335,
-            "name": "Gabriel Cupertino Osório de Barros"
-          },
-          {
-            "holderId": 6696,
-            "name": "José Manuel Godinho Calado"
-          },
-          {
-            "holderId": 10931,
-            "name": "Joaquim José dos Santos Lopes Godinho"
-          },
-          {
-            "holderId": 12215,
-            "name": "Maria Teresa Amado Pinto Correia"
-          },
-          {
-            "holderId": 12416,
-            "name": "Tiago Fernandes Teotónio Pereira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 173800
       },
@@ -83,7 +53,21 @@
         "nif": "501082522",
         "name": "Universidade Católica Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 73000
+      },
+      {
+        "nif": "502503661",
+        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
+        "tier": "A",
+        "contractCount": 4,
+        "totalValueEUR": 71445
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501082522",
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -268,22 +252,49 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 73000
+        ]
+      },
+      {
+        "nif": "501201920",
+        "holders": [
+          {
+            "holderId": 2115,
+            "name": "António João Coelho de Sousa"
+          },
+          {
+            "holderId": 2592,
+            "name": "António Henriques Martins Guerreiro"
+          },
+          {
+            "holderId": 6335,
+            "name": "Gabriel Cupertino Osório de Barros"
+          },
+          {
+            "holderId": 6696,
+            "name": "José Manuel Godinho Calado"
+          },
+          {
+            "holderId": 10931,
+            "name": "Joaquim José dos Santos Lopes Godinho"
+          },
+          {
+            "holderId": 12215,
+            "name": "Maria Teresa Amado Pinto Correia"
+          },
+          {
+            "holderId": 12416,
+            "name": "Tiago Fernandes Teotónio Pereira"
+          }
+        ]
       },
       {
         "nif": "502503661",
-        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2668,
             "name": "Joana Taveira Almodovar"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 71445
+        ]
       }
     ]
   }

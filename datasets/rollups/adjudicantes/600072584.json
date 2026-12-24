@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600072584",
   "name": "Agrupamento de Escolas de Mirandela",
   "lifetime": {
@@ -61,7 +61,75 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 8601.24
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 6246.8
+      },
+      {
+        "nif": "501577840",
+        "name": "CESPU -Cooperativa de Ensino Superior Politécnico e Universitário, CRL",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2252.6
+      },
+      {
+        "nif": "500095914",
+        "name": "Rodonorte Transportes Portugueses, S.A.",
+        "tier": "C",
+        "contractCount": 8,
+        "totalValueEUR": 385.32
+      },
+      {
+        "nif": "514247517",
+        "name": "Instituto de Proteção e Assistência na Doença, IP",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 315
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12.88
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500095914",
+        "holders": [
+          {
+            "holderId": 11045,
+            "name": "José António Barros Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500792887",
+        "holders": [
+          {
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
+          },
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          },
+          {
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -94,15 +162,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 8601.24
+        ]
       },
       {
         "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -115,15 +179,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 6246.8
+        ]
       },
       {
         "nif": "501577840",
-        "name": "CESPU -Cooperativa de Ensino Superior Politécnico e Universitário, CRL",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7802,
             "name": "Miguel de Miranda Cabral Dias Gomes"
@@ -136,28 +196,11 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2252.6
-      },
-      {
-        "nif": "500095914",
-        "name": "Rodonorte Transportes Portugueses, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11045,
-            "name": "José António Barros Monteiro"
-          }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 385.32
+        ]
       },
       {
         "nif": "514247517",
-        "name": "Instituto de Proteção e Assistência na Doença, IP",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1806,
             "name": "Nuno Miguel Martins Rondão Moita da Costa"
@@ -166,30 +209,7 @@
             "holderId": 7033,
             "name": "Álvaro Fernando Santos Almeida"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 315
-      },
-      {
-        "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          },
-          {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12.88
+        ]
       }
     ]
   }

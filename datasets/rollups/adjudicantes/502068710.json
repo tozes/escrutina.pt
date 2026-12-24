@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502068710",
   "name": "Associação de Beneficiários da Obra de Fomento Hidroagrícola do Baixo Mondego",
   "lifetime": {
@@ -21,12 +21,6 @@
         "nif": "501489126",
         "name": "Domingos da Silva teixeira, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5371,
-            "name": "João Diogo da Silva Semedo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 17826265.99
       },
@@ -34,12 +28,6 @@
         "nif": "502325631",
         "name": "UON CONSULTING SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5263,
-            "name": "António Hermínio Carvalho Monteirinho"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 896000
       },
@@ -47,14 +35,37 @@
         "nif": "503195758",
         "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 34220
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501489126",
+        "holders": [
+          {
+            "holderId": 5371,
+            "name": "João Diogo da Silva Semedo"
+          }
+        ]
+      },
+      {
+        "nif": "502325631",
+        "holders": [
+          {
+            "holderId": 5263,
+            "name": "António Hermínio Carvalho Monteirinho"
+          }
+        ]
+      },
+      {
+        "nif": "503195758",
+        "holders": [
           {
             "holderId": 4669,
             "name": "André Miguel Ferreira Ribeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 34220
+        ]
       }
     ]
   }

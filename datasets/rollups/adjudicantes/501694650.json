@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501694650",
   "name": "LIP, Laboratório de Instrumentação e Física Experimental de Partículas-Associação para a investigação e Desenvolvimento",
   "lifetime": {
@@ -56,20 +56,6 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 166848.92
       },
@@ -77,7 +63,58 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 105433.6
+      },
+      {
+        "nif": "501510184",
+        "name": "ISCTE - Instituto Universitário de Lisboa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 25000
+      },
+      {
+        "nif": "501507930",
+        "name": "Instituto Superior Técnico",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8725.75
+      },
+      {
+        "nif": "502857145",
+        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7507
+      },
+      {
+        "nif": "505002892",
+        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6200
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -110,15 +147,60 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 105433.6
+        ]
+      },
+      {
+        "nif": "501507930",
+        "holders": [
+          {
+            "holderId": 1021,
+            "name": "Francisco Miguel Garcia Gonçalves de Lima"
+          },
+          {
+            "holderId": 1237,
+            "name": "Tiago Alexandre Abranches Teixeira Lopes Farias"
+          },
+          {
+            "holderId": 1799,
+            "name": "Carlos Manuel Félix Moedas"
+          },
+          {
+            "holderId": 2065,
+            "name": "Paulo José de Ribeiro Moita de Macedo"
+          },
+          {
+            "holderId": 3188,
+            "name": "Ivo Luís de La Cerda Garcia e Sousa"
+          },
+          {
+            "holderId": 4361,
+            "name": "Arlindo Manuel Limede de Oliveira"
+          },
+          {
+            "holderId": 4956,
+            "name": "Frederico André Branco dos Reis Francisco"
+          },
+          {
+            "holderId": 5682,
+            "name": "Maria João Correia Colunas Pereira"
+          },
+          {
+            "holderId": 5684,
+            "name": "Alberto Manuel Rodrigues da Silva"
+          },
+          {
+            "holderId": 7770,
+            "name": "Raquel Alexandra de Jesus Gil Martins Brízida Castro"
+          },
+          {
+            "holderId": 10892,
+            "name": "Eduardo Polena Pacheco Araújo Costa"
+          }
+        ]
       },
       {
         "nif": "501510184",
-        "name": "ISCTE - Instituto Universitário de Lisboa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2154,
             "name": "Rui Pedro Soares Ferreira"
@@ -203,68 +285,28 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25000
+        ]
       },
       {
-        "nif": "501507930",
-        "name": "Instituto Superior Técnico",
-        "tier": "C",
-        "politicians": [
+        "nif": "501689168",
+        "holders": [
           {
-            "holderId": 1021,
-            "name": "Francisco Miguel Garcia Gonçalves de Lima"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
           },
           {
-            "holderId": 1237,
-            "name": "Tiago Alexandre Abranches Teixeira Lopes Farias"
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
           },
           {
-            "holderId": 1799,
-            "name": "Carlos Manuel Félix Moedas"
-          },
-          {
-            "holderId": 2065,
-            "name": "Paulo José de Ribeiro Moita de Macedo"
-          },
-          {
-            "holderId": 3188,
-            "name": "Ivo Luís de La Cerda Garcia e Sousa"
-          },
-          {
-            "holderId": 4361,
-            "name": "Arlindo Manuel Limede de Oliveira"
-          },
-          {
-            "holderId": 4956,
-            "name": "Frederico André Branco dos Reis Francisco"
-          },
-          {
-            "holderId": 5682,
-            "name": "Maria João Correia Colunas Pereira"
-          },
-          {
-            "holderId": 5684,
-            "name": "Alberto Manuel Rodrigues da Silva"
-          },
-          {
-            "holderId": 7770,
-            "name": "Raquel Alexandra de Jesus Gil Martins Brízida Castro"
-          },
-          {
-            "holderId": 10892,
-            "name": "Eduardo Polena Pacheco Araújo Costa"
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8725.75
+        ]
       },
       {
         "nif": "502857145",
-        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4905,
             "name": "Nuno Filipe Morais Pimentel Gomes"
@@ -277,35 +319,16 @@
             "holderId": 7963,
             "name": "Bernardo Xavier Alabaça"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7507
+        ]
       },
       {
         "nif": "505002892",
-        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5684,
             "name": "Alberto Manuel Rodrigues da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6200
-      },
-      {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
       }
     ]
   }

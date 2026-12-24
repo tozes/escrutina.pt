@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672002426",
   "name": "Secretaria Regional do Ambiente e do Mar",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 796332.1
       },
@@ -39,14 +33,28 @@
         "nif": "512097585",
         "name": "Resiaçores - Gestão de Resíduos dos Açores, Lda.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 542619.81
+      }
+    ],
+    "holders": [
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
+      },
+      {
+        "nif": "512097585",
+        "holders": [
           {
             "holderId": 12297,
             "name": "Sara Maria Grácio Cerdeira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 542619.81
+        ]
       }
     ]
   }

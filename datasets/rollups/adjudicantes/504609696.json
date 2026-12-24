@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504609696",
   "name": "Pombal Prof - Sociedade de Educação e Ensino Profissional, SA",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "505214300",
         "name": "PMUGEST - Pombal Manutenção Urbana e Gestão, EM",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1773,
-            "name": "Pedro Alexandre Antunes Faustino Pimpão dos Santos"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 204019.5
       },
@@ -74,7 +68,65 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 70685.58
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 7,
+        "totalValueEUR": 59338.96
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 56630.83
+      },
+      {
+        "nif": "508569974",
+        "name": "COPS - Companhia Operacional de Segurança, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 53760
+      },
+      {
+        "nif": "502964685",
+        "name": "INSIGNARE - Associação de Ensino e Formação",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19636.2
+      },
+      {
+        "nif": "500726477",
+        "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 11626.98
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 4544.82
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500726477",
+        "holders": [
+          {
+            "holderId": 12762,
+            "name": "Ana Teresa Vicente Custódio de Sá"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -107,84 +159,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 70685.58
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 59338.96
-      },
-      {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 56630.83
-      },
-      {
-        "nif": "508569974",
-        "name": "COPS - Companhia Operacional de Segurança, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 53760
-      },
-      {
-        "nif": "502964685",
-        "name": "INSIGNARE - Associação de Ensino e Formação",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1778,
-            "name": "Luís Miguel Marques Grossinho Coutinho Albuquerque"
-          },
-          {
-            "holderId": 6386,
-            "name": "Carina João Reis Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19636.2
-      },
-      {
-        "nif": "500726477",
-        "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12762,
-            "name": "Ana Teresa Vicente Custódio de Sá"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 11626.98
+        ]
       },
       {
         "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -197,9 +176,56 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4544.82
+        ]
+      },
+      {
+        "nif": "502964685",
+        "holders": [
+          {
+            "holderId": 1778,
+            "name": "Luís Miguel Marques Grossinho Coutinho Albuquerque"
+          },
+          {
+            "holderId": 6386,
+            "name": "Carina João Reis Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505214300",
+        "holders": [
+          {
+            "holderId": 1773,
+            "name": "Pedro Alexandre Antunes Faustino Pimpão dos Santos"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
       }
     ]
   }

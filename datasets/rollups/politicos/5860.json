@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5860,
   "name": "Dulcineia Catarina Moura de Sousa Coito",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5860/declaracoes",
@@ -52,31 +52,6 @@
   },
   "companies": [
     {
-      "nif": "501131140",
-      "displayName": "Município da Guarda",
-      "canonicalName": "Município da Guarda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6532,
-          "ongoing": true,
-          "declaredRole": "Deputada da Assembleia Municipal",
-          "declaredStartDate": "2021-10-16T08:37:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "support",
-          "declarationId": 6532,
-          "ongoing": true,
-          "declaredRole": "Senha Presença Assembleia Municipal",
-          "declaredStartDate": "2021-10-15T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600054128",
       "displayName": "Assembleia da República",
       "canonicalName": "Assembleia da República",
@@ -101,12 +76,35 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501131140",
+      "displayName": "Município da Guarda",
+      "canonicalName": "Município da Guarda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6532,
+          "ongoing": true,
+          "declaredRole": "Deputada da Assembleia Municipal",
+          "declaredStartDate": "2021-10-16T08:37:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "support",
+          "declarationId": 6532,
+          "ongoing": true,
+          "declaredRole": "Senha Presença Assembleia Municipal",
+          "declaredStartDate": "2021-10-15T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

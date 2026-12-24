@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7914,
   "name": "Sílvia Olívia Ferreira da Cunha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7914/declaracoes",
@@ -43,52 +43,17 @@
   },
   "companies": [
     {
-      "nif": "215573331",
-      "displayName": "Trabalho Independente",
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
       "links": [
         {
           "kind": "activity",
           "declarationId": 6885,
           "ongoing": false,
-          "declaredRole": "Prestação de Serviços",
-          "declaredStartDate": "2021-07-08T23:00:00Z",
-          "declaredEndDate": "2025-03-19T11:12:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5068,
-          "ongoing": false,
-          "declaredRole": "Prestação de Serviços",
-          "declaredStartDate": "2021-07-08T23:00:00Z",
-          "declaredEndDate": "2025-03-19T11:12:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "506884929",
-      "displayName": "Município de Celorico de Basto",
-      "canonicalName": "Município de Celorico de Basto",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6885,
-          "ongoing": false,
-          "declaredRole": "Técnica Superior",
-          "declaredStartDate": "2020-07-31T23:00:00Z",
-          "declaredEndDate": "2025-03-11T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5068,
-          "ongoing": false,
-          "declaredRole": "Técnica Superior",
-          "declaredStartDate": "2020-07-31T23:00:00Z",
-          "declaredEndDate": "2025-03-11T00:00:00Z",
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2025-03-12T00:00:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -138,6 +103,33 @@
       "exposure": null
     },
     {
+      "nif": "506884929",
+      "displayName": "Município de Celorico de Basto",
+      "canonicalName": "Município de Celorico de Basto",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6885,
+          "ongoing": false,
+          "declaredRole": "Técnica Superior",
+          "declaredStartDate": "2020-07-31T23:00:00Z",
+          "declaredEndDate": "2025-03-11T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5068,
+          "ongoing": false,
+          "declaredRole": "Técnica Superior",
+          "declaredStartDate": "2020-07-31T23:00:00Z",
+          "declaredEndDate": "2025-03-11T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "515784206",
       "displayName": "Singularidades Felizes - Unip. Lda",
       "links": [
@@ -154,7 +146,6 @@
           "declarationId": 6885,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 100000,
           "declarationYear": 2025
         },
         {
@@ -170,7 +161,6 @@
           "declarationId": 5068,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 100000,
           "declarationYear": 2025
         }
       ],
@@ -178,17 +168,25 @@
       "exposure": null
     },
     {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
+      "nif": "215573331",
+      "displayName": "Trabalho Independente",
       "links": [
         {
           "kind": "activity",
           "declarationId": 6885,
           "ongoing": false,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2025-03-12T00:00:00Z",
-          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declaredRole": "Prestação de Serviços",
+          "declaredStartDate": "2021-07-08T23:00:00Z",
+          "declaredEndDate": "2025-03-19T11:12:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5068,
+          "ongoing": false,
+          "declaredRole": "Prestação de Serviços",
+          "declaredStartDate": "2021-07-08T23:00:00Z",
+          "declaredEndDate": "2025-03-19T11:12:00Z",
           "declarationYear": 2025
         }
       ],
@@ -196,10 +194,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

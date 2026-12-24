@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3973,
   "name": "José Filipe Marques Ribeiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3973/declaracoes",
@@ -36,71 +36,54 @@
           "declarationId": 10987,
           "ongoing": true,
           "declaredSharePercent": 0.2666,
-          "declaredSocialValueEUR": 133333,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 10,
-        "totalValueEUR": 89700,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 89700,
-        "distinctBuyers": 1,
         "firstYear": 2017,
         "lastYear": 2026,
-        "duringLinkCount": 10,
-        "duringLinkValueEUR": 89700,
         "byYear": [
           [
             2017,
-            1,
-            8400
+            1
           ],
           [
             2018,
-            1,
-            8400
+            1
           ],
           [
             2019,
-            1,
-            8400
+            1
           ],
           [
             2020,
-            1,
-            8400
+            1
           ],
           [
             2021,
-            1,
-            8400
+            1
           ],
           [
             2022,
-            1,
-            9000
+            1
           ],
           [
             2023,
-            1,
-            9000
+            1
           ],
           [
             2024,
-            1,
-            9900
+            1
           ],
           [
             2025,
-            1,
-            9900
+            1
           ],
           [
             2026,
-            1,
-            9900
+            1
           ]
         ]
       }
@@ -122,53 +105,27 @@
       "tier": "B",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 4900,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 4900,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2015,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 4900,
         "byYear": [
           [
             2012,
-            3,
-            1150
+            3
           ],
           [
             2013,
-            1,
-            1500
+            1
           ],
           [
             2014,
-            1,
-            1500
+            1
           ],
           [
             2015,
-            1,
-            750
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "501063392",
-      "displayName": "Bombeiros de Alcabideche",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10987,
-          "ongoing": true,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "1997-11-12T11:40:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "504188186",
@@ -180,6 +137,22 @@
           "ongoing": true,
           "declaredRole": "Presidente da Direção",
           "declaredStartDate": "2015-12-03T11:41:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "501063392",
+      "displayName": "Bombeiros de Alcabideche",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10987,
+          "ongoing": true,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "1997-11-12T11:40:00Z",
           "declarationYear": 2025
         }
       ],
@@ -203,10 +176,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 94600
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511275803",
   "name": "IPTL - Instituto Profissional de Transportes e Logística da Madeira, Lda.",
   "lifetime": {
@@ -46,20 +46,6 @@
         "nif": "511026340",
         "name": "Horários do Funchal - Transportes Públicos, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 599,
-            "name": "Ricardo Nuno Pestana Abreu"
-          },
-          {
-            "holderId": 1259,
-            "name": "Alejandro Marcelino Gonçalves Gonçalves"
-          },
-          {
-            "holderId": 1263,
-            "name": "Susana Maria Florença Pinto Correia"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 371008.01
       },
@@ -67,12 +53,6 @@
         "nif": "511254334",
         "name": "GestLíder Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5432,
-            "name": "Maria Cristina Andrade Pedra Costa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 100750
       },
@@ -80,7 +60,37 @@
         "nif": "511007116",
         "name": "TIIM - TRANSPORTES INTEGRADOS E INTERMODAIS DA MADEIRA, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 55723.43
+      },
+      {
+        "nif": "511074433",
+        "name": "Regra Simples",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7500
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6360.6
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "511007116",
+        "holders": [
           {
             "holderId": 598,
             "name": "Duarte Leovigildo de Faria Sousa"
@@ -97,35 +107,42 @@
             "holderId": 10991,
             "name": "Bruno Desidério Pinto Correia de Sousa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 55723.43
+        ]
+      },
+      {
+        "nif": "511026340",
+        "holders": [
+          {
+            "holderId": 599,
+            "name": "Ricardo Nuno Pestana Abreu"
+          },
+          {
+            "holderId": 1259,
+            "name": "Alejandro Marcelino Gonçalves Gonçalves"
+          },
+          {
+            "holderId": 1263,
+            "name": "Susana Maria Florença Pinto Correia"
+          }
+        ]
       },
       {
         "nif": "511074433",
-        "name": "Regra Simples",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5432,
             "name": "Maria Cristina Andrade Pedra Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7500
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "511254334",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 5432,
+            "name": "Maria Cristina Andrade Pedra Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6360.6
+        ]
       }
     ]
   }

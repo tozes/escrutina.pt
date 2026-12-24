@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504537784",
   "name": "Bragahabit - Empresa Municipal de Habitação de Braga",
   "lifetime": {
@@ -31,7 +31,42 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 131386.79
+      },
+      {
+        "nif": "502503661",
+        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
+        "tier": "A",
+        "contractCount": 3,
+        "totalValueEUR": 54750
+      },
+      {
+        "nif": "504807692",
+        "name": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 45000
+      },
+      {
+        "nif": "502011378",
+        "name": "Universidade do Minho",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 37800
+      },
+      {
+        "nif": "503984701",
+        "name": "Fundação Bracara Augusta",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 11699.77
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -44,45 +79,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 131386.79
-      },
-      {
-        "nif": "502503661",
-        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 54750
-      },
-      {
-        "nif": "504807692",
-        "name": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3666,
-            "name": "Rui Manuel de Sá Morais"
-          },
-          {
-            "holderId": 7516,
-            "name": "Alexandra Suzana Abreu de Faria Carvalho Röger"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 45000
+        ]
       },
       {
         "nif": "502011378",
-        "name": "Universidade do Minho",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4431,
             "name": "Luís Miguel dos Santos Ferreira"
@@ -163,22 +164,38 @@
             "holderId": 12394,
             "name": "Alberto de Sousa Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 37800
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
       },
       {
         "nif": "503984701",
-        "name": "Fundação Bracara Augusta",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9585,
             "name": "Carlos Alberto da Fonte Videira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11699.77
+        ]
+      },
+      {
+        "nif": "504807692",
+        "holders": [
+          {
+            "holderId": 3666,
+            "name": "Rui Manuel de Sá Morais"
+          },
+          {
+            "holderId": 7516,
+            "name": "Alexandra Suzana Abreu de Faria Carvalho Röger"
+          }
+        ]
       }
     ]
   }

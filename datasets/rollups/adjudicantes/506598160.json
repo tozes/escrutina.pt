@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506598160",
   "name": "Águas do Mondego - Sistema Mult. de Abast. Água e Sanea. B.M., S.A.",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "503195758",
         "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4669,
-            "name": "André Miguel Ferreira Ribeiro"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 67904.24
       },
@@ -44,7 +38,21 @@
         "nif": "502883308",
         "name": "Cesab - Centro de Serviços do Ambiente",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 44846.38
+      },
+      {
+        "nif": "505988283",
+        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 20400
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502883308",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -61,22 +69,25 @@
             "holderId": 4122,
             "name": "Marco Filipe Pessoa de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 44846.38
+        ]
+      },
+      {
+        "nif": "503195758",
+        "holders": [
+          {
+            "holderId": 4669,
+            "name": "André Miguel Ferreira Ribeiro"
+          }
+        ]
       },
       {
         "nif": "505988283",
-        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5249,
             "name": "Susana Isabel Quintal Barroso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 20400
+        ]
       }
     ]
   }

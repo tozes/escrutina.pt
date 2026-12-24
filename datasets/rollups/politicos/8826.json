@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8826,
   "name": "João Paulo da Costa Araújo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8826/declaracoes",
@@ -43,34 +43,24 @@
       "tier": "C",
       "exposure": {
         "contractCount": 8,
-        "totalValueEUR": 230386.3,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 38945,
-        "distinctBuyers": 4,
         "firstYear": 2020,
         "lastYear": 2026,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 230386.3,
         "byYear": [
           [
             2020,
-            2,
-            28089
+            2
           ],
           [
             2021,
-            1,
-            58047.3
+            1
           ],
           [
             2025,
-            3,
-            122550
+            3
           ],
           [
             2026,
-            2,
-            21700
+            2
           ]
         ]
       }
@@ -92,43 +82,19 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 81.69,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 81.69,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            4,
-            46.68
+            4
           ],
           [
             2019,
-            3,
-            35.01
+            3
           ]
         ]
       }
-    },
-    {
-      "nif": "218062672",
-      "displayName": "João Paulo da Costa Araújo",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8930,
-          "ongoing": true,
-          "declaredRole": "Engenheiro Civil (Profissional liberal)",
-          "declaredStartDate": "2019-05-04T16:21:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "507139453",
@@ -146,12 +112,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "218062672",
+      "displayName": "João Paulo da Costa Araújo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8930,
+          "ongoing": true,
+          "declaredRole": "Engenheiro Civil (Profissional liberal)",
+          "declaredStartDate": "2019-05-04T16:21:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 230467.99
+    "companiesWithContracts": 2
   }
 }

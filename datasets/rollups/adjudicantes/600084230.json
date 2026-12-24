@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600084230",
   "name": "Agrupamento de Escolas de Cabeceiras de Basto",
   "lifetime": {
@@ -61,7 +61,53 @@
         "nif": "502141999",
         "name": "Domingos Teixeira & Ca, Lda",
         "tier": "A",
-        "politicians": [
+        "contractCount": 11,
+        "totalValueEUR": 204598.44
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 18315.5
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 13365.36
+      },
+      {
+        "nif": "502095857",
+        "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2920
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "502095857",
+        "holders": [
+          {
+            "holderId": 11565,
+            "name": "Ricardo Filipe Carvalho de Figueiredo"
+          }
+        ]
+      },
+      {
+        "nif": "502141999",
+        "holders": [
           {
             "holderId": 2859,
             "name": "Inácio Manuel da Mota Oliveira"
@@ -74,48 +120,16 @@
             "holderId": 11215,
             "name": "Miguel Fernando Cunha Teixeira"
           }
-        ],
-        "contractCount": 11,
-        "totalValueEUR": 204598.44
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 18315.5
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 13365.36
-      },
-      {
-        "nif": "502095857",
-        "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11565,
-            "name": "Ricardo Filipe Carvalho de Figueiredo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2920
+        ]
       }
     ]
   }

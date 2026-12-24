@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504871650",
   "name": "Ecolezíria - Empresa Intermunicipal para o Tratamento de Resíduos Sólidos, EIM",
   "lifetime": {
@@ -66,20 +66,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 414377
       },
@@ -87,12 +73,6 @@
         "nif": "502095857",
         "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11565,
-            "name": "Ricardo Filipe Carvalho de Figueiredo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 309335.37
       },
@@ -100,12 +80,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 140142.32
       },
@@ -113,12 +87,6 @@
         "nif": "517289580",
         "name": "Dower CMNS - Sociedade de Advogados, SP, RL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5984,
-            "name": "Pedro Miguel Neves de Sousa"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 75000
       },
@@ -126,16 +94,6 @@
         "nif": "504085840",
         "name": "A.LOGOS - ASSOCIAÇÃO PARA O DESENVOLVIMENTO DE ASSESSORIA E ENSAIOS TÉCNICOS",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2516,
-            "name": "Vasco António Mendonça Sequeira Estrela"
-          },
-          {
-            "holderId": 12062,
-            "name": "Pedro José Lopes Pereira"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 72111.9
       },
@@ -143,36 +101,6 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2744,
-            "name": "José Fernando Mendes Martins"
-          },
-          {
-            "holderId": 4362,
-            "name": "Francisco Ravara Cary"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          },
-          {
-            "holderId": 7060,
-            "name": "Martinho Manuel Casaca Azinheira"
-          },
-          {
-            "holderId": 8224,
-            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
-          },
-          {
-            "holderId": 9141,
-            "name": "Paulo Manuel Maia da Silva"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 68687.64
       },
@@ -180,7 +108,28 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 16983.22
+      },
+      {
+        "nif": "510493858",
+        "name": "APPLUS PORTUGAL, LDA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8190
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2993.76
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -213,35 +162,115 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16983.22
+        ]
       },
       {
-        "nif": "510493858",
-        "name": "APPLUS PORTUGAL, LDA",
-        "tier": "B",
-        "politicians": [
+        "nif": "500940231",
+        "holders": [
           {
-            "holderId": 12548,
-            "name": "Rogério Duarte Costa"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8190
+        ]
+      },
+      {
+        "nif": "500960046",
+        "holders": [
+          {
+            "holderId": 2744,
+            "name": "José Fernando Mendes Martins"
+          },
+          {
+            "holderId": 4362,
+            "name": "Francisco Ravara Cary"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
+          },
+          {
+            "holderId": 7060,
+            "name": "Martinho Manuel Casaca Azinheira"
+          },
+          {
+            "holderId": 8224,
+            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
+          },
+          {
+            "holderId": 9141,
+            "name": "Paulo Manuel Maia da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "502095857",
+        "holders": [
+          {
+            "holderId": 11565,
+            "name": "Ricardo Filipe Carvalho de Figueiredo"
+          }
+        ]
+      },
+      {
+        "nif": "504085840",
+        "holders": [
+          {
+            "holderId": 2516,
+            "name": "Vasco António Mendonça Sequeira Estrela"
+          },
+          {
+            "holderId": 12062,
+            "name": "Pedro José Lopes Pereira"
+          }
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2993.76
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "510493858",
+        "holders": [
+          {
+            "holderId": 12548,
+            "name": "Rogério Duarte Costa"
+          }
+        ]
+      },
+      {
+        "nif": "517289580",
+        "holders": [
+          {
+            "holderId": 5984,
+            "name": "Pedro Miguel Neves de Sousa"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501299254",
   "name": "Ass. Solidariedade Social de Farminhão",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "508716110",
         "name": "Isojofer",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2937,
-            "name": "José Fernandes"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 621465.65
       },
@@ -44,14 +38,28 @@
         "nif": "500399670",
         "name": "Quilaban, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 766.5
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500399670",
+        "holders": [
           {
             "holderId": 12291,
             "name": "Ana Rita Baião Matos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 766.5
+        ]
+      },
+      {
+        "nif": "508716110",
+        "holders": [
+          {
+            "holderId": 2937,
+            "name": "José Fernandes"
+          }
+        ]
       }
     ]
   }

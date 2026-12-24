@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2463,
   "name": "António Alberto da Costa Martins",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2463/declaracoes",
@@ -37,7 +37,6 @@
           "declarationId": 14132,
           "ongoing": true,
           "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 5000,
           "declarationYear": 2026
         },
         {
@@ -45,41 +44,30 @@
           "declarationId": 7844,
           "ongoing": true,
           "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 5000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 3900,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 3900,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2023,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 3900,
         "byYear": [
           [
             2019,
-            1,
-            1225
+            1
           ],
           [
             2020,
-            1,
-            725
+            1
           ],
           [
             2021,
-            1,
-            1225
+            1
           ],
           [
             2023,
-            1,
-            725
+            1
           ]
         ]
       }
@@ -112,10 +100,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 3900
+    "companiesWithContracts": 1
   }
 }

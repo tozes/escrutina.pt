@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3724,
   "name": "Licínio Oliveira de Carvalho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3724/declaracoes",
@@ -19,86 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "510103448",
-      "displayName": "ULS Coimbra",
-      "canonicalName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13713,
-          "ongoing": false,
-          "declaredRole": "Administrador Hospitalar",
-          "declaredStartDate": "2025-01-01T22:14:00Z",
-          "declaredEndDate": "2026-03-01T22:14:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 59,
-        "totalValueEUR": 2474837.68,
-        "ajusteDiretoCount": 29,
-        "ajusteDiretoValueEUR": 199936.54,
-        "distinctBuyers": 14,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 25,
-        "duringLinkValueEUR": 1944461.3,
-        "byYear": [
-          [
-            2012,
-            2,
-            7020.81
-          ],
-          [
-            2013,
-            1,
-            719.8
-          ],
-          [
-            2015,
-            1,
-            112.07
-          ],
-          [
-            2018,
-            2,
-            29631.24
-          ],
-          [
-            2021,
-            10,
-            105960.51
-          ],
-          [
-            2022,
-            2,
-            10193.35
-          ],
-          [
-            2023,
-            5,
-            26934.9
-          ],
-          [
-            2024,
-            3,
-            20390.52
-          ],
-          [
-            2025,
-            20,
-            1652449.7
-          ],
-          [
-            2026,
-            13,
-            621424.78
-          ]
-        ]
-      }
-    },
-    {
       "nif": "506971244",
       "displayName": "Instituto Politécnico de Leiria",
       "canonicalName": "Universidade de Leiria e Oeste",
@@ -116,89 +36,132 @@
       "tier": "C",
       "exposure": {
         "contractCount": 90,
-        "totalValueEUR": 2234869.35,
-        "ajusteDiretoCount": 69,
-        "ajusteDiretoValueEUR": 1110524.26,
-        "distinctBuyers": 44,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 11,
-        "duringLinkValueEUR": 155099.1,
         "byYear": [
           [
             2012,
-            4,
-            38586.08
+            4
           ],
           [
             2013,
-            2,
-            9980
+            2
           ],
           [
             2014,
-            3,
-            33973.98
+            3
           ],
           [
             2015,
-            4,
-            136391
+            4
           ],
           [
             2016,
-            5,
-            148150
+            5
           ],
           [
             2017,
-            1,
-            50000
+            1
           ],
           [
             2018,
-            11,
-            176740.3
+            11
           ],
           [
             2019,
-            9,
-            937175.74
+            9
           ],
           [
             2020,
-            7,
-            86467.3
+            7
           ],
           [
             2021,
-            9,
-            167285.61
+            9
           ],
           [
             2022,
-            6,
-            80740
+            6
           ],
           [
             2023,
-            10,
-            101790.24
+            10
           ],
           [
             2024,
-            8,
-            112490
+            8
           ],
           [
             2025,
-            5,
-            75680
+            5
           ],
           [
             2026,
-            6,
-            79419.1
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "510103448",
+      "displayName": "ULS Coimbra",
+      "canonicalName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13713,
+          "ongoing": false,
+          "declaredRole": "Administrador Hospitalar",
+          "declaredStartDate": "2025-01-01T22:14:00Z",
+          "declaredEndDate": "2026-03-01T22:14:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 59,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2012,
+            2
+          ],
+          [
+            2013,
+            1
+          ],
+          [
+            2015,
+            1
+          ],
+          [
+            2018,
+            2
+          ],
+          [
+            2021,
+            10
+          ],
+          [
+            2022,
+            2
+          ],
+          [
+            2023,
+            5
+          ],
+          [
+            2024,
+            3
+          ],
+          [
+            2025,
+            20
+          ],
+          [
+            2026,
+            13
           ]
         ]
       }
@@ -231,10 +194,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 4709707.03
+    "companiesWithContracts": 2
   }
 }

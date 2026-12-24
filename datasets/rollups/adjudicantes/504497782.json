@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504497782",
   "name": "AMBIFARO - GESTÃO DE EQUIPAMENTOS MUNICIPAIS E.M.",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 214990
       },
@@ -79,12 +73,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 186418.79
       },
@@ -92,12 +80,6 @@
         "nif": "511147236",
         "name": "SCC – Sociedade Central de Cervejas e Bebidas, S. A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12538,
-            "name": "Margarida Isabel Francisco Ferreira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 165000
       },
@@ -105,7 +87,77 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 135371.8
+      },
+      {
+        "nif": "507142217",
+        "name": "Fagar - Faro, Gestão de Águas e Resíduos, EM",
+        "tier": "B",
+        "contractCount": 9,
+        "totalValueEUR": 121169.62
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 109899.9
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 99016.8
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 54666.28
+      },
+      {
+        "nif": "501940626",
+        "name": "SIC - SOCIEDADE INDEPENDENTE DE COMUNICAÇÃO S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 40000
+      },
+      {
+        "nif": "503633089",
+        "name": "Atelier Teresa Correia, Arquitectura e Urbanismo,Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 12700
+      },
+      {
+        "nif": "502801034",
+        "name": "Medialivre SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10396.4
+      },
+      {
+        "nif": "501525882",
+        "name": "Banco Comercial Português S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 9135
+      },
+      {
+        "nif": "508666236",
+        "name": "Instituto do Turismo de Portugal, IP",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 9100
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -126,28 +178,11 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 135371.8
-      },
-      {
-        "nif": "507142217",
-        "name": "Fagar - Faro, Gestão de Águas e Resíduos, EM",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 11265,
-            "name": "Teresa Aleixo Almeida Santos"
-          }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 121169.62
+        ]
       },
       {
         "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -172,28 +207,20 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 109899.9
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 99016.8
+        ]
       },
       {
         "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -206,15 +233,36 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 54666.28
+        ]
+      },
+      {
+        "nif": "501525882",
+        "holders": [
+          {
+            "holderId": 4592,
+            "name": "Francisco Alves Laranjeira"
+          },
+          {
+            "holderId": 5652,
+            "name": "Pedro Trigo de Morais de Albuquerque Reis"
+          },
+          {
+            "holderId": 5658,
+            "name": "José Maria Gonçalves Pereira Brandão de Brito"
+          },
+          {
+            "holderId": 5818,
+            "name": "Alberto Jorge Torres da Silva Fonseca"
+          },
+          {
+            "holderId": 8672,
+            "name": "Rui Manuel Estrela da Silva"
+          }
+        ]
       },
       {
         "nif": "501940626",
-        "name": "SIC - SOCIEDADE INDEPENDENTE DE COMUNICAÇÃO S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5169,
             "name": "Mariana Rodrigues Mortágua"
@@ -243,28 +291,11 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 40000
-      },
-      {
-        "nif": "503633089",
-        "name": "Atelier Teresa Correia, Arquitectura e Urbanismo,Lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 11878,
-            "name": "Teresa Alexandra Viegas Correia"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12700
+        ]
       },
       {
         "nif": "502801034",
-        "name": "Medialivre SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1799,
             "name": "Carlos Manuel Félix Moedas"
@@ -305,44 +336,47 @@
             "holderId": 11608,
             "name": "Paulo Alexandre Baptista Teixeira de Morais"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10396.4
+        ]
       },
       {
-        "nif": "501525882",
-        "name": "Banco Comercial Português S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "503633089",
+        "holders": [
           {
-            "holderId": 4592,
-            "name": "Francisco Alves Laranjeira"
-          },
-          {
-            "holderId": 5652,
-            "name": "Pedro Trigo de Morais de Albuquerque Reis"
-          },
-          {
-            "holderId": 5658,
-            "name": "José Maria Gonçalves Pereira Brandão de Brito"
-          },
-          {
-            "holderId": 5818,
-            "name": "Alberto Jorge Torres da Silva Fonseca"
-          },
-          {
-            "holderId": 8672,
-            "name": "Rui Manuel Estrela da Silva"
+            "holderId": 11878,
+            "name": "Teresa Alexandra Viegas Correia"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 9135
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507142217",
+        "holders": [
+          {
+            "holderId": 11265,
+            "name": "Teresa Aleixo Almeida Santos"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
       },
       {
         "nif": "508666236",
-        "name": "Instituto do Turismo de Portugal, IP",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2080,
             "name": "Maria do Carmo Passos Coelho Ribeiro"
@@ -359,9 +393,16 @@
             "holderId": 12272,
             "name": "Rodrigo Nuno Almeida Rosado Borges de Freitas"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 9100
+        ]
+      },
+      {
+        "nif": "511147236",
+        "holders": [
+          {
+            "holderId": 12538,
+            "name": "Margarida Isabel Francisco Ferreira"
+          }
+        ]
       }
     ]
   }

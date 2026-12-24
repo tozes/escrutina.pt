@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511016123",
   "name": "Freguesia de Santo António",
   "lifetime": {
@@ -31,7 +31,14 @@
         "nif": "511026340",
         "name": "Horários do Funchal - Transportes Públicos, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 84906.9
+      }
+    ],
+    "holders": [
+      {
+        "nif": "511026340",
+        "holders": [
           {
             "holderId": 599,
             "name": "Ricardo Nuno Pestana Abreu"
@@ -44,9 +51,7 @@
             "holderId": 1263,
             "name": "Susana Maria Florença Pinto Correia"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 84906.9
+        ]
       }
     ]
   }

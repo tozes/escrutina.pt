@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600052737",
   "name": "Serviços de Ação Social do Instituto Politécnico de Coimbra",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 270970.39
       },
@@ -59,12 +53,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 62263.23
       },
@@ -72,12 +60,6 @@
         "nif": "501957855",
         "name": "Frijobel Indústria e Comércio Alimentar, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9320,
-            "name": "Paulo Alexandre dos Santos Matias"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 16997.9
       },
@@ -85,12 +67,6 @@
         "nif": "504813480",
         "name": "Wavecom - Soluções Rádio, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5973,
-            "name": "Paulo César Lima Cavaleiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 15582.96
       },
@@ -98,12 +74,6 @@
         "nif": "500900469",
         "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 13671
       },
@@ -111,32 +81,6 @@
         "nif": "515957631",
         "name": "Águas Públicas da Serra da Estrela, E.I.M. SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1779,
-            "name": "José Francisco Tavares Rolo"
-          },
-          {
-            "holderId": 4114,
-            "name": "António Luciano da Silva Ribeiro"
-          },
-          {
-            "holderId": 7295,
-            "name": "Carlos Filipe Camelo Miranda de Figueiredo"
-          },
-          {
-            "holderId": 9758,
-            "name": "José Nuno Ribeiro Saraiva Silva Santos"
-          },
-          {
-            "holderId": 9761,
-            "name": "Jorge Abrantes Cardoso Ferreira"
-          },
-          {
-            "holderId": 10320,
-            "name": "Célia Maria Pereira Barbosa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 7000
       },
@@ -144,12 +88,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 2104.18
       },
@@ -157,7 +95,32 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 388.8
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500900469",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -190,9 +153,72 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 388.8
+        ]
+      },
+      {
+        "nif": "501957855",
+        "holders": [
+          {
+            "holderId": 9320,
+            "name": "Paulo Alexandre dos Santos Matias"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504813480",
+        "holders": [
+          {
+            "holderId": 5973,
+            "name": "Paulo César Lima Cavaleiro"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "515957631",
+        "holders": [
+          {
+            "holderId": 1779,
+            "name": "José Francisco Tavares Rolo"
+          },
+          {
+            "holderId": 4114,
+            "name": "António Luciano da Silva Ribeiro"
+          },
+          {
+            "holderId": 7295,
+            "name": "Carlos Filipe Camelo Miranda de Figueiredo"
+          },
+          {
+            "holderId": 9758,
+            "name": "José Nuno Ribeiro Saraiva Silva Santos"
+          },
+          {
+            "holderId": 9761,
+            "name": "Jorge Abrantes Cardoso Ferreira"
+          },
+          {
+            "holderId": 10320,
+            "name": "Célia Maria Pereira Barbosa"
+          }
+        ]
       }
     ]
   }

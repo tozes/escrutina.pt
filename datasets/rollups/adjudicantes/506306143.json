@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506306143",
   "name": "Águas do Centro Alentejo, SA",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "501489126",
         "name": "Domingos da Silva teixeira, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5371,
-            "name": "João Diogo da Silva Semedo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 1550434.78
       },
@@ -49,12 +43,6 @@
         "nif": "500247480",
         "name": "Siemens, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 326803.46
       },
@@ -62,16 +50,6 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 55000
       },
@@ -79,16 +57,6 @@
         "nif": "504193279",
         "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 35000
       },
@@ -96,12 +64,6 @@
         "nif": "506346773",
         "name": "GESAMB - Gestão Ambiental e de Resíduos, EIM",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4802,
-            "name": "Sílvia Cristina Tirapicos Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 29950
       },
@@ -109,7 +71,30 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 20000
+      },
+      {
+        "nif": "505988283",
+        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -138,22 +123,60 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 20000
+        ]
+      },
+      {
+        "nif": "501489126",
+        "holders": [
+          {
+            "holderId": 5371,
+            "name": "João Diogo da Silva Semedo"
+          }
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
       },
       {
         "nif": "505988283",
-        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5249,
             "name": "Susana Isabel Quintal Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8500
+        ]
+      },
+      {
+        "nif": "506346773",
+        "holders": [
+          {
+            "holderId": 4802,
+            "name": "Sílvia Cristina Tirapicos Pinto"
+          }
+        ]
       }
     ]
   }

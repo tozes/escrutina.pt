@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508792657",
   "name": "CIIMAR - Centro Interdisciplinar de Investigação Marinha e Ambiental",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "501278699",
         "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7788,
-            "name": "Luís Manuel Gonçalves Marques Mendes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 71778.38
       },
@@ -64,7 +58,30 @@
         "nif": "501413197",
         "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 46014.62
+      },
+      {
+        "nif": "506340473",
+        "name": "Biocant - Associação de Transferência de Tecnologia",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 9925.43
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501278699",
+        "holders": [
+          {
+            "holderId": 7788,
+            "name": "Luís Manuel Gonçalves Marques Mendes"
+          }
+        ]
+      },
+      {
+        "nif": "501413197",
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -221,22 +238,16 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 46014.62
+        ]
       },
       {
         "nif": "506340473",
-        "name": "Biocant - Associação de Transferência de Tecnologia",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2554,
             "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9925.43
+        ]
       }
     ]
   }

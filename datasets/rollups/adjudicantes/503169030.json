@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503169030",
   "name": "ANIMAR - Associação Portuguesa para o Desenvolvimento Local",
   "lifetime": {
@@ -66,7 +66,98 @@
         "nif": "501082522",
         "name": "Universidade Católica Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 34125
+      },
+      {
+        "nif": "502083514",
+        "name": "Universidade da Beira Interior",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 24385
+      },
+      {
+        "nif": "506971244",
+        "name": "Universidade de Leiria e Oeste",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 15950
+      },
+      {
+        "nif": "501201920",
+        "name": "Universidade de Évora",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 11998
+      },
+      {
+        "nif": "512049718",
+        "name": "Cresaçor - Cooperativa Regional de Economia Solidaria, CRL",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 7783.66
+      },
+      {
+        "nif": "500069514",
+        "name": "Companhia de Seguros Allianz Portugal, S.A",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 2703.53
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2280.47
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          },
+          {
+            "holderId": 2425,
+            "name": "Manuel Lima Soares"
+          },
+          {
+            "holderId": 10478,
+            "name": "Luís Miguel Gonçalves da Paixão"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "501082522",
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -251,15 +342,44 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 34125
+        ]
+      },
+      {
+        "nif": "501201920",
+        "holders": [
+          {
+            "holderId": 2115,
+            "name": "António João Coelho de Sousa"
+          },
+          {
+            "holderId": 2592,
+            "name": "António Henriques Martins Guerreiro"
+          },
+          {
+            "holderId": 6335,
+            "name": "Gabriel Cupertino Osório de Barros"
+          },
+          {
+            "holderId": 6696,
+            "name": "José Manuel Godinho Calado"
+          },
+          {
+            "holderId": 10931,
+            "name": "Joaquim José dos Santos Lopes Godinho"
+          },
+          {
+            "holderId": 12215,
+            "name": "Maria Teresa Amado Pinto Correia"
+          },
+          {
+            "holderId": 12416,
+            "name": "Tiago Fernandes Teotónio Pereira"
+          }
+        ]
       },
       {
         "nif": "502083514",
-        "name": "Universidade da Beira Interior",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1250,
             "name": "Pedro Manuel Figueiredo Neto"
@@ -280,15 +400,11 @@
             "holderId": 7471,
             "name": "Ana Isabel de Jesus Martinho"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 24385
+        ]
       },
       {
         "nif": "506971244",
-        "name": "Universidade de Leiria e Oeste",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3336,
             "name": "Jorge Alexandre Barroca de Sousa Varela"
@@ -325,109 +441,16 @@
             "holderId": 11756,
             "name": "Ricardo de Jesus Gomes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15950
-      },
-      {
-        "nif": "501201920",
-        "name": "Universidade de Évora",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2115,
-            "name": "António João Coelho de Sousa"
-          },
-          {
-            "holderId": 2592,
-            "name": "António Henriques Martins Guerreiro"
-          },
-          {
-            "holderId": 6335,
-            "name": "Gabriel Cupertino Osório de Barros"
-          },
-          {
-            "holderId": 6696,
-            "name": "José Manuel Godinho Calado"
-          },
-          {
-            "holderId": 10931,
-            "name": "Joaquim José dos Santos Lopes Godinho"
-          },
-          {
-            "holderId": 12215,
-            "name": "Maria Teresa Amado Pinto Correia"
-          },
-          {
-            "holderId": 12416,
-            "name": "Tiago Fernandes Teotónio Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11998
+        ]
       },
       {
         "nif": "512049718",
-        "name": "Cresaçor - Cooperativa Regional de Economia Solidaria, CRL",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12404,
             "name": "Célia Otelinda Borges Pereira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 7783.66
-      },
-      {
-        "nif": "500069514",
-        "name": "Companhia de Seguros Allianz Portugal, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          },
-          {
-            "holderId": 2425,
-            "name": "Manuel Lima Soares"
-          },
-          {
-            "holderId": 10478,
-            "name": "Luís Miguel Gonçalves da Paixão"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 2703.53
-      },
-      {
-        "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2280.47
+        ]
       }
     ]
   }

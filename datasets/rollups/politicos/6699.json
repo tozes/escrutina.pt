@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6699,
   "name": "Sónia da Conceição Pereira Andrade da Silva Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6699/declaracoes",
@@ -55,6 +55,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "600085880",
+      "displayName": "Direção Regional do Ambiente e Alterações Climáticas",
+      "canonicalName": "Direção Regional do Ambiente e Ação Climática",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14011,
+          "ongoing": true,
+          "declaredRole": "Coordenadora",
+          "declaredStartDate": "2021-07-23T13:31:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "509501583",
       "displayName": "Entidade Reguladora dos Serviços de Águas e Resíduos dos Aço",
       "canonicalName": "Entidade Reguladora dos Serviços de Águas e Resíduos dos Açores",
@@ -71,29 +88,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600085880",
-      "displayName": "Direção Regional do Ambiente e Alterações Climáticas",
-      "canonicalName": "Direção Regional do Ambiente e Ação Climática",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14011,
-          "ongoing": true,
-          "declaredRole": "Coordenadora",
-          "declaredStartDate": "2021-07-23T13:31:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

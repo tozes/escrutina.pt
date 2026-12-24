@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087123",
   "name": "Direção Regional dos Recursos Florestais e Ordenamento Territorial",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "502503661",
         "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 170000.01
       },
@@ -49,12 +43,6 @@
         "nif": "512022798",
         "name": "José de Simas Moniz & Filhos, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2235,
-            "name": "António José Pacheco Dutra"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 70093.41
       },
@@ -62,12 +50,6 @@
         "nif": "512034788",
         "name": "ANTÓNIO M. FERNANDES & FILHOS, LDA.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 6778,
-            "name": "Luís Jorge Borges Fernandes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19488
       },
@@ -75,14 +57,46 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 3093.12
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
+      },
+      {
+        "nif": "512022798",
+        "holders": [
+          {
+            "holderId": 2235,
+            "name": "António José Pacheco Dutra"
+          }
+        ]
+      },
+      {
+        "nif": "512034788",
+        "holders": [
+          {
+            "holderId": 6778,
+            "name": "Luís Jorge Borges Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3093.12
+        ]
       }
     ]
   }

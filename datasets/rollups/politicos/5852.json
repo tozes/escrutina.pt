@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5852,
   "name": "Carlos Nuno Gomes e Simões de Melo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5852/declaracoes",
@@ -132,149 +132,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 95,
-        "totalValueEUR": 867478.09,
-        "ajusteDiretoCount": 68,
-        "ajusteDiretoValueEUR": 705778.87,
-        "distinctBuyers": 48,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 60,
-        "duringLinkValueEUR": 726603.9,
         "byYear": [
           [
             2012,
-            4,
-            13319.74
+            4
           ],
           [
             2013,
-            2,
-            29358.26
+            2
           ],
           [
             2014,
-            3,
-            40837.22
+            3
           ],
           [
             2015,
-            7,
-            172581.65
+            7
           ],
           [
             2016,
-            6,
-            96704.84
+            6
           ],
           [
             2017,
-            5,
-            86157.6
+            5
           ],
           [
             2018,
-            3,
-            19398.96
+            3
           ],
           [
             2019,
-            5,
-            116588.98
+            5
           ],
           [
             2020,
-            27,
-            45147.44
+            27
           ],
           [
             2021,
-            11,
-            62129.86
+            11
           ],
           [
             2022,
-            2,
-            27700.6
+            2
           ],
           [
             2023,
-            4,
-            51913.19
+            4
           ],
           [
             2024,
-            4,
-            19733.98
+            4
           ],
           [
             2025,
-            5,
-            17130.81
+            5
           ],
           [
             2026,
-            7,
-            68774.96
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "506811662",
-      "displayName": "Assembleia Municipal Sabugal",
-      "canonicalName": "Município do Sabugal",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14765,
-          "ongoing": true,
-          "declaredRole": "Deputado Municipal",
-          "declaredStartDate": "2025-10-31T12:35:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13770,
-          "ongoing": true,
-          "declaredRole": "Deputado Municipal",
-          "declaredStartDate": "2025-10-31T12:35:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7711,
-          "ongoing": true,
-          "declaredRole": "Deputado Municipal",
-          "declaredStartDate": "2025-10-31T12:35:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 49915.8,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 49915.8,
-        "distinctBuyers": 2,
-        "firstYear": 2019,
-        "lastYear": 2021,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2019,
-            1,
-            6825
-          ],
-          [
-            2020,
-            1,
-            14635.8
-          ],
-          [
-            2021,
-            1,
-            28455
+            7
           ]
         ]
       }
@@ -328,37 +247,103 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 8660.85,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 4093.83,
-        "distinctBuyers": 5,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 3537.44,
         "byYear": [
           [
             2012,
-            3,
-            3891.03
+            3
           ],
           [
             2014,
-            1,
-            1029.58
+            1
           ],
           [
             2015,
-            1,
-            202.8
+            1
           ],
           [
             2026,
-            1,
-            3537.44
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "506811662",
+      "displayName": "Assembleia Municipal Sabugal",
+      "canonicalName": "Município do Sabugal",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14765,
+          "ongoing": true,
+          "declaredRole": "Deputado Municipal",
+          "declaredStartDate": "2025-10-31T12:35:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13770,
+          "ongoing": true,
+          "declaredRole": "Deputado Municipal",
+          "declaredStartDate": "2025-10-31T12:35:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7711,
+          "ongoing": true,
+          "declaredRole": "Deputado Municipal",
+          "declaredStartDate": "2025-10-31T12:35:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2019,
+        "lastYear": 2021,
+        "byYear": [
+          [
+            2019,
+            1
+          ],
+          [
+            2020,
+            1
+          ],
+          [
+            2021,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "513025766",
+      "displayName": "ACIMRBSE",
+      "canonicalName": "Comunidade Intermunicipal das Beiras e Serra da Estrela",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14765,
+          "ongoing": true,
+          "declaredRole": "Deputado Intermunicipal",
+          "declaredStartDate": "2026-01-27T12:10:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13770,
+          "ongoing": true,
+          "declaredRole": "Deputado Intermunicipal",
+          "declaredStartDate": "2026-01-27T12:10:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "502177080",
@@ -431,37 +416,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "513025766",
-      "displayName": "ACIMRBSE",
-      "canonicalName": "Comunidade Intermunicipal das Beiras e Serra da Estrela",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14765,
-          "ongoing": true,
-          "declaredRole": "Deputado Intermunicipal",
-          "declaredStartDate": "2026-01-27T12:10:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13770,
-          "ongoing": true,
-          "declaredRole": "Deputado Intermunicipal",
-          "declaredStartDate": "2026-01-27T12:10:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 926054.74
+    "companiesWithContracts": 3
   }
 }

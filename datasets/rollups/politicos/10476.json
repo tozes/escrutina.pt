@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10476,
   "name": "Afonso dos Santos Fernandes do Nascimento",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10476/declaracoes",
@@ -35,38 +35,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 22497,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 22497,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2013,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 22497,
         "byYear": [
           [
             2013,
-            1,
-            22497
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "200850245",
-      "displayName": "proprio",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9705,
-          "ongoing": true,
-          "declaredRole": "empresario em nome individual",
-          "declaredStartDate": "2010-10-13T13:50:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "502146281",
@@ -100,12 +77,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "200850245",
+      "displayName": "proprio",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9705,
+          "ongoing": true,
+          "declaredRole": "empresario em nome individual",
+          "declaredStartDate": "2010-10-13T13:50:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 22497
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503393517",
   "name": "ASSOCIAÇÃO DE TURISMO DO PORTO E NORTE DE PORTUGAL-ATPN",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "510571913",
         "name": "IPDT - Instituto de Planeamento e Desenvolvimento do Turismo",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4903,
-            "name": "Paulo Manuel Roque Águas"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 31070
       },
@@ -39,7 +33,14 @@
         "nif": "502266643",
         "name": "Fundação de Serralves",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 12195
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502266643",
+        "holders": [
           {
             "holderId": 2523,
             "name": "Gonçalo Nuno Bertolo Gordalina Lopes"
@@ -64,9 +65,16 @@
             "holderId": 11945,
             "name": "Rui Manuel Oliveira Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12195
+        ]
+      },
+      {
+        "nif": "510571913",
+        "holders": [
+          {
+            "holderId": 4903,
+            "name": "Paulo Manuel Roque Águas"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504035541",
   "name": "Faculdade de Belas-Artes",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "500900469",
         "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 292760.88
       },
@@ -74,12 +68,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 104044.79
       },
@@ -87,12 +75,6 @@
         "nif": "500131210",
         "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 59850
       },
@@ -100,12 +82,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 42283.56
       },
@@ -113,12 +89,6 @@
         "nif": "510739024",
         "name": "Universidade de Lisboa",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4974,
-            "name": "Fernando Medina Maciel Almeida Correia"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 5844.6
       },
@@ -126,7 +96,41 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1.43
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500900469",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -139,9 +143,25 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1.43
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "510739024",
+        "holders": [
+          {
+            "holderId": 4974,
+            "name": "Fernando Medina Maciel Almeida Correia"
+          }
+        ]
       }
     ]
   }

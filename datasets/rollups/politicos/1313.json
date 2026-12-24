@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1313,
   "name": "Pedro Gonçalo da Ponte Marques Taleço",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1313/declaracoes",
@@ -36,27 +36,53 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 44899.58,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 44899.58,
-        "distinctBuyers": 2,
         "firstYear": 2012,
         "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            2,
-            39657.58
+            2
           ],
           [
             2015,
-            1,
-            5242
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "508038430",
+      "displayName": "Associação da Rota de Vinhos da Península de Setúbal",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7913,
+          "ongoing": false,
+          "declaredRole": "Representação Câmara Municipal de Palmela Assembleia Geral",
+          "declaredStartDate": "2025-11-04T15:50:00Z",
+          "declaredEndDate": "2029-11-04T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "508683297",
+      "displayName": "CONFRARIA DO MOSCATEL DE SETÚBAL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7913,
+          "ongoing": false,
+          "declaredRole": "Representação Câmara Municipal de Palmela Assembleia Geral",
+          "declaredStartDate": "2025-11-04T16:02:00Z",
+          "declaredEndDate": "2029-11-04T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "504889524",
@@ -92,46 +118,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "508038430",
-      "displayName": "Associação da Rota de Vinhos da Península de Setúbal",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7913,
-          "ongoing": false,
-          "declaredRole": "Representação Câmara Municipal de Palmela Assembleia Geral",
-          "declaredStartDate": "2025-11-04T15:50:00Z",
-          "declaredEndDate": "2029-11-04T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "508683297",
-      "displayName": "CONFRARIA DO MOSCATEL DE SETÚBAL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7913,
-          "ongoing": false,
-          "declaredRole": "Representação Câmara Municipal de Palmela Assembleia Geral",
-          "declaredStartDate": "2025-11-04T16:02:00Z",
-          "declaredEndDate": "2029-11-04T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 44899.58
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11032,
   "name": "António Manuel Marques Nunes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11032/declaracoes",
@@ -36,24 +36,16 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 104267.5,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 104267.5,
-        "distinctBuyers": 2,
         "firstYear": 2012,
         "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            1267.5
+            1
           ],
           [
             2018,
-            1,
-            103000
+            1
           ]
         ]
       }
@@ -84,7 +76,6 @@
           "declarationId": 13983,
           "ongoing": true,
           "declaredSharePercent": 0.01,
-          "declaredSocialValueEUR": 2000,
           "declarationYear": 2026
         }
       ],
@@ -92,10 +83,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 104267.5
+    "companiesWithContracts": 1
   }
 }

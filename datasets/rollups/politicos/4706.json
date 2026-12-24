@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4706,
   "name": "António José Fernandes Ribeiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4706/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "508680948",
-      "displayName": "Junta de Freguesia da Póvoa",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10718,
-          "ongoing": false,
-          "declaredRole": "Presidente da Junta",
-          "declaredStartDate": "2021-10-20T17:35:00Z",
-          "declaredEndDate": "2025-10-26T18:35:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "518264637",
       "displayName": "Excelente Miragem Lda",
       "links": [
@@ -51,12 +34,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "508680948",
+      "displayName": "Junta de Freguesia da Póvoa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10718,
+          "ongoing": false,
+          "declaredRole": "Presidente da Junta",
+          "declaredStartDate": "2021-10-20T17:35:00Z",
+          "declaredEndDate": "2025-10-26T18:35:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

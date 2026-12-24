@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11832,
   "name": "João Luís Oliveira Figueiredo Ramalhete de Carvalho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11832/declaracoes",
@@ -35,54 +35,40 @@
       "tier": "B",
       "exposure": {
         "contractCount": 31,
-        "totalValueEUR": 1159446.8,
-        "ajusteDiretoCount": 18,
-        "ajusteDiretoValueEUR": 455196.8,
-        "distinctBuyers": 14,
         "firstYear": 2018,
         "lastYear": 2026,
-        "duringLinkCount": 31,
-        "duringLinkValueEUR": 1159446.8,
         "byYear": [
           [
             2018,
-            1,
-            14400
+            1
           ],
           [
             2020,
-            3,
-            60415
+            3
           ],
           [
             2021,
-            3,
-            56170
+            3
           ],
           [
             2022,
-            4,
-            171960
+            4
           ],
           [
             2023,
-            6,
-            316280
+            6
           ],
           [
             2024,
-            3,
-            64200
+            3
           ],
           [
             2025,
-            5,
-            222121.8
+            5
           ],
           [
             2026,
-            6,
-            253900
+            6
           ]
         ]
       }
@@ -104,48 +90,23 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 59760,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 59760,
-        "distinctBuyers": 1,
         "firstYear": 2021,
         "lastYear": 2024,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 59760,
         "byYear": [
           [
             2021,
-            1,
-            19920
+            1
           ],
           [
             2023,
-            1,
-            19920
+            1
           ],
           [
             2024,
-            1,
-            19920
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "507496345",
-      "displayName": "FINANFARMA - SOCIEDADE FINANCEIRA DE CRÉDITO, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13535,
-          "ongoing": true,
-          "declaredRole": "Presidente da Mesa da Assembleia-Geral",
-          "declaredStartDate": "2025-12-01T13:07:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "509409440",
@@ -157,6 +118,22 @@
           "ongoing": true,
           "declaredRole": "Gerente",
           "declaredStartDate": "2012-05-10T12:20:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "507496345",
+      "displayName": "FINANFARMA - SOCIEDADE FINANCEIRA DE CRÉDITO, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13535,
+          "ongoing": true,
+          "declaredRole": "Presidente da Mesa da Assembleia-Geral",
+          "declaredStartDate": "2025-12-01T13:07:00Z",
           "declarationYear": 2026
         }
       ],
@@ -180,10 +157,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1219206.8
+    "companiesWithContracts": 2
   }
 }

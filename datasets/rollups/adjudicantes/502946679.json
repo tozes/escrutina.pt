@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502946679",
   "name": "COMPETIR - Formação e Serviços, SA",
   "lifetime": {
@@ -26,7 +26,30 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 13720.56
+      },
+      {
+        "nif": "500726477",
+        "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 8642.04
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500726477",
+        "holders": [
+          {
+            "holderId": 12762,
+            "name": "Ana Teresa Vicente Custódio de Sá"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -39,22 +62,7 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13720.56
-      },
-      {
-        "nif": "500726477",
-        "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12762,
-            "name": "Ana Teresa Vicente Custódio de Sá"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 8642.04
+        ]
       }
     ]
   }

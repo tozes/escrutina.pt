@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9943,
   "name": "Conceição de Jesus Pinheiro Botelho Quental",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9943/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "512047669",
-      "displayName": "Cooperativa Nossa Senhora Paz",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12281,
-          "ongoing": true,
-          "declaredRole": "Tesoureira",
-          "declaredStartDate": "2007-06-01T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "512071713",
       "displayName": "Cáritas",
       "canonicalName": "Cáritas da Ilha de S. Miguel",
@@ -50,12 +34,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "512047669",
+      "displayName": "Cooperativa Nossa Senhora Paz",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12281,
+          "ongoing": true,
+          "declaredRole": "Tesoureira",
+          "declaredStartDate": "2007-06-01T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

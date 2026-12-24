@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087107",
   "name": "Direção Regional do Desporto",
   "lifetime": {
@@ -36,7 +36,37 @@
         "nif": "512026840",
         "name": "EDA Renováveis, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 58890
+      },
+      {
+        "nif": "512036845",
+        "name": "ACCIONAL AÇÕES PROMOÇÕES REPRESENTAÇÕES Lda",
+        "tier": "A",
+        "contractCount": 4,
+        "totalValueEUR": 34332.6
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6425.03
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "512026840",
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -49,35 +79,16 @@
             "holderId": 6959,
             "name": "Paulo Jorge da Costa André"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 58890
+        ]
       },
       {
         "nif": "512036845",
-        "name": "ACCIONAL AÇÕES PROMOÇÕES REPRESENTAÇÕES Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 34332.6
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6425.03
+        ]
       }
     ]
   }

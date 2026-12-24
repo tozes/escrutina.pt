@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6717,
   "name": "Ana Paula de Sousa Freitas Madureira Serra",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6717/declaracoes",
@@ -44,89 +44,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 451,
-        "totalValueEUR": 18734807.36,
-        "ajusteDiretoCount": 334,
-        "ajusteDiretoValueEUR": 7816368.45,
-        "distinctBuyers": 162,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 128,
-        "duringLinkValueEUR": 9222340.64,
         "byYear": [
           [
             2012,
-            22,
-            643908.64
+            22
           ],
           [
             2013,
-            27,
-            837275.07
+            27
           ],
           [
             2014,
-            27,
-            635472.02
+            27
           ],
           [
             2015,
-            37,
-            1011524.03
+            37
           ],
           [
             2016,
-            25,
-            678318.44
+            25
           ],
           [
             2017,
-            33,
-            1107813.66
+            33
           ],
           [
             2018,
-            23,
-            1108531.75
+            23
           ],
           [
             2019,
-            26,
-            811100.19
+            26
           ],
           [
             2020,
-            23,
-            582330.6
+            23
           ],
           [
             2021,
-            32,
-            708189.86
+            32
           ],
           [
             2022,
-            47,
-            1402861.31
+            47
           ],
           [
             2023,
-            25,
-            394015.24
+            25
           ],
           [
             2024,
-            30,
-            860863.85
+            30
           ],
           [
             2025,
-            40,
-            6449256.63
+            40
           ],
           [
             2026,
-            34,
-            1503346.07
+            34
           ]
         ]
       }
@@ -157,89 +136,68 @@
       "tier": "B",
       "exposure": {
         "contractCount": 121,
-        "totalValueEUR": 8255053.83,
-        "ajusteDiretoCount": 86,
-        "ajusteDiretoValueEUR": 4526025.83,
-        "distinctBuyers": 59,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 30,
-        "duringLinkValueEUR": 3058863.99,
         "byYear": [
           [
             2012,
-            5,
-            261656.04
+            5
           ],
           [
             2013,
-            5,
-            189750
+            5
           ],
           [
             2014,
-            7,
-            1479800.8
+            7
           ],
           [
             2015,
-            7,
-            410097
+            7
           ],
           [
             2016,
-            5,
-            359300
+            5
           ],
           [
             2017,
-            11,
-            442114
+            11
           ],
           [
             2018,
-            9,
-            283940
+            9
           ],
           [
             2019,
-            11,
-            428051
+            11
           ],
           [
             2020,
-            7,
-            277384
+            7
           ],
           [
             2021,
-            8,
-            406340
+            8
           ],
           [
             2022,
-            7,
-            287428
+            7
           ],
           [
             2023,
-            7,
-            344869
+            7
           ],
           [
             2024,
-            5,
-            133960
+            5
           ],
           [
             2025,
-            16,
-            2266089
+            16
           ],
           [
             2026,
-            11,
-            684274.99
+            11
           ]
         ]
       }
@@ -262,63 +220,35 @@
       "tier": "B",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 77618.54,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 77618.54,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 12220.2,
         "byYear": [
           [
             2014,
-            2,
-            20278.34
+            2
           ],
           [
             2016,
-            1,
-            11130
+            1
           ],
           [
             2017,
-            1,
-            11130
+            1
           ],
           [
             2018,
-            1,
-            11400
+            1
           ],
           [
             2020,
-            1,
-            11460
+            1
           ],
           [
             2025,
-            1,
-            12220.2
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "508918790",
-      "displayName": "Fitout Unipessoal Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 2450,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "510353118",
@@ -336,12 +266,25 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "508918790",
+      "displayName": "Fitout Unipessoal Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 2450,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 27067479.73
+    "companiesWithContracts": 3
   }
 }

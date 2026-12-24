@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3643,
   "name": "Hugo Miguel dos Reis Frederico",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3643/declaracoes",
@@ -28,6 +28,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "519053443",
+      "displayName": "Freguesia de Queluz",
+      "canonicalName": "Junta de Freguesia de Queluz",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12594,
+          "ongoing": true,
+          "declaredRole": "Tesoureiro",
+          "declaredStartDate": "2025-10-29T10:07:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "216891515",
       "displayName": "Recibos Verdes",
       "links": [
@@ -50,29 +67,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "519053443",
-      "displayName": "Freguesia de Queluz",
-      "canonicalName": "Junta de Freguesia de Queluz",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12594,
-          "ongoing": true,
-          "declaredRole": "Tesoureiro",
-          "declaredStartDate": "2025-10-29T10:07:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

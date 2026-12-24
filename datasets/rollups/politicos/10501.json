@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10501,
   "name": "José António Pinto de Matos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10501/declaracoes",
@@ -19,24 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "510838260",
-      "displayName": "Junta de Freguesia de Nogueira, Fraião e Lamaçães",
-      "canonicalName": "União das Freguesias de Nogueira, Fraião e Lamaçães",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11607,
-          "ongoing": false,
-          "declaredRole": "Presidente da Junta",
-          "declaredStartDate": "2021-10-20T17:25:00Z",
-          "declaredEndDate": "2025-10-31T18:25:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "600077594",
       "displayName": "Agrupamento de Escolas Alberto Sampaio",
       "canonicalName": "Agrupamento de Escolas Alberto Sampaio - Braga",
@@ -53,12 +35,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "510838260",
+      "displayName": "Junta de Freguesia de Nogueira, Fraião e Lamaçães",
+      "canonicalName": "União das Freguesias de Nogueira, Fraião e Lamaçães",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11607,
+          "ongoing": false,
+          "declaredRole": "Presidente da Junta",
+          "declaredStartDate": "2021-10-20T17:25:00Z",
+          "declaredEndDate": "2025-10-31T18:25:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

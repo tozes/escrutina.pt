@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504289616",
   "name": "Instituto do Cinema e do Audiovisual, IP",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "510722920",
         "name": "Ask Blue, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 356496.35
       },
@@ -89,12 +83,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 164063.29
       },
@@ -102,20 +90,6 @@
         "nif": "502857145",
         "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4905,
-            "name": "Nuno Filipe Morais Pimentel Gomes"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 7963,
-            "name": "Bernardo Xavier Alabaça"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 61904
       },
@@ -123,12 +97,6 @@
         "nif": "501517227",
         "name": "Odraude - Construção Civil e Obras Públicas, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 7073,
-            "name": "Célia Margarida Gomes Marques"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 41490
       },
@@ -136,12 +104,6 @@
         "nif": "515620130",
         "name": "Bruápodcasts, Lda.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 11133,
-            "name": "José Miguel Lourenço Cerdeira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 29990
       },
@@ -149,12 +111,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 23533.49
       },
@@ -162,7 +118,23 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 12500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -175,9 +147,60 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12500
+        ]
+      },
+      {
+        "nif": "501517227",
+        "holders": [
+          {
+            "holderId": 7073,
+            "name": "Célia Margarida Gomes Marques"
+          }
+        ]
+      },
+      {
+        "nif": "502857145",
+        "holders": [
+          {
+            "holderId": 4905,
+            "name": "Nuno Filipe Morais Pimentel Gomes"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 7963,
+            "name": "Bernardo Xavier Alabaça"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "510722920",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "515620130",
+        "holders": [
+          {
+            "holderId": 11133,
+            "name": "José Miguel Lourenço Cerdeira"
+          }
+        ]
       }
     ]
   }

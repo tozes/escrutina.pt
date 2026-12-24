@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "516480430",
   "name": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
   "lifetime": {
@@ -46,7 +46,124 @@
         "nif": "501507930",
         "name": "Instituto Superior Técnico",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 184000
+      },
+      {
+        "nif": "508184509",
+        "name": "ARTE - Agência para a Reforma Tecnológica do Estado",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 177917
+      },
+      {
+        "nif": "501559094",
+        "name": "Universidade Nova de Lisboa - Reitoria",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 120000
+      },
+      {
+        "nif": "500912645",
+        "name": "Ernst & Young, S.A.",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 101880
+      },
+      {
+        "nif": "510342191",
+        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 60608.6
+      },
+      {
+        "nif": "503904040",
+        "name": "Fundação para a Ciência e a Tecnologia I.P.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 54000
+      },
+      {
+        "nif": "508122554",
+        "name": "Fundação Caixa Geral de Depósitos - Culturgest",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 37667.5
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 35314.19
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 31101.72
+      },
+      {
+        "nif": "507246152",
+        "name": "CLOSER - Consultoria, Unipessoal Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19884
+      },
+      {
+        "nif": "504547593",
+        "name": "INESC ID - Instituto de Engenharia de Sistemas e Computadores, Investigação e Desenvolvimento em Lisboa",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19000
+      },
+      {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 9000
+      },
+      {
+        "nif": "515682896",
+        "name": "AOPP - Associação Oficina de Planeamento e Participação",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5400
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
+          {
+            "holderId": 8784,
+            "name": "Mariana Campos Carvalho Coelho"
+          },
+          {
+            "holderId": 9270,
+            "name": "Bruno Manuel Curto Marques"
+          },
+          {
+            "holderId": 12184,
+            "name": "Carla Cristina Martins de Sá Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "501507930",
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -91,36 +208,11 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 184000
-      },
-      {
-        "nif": "508184509",
-        "name": "ARTE - Agência para a Reforma Tecnológica do Estado",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6327,
-            "name": "Ana Sofia Rodrigues dos Reis Mota"
-          },
-          {
-            "holderId": 7031,
-            "name": "Daniel David Gomes Martins"
-          },
-          {
-            "holderId": 7220,
-            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 177917
+        ]
       },
       {
         "nif": "501559094",
-        "name": "Universidade Nova de Lisboa - Reitoria",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -241,49 +333,11 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 120000
-      },
-      {
-        "nif": "500912645",
-        "name": "Ernst & Young, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8784,
-            "name": "Mariana Campos Carvalho Coelho"
-          },
-          {
-            "holderId": 9270,
-            "name": "Bruno Manuel Curto Marques"
-          },
-          {
-            "holderId": 12184,
-            "name": "Carla Cristina Martins de Sá Pereira"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 101880
-      },
-      {
-        "nif": "510342191",
-        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 60608.6
+        ]
       },
       {
         "nif": "503904040",
-        "name": "Fundação para a Ciência e a Tecnologia I.P.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1328,
             "name": "Aida Maria Oliveira Carvalho"
@@ -332,71 +386,24 @@
             "holderId": 12508,
             "name": "João Carlos Simões Gonçalves Loureiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 54000
+        ]
       },
       {
-        "nif": "508122554",
-        "name": "Fundação Caixa Geral de Depósitos - Culturgest",
-        "tier": "B",
-        "politicians": [
+        "nif": "504193279",
+        "holders": [
           {
-            "holderId": 577,
-            "name": "Maria Manuela Correia Duro Teixeira"
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
           },
           {
-            "holderId": 6171,
-            "name": "Anabela Lopes Rodrigues"
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 37667.5
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 35314.19
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 31101.72
-      },
-      {
-        "nif": "507246152",
-        "name": "CLOSER - Consultoria, Unipessoal Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19884
+        ]
       },
       {
         "nif": "504547593",
-        "name": "INESC ID - Instituto de Engenharia de Sistemas e Computadores, Investigação e Desenvolvimento em Lisboa",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4361,
             "name": "Arlindo Manuel Limede de Oliveira"
@@ -409,39 +416,73 @@
             "holderId": 5684,
             "name": "Alberto Manuel Rodrigues da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19000
+        ]
       },
       {
-        "nif": "504193279",
-        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
-        "tier": "A",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507246152",
+        "holders": [
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
+      },
+      {
+        "nif": "508122554",
+        "holders": [
+          {
+            "holderId": 577,
+            "name": "Maria Manuela Correia Duro Teixeira"
           },
           {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
+            "holderId": 6171,
+            "name": "Anabela Lopes Rodrigues"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9000
+        ]
+      },
+      {
+        "nif": "508184509",
+        "holders": [
+          {
+            "holderId": 6327,
+            "name": "Ana Sofia Rodrigues dos Reis Mota"
+          },
+          {
+            "holderId": 7031,
+            "name": "Daniel David Gomes Martins"
+          },
+          {
+            "holderId": 7220,
+            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
+          }
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
       },
       {
         "nif": "515682896",
-        "name": "AOPP - Associação Oficina de Planeamento e Participação",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7442,
             "name": "Anabela Fernandes da Graça"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5400
+        ]
       }
     ]
   }

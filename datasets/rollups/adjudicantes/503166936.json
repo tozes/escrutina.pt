@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503166936",
   "name": "AMCAL - Associação de Municípios do Alentejo Central",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 304508
       },
@@ -89,7 +83,65 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 173947.17
+      },
+      {
+        "nif": "503838160",
+        "name": "GIBB Portugal, Consultores de Engenharia, Gestão e Ambiente, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 90000
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 84035
+      },
+      {
+        "nif": "508569974",
+        "name": "COPS - Companhia Operacional de Segurança, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 57979.2
+      },
+      {
+        "nif": "502605367",
+        "name": "Terras Dentro - Associação para o Desenvolvimento Integrado",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 29000
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 26745.53
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 10150.5
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -122,67 +174,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 173947.17
-      },
-      {
-        "nif": "503838160",
-        "name": "GIBB Portugal, Consultores de Engenharia, Gestão e Ambiente, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 90000
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 84035
-      },
-      {
-        "nif": "508569974",
-        "name": "COPS - Companhia Operacional de Segurança, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 57979.2
-      },
-      {
-        "nif": "502605367",
-        "name": "Terras Dentro - Associação para o Desenvolvimento Integrado",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6561,
-            "name": "Rui Manuel Alves Mendonça Veríssimo Baptista"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 29000
+        ]
       },
       {
         "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -195,15 +191,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 26745.53
+        ]
       },
       {
         "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -216,9 +208,43 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 10150.5
+        ]
+      },
+      {
+        "nif": "502605367",
+        "holders": [
+          {
+            "holderId": 6561,
+            "name": "Rui Manuel Alves Mendonça Veríssimo Baptista"
+          }
+        ]
+      },
+      {
+        "nif": "503838160",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
       }
     ]
   }

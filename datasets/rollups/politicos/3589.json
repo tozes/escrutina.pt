@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3589,
   "name": "Vítor Bruno Fitas Preto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3589/declaracoes",
@@ -35,49 +35,36 @@
       "tier": "C",
       "exposure": {
         "contractCount": 22,
-        "totalValueEUR": 309350.07,
-        "ajusteDiretoCount": 16,
-        "ajusteDiretoValueEUR": 157979.83,
-        "distinctBuyers": 9,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 22,
-        "duringLinkValueEUR": 309350.07,
         "byYear": [
           [
             2012,
-            1,
-            5404.1
+            1
           ],
           [
             2016,
-            2,
-            15524.2
+            2
           ],
           [
             2017,
-            1,
-            5069.16
+            1
           ],
           [
             2021,
-            9,
-            1682.37
+            9
           ],
           [
             2024,
-            2,
-            13480
+            2
           ],
           [
             2025,
-            5,
-            234300
+            5
           ],
           [
             2026,
-            2,
-            33890.24
+            2
           ]
         ]
       }
@@ -99,37 +86,43 @@
       "tier": "B",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 106897.5,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 12017.5,
-        "distinctBuyers": 2,
         "firstYear": 2016,
         "lastYear": 2024,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 106897.5,
         "byYear": [
           [
             2016,
-            1,
-            5692.5
+            1
           ],
           [
             2017,
-            1,
-            6325
+            1
           ],
           [
             2018,
-            2,
-            20210
+            2
           ],
           [
             2024,
-            1,
-            74670
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "516566830",
+      "displayName": "CCD APDL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8372,
+          "ongoing": true,
+          "declaredRole": "Tesoureiro",
+          "declaredStartDate": "2019-03-28T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "510839843",
@@ -148,28 +141,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "516566830",
-      "displayName": "CCD APDL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8372,
-          "ongoing": true,
-          "declaredRole": "Tesoureiro",
-          "declaredStartDate": "2019-03-28T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 416247.57
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507958780",
   "name": "Flatlantic - Actividades Piscícolas, SA",
   "lifetime": {
@@ -26,14 +26,19 @@
         "nif": "501993339",
         "name": "SOPSEC - Sociedade de Prestação de Serviços de Engenharia Civil, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 652550
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501993339",
+        "holders": [
           {
             "holderId": 11771,
             "name": "Hugo Miguel da Cunha Vieira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 652550
+        ]
       }
     ]
   }

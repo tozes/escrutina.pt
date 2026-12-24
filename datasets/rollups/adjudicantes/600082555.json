@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600082555",
   "name": "DGAI",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 722707.32
       },
@@ -39,16 +33,6 @@
         "nif": "510361242",
         "name": "Instituto de Gestão Financeira e Equipamentos da Justiça, IP",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1999,
-            "name": "António Joaquim da Silva Danado"
-          },
-          {
-            "holderId": 7757,
-            "name": "Olivier Pacheco Carneiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 390000
       },
@@ -56,20 +40,6 @@
         "nif": "500792887",
         "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          },
-          {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 227520
       },
@@ -77,68 +47,6 @@
         "nif": "502529750",
         "name": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1769,
-            "name": "Rui de Carvalho de Araújo Moreira"
-          },
-          {
-            "holderId": 4968,
-            "name": "José Luís Pereira Carneiro"
-          },
-          {
-            "holderId": 4974,
-            "name": "Fernando Medina Maciel Almeida Correia"
-          },
-          {
-            "holderId": 4979,
-            "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
-          },
-          {
-            "holderId": 5115,
-            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
-          },
-          {
-            "holderId": 5212,
-            "name": "Pedro Saraiva Gonçalves dos Santos Frazão"
-          },
-          {
-            "holderId": 5244,
-            "name": "Sérgio Paulo Mendes de Sousa Pinto"
-          },
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          },
-          {
-            "holderId": 5334,
-            "name": "Isabel de Lima Mayer Alves Moreira"
-          },
-          {
-            "holderId": 5643,
-            "name": "Paulo Artur dos Santos Castro de Campos Rangel"
-          },
-          {
-            "holderId": 5646,
-            "name": "Pedro Miguel de Azeredo Duarte"
-          },
-          {
-            "holderId": 5673,
-            "name": "Manuel Alexandre Mateus Homem Cristo"
-          },
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          },
-          {
-            "holderId": 6029,
-            "name": "José Luís Pereira Carneiro"
-          },
-          {
-            "holderId": 7525,
-            "name": "Bernardino José Torrão Soares"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 173615.82
       },
@@ -146,7 +54,56 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 152290
+      },
+      {
+        "nif": "501940626",
+        "name": "SIC - SOCIEDADE INDEPENDENTE DE COMUNICAÇÃO S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 144964.01
+      },
+      {
+        "nif": "600010686",
+        "name": "Estado Maior da Força Aérea",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 27187
+      },
+      {
+        "nif": "502011378",
+        "name": "Universidade do Minho",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 20000
+      },
+      {
+        "nif": "503024554",
+        "name": "Rádio Noticias, Produções e Publicidade, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 18759.29
+      },
+      {
+        "nif": "500225680",
+        "name": "Rádio e Televisão de Portugal, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8257.03
+      },
+      {
+        "nif": "502265094",
+        "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 4964.8
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -171,15 +128,65 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 152290
+        ]
+      },
+      {
+        "nif": "500225680",
+        "holders": [
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 5671,
+            "name": "Telmo Augusto Gomes de Noronha Correia"
+          },
+          {
+            "holderId": 5950,
+            "name": "Marisa Isabel dos Santos Matias"
+          },
+          {
+            "holderId": 6714,
+            "name": "Isabel Maria Estrada Carvalhais"
+          },
+          {
+            "holderId": 7292,
+            "name": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
+          },
+          {
+            "holderId": 10086,
+            "name": "André Filipe Serreira Agostinho"
+          },
+          {
+            "holderId": 10348,
+            "name": "Pedro Jorge Ribeiro Teichgräber"
+          },
+          {
+            "holderId": 11465,
+            "name": "Rita Sofia Vieira da Mota"
+          }
+        ]
+      },
+      {
+        "nif": "500792887",
+        "holders": [
+          {
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
+          },
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          },
+          {
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
+          }
+        ]
       },
       {
         "nif": "501940626",
-        "name": "SIC - SOCIEDADE INDEPENDENTE DE COMUNICAÇÃO S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5169,
             "name": "Mariana Rodrigues Mortágua"
@@ -208,32 +215,11 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 144964.01
-      },
-      {
-        "nif": "600010686",
-        "name": "Estado Maior da Força Aérea",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11726,
-            "name": "Sérgio Roberto Leite da Costa Pereira"
-          },
-          {
-            "holderId": 11958,
-            "name": "João Guilherme Rosado Cartaxo Alves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 27187
+        ]
       },
       {
         "nif": "502011378",
-        "name": "Universidade do Minho",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4431,
             "name": "Luís Miguel dos Santos Ferreira"
@@ -314,15 +300,85 @@
             "holderId": 12394,
             "name": "Alberto de Sousa Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20000
+        ]
+      },
+      {
+        "nif": "502265094",
+        "holders": [
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "502529750",
+        "holders": [
+          {
+            "holderId": 1769,
+            "name": "Rui de Carvalho de Araújo Moreira"
+          },
+          {
+            "holderId": 4968,
+            "name": "José Luís Pereira Carneiro"
+          },
+          {
+            "holderId": 4974,
+            "name": "Fernando Medina Maciel Almeida Correia"
+          },
+          {
+            "holderId": 4979,
+            "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
+          },
+          {
+            "holderId": 5115,
+            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
+          },
+          {
+            "holderId": 5212,
+            "name": "Pedro Saraiva Gonçalves dos Santos Frazão"
+          },
+          {
+            "holderId": 5244,
+            "name": "Sérgio Paulo Mendes de Sousa Pinto"
+          },
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          },
+          {
+            "holderId": 5334,
+            "name": "Isabel de Lima Mayer Alves Moreira"
+          },
+          {
+            "holderId": 5643,
+            "name": "Paulo Artur dos Santos Castro de Campos Rangel"
+          },
+          {
+            "holderId": 5646,
+            "name": "Pedro Miguel de Azeredo Duarte"
+          },
+          {
+            "holderId": 5673,
+            "name": "Manuel Alexandre Mateus Homem Cristo"
+          },
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          },
+          {
+            "holderId": 6029,
+            "name": "José Luís Pereira Carneiro"
+          },
+          {
+            "holderId": 7525,
+            "name": "Bernardino José Torrão Soares"
+          }
+        ]
       },
       {
         "nif": "503024554",
-        "name": "Rádio Noticias, Produções e Publicidade, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4979,
             "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
@@ -339,63 +395,42 @@
             "holderId": 5646,
             "name": "Pedro Miguel de Azeredo Duarte"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18759.29
+        ]
       },
       {
-        "nif": "500225680",
-        "name": "Rádio e Televisão de Portugal, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 5671,
-            "name": "Telmo Augusto Gomes de Noronha Correia"
-          },
-          {
-            "holderId": 5950,
-            "name": "Marisa Isabel dos Santos Matias"
-          },
-          {
-            "holderId": 6714,
-            "name": "Isabel Maria Estrada Carvalhais"
-          },
-          {
-            "holderId": 7292,
-            "name": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
-          },
-          {
-            "holderId": 10086,
-            "name": "André Filipe Serreira Agostinho"
-          },
-          {
-            "holderId": 10348,
-            "name": "Pedro Jorge Ribeiro Teichgräber"
-          },
-          {
-            "holderId": 11465,
-            "name": "Rita Sofia Vieira da Mota"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8257.03
+        ]
       },
       {
-        "nif": "502265094",
-        "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "510361242",
+        "holders": [
           {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
+            "holderId": 1999,
+            "name": "António Joaquim da Silva Danado"
+          },
+          {
+            "holderId": 7757,
+            "name": "Olivier Pacheco Carneiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 4964.8
+        ]
+      },
+      {
+        "nif": "600010686",
+        "holders": [
+          {
+            "holderId": 11726,
+            "name": "Sérgio Roberto Leite da Costa Pereira"
+          },
+          {
+            "holderId": 11958,
+            "name": "João Guilherme Rosado Cartaxo Alves"
+          }
+        ]
       }
     ]
   }

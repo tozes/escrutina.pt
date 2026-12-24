@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8051,
   "name": "Cláudia Sofia Sebastião Estevão",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8051/declaracoes",
@@ -104,42 +104,74 @@
       "tier": "C",
       "exposure": {
         "contractCount": 8,
-        "totalValueEUR": 93509.22,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 73724.42,
-        "distinctBuyers": 4,
         "firstYear": 2013,
         "lastYear": 2025,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 93509.22,
         "byYear": [
           [
             2013,
-            1,
-            7268.85
+            1
           ],
           [
             2014,
-            1,
-            32000
+            1
           ],
           [
             2015,
-            3,
-            21182.23
+            3
           ],
           [
             2021,
-            1,
-            13273.34
+            1
           ],
           [
             2025,
-            2,
-            19784.8
+            2
           ]
         ]
       }
+    },
+    {
+      "nif": "506636244",
+      "displayName": "Câmara Municipal de Palmela",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13466,
+          "ongoing": false,
+          "declaredRole": "Vogal da Assembleia Municipal",
+          "declaredStartDate": "2023-05-25T23:00:00Z",
+          "declaredEndDate": "2025-05-25T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 9787,
+          "ongoing": false,
+          "declaredRole": "Vogal da Assembleia Municipal",
+          "declaredStartDate": "2023-05-25T23:00:00Z",
+          "declaredEndDate": "2025-05-25T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 8254,
+          "ongoing": false,
+          "declaredRole": "Vogal da Assembleia Municipal",
+          "declaredStartDate": "2023-05-25T23:00:00Z",
+          "declaredEndDate": "2025-05-25T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6455,
+          "ongoing": true,
+          "declaredRole": "Vogal da Assembleia Municipal",
+          "declaredStartDate": "2023-05-25T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "502130040",
@@ -199,6 +231,46 @@
       "exposure": null
     },
     {
+      "nif": "600084397",
+      "displayName": "Instituto da Segurança Social, IP",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 13466,
+          "ongoing": true,
+          "declaredRole": "Prestação Social para a Inclusão - Componente base",
+          "declaredStartDate": "2024-05-31T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 9787,
+          "ongoing": true,
+          "declaredRole": "Prestação Social para a Inclusão - Componente base",
+          "declaredStartDate": "2024-05-31T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "support",
+          "declarationId": 8254,
+          "ongoing": true,
+          "declaredRole": "Prestação Social para a Inclusão - Componente base",
+          "declaredStartDate": "2024-05-31T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "support",
+          "declarationId": 6455,
+          "ongoing": true,
+          "declaredRole": "Prestação Social para a Inclusão - Componente base",
+          "declaredStartDate": "2024-05-31T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "506617293",
       "displayName": "Junta de Freguesia de Quinta do Anjo",
       "links": [
@@ -240,95 +312,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "506636244",
-      "displayName": "Câmara Municipal de Palmela",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13466,
-          "ongoing": false,
-          "declaredRole": "Vogal da Assembleia Municipal",
-          "declaredStartDate": "2023-05-25T23:00:00Z",
-          "declaredEndDate": "2025-05-25T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 9787,
-          "ongoing": false,
-          "declaredRole": "Vogal da Assembleia Municipal",
-          "declaredStartDate": "2023-05-25T23:00:00Z",
-          "declaredEndDate": "2025-05-25T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 8254,
-          "ongoing": false,
-          "declaredRole": "Vogal da Assembleia Municipal",
-          "declaredStartDate": "2023-05-25T23:00:00Z",
-          "declaredEndDate": "2025-05-25T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6455,
-          "ongoing": true,
-          "declaredRole": "Vogal da Assembleia Municipal",
-          "declaredStartDate": "2023-05-25T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "600084397",
-      "displayName": "Instituto da Segurança Social, IP",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 13466,
-          "ongoing": true,
-          "declaredRole": "Prestação Social para a Inclusão - Componente base",
-          "declaredStartDate": "2024-05-31T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "support",
-          "declarationId": 9787,
-          "ongoing": true,
-          "declaredRole": "Prestação Social para a Inclusão - Componente base",
-          "declaredStartDate": "2024-05-31T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "support",
-          "declarationId": 8254,
-          "ongoing": true,
-          "declaredRole": "Prestação Social para a Inclusão - Componente base",
-          "declaredStartDate": "2024-05-31T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "support",
-          "declarationId": 6455,
-          "ongoing": true,
-          "declaredRole": "Prestação Social para a Inclusão - Componente base",
-          "declaredStartDate": "2024-05-31T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 93509.22
+    "companiesWithContracts": 1
   }
 }

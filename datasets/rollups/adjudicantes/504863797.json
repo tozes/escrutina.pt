@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504863797",
   "name": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "502245816",
         "name": "Companhia de Seguros Mapfre",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9350,
-            "name": "Pedro Miguel Segura Gonçalves de Jesus"
-          }
-        ],
         "contractCount": 15,
         "totalValueEUR": 329628.63
       },
@@ -84,12 +78,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 160178.6
       },
@@ -97,12 +85,6 @@
         "nif": "502325631",
         "name": "UON CONSULTING SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5263,
-            "name": "António Hermínio Carvalho Monteirinho"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 77600
       },
@@ -110,7 +92,51 @@
         "nif": "500906840",
         "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 19521.98
+      },
+      {
+        "nif": "501413197",
+        "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5560
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 5250.59
+      },
+      {
+        "nif": "508947758",
+        "name": "Bdotprime - Mediação Imobiliária Lda",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 2200
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 705
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500906840",
+        "holders": [
           {
             "holderId": 628,
             "name": "Pedro Pinto de Jesus"
@@ -123,15 +149,11 @@
             "holderId": 7951,
             "name": "Luísa Maria Branco dos Santos Mota Delgado"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 19521.98
+        ]
       },
       {
         "nif": "501413197",
-        "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -288,48 +310,52 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5560
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "502245816",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 9350,
+            "name": "Pedro Miguel Segura Gonçalves de Jesus"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 5250.59
+        ]
       },
       {
-        "nif": "508947758",
-        "name": "Bdotprime - Mediação Imobiliária Lda",
-        "tier": "C",
-        "politicians": [
+        "nif": "502325631",
+        "holders": [
           {
-            "holderId": 8045,
-            "name": "Angélique Inês da Teresa"
+            "holderId": 5263,
+            "name": "António Hermínio Carvalho Monteirinho"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 2200
+        ]
       },
       {
         "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 705
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508947758",
+        "holders": [
+          {
+            "holderId": 8045,
+            "name": "Angélique Inês da Teresa"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6061,
   "name": "António Costa Rodrigues",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6061/declaracoes",
@@ -128,120 +128,27 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 403821.86,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
         "firstYear": 2015,
         "lastYear": 2025,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 277626.02,
         "byYear": [
           [
             2015,
-            1,
-            126195.84
+            1
           ],
           [
             2022,
-            3,
-            178000
+            3
           ],
           [
             2023,
-            1,
-            90000
+            1
           ],
           [
             2025,
-            1,
-            9626.02
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "507070976",
-      "displayName": "Zona 4, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14232,
-          "ongoing": false,
-          "declaredRole": "Presidente Mesa Assembleia Geral",
-          "declaredStartDate": "2019-06-29T23:00:00Z",
-          "declaredEndDate": "2024-07-18T16:06:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6638,
-          "ongoing": false,
-          "declaredRole": "Presidente Mesa Assembleia Geral",
-          "declaredStartDate": "2019-06-29T23:00:00Z",
-          "declaredEndDate": "2024-07-18T16:06:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5150,
-          "ongoing": false,
-          "declaredRole": "Presidente Mesa Assembleia Geral",
-          "declaredStartDate": "2019-06-29T23:00:00Z",
-          "declaredEndDate": "2024-07-18T16:06:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "513975721",
-      "displayName": "Plentlogius, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14232,
-          "ongoing": true,
-          "declaredSharePercent": 0.9,
-          "declaredSocialValueEUR": 90000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6638,
-          "ongoing": true,
-          "declaredSharePercent": 0.9,
-          "declaredSocialValueEUR": 90000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 5150,
-          "ongoing": true,
-          "declaredSharePercent": 0.9,
-          "declaredSocialValueEUR": 90000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2227,
-          "ongoing": true,
-          "declaredSharePercent": 0.9,
-          "declaredSocialValueEUR": 90000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 462,
-          "ongoing": true,
-          "declaredSharePercent": 0.9,
-          "declaredSocialValueEUR": 90000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -278,12 +185,88 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "513975721",
+      "displayName": "Plentlogius, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14232,
+          "ongoing": true,
+          "declaredSharePercent": 0.9,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6638,
+          "ongoing": true,
+          "declaredSharePercent": 0.9,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 5150,
+          "ongoing": true,
+          "declaredSharePercent": 0.9,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2227,
+          "ongoing": true,
+          "declaredSharePercent": 0.9,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 462,
+          "ongoing": true,
+          "declaredSharePercent": 0.9,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "507070976",
+      "displayName": "Zona 4, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14232,
+          "ongoing": false,
+          "declaredRole": "Presidente Mesa Assembleia Geral",
+          "declaredStartDate": "2019-06-29T23:00:00Z",
+          "declaredEndDate": "2024-07-18T16:06:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6638,
+          "ongoing": false,
+          "declaredRole": "Presidente Mesa Assembleia Geral",
+          "declaredStartDate": "2019-06-29T23:00:00Z",
+          "declaredEndDate": "2024-07-18T16:06:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5150,
+          "ongoing": false,
+          "declaredRole": "Presidente Mesa Assembleia Geral",
+          "declaredStartDate": "2019-06-29T23:00:00Z",
+          "declaredEndDate": "2024-07-18T16:06:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 403821.86
+    "companiesWithContracts": 1
   }
 }

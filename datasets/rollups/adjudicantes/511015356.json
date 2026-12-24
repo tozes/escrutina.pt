@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511015356",
   "name": "Associação Comercial e Industrial do Funchal - Câmara de Comércio e Indústria da Madeira",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "511254725",
         "name": "Gest Líder II - Contabilidade, Informática e Gestão, Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5432,
-            "name": "Maria Cristina Andrade Pedra Costa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 205130
       },
@@ -39,20 +33,6 @@
         "nif": "515943703",
         "name": "Deloitte Business Consulting, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5654,
-            "name": "Ana Margarida Balseiro de Sousa Lopes"
-          },
-          {
-            "holderId": 6665,
-            "name": "Carolina Marques da Silva Leite"
-          },
-          {
-            "holderId": 12293,
-            "name": "Maria Margarida Soares Pisco"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 67500
       },
@@ -60,16 +40,6 @@
         "nif": "504193279",
         "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 58790
       },
@@ -77,7 +47,14 @@
         "nif": "501559094",
         "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 33000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501559094",
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -198,9 +175,46 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 33000
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "511254725",
+        "holders": [
+          {
+            "holderId": 5432,
+            "name": "Maria Cristina Andrade Pedra Costa"
+          }
+        ]
+      },
+      {
+        "nif": "515943703",
+        "holders": [
+          {
+            "holderId": 5654,
+            "name": "Ana Margarida Balseiro de Sousa Lopes"
+          },
+          {
+            "holderId": 6665,
+            "name": "Carolina Marques da Silva Leite"
+          },
+          {
+            "holderId": 12293,
+            "name": "Maria Margarida Soares Pisco"
+          }
+        ]
       }
     ]
   }

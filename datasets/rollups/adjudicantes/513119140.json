@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "513119140",
   "name": "TCP - Associação para a Promoção do Turismo na Região Centro de Portugal",
   "lifetime": {
@@ -21,12 +21,6 @@
         "nif": "502265094",
         "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 39000
       },
@@ -34,7 +28,30 @@
         "nif": "502266643",
         "name": "Fundação de Serralves",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 12195
+      },
+      {
+        "nif": "508666236",
+        "name": "Instituto do Turismo de Portugal, IP",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502265094",
+        "holders": [
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "502266643",
+        "holders": [
           {
             "holderId": 2523,
             "name": "Gonçalo Nuno Bertolo Gordalina Lopes"
@@ -59,15 +76,11 @@
             "holderId": 11945,
             "name": "Rui Manuel Oliveira Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12195
+        ]
       },
       {
         "nif": "508666236",
-        "name": "Instituto do Turismo de Portugal, IP",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2080,
             "name": "Maria do Carmo Passos Coelho Ribeiro"
@@ -84,9 +97,7 @@
             "holderId": 12272,
             "name": "Rodrigo Nuno Almeida Rosado Borges de Freitas"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
+        ]
       }
     ]
   }

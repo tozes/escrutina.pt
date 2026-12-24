@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9924,
   "name": "Serafim António Louraço da Silva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9924/declaracoes",
@@ -37,39 +37,46 @@
           "declarationId": 11444,
           "ongoing": true,
           "declaredSharePercent": 0.9,
-          "declaredSocialValueEUR": 50000000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 91018.2,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 35605.52,
-        "distinctBuyers": 3,
         "firstYear": 2018,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 91018.2,
         "byYear": [
           [
             2018,
-            1,
-            17990
+            1
           ],
           [
             2024,
-            1,
-            55412.68
+            1
           ],
           [
             2026,
-            1,
-            17615.52
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "515140589",
+      "displayName": "2MBM – Investimentos Hoteleiros, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11444,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2019-07-04T17:45:00Z",
+          "declaredEndDate": "2025-07-28T17:46:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "509693350",
@@ -89,35 +96,15 @@
           "declarationId": 11444,
           "ongoing": true,
           "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 5600000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "515140589",
-      "displayName": "2MBM – Investimentos Hoteleiros, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11444,
-          "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2019-07-04T17:45:00Z",
-          "declaredEndDate": "2025-07-28T17:46:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 91018.2
+    "companiesWithContracts": 1
   }
 }

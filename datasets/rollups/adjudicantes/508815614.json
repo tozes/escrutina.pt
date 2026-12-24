@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508815614",
   "name": "ADP Valor, Baía do Tejo - Barreiro, ACE",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "506554791",
         "name": "ECODEAL - Gestão Integral de Resíduos Industriais, S.A",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2549,
-            "name": "Paulo Jorge Mira Lucas Cegonho Queimado"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 3965436.5
       },
@@ -44,12 +38,6 @@
         "nif": "503838160",
         "name": "GIBB Portugal, Consultores de Engenharia, Gestão e Ambiente, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 13616
       },
@@ -57,14 +45,37 @@
         "nif": "513010661",
         "name": "NOVA.ID.FCT - Associação para a Inovação e Desenvolvimento da FCT",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 12000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503838160",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "506554791",
+        "holders": [
+          {
+            "holderId": 2549,
+            "name": "Paulo Jorge Mira Lucas Cegonho Queimado"
+          }
+        ]
+      },
+      {
+        "nif": "513010661",
+        "holders": [
           {
             "holderId": 4973,
             "name": "Pedro Luís Ferrão Tavares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000
+        ]
       }
     ]
   }

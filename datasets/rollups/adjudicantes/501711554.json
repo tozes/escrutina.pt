@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501711554",
   "name": "Centro de Formação Profissional para o Artesanato e Património (CEARTE)",
   "lifetime": {
@@ -76,7 +76,58 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 153484.61
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 115637.95
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 107403.08
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 98711.13
+      },
+      {
+        "nif": "509427987",
+        "name": "Fundação ADFP - Assistência Desenvolvimento e Formação Profissional",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 53856
+      },
+      {
+        "nif": "502095857",
+        "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 47030.69
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -109,28 +160,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 153484.61
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 115637.95
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -143,48 +177,34 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 107403.08
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 98711.13
-      },
-      {
-        "nif": "509427987",
-        "name": "Fundação ADFP - Assistência Desenvolvimento e Formação Profissional",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5202,
-            "name": "Pedro Artur Barreirinhas Sales Guedes Coimbra"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 53856
+        ]
       },
       {
         "nif": "502095857",
-        "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11565,
             "name": "Ricardo Filipe Carvalho de Figueiredo"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 47030.69
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "509427987",
+        "holders": [
+          {
+            "holderId": 5202,
+            "name": "Pedro Artur Barreirinhas Sales Guedes Coimbra"
+          }
+        ]
       }
     ]
   }

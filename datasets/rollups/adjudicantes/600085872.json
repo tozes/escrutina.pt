@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085872",
   "name": "Direção Regional da Agricultura, Veterinária e Alimentação",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "513643710",
         "name": "TERRACONSULTORES – CONSULTORIA AGRO-ALIMENTAR, FLORESTAL E AMBIENTAL, LDA.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 10032,
-            "name": "Sónia Cristina Franco Nicolau"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 131845
       },
@@ -64,20 +58,6 @@
         "nif": "512047707",
         "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          },
-          {
-            "holderId": 4343,
-            "name": "Francisco Manuel Sousa Botelho"
-          },
-          {
-            "holderId": 6965,
-            "name": "João Carlos Santos Correia"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 71321.38
       },
@@ -85,12 +65,6 @@
         "nif": "510345271",
         "name": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3711,
-            "name": "Patrícia Mónica Guilherme Tavares Inácio"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 65000
       },
@@ -98,7 +72,21 @@
         "nif": "501345361",
         "name": "Universidade de Trás-os-Montes e Alto Douro",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 26250
+      },
+      {
+        "nif": "508136644",
+        "name": "Instituto de Financiamento da Agricultura e Pescas, IP",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 22497
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501345361",
+        "holders": [
           {
             "holderId": 3707,
             "name": "Emídio Ferreira dos Santos Gomes"
@@ -135,15 +123,11 @@
             "holderId": 12517,
             "name": "João Manuel Pereira Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 26250
+        ]
       },
       {
         "nif": "508136644",
-        "name": "Instituto de Financiamento da Agricultura e Pescas, IP",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3162,
             "name": "Nuno Jorge Rodrigues Gonçalves"
@@ -216,9 +200,42 @@
             "holderId": 12413,
             "name": "Francisco Manuel Peraboa Mendes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22497
+        ]
+      },
+      {
+        "nif": "510345271",
+        "holders": [
+          {
+            "holderId": 3711,
+            "name": "Patrícia Mónica Guilherme Tavares Inácio"
+          }
+        ]
+      },
+      {
+        "nif": "512047707",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          },
+          {
+            "holderId": 4343,
+            "name": "Francisco Manuel Sousa Botelho"
+          },
+          {
+            "holderId": 6965,
+            "name": "João Carlos Santos Correia"
+          }
+        ]
+      },
+      {
+        "nif": "513643710",
+        "holders": [
+          {
+            "holderId": 10032,
+            "name": "Sónia Cristina Franco Nicolau"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12191,
   "name": "Joana Rabaça Gíria",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12191/declaracoes",
@@ -28,33 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "600081966",
-      "displayName": "Secretqria-geral MTSSS",
-      "canonicalName": "Secretaria-Geral do Ministério do Trabalho, Solidariedade e Segurança Social",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14678,
-          "ongoing": false,
-          "declaredRole": "Diretora de Serviços de Gestão de RH",
-          "declaredStartDate": "2022-08-01T15:02:00Z",
-          "declaredEndDate": "2024-05-21T15:03:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14164,
-          "ongoing": false,
-          "declaredRole": "Diretora de Serviços de Gestão de RH",
-          "declaredStartDate": "2022-08-01T15:02:00Z",
-          "declaredEndDate": "2024-05-21T15:03:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "600084620",
       "displayName": "Gabinete da Ministra do Trabalho, Solidariedade e S.S.",
       "canonicalName": "Gabinete da Ministra do Trabalho, Solidariedade e Segurança Social",
@@ -80,12 +53,37 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600081966",
+      "displayName": "Secretqria-geral MTSSS",
+      "canonicalName": "Secretaria-Geral do Ministério do Trabalho, Solidariedade e Segurança Social",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14678,
+          "ongoing": false,
+          "declaredRole": "Diretora de Serviços de Gestão de RH",
+          "declaredStartDate": "2022-08-01T15:02:00Z",
+          "declaredEndDate": "2024-05-21T15:03:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14164,
+          "ongoing": false,
+          "declaredRole": "Diretora de Serviços de Gestão de RH",
+          "declaredStartDate": "2022-08-01T15:02:00Z",
+          "declaredEndDate": "2024-05-21T15:03:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

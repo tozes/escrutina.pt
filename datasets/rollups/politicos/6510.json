@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6510,
   "name": "Nuno Rafael da Conceição Brôco",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6510/declaracoes",
@@ -45,72 +45,6 @@
   "mostRecentDeclarationId": 13793,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "514387130",
-      "displayName": "Águas do Tejo Atlântico, S.A.",
-      "canonicalName": "Águas do Tejo Atlântico, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13793,
-          "ongoing": false,
-          "declaredRole": "Presidente do Conselho de Administração",
-          "declaredStartDate": "2023-04-19T11:14:00Z",
-          "declaredEndDate": "2026-03-20T18:48:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13791,
-          "ongoing": false,
-          "declaredRole": "Presidente do Conselho de Administração",
-          "declaredStartDate": "2023-04-19T11:14:00Z",
-          "declaredEndDate": "2026-03-20T18:48:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13727,
-          "ongoing": false,
-          "declaredRole": "Presidente do Conselho de Administração",
-          "declaredStartDate": "2023-04-19T11:14:00Z",
-          "declaredEndDate": "2026-03-20T18:48:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5122,
-          "ongoing": true,
-          "declaredRole": "Presidente do Conselho de Administração",
-          "declaredStartDate": "2023-04-19T11:14:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 3644626.41,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2024,
-        "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 3644626.41,
-        "byYear": [
-          [
-            2024,
-            1,
-            53128.3
-          ],
-          [
-            2025,
-            1,
-            3591498.11
-          ]
-        ]
-      }
-    },
     {
       "nif": "505296950",
       "displayName": "Aguas de Portugal VALOR, Serviços Ambientais, S.A.",
@@ -192,53 +126,97 @@
       "tier": "B",
       "exposure": {
         "contractCount": 31,
-        "totalValueEUR": 1532340.05,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 73545,
-        "distinctBuyers": 9,
         "firstYear": 2015,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 214280,
         "byYear": [
           [
             2015,
-            1,
-            13905
+            1
           ],
           [
             2020,
-            7,
-            17882
+            7
           ],
           [
             2021,
-            4,
-            108072.5
+            4
           ],
           [
             2022,
-            2,
-            214280
+            2
           ],
           [
             2024,
-            7,
-            130945.05
+            7
           ],
           [
             2025,
-            10,
-            1047255.5
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "514387130",
+      "displayName": "Águas do Tejo Atlântico, S.A.",
+      "canonicalName": "Águas do Tejo Atlântico, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13793,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho de Administração",
+          "declaredStartDate": "2023-04-19T11:14:00Z",
+          "declaredEndDate": "2026-03-20T18:48:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13791,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho de Administração",
+          "declaredStartDate": "2023-04-19T11:14:00Z",
+          "declaredEndDate": "2026-03-20T18:48:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13727,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho de Administração",
+          "declaredStartDate": "2023-04-19T11:14:00Z",
+          "declaredEndDate": "2026-03-20T18:48:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5122,
+          "ongoing": true,
+          "declaredRole": "Presidente do Conselho de Administração",
+          "declaredStartDate": "2023-04-19T11:14:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2024,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2024,
+            1
+          ],
+          [
+            2025,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 5176966.46
+    "companiesWithContracts": 2
   }
 }

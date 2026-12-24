@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501999450",
   "name": "IDARN",
   "lifetime": {
@@ -31,20 +31,6 @@
         "nif": "503761877",
         "name": "Instituto Politécnico de Viana do Castelo",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 346,
-            "name": "David Paulo Torres Macário"
-          },
-          {
-            "holderId": 5110,
-            "name": "Jorge Manuel Salgueiro Mendes"
-          },
-          {
-            "holderId": 10466,
-            "name": "Álvaro José da Silva"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 45800
       },
@@ -52,7 +38,69 @@
         "nif": "501413197",
         "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 30390
+      },
+      {
+        "nif": "600013758",
+        "name": "Universidade Politécnica de Bragança",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 20284.55
+      },
+      {
+        "nif": "501345361",
+        "name": "Universidade de Trás-os-Montes e Alto Douro",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501345361",
+        "holders": [
+          {
+            "holderId": 3707,
+            "name": "Emídio Ferreira dos Santos Gomes"
+          },
+          {
+            "holderId": 4900,
+            "name": "Gilberto Paulo Peixoto Igrejas"
+          },
+          {
+            "holderId": 4983,
+            "name": "Júlio Manuel Pires de Azevedo"
+          },
+          {
+            "holderId": 5152,
+            "name": "Maria do Rosário Gamboa Lopes de Carvalho"
+          },
+          {
+            "holderId": 6403,
+            "name": "Ana Filipa Teixeira da Fonseca"
+          },
+          {
+            "holderId": 8000,
+            "name": "José Manuel Ribeiro Baptista"
+          },
+          {
+            "holderId": 9892,
+            "name": "José Luís Fernandes Teixeira"
+          },
+          {
+            "holderId": 11934,
+            "name": "José Luís da Costa Mendes Ribeiro"
+          },
+          {
+            "holderId": 12517,
+            "name": "João Manuel Pereira Barroso"
+          }
+        ]
+      },
+      {
+        "nif": "501413197",
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -209,15 +257,28 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 30390
+        ]
+      },
+      {
+        "nif": "503761877",
+        "holders": [
+          {
+            "holderId": 346,
+            "name": "David Paulo Torres Macário"
+          },
+          {
+            "holderId": 5110,
+            "name": "Jorge Manuel Salgueiro Mendes"
+          },
+          {
+            "holderId": 10466,
+            "name": "Álvaro José da Silva"
+          }
+        ]
       },
       {
         "nif": "600013758",
-        "name": "Universidade Politécnica de Bragança",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1328,
             "name": "Aida Maria Oliveira Carvalho"
@@ -234,54 +295,7 @@
             "holderId": 8832,
             "name": "Márcio Manuel Rebelo Félix"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20284.55
-      },
-      {
-        "nif": "501345361",
-        "name": "Universidade de Trás-os-Montes e Alto Douro",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3707,
-            "name": "Emídio Ferreira dos Santos Gomes"
-          },
-          {
-            "holderId": 4900,
-            "name": "Gilberto Paulo Peixoto Igrejas"
-          },
-          {
-            "holderId": 4983,
-            "name": "Júlio Manuel Pires de Azevedo"
-          },
-          {
-            "holderId": 5152,
-            "name": "Maria do Rosário Gamboa Lopes de Carvalho"
-          },
-          {
-            "holderId": 6403,
-            "name": "Ana Filipa Teixeira da Fonseca"
-          },
-          {
-            "holderId": 8000,
-            "name": "José Manuel Ribeiro Baptista"
-          },
-          {
-            "holderId": 9892,
-            "name": "José Luís Fernandes Teixeira"
-          },
-          {
-            "holderId": 11934,
-            "name": "José Luís da Costa Mendes Ribeiro"
-          },
-          {
-            "holderId": 12517,
-            "name": "João Manuel Pereira Barroso"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6000
+        ]
       }
     ]
   }

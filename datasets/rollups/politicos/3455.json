@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3455,
   "name": "Sónia Raquel Conchinha Pacífico",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3455/declaracoes",
@@ -28,53 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "503093742",
-      "displayName": "Águas de Portugal, SGPS, S.A.",
-      "canonicalName": "AdP - Águas de Portugal, SGPS, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13421,
-          "ongoing": true,
-          "declaredRole": "Diretora financeira",
-          "declaredStartDate": "2019-03-01T17:06:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13420,
-          "ongoing": true,
-          "declaredRole": "Diretora financeira",
-          "declaredStartDate": "2019-03-01T17:06:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 539936.79,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2024,
-        "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 539936.79,
-        "byYear": [
-          [
-            2024,
-            1,
-            289936.79
-          ],
-          [
-            2025,
-            1,
-            250000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "514310774",
       "displayName": "Águas do Douro e Paiva, S.A.",
       "canonicalName": "Águas do Douro e Paiva, SA",
@@ -101,28 +54,58 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 10800,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 10800,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2019,
-            3,
-            10800
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "503093742",
+      "displayName": "Águas de Portugal, SGPS, S.A.",
+      "canonicalName": "AdP - Águas de Portugal, SGPS, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13421,
+          "ongoing": true,
+          "declaredRole": "Diretora financeira",
+          "declaredStartDate": "2019-03-01T17:06:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13420,
+          "ongoing": true,
+          "declaredRole": "Diretora financeira",
+          "declaredStartDate": "2019-03-01T17:06:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2024,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2024,
+            1
+          ],
+          [
+            2025,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 550736.79
+    "companiesWithContracts": 2
   }
 }

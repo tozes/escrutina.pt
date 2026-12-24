@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6210,
   "name": "Hélder Jorge Ferreira Pais",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6210/declaracoes",
@@ -28,33 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "600018431",
-      "displayName": "ESCOLA SECUNDARIA DE VIRIATO - Centro de formação",
-      "canonicalName": "Escola Secundária Viriato, Abraveses - Viseu",
-      "links": [
-        {
-          "kind": "other_activity",
-          "declarationId": 4660,
-          "ongoing": false,
-          "declaredRole": "Orador em conferência",
-          "declaredStartDate": "2023-12-20T00:00:00Z",
-          "declaredEndDate": "2023-12-20T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "other_activity",
-          "declarationId": 854,
-          "ongoing": false,
-          "declaredRole": "Orador em conferência",
-          "declaredStartDate": "2023-12-20T00:00:00Z",
-          "declaredEndDate": "2023-12-20T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600084809",
       "displayName": "Direção-Geral da Educação",
       "canonicalName": "Direção-Geral da Educação",
@@ -80,12 +53,37 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "600018431",
+      "displayName": "ESCOLA SECUNDARIA DE VIRIATO - Centro de formação",
+      "canonicalName": "Escola Secundária Viriato, Abraveses - Viseu",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 4660,
+          "ongoing": false,
+          "declaredRole": "Orador em conferência",
+          "declaredStartDate": "2023-12-20T00:00:00Z",
+          "declaredEndDate": "2023-12-20T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "other_activity",
+          "declarationId": 854,
+          "ongoing": false,
+          "declaredRole": "Orador em conferência",
+          "declaredStartDate": "2023-12-20T00:00:00Z",
+          "declaredEndDate": "2023-12-20T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

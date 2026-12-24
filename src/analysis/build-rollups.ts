@@ -8,7 +8,7 @@
  * entidades, parlamento).
  *
  * Outputs (datasets/rollups/):
- *   politicos/<holderId>.json   — declared links + per-company exposure
+ *   politicos/<holderId>.json   — declared links + contract counts per company
  *   empresas/<nif>.json         — full BASE activity profile + linked politicos
  *   search-index.json           — compact tuple arrays for site search/build
  *   stats.json                  — corpus stats + global feeds
@@ -18,8 +18,8 @@
  * combined with write-if-changed, reruns over unchanged data are no-ops.
  * `generatedAt` lives only in stats.json and search-index.json.
  *
- * Privacy: personal (top-level) NIFs are matched for the selfContracting
- * rollup but are never written to any output file.
+ * Privacy: every document goes through lib/publication.ts before it is written.
+ * No amount reaches a person's record, and personal NIFs are never read here.
  *
  * Usage:
  *   bun run rollups
@@ -39,6 +39,22 @@ import {
   type DeclaredLink,
 } from "@/analysis/lib/declared-links";
 import { canonicalRecord, personKeyOf } from "@/analysis/lib/person-identity";
+import {
+  indexText,
+  projectBuyer,
+  projectEntity,
+  projectHolder,
+  projectIndex,
+  projectStats,
+  rollupText,
+  type DeclaredLinkOut as LinkOut,
+  type LinkedHolder,
+  type OfficeOut,
+  type RecentContract,
+  type SearchIndex,
+  type SharePair,
+  type SupplierCounts,
+} from "@/analysis/lib/publication";
 import { classifyTier, type Tier } from "@/analysis/lib/tiers";
 
 const ROLLUPS_DIR = "datasets/rollups";
@@ -71,33 +87,8 @@ function yearOf(signingDate: string | null): number | null {
 
 // ── politicos ────────────────────────────────────────────────
 
-interface LinkOut {
-  kind: DeclaredLink["kind"];
-  declarationId: number;
-  declaredRole?: string;
-  declaredStartDate?: string;
-  declaredEndDate?: string;
-  ongoing: boolean;
-  declaredSharePercent?: number;
-  declaredSocialValueEUR?: number;
-  /** Year of the declaration the link came from — anchors undated links. */
-  declarationYear?: number;
-  /** Declared as the spouse's / partner's holding, not the titular's own. */
-  viaSpouse?: true;
-}
-
 /** "Território XXI, Lda. (participação social do cônjuge)" and variants. */
 const SPOUSE_RE = /c[ôo]njuge|unid[oa]\s+de\s+facto/i;
-
-interface OfficeOut {
-  role: string;
-  entity: string;
-  board: string | null;
-  startDate: string | null;
-  endDate: string | null;
-  natureTypeLabel: string;
-  year: number;
-}
 
 interface CompanyLinkAgg {
   links: LinkOut[];
@@ -107,11 +98,6 @@ interface CompanyLinkAgg {
   ongoing: boolean;
   /** Any link declared as the spouse's/partner's rather than the titular's. */
   viaSpouse: boolean;
-  /**
-   * Declared validity windows [startMs, endMs] of each link; missing bounds
-   * are open (-Inf / +Inf). Used to split exposure into "during link".
-   */
-  periods: Array<[number, number]>;
   displayName: string | null;
   /** Every declared entity-name variant this politico used for the NIF. */
   names: Set<string>;
@@ -125,12 +111,6 @@ interface PoliticoSummary {
   mostRecentDeclarationId: number | null;
   latestOfficeRole: string | null;
   companies: Map<string, CompanyLinkAgg>;
-  selfContracting: {
-    contractCount: number;
-    totalValueEUR: number;
-    firstYear: number | null;
-    lastYear: number | null;
-  } | null;
 }
 
 function linkOut(l: DeclaredLink): LinkOut {
@@ -143,29 +123,20 @@ function linkOut(l: DeclaredLink): LinkOut {
   if (l.declaredStartDate) out.declaredStartDate = l.declaredStartDate;
   if (l.declaredEndDate) out.declaredEndDate = l.declaredEndDate;
   if (l.declaredSharePercent !== null) out.declaredSharePercent = l.declaredSharePercent;
-  if (l.declaredSocialValueEUR !== null) out.declaredSocialValueEUR = l.declaredSocialValueEUR;
   if (SPOUSE_RE.test(l.declaredEntityName ?? "") || SPOUSE_RE.test(l.declaredRole ?? "")) {
     out.viaSpouse = true;
   }
   return out;
 }
 
-function linkPeriod(l: DeclaredLink): [number, number] {
-  const start = l.declaredStartDate ? Date.parse(l.declaredStartDate) : -Infinity;
-  const end = l.declaredEndDate ? Date.parse(l.declaredEndDate) : Infinity;
-  return [Number.isNaN(start) ? -Infinity : start, Number.isNaN(end) ? Infinity : end];
-}
-
 async function loadPoliticos(dir: string): Promise<{
   politicos: Map<number, PoliticoSummary>;
   companyHolders: Map<string, number[]>;
-  personalHolders: Map<string, number[]>;
   /** duplicate-titularidade holderId → canonical holderId */
   aliases: Map<number, number>;
 }> {
   const politicos = new Map<number, PoliticoSummary>();
   const companyHolders = new Map<string, number[]>();
-  const personalHolders = new Map<string, number[]>();
   const aliases = new Map<number, number>();
 
   const files = (await readdir(dir))
@@ -247,7 +218,6 @@ async function loadPoliticos(dir: string): Promise<{
             kinds: new Set(),
             ongoing: false,
             viaSpouse: false,
-            periods: [],
             displayName: null,
             names: new Set(),
           };
@@ -274,7 +244,6 @@ async function loadPoliticos(dir: string): Promise<{
           agg.links.push(out);
           agg.sources.add(KIND_TO_SOURCE[l.kind]);
           agg.kinds.add(l.kind);
-          agg.periods.push(linkPeriod(l));
           if (out.viaSpouse) agg.viaSpouse = true;
           if (l.declaredRole) agg.roles.add(l.declaredRole);
           if (!l.declaredEndDate) agg.ongoing = true;
@@ -291,16 +260,6 @@ async function loadPoliticos(dir: string): Promise<{
       companyHolders.set(nif, holders);
     }
 
-    // Personal top-level NIF — tracked for selfContracting only, never emitted.
-    if (canonical.nif) {
-      const nif = String(canonical.nif).trim();
-      if (nif) {
-        const holders = personalHolders.get(nif) ?? [];
-        holders.push(canonical.holderId);
-        personalHolders.set(nif, holders);
-      }
-    }
-
     politicos.set(canonical.holderId, {
       holderId: canonical.holderId,
       name: canonical.name,
@@ -309,11 +268,10 @@ async function loadPoliticos(dir: string): Promise<{
       mostRecentDeclarationId: canonical.mostRecentDeclarationId,
       latestOfficeRole: latestDecl?.role ?? null,
       companies,
-      selfContracting: null,
     });
   }
 
-  return { politicos, companyHolders, personalHolders, aliases };
+  return { politicos, companyHolders, aliases };
 }
 
 // ── modificações ─────────────────────────────────────────────
@@ -671,13 +629,8 @@ interface CompanyAcc {
   // Supplier-side exposure, deduped by contractId (rank-leads semantics).
   expIds: Set<number>;
   expValue: number;
-  adCount: number;
-  adValue: number;
-  expBuyers: Set<string>;
   firstYear: number;
   lastYear: number;
-  /** Supplier contracts in the trailing window, for the 365d pair feed. */
-  recent: Array<{ date: string; value: number }>;
 }
 
 function newCompanyAcc(nif: string): CompanyAcc {
@@ -698,20 +651,14 @@ function newCompanyAcc(nif: string): CompanyAcc {
     discountBuckets: new Array(DISCOUNT_BUCKETS.length + 1).fill(0),
     expIds: new Set(),
     expValue: 0,
-    adCount: 0,
-    adValue: 0,
-    expBuyers: new Set(),
     firstYear: 3000,
     lastYear: 0,
-    recent: [],
   };
 }
 
 /**
  * Upper bounds of the discount-histogram bands: below base price by
  * <0% (above base), 0–2, 2–5, 5–10, 10–20, 20–40, and ≥40% (last, implicit).
- * A supplier that keeps winning "competitive" procedures at ~0% discount is
- * a classic collusion signal — the histogram makes that shape visible.
  */
 const DISCOUNT_BUCKETS = [0, 0.02, 0.05, 0.1, 0.2, 0.4];
 
@@ -761,16 +708,17 @@ async function writeIfChanged(path: string, content: string): Promise<void> {
   else writeStats.updated++;
 }
 
-function exposureOut(acc: CompanyAcc | undefined) {
+/** Contracts of a declared entity as supplier: counts and years only. */
+function exposureOut(acc: CompanyAcc | undefined): SupplierCounts | null {
   if (!acc || acc.expIds.size === 0) return null;
   return {
     contractCount: acc.expIds.size,
-    totalValueEUR: r2(acc.expValue),
-    ajusteDiretoCount: acc.adCount,
-    ajusteDiretoValueEUR: r2(acc.adValue),
-    distinctBuyers: acc.expBuyers.size,
     firstYear: acc.firstYear === 3000 ? null : acc.firstYear,
     lastYear: acc.lastYear === 0 ? null : acc.lastYear,
+    byYear: Array.from(acc.perYear.entries())
+      .filter(([, y]) => y.supplierCount > 0)
+      .sort((a, b) => a[0] - b[0])
+      .map(([year, y]) => [year, y.supplierCount]),
   };
 }
 
@@ -789,7 +737,7 @@ async function main() {
   const generatedAt = new Date().toISOString();
 
   console.log("→ indexing politicos (template-aware)…");
-  const { politicos, companyHolders, personalHolders, aliases } = await loadPoliticos(
+  const { politicos, companyHolders, aliases } = await loadPoliticos(
     "datasets/politicos/entries",
   );
   for (const holders of companyHolders.values()) holders.sort((a, b) => a - b);
@@ -802,7 +750,6 @@ async function main() {
       `)`,
   );
   console.log(`  ${companyHolders.size} distinct company NIFs tracked`);
-  console.log(`  ${personalHolders.size} personal NIFs tracked (selfContracting only)`);
 
   console.log("→ loading modificações…");
   const modsByContract = await loadModifications("datasets/contratos-modificacoes");
@@ -838,30 +785,11 @@ async function main() {
     .filter((y) => y > 0);
   const minYear = Math.min(...fileYears);
   const maxYear = Math.max(...fileYears);
-  // Lower bound for the trailing-365d window buffers; the true cutoff is
-  // computed from the max tracked signingDate after the pass.
-  const recentBound = `${maxYear - 1}-01-01`;
   console.log(`  found ${yearFiles.length} year files (${minYear}–${maxYear})`);
 
   let contractsScanned = 0;
   let lastContractDate = "";
-  let maxTrackedSigningDate = "";
   const recentFeed: RecentFeedItem[] = [];
-
-  const selfAcc = new Map<
-    number,
-    { contractCount: number; totalValueEUR: number; firstYear: number; lastYear: number }
-  >();
-
-  // Pair-scoped "during the declared link" exposure. Company exposure is
-  // shared by every linked politician, but link periods are per pair.
-  const pairPeriods = new Map<string, Array<[number, number]>>();
-  for (const p of politicos.values()) {
-    for (const [nif, agg] of p.companies) {
-      pairPeriods.set(`${p.holderId}::${nif}`, agg.periods);
-    }
-  }
-  const pairDuring = new Map<string, { ids: Set<number>; value: number }>();
 
   // Corpus-level viz series over tracked supplier contracts: discount
   // baseline for the per-company histograms, and the monthly rhythm.
@@ -905,7 +833,7 @@ async function main() {
       let anyTracked = buyerNif !== null && companies.has(buyerNif);
       if (!anyTracked) {
         for (const nif of supplierNifs) {
-          if (companies.has(nif) || personalHolders.has(nif)) {
+          if (companies.has(nif)) {
             anyTracked = true;
             break;
           }
@@ -1025,21 +953,10 @@ async function main() {
           if (!acc.expIds.has(c.contractId)) {
             acc.expIds.add(c.contractId);
             acc.expValue += cv ?? 0;
-            if (c.procedureType?.includes("Ajuste Direto")) {
-              acc.adCount++;
-              acc.adValue += cv ?? 0;
-            }
-            if (buyerNif) acc.expBuyers.add(buyerNif);
             const yr = yearOf(c.signingDate);
             if (yr !== null) {
               if (yr < acc.firstYear) acc.firstYear = yr;
               if (yr > acc.lastYear) acc.lastYear = yr;
-            }
-            if (c.signingDate) {
-              if (c.signingDate > maxTrackedSigningDate) maxTrackedSigningDate = c.signingDate;
-              if (c.signingDate >= recentBound) {
-                acc.recent.push({ date: c.signingDate, value: cv ?? 0 });
-              }
             }
           }
 
@@ -1057,44 +974,6 @@ async function main() {
               recentFeed.length = RECENT_FEED_CAP;
             }
 
-            // During-link exposure per (politician × company) pair. Undated
-            // contracts can't be placed in a period and are left out.
-            const t = Date.parse(c.signingDate);
-            if (!Number.isNaN(t)) {
-              for (const holderId of companyHolders.get(nif) ?? []) {
-                const periods = pairPeriods.get(`${holderId}::${nif}`);
-                if (!periods || !periods.some(([s, e]) => t >= s && t <= e)) continue;
-                const key = `${holderId}::${nif}`;
-                let d = pairDuring.get(key);
-                if (!d) {
-                  d = { ids: new Set(), value: 0 };
-                  pairDuring.set(key, d);
-                }
-                if (!d.ids.has(c.contractId)) {
-                  d.ids.add(c.contractId);
-                  d.value += cv ?? 0;
-                }
-              }
-            }
-          }
-        }
-
-        // Personal-NIF supplier match → selfContracting.
-        const selfHolders = personalHolders.get(nif);
-        if (selfHolders) {
-          for (const holderId of selfHolders) {
-            let s = selfAcc.get(holderId);
-            if (!s) {
-              s = { contractCount: 0, totalValueEUR: 0, firstYear: 3000, lastYear: 0 };
-              selfAcc.set(holderId, s);
-            }
-            s.contractCount++;
-            s.totalValueEUR += cv ?? 0;
-            const yr = yearOf(c.signingDate);
-            if (yr !== null) {
-              if (yr < s.firstYear) s.firstYear = yr;
-              if (yr > s.lastYear) s.lastYear = yr;
-            }
           }
         }
       }
@@ -1133,17 +1012,6 @@ async function main() {
   }
   console.log(`  ${contractsScanned} contracts scanned`);
 
-  for (const [holderId, s] of selfAcc) {
-    const p = politicos.get(holderId);
-    if (!p) continue;
-    p.selfContracting = {
-      contractCount: s.contractCount,
-      totalValueEUR: r2(s.totalValueEUR),
-      firstYear: s.firstYear === 3000 ? null : s.firstYear,
-      lastYear: s.lastYear === 0 ? null : s.lastYear,
-    };
-  }
-
   // ── derived: tiers, pairs, feeds ───────────────────────────
   console.log("→ computing pairs + feeds…");
 
@@ -1157,81 +1025,16 @@ async function main() {
     return `NIF ${nif}`;
   };
 
-  interface PairOut {
-    holderId: number;
-    politicoName: string;
-    companyNif: string;
-    companyName: string;
-    tier: Tier;
-    contractCount: number;
-    totalValueEUR: number;
-  }
-  const pairsAllTime: PairOut[] = [];
-  const pairs365d: PairOut[] = [];
-
-  // 365d window cutoff, anchored on the max tracked signingDate.
-  let cutoff365 = "";
-  if (maxTrackedSigningDate) {
-    cutoff365 = new Date(
-      new Date(maxTrackedSigningDate).getTime() - 365 * 24 * 3600 * 1000,
-    ).toISOString();
-    if (cutoff365 < recentBound) {
-      console.warn(
-        `  ⚠ 365d cutoff ${cutoff365.slice(0, 10)} precedes the buffered window (${recentBound}); clamping`,
-      );
-      cutoff365 = recentBound;
-    }
-  }
-
+  const sharePairs: SharePair[] = [];
   for (const [nif, holders] of companyHolders) {
-    const acc = companies.get(nif)!;
-    if (acc.expIds.size === 0) continue;
-    let windowCount = 0;
-    let windowValue = 0;
-    if (cutoff365) {
-      for (const rc of acc.recent) {
-        if (rc.date >= cutoff365) {
-          windowCount++;
-          windowValue += rc.value;
-        }
-      }
-    }
-    const name = companyName(nif);
+    if (companies.get(nif)!.expIds.size === 0) continue;
     for (const holderId of holders) {
       const p = politicos.get(holderId);
-      if (!p) continue;
-      const agg = p.companies.get(nif);
-      if (!agg) continue;
-      const tier = classifyTier(agg.sources, agg.roles);
-      pairsAllTime.push({
-        holderId,
-        politicoName: p.name,
-        companyNif: nif,
-        companyName: name,
-        tier,
-        contractCount: acc.expIds.size,
-        totalValueEUR: r2(acc.expValue),
-      });
-      if (windowCount > 0) {
-        pairs365d.push({
-          holderId,
-          politicoName: p.name,
-          companyNif: nif,
-          companyName: name,
-          tier,
-          contractCount: windowCount,
-          totalValueEUR: r2(windowValue),
-        });
-      }
+      const agg = p?.companies.get(nif);
+      if (!p || !agg || classifyTier(agg.sources, agg.roles) !== "A") continue;
+      sharePairs.push({ holderId, politicoName: p.name, companyNif: nif, companyName: companyName(nif) });
     }
   }
-  const pairCmp = (a: PairOut, b: PairOut) => {
-    if (a.totalValueEUR !== b.totalValueEUR) return b.totalValueEUR - a.totalValueEUR;
-    if (a.holderId !== b.holderId) return a.holderId - b.holderId;
-    return a.companyNif.localeCompare(b.companyNif);
-  };
-  pairsAllTime.sort(pairCmp);
-  pairs365d.sort(pairCmp);
 
   const companiesWithContracts = Array.from(companies.values()).filter(
     (a) => a.expIds.size > 0,
@@ -1252,85 +1055,31 @@ async function main() {
 
   recentFeed.sort(recentFeedCmp);
   recentFeed.length = Math.min(recentFeed.length, RECENT_FEED_CAP);
-  const recentTrackedContracts = recentFeed.map((f) => {
-    const item: Record<string, unknown> = {
-      contractId: f.contractId,
-      date: f.date.slice(0, 10),
-    };
-    if (f.valueEUR !== null) item.valueEUR = r2(f.valueEUR);
-    if (f.procedureType) item.procedureType = f.procedureType;
-    item.companyNif = f.companyNif;
-    item.companyName = companyName(f.companyNif);
-    item.holderIds = companyHolders.get(f.companyNif) ?? [];
-    if (f.buyerName) item.buyerName = f.buyerName;
-    return item;
-  });
+  const recentTrackedContracts = recentFeed.map((f): RecentContract => ({
+    contractId: f.contractId,
+    date: f.date.slice(0, 10),
+    ...(f.valueEUR !== null && { valueEUR: r2(f.valueEUR) }),
+    ...(f.procedureType && { procedureType: f.procedureType }),
+    companyNif: f.companyNif,
+    companyName: companyName(f.companyNif),
+    holderCount: companyHolders.get(f.companyNif)?.length ?? 0,
+    ...(f.buyerName && { buyerName: f.buyerName }),
+  }));
 
   // ── emit: politicos/<holderId>.json ────────────────────────
   console.log("→ writing rollups…");
   await mkdir(`${ROLLUPS_DIR}/politicos`, { recursive: true });
   await mkdir(`${ROLLUPS_DIR}/empresas`, { recursive: true });
 
-  const politicoTuples: Array<[number, string, string | null, number, number, string | null]> = [];
+  const politicoTuples: SearchIndex["p"] = [];
+  const suppliers = new Map<number, number>();
   const TIER_RANK: Record<Tier, number> = { A: 0, B: 1, C: 2 };
 
   for (const p of politicos.values()) {
     const parliamentary = deputyAggs ? matchParliamentary(p.name, deputyAggs) : null;
 
-    const companiesOut = Array.from(p.companies.entries()).map(([nif, agg]) => {
-      const acc = companies.get(nif);
-      const exposure = exposureOut(acc);
-      const tier: Tier = classifyTier(agg.sources, agg.roles);
-      const canonical = entidades.get(nif)?.canonicalName ?? null;
-      const out: Record<string, unknown> = {
-        nif,
-        displayName: agg.displayName ?? canonical ?? `NIF ${nif}`,
-      };
-      if (canonical) out.canonicalName = canonical;
-      out.links = agg.links;
-      out.tier = tier;
-      if (agg.viaSpouse) out.viaSpouse = true;
-      if (exposure) {
-        const d = pairDuring.get(`${p.holderId}::${nif}`);
-        // Company supplier series per year — feeds the mandato×vínculo
-        // overlap chart on the politician page.
-        const byYear = Array.from(acc!.perYear.entries())
-          .filter(([, y]) => y.supplierCount > 0)
-          .sort((a, b) => a[0] - b[0])
-          .map(([year, y]) => [year, y.supplierCount, r2(y.supplierValue)]);
-        out.exposure = {
-          ...exposure,
-          duringLinkCount: d?.ids.size ?? 0,
-          duringLinkValueEUR: r2(d?.value ?? 0),
-          byYear,
-        };
-      } else {
-        out.exposure = null;
-      }
-      return { out, sortValue: exposure?.totalValueEUR ?? -1, nif, tier };
-    });
-    companiesOut.sort((a, b) => {
-      if (a.sortValue !== b.sortValue) return b.sortValue - a.sortValue;
-      return a.nif.localeCompare(b.nif);
-    });
-
-    let totalExposure = 0;
-    let withContracts = 0;
-    // Strongest link among companies that actually have contracts — the
-    // list-ranking signal. A tier-A link with zero contracts stays null.
-    let bestTier: Tier | null = null;
-    for (const c of companiesOut) {
-      if (c.sortValue > -1) {
-        withContracts++;
-        totalExposure += c.sortValue;
-        if (bestTier === null || TIER_RANK[c.tier] < TIER_RANK[bestTier]) {
-          bestTier = c.tier;
-        }
-      }
-    }
-
-    const doc = {
-      schemaVersion: 1,
+    const doc = projectHolder({
+      schemaVersion: 2,
       holderId: p.holderId,
       name: p.name,
       eptUrl: `https://entidadetransparencia.pt/titularidades/holder-${p.holderId}/declaracoes`,
@@ -1338,33 +1087,40 @@ async function main() {
       declarationCount: p.declarationCount,
       mostRecentDeclarationId: p.mostRecentDeclarationId,
       parliamentary,
-      companies: companiesOut.map((c) => c.out),
-      selfContracting: p.selfContracting,
-      totals: {
-        linkedCompanies: p.companies.size,
-        companiesWithContracts: withContracts,
-        totalExposureEUR: r2(totalExposure),
-      },
-    };
-    await writeIfChanged(
-      `${ROLLUPS_DIR}/politicos/${p.holderId}.json`,
-      JSON.stringify(doc, null, 2) + "\n",
-    );
+      companies: Array.from(p.companies.entries()).map(([nif, agg]) => {
+        const canonicalName = entidades.get(nif)?.canonicalName;
+        return {
+          nif,
+          displayName: agg.displayName ?? canonicalName ?? `NIF ${nif}`,
+          ...(canonicalName && { canonicalName }),
+          links: agg.links,
+          tier: classifyTier(agg.sources, agg.roles),
+          ...(agg.viaSpouse && { viaSpouse: true as const }),
+          exposure: exposureOut(companies.get(nif)),
+        };
+      }),
+    });
+    await writeIfChanged(`${ROLLUPS_DIR}/politicos/${p.holderId}.json`, rollupText(doc));
 
+    // Class of the links to entities that do have contracts; null without any.
+    const classes = doc.companies.filter((c) => c.exposure).map((c) => c.tier);
+    classes.sort((a, b) => TIER_RANK[a] - TIER_RANK[b]);
+    suppliers.set(p.holderId, doc.totals.companiesWithContracts);
     politicoTuples.push([
       p.holderId,
       p.name,
       p.latestOfficeRole,
-      r2(totalExposure),
-      p.companies.size,
-      bestTier,
+      null,
+      doc.totals.linkedCompanies,
+      classes[0] ?? null,
+      doc.totals.companiesWithContracts,
     ]);
   }
   console.log(`  politicos: ${politicos.size} files`);
 
   // ── emit: empresas/<nif>.json ──────────────────────────────
   const empresaTuples: Array<[string, string, number, number, string | null]> = [];
-  const companyBestTier = new Map<string, string | null>();
+  const companyBestTier = new Map<string, Tier | null>();
 
   const partyTop = (m: Map<string, PartyAcc>, n: number) =>
     Array.from(m.values())
@@ -1378,34 +1134,22 @@ async function main() {
   for (const [nif, holders] of companyHolders) {
     const acc = companies.get(nif)!;
     const ent = entidades.get(nif) ?? null;
-    const exposure = exposureOut(acc);
 
     const declaredNames = new Set<string>();
-    const politiciansOut = holders
+    const politiciansOut: LinkedHolder[] = holders
       .map((holderId) => {
         const p = politicos.get(holderId)!;
         const agg = p.companies.get(nif)!;
         for (const n of agg.names) declaredNames.add(n);
-        let pairExposure: Record<string, unknown> | null = null;
-        if (exposure) {
-          const d = pairDuring.get(`${holderId}::${nif}`);
-          pairExposure = {
-            ...exposure,
-            duringLinkCount: d?.ids.size ?? 0,
-            duringLinkValueEUR: r2(d?.value ?? 0),
-          };
-        }
-        const out: Record<string, unknown> = {
+        return {
           holderId,
           name: p.name,
           tier: classifyTier(agg.sources, agg.roles),
           kinds: Array.from(agg.kinds).sort(),
           roles: Array.from(agg.roles).sort(),
           ongoing: agg.ongoing,
+          ...(agg.viaSpouse && { viaSpouse: true as const }),
         };
-        if (agg.viaSpouse) out.viaSpouse = true;
-        out.exposure = pairExposure;
-        return out as { holderId: number; tier: Tier } & Record<string, unknown>;
       })
       .sort((a, b) => a.holderId - b.holderId);
 
@@ -1451,58 +1195,51 @@ async function main() {
       byProcedureType[proc] = { count: e.count, valueEUR: r2(e.value) };
     }
 
-    const doc: Record<string, unknown> = {
-      schemaVersion: 1,
+    const doc = projectEntity({
+      schemaVersion: 2,
       nif,
       canonicalName: ent?.canonicalName ?? null,
       declaredNames: Array.from(declaredNames).sort(),
-    };
-    if (ent && (ent.countryName || ent.countryCode)) {
-      doc.country = { name: ent.countryName, code: ent.countryCode };
-    }
-    doc.lifetime = ent
-      ? {
-          totalContracts: ent.totalContracts,
-          supplierCount: ent.supplierCount,
-          supplierTotalEUR: r2(ent.supplierTotalEUR),
-          buyerCount: ent.buyerCount,
-          buyerTotalEUR: r2(ent.buyerTotalEUR),
-        }
-      : null;
-    doc.politicians = politiciansOut;
-    doc.activity = {
-      perYear,
-      byProcedureType,
-      supplierTop,
-      buyerTop,
-      competitorTop,
-      supplierNotShown: {
-        count: supplierCount - supplierTop.length,
-        valueEUR: r2(supplierValue - supplierShownValue),
+      ...(ent && (ent.countryName || ent.countryCode) && { country: { name: ent.countryName, code: ent.countryCode } }),
+      lifetime: ent && {
+        totalContracts: ent.totalContracts,
+        supplierCount: ent.supplierCount,
+        supplierTotalEUR: r2(ent.supplierTotalEUR),
+        buyerCount: ent.buyerCount,
+        buyerTotalEUR: r2(ent.buyerTotalEUR),
       },
-      buyerNotShown: {
-        count: buyerCount - buyerTop.length,
-        valueEUR: r2(buyerValue - buyerShownValue),
+      politicians: politiciansOut,
+      activity: {
+        perYear,
+        byProcedureType,
+        supplierTop,
+        buyerTop,
+        competitorTop,
+        supplierNotShown: {
+          count: supplierCount - supplierTop.length,
+          valueEUR: r2(supplierValue - supplierShownValue),
+        },
+        buyerNotShown: {
+          count: buyerCount - buyerTop.length,
+          valueEUR: r2(buyerValue - buyerShownValue),
+        },
+        amendments: {
+          amendedContractCount: acc.amendedContractCount,
+          amendmentDeltaEUR: r2(acc.amendmentDelta),
+        },
+        discounts: {
+          withAnuncioCount: acc.withAnuncioCount,
+          meanDiscountPct: acc.discountN > 0 ? r4(acc.discountSum / acc.discountN) : null,
+          ...(acc.discountN > 0 ? { histogram: acc.discountBuckets } : {}),
+        },
+        distinctBuyers: acc.topBuyers.size,
+        distinctSuppliers: acc.topSuppliers.size,
+        topBuyers: partyTop(acc.topBuyers, 10),
+        topSuppliers: partyTop(acc.topSuppliers, 10),
       },
-      amendments: {
-        amendedContractCount: acc.amendedContractCount,
-        amendmentDeltaEUR: r2(acc.amendmentDelta),
-      },
-      discounts: {
-        withAnuncioCount: acc.withAnuncioCount,
-        meanDiscountPct: acc.discountN > 0 ? r4(acc.discountSum / acc.discountN) : null,
-        ...(acc.discountN > 0 ? { histogram: acc.discountBuckets } : {}),
-      },
-      distinctBuyers: acc.topBuyers.size,
-      distinctSuppliers: acc.topSuppliers.size,
-      topBuyers: partyTop(acc.topBuyers, 10),
-      topSuppliers: partyTop(acc.topSuppliers, 10),
-    };
+    });
 
-    await writeIfChanged(
-      `${ROLLUPS_DIR}/empresas/${nif}.json`,
-      JSON.stringify(doc, null, 2) + "\n",
-    );
+    await writeIfChanged(`${ROLLUPS_DIR}/empresas/${nif}.json`, rollupText(doc));
 
     empresaTuples.push([
       nif,
@@ -1548,8 +1285,8 @@ async function main() {
       })
       .sort((a, c) => c.totalValueEUR - a.totalValueEUR || a.nif.localeCompare(c.nif));
 
-    const doc = {
-      schemaVersion: 1,
+    const doc = projectBuyer({
+      schemaVersion: 2,
       nif: bnif,
       name,
       lifetime: ent
@@ -1563,11 +1300,8 @@ async function main() {
           .map(([year, v]) => [year, v.count, r2(v.value)]),
         companies: companiesOut,
       },
-    };
-    await writeIfChanged(
-      `${ROLLUPS_DIR}/adjudicantes/${bnif}.json`,
-      JSON.stringify(doc, null, 2) + "\n",
-    );
+    });
+    await writeIfChanged(`${ROLLUPS_DIR}/adjudicantes/${bnif}.json`, rollupText(doc));
     buyerTuples.push([bnif, name, r2(b.value), b.perCompany.size]);
   }
   buyerTuples.sort((a, b) => {
@@ -1579,10 +1313,6 @@ async function main() {
   );
 
   // ── emit: search-index.json + stats.json ───────────────────
-  politicoTuples.sort((a, b) => {
-    if (a[3] !== b[3]) return b[3] - a[3];
-    return a[0] - b[0];
-  });
   empresaTuples.sort((a, b) => {
     if (a[2] !== b[2]) return b[2] - a[2];
     return a[0].localeCompare(b[0]);
@@ -1592,19 +1322,15 @@ async function main() {
   // redirects to the canonical person page.
   const aliasTuples = Array.from(aliases.entries()).sort((a, b) => a[0] - b[0]);
 
-  const searchIndex = {
-    v: 1,
+  const searchIndex = projectIndex({
     generatedAt,
     p: politicoTuples,
     e: empresaTuples,
     a: aliasTuples,
     /** Adjudicantes with pages: [nif, name, tracked EUR, tracked companies]. */
     b: buyerTuples,
-  };
-  await writeIfChanged(
-    `${ROLLUPS_DIR}/search-index.json`,
-    JSON.stringify(searchIndex) + "\n",
-  );
+  }, (holderId) => suppliers.get(holderId)!);
+  await writeIfChanged(`${ROLLUPS_DIR}/search-index.json`, indexText(searchIndex));
 
   // Prune rollups whose entity no longer exists (merged duplicates, NIFs
   // that dropped out of the declared set). Both dirs are fully derived.
@@ -1638,8 +1364,8 @@ async function main() {
   let totalTrackedSupplierEUR = 0;
   for (const a of companiesWithContracts) totalTrackedSupplierEUR += a.expValue;
 
-  const stats = {
-    v: 1,
+  const stats = projectStats({
+    v: 2,
     generatedAt,
     corpus: {
       contracts: contractsScanned,
@@ -1650,19 +1376,15 @@ async function main() {
       companiesTracked: companyHolders.size,
       companiesWithContracts: companiesWithContracts.length,
       totalTrackedSupplierEUR: r2(totalTrackedSupplierEUR),
-      lastContractDate: lastContractDate ? lastContractDate.slice(0, 10) : null,
+      lastContractDate: lastContractDate.slice(0, 10),
     },
     feeds: {
       recentTrackedContracts,
-      // Headline feeds carry only meaningful links: magnitude alone puts a
-      // doctor's conference-sponsor pharma on top, which misreads as guilt.
-      topPairsAllTime: pairsAllTime.filter((t) => t.tier === "A").slice(0, 10),
-      topPairs365d: pairs365d.filter((t) => t.tier !== "C").slice(0, 10),
       topCompaniesByValue: topCompanies,
     },
     viz: {
-      /** Every tier-A pair with contracts — the homepage constellation. */
-      tierAPairs: pairsAllTime.filter((t) => t.tier === "A"),
+      /** Declared shareholdings in entities with contracts, for the groups of the home page. */
+      tierAPairs: sharePairs,
       /** Tracked supplier contracts per month: [ "YYYY-MM", count, valueEUR ]. */
       monthlyTracked: Array.from(monthlyTracked.entries())
         .sort((a, b) => a[0].localeCompare(b[0]))
@@ -1671,8 +1393,8 @@ async function main() {
       discountBucketBounds: DISCOUNT_BUCKETS,
       discountBaseline: corpusDiscountBuckets,
     },
-  };
-  await writeIfChanged(`${ROLLUPS_DIR}/stats.json`, JSON.stringify(stats, null, 2) + "\n");
+  });
+  await writeIfChanged(`${ROLLUPS_DIR}/stats.json`, rollupText(stats));
 
   // ── summary ────────────────────────────────────────────────
   const elapsed = ((Date.now() - startedAt) / 1000).toFixed(1);

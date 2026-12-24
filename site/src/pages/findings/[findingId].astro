@@ -1,16 +1,13 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Badge from "../../components/Badge.astro";
+import Disclaimer from "../../components/ds/Disclaimer.astro";
 import IdPill from "../../components/ds/IdPill.astro";
-import StatPanel from "../../components/StatPanel.astro";
-import {
-  listFindings,
-  getFinding,
-  canonicalHolderId,
-  formatEUR,
-  formatDate,
-} from "../../lib/data";
-import { badgeForProcedure, shortProcedure } from "../../lib/ui";
+import StatPanel from "../../components/ds/StatPanel.astro";
+import { caseSummary, caseText, OMITTED } from "../../../../src/analysis/lib/case-summary";
+import { field, type ProtectedFact } from "../../../../src/analysis/lib/person-guard";
+import { canonicalHolderId, formatDate, getFinding, listFindings } from "../../lib/data";
+import { baseContractUrl, formatCount, formatDataDate, shortProcedure } from "../../lib/ui";
 
 export const prerender = true;
 
@@ -21,242 +18,152 @@ export async function getStaticPaths() {
 }
 
 const { findingId } = Astro.params;
-const f = getFinding(findingId!);
-if (!f) throw new Error(`Finding not found: ${findingId}`);
+const source = getFinding(findingId!);
+if (!source) throw new Error(`Finding not found: ${findingId}`);
+const f = caseSummary(source);
+const text = caseText(source);
+
+const KINDS: Record<string, string> = { role: "cargo", contract: "contrato", declaration: "declaração", context: "contexto" };
+const timeline = text.timeline.map((event, i, all) => ({
+  ...event,
+  year: event.date.slice(0, 4),
+  opensYear: event.date.slice(0, 4) !== all[i - 1]?.date.slice(0, 4),
+  label: event.kind && (KINDS[event.kind] ?? event.kind),
+}));
+const facts: ProtectedFact[] = [
+  {
+    ...field("contracts"),
+    value: f.contracts,
+    ...(f.years && { period: { from: f.years[0], to: f.years[1] } }),
+    note: f.uniqueContracts < f.contracts
+      ? `registos da entidade como fornecedora, com ${formatCount(f.uniqueContracts)} números BASE diferentes`
+      : "da entidade como fornecedora",
+  },
+  { ...field("buyers"), value: f.buyers },
+  { ...field("extractedDate"), value: f.extractedDate },
+  ...(f.reviewedDate ? [{ ...field("reviewedDate"), value: f.reviewedDate }] : []),
+];
+const description = `${f.holderName} e ${f.entityName}: ${formatCount(f.contracts)} contratos públicos da entidade, extração de ${f.extractedDate}.`;
 ---
 
-<Base
-  title={f.editorial?.title ?? f.editorial?.headline ?? f.title}
-  description={f.editorial?.lede ?? f.summary}
-  ogImage={`/og/${f.findingId}.png`}
->
+<Base title={f.title} description={description} ogImage={`/og/${f.findingId}.png`}>
   <a href="/findings" class="backlink">casos / {f.findingId}</a>
 
-  {f.parliamentary?.matched && (
+  {f.parties.length > 0 && (
     <div style="margin-bottom:1.25rem;">
-      <span class="pill deputy">
-        deputado · {f.parliamentary.parties.join(" · ")}
-      </span>
+      <span class="pill deputy">deputado · {f.parties.join(" · ")}</span>
     </div>
   )}
 
-  {/* ── EDITORIAL LAYER (present when hand-written) ─────────── */}
-  {f.editorial ? (
-    <>
-      <section data-reveal>
-        <dl class="entity-strip">
-          <div>
-            <dt>Titular</dt>
-            <dd>
-              <a href={`/politicos/${canonicalHolderId(f.politico.holderId)}`}>
-                {f.politico.name}
-              </a>
-            </dd>
-          </div>
-          <div>
-            <dt>Empresa</dt>
-            <dd style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
-              <a href={`/empresas/${f.company.nif}`}>
-                {f.company.declaredNames[0] ?? f.company.nif}
-              </a>
-              <IdPill value={f.company.nif} href={`/empresas/${f.company.nif}`} />
-            </dd>
-          </div>
-        </dl>
+  <section>
+    <dl class="entity-strip">
+      <div>
+        <dt>Titular</dt>
+        <dd><a href={`/politicos/${canonicalHolderId(f.holderId)}`}>{f.holderName}</a></dd>
+      </div>
+      <div>
+        <dt>Entidade</dt>
+        <dd style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+          <a href={`/empresas/${f.entityNif}`}>{f.entityName}</a>
+          <IdPill value={f.entityNif} href={`/empresas/${f.entityNif}`} />
+        </dd>
+      </div>
+    </dl>
 
-        {f.editorial.title ? (
-          <>
-            <h1 class="finding-hero-title" lang="pt">
-              {f.editorial.title}
-            </h1>
-            <p class="finding-hero-deck" lang="pt">
-              {f.editorial.headline}
-            </p>
-          </>
-        ) : (
-          <h1
-            style="max-width: 38ch; font-size: clamp(1.55rem, 2.4vw, 2rem); line-height: 1.2; text-wrap: balance; hyphens: auto; margin-bottom: 1.75rem;"
-            lang="pt"
-          >
-            {f.editorial.headline}
-          </h1>
-        )}
-        <p class="finding-lede">
-          {f.editorial.lede}
-        </p>
-      </section>
+    <h1 class="finding-hero-title" lang="pt">{f.title}</h1>
+    {f.excerpt && <p class="finding-lede">{f.excerpt}</p>}
+  </section>
 
-      <section data-reveal>
-        <p class="eyebrow">Números essenciais</p>
-        <StatPanel
-          columns={2}
-          items={f.editorial.keyFacts.map((kf: any) => ({
-            label: kf.label,
-            value: kf.value,
-            note: kf.note ?? undefined,
-          }))}
-        />
-      </section>
+  <StatPanel scope="case" stamp={{ sources: ["EpT", "BASE"], date: f.extractedDate }} items={facts} />
+  <Disclaimer />
 
-      <section data-reveal>
-        <p class="eyebrow">Registo</p>
-        <div class="narrative">
-          {f.editorial.narrative
-            .split("\n\n")
-            .map((para: string) => <p>{para}</p>)}
-        </div>
-      </section>
-
-      {f.editorial.timeline && f.editorial.timeline.length > 0 && (
-        <section data-reveal>
-          <h2 data-reveal>Cronologia</h2>
-          <ol class="timeline">
-            {(() => {
-              let lastYear = "";
-              return f.editorial.timeline.map((ev: any) => {
-                const year = (ev.date ?? "").slice(0, 4) || "—";
-                const showYear = year !== lastYear;
-                lastYear = year;
-                const kindLabel =
-                  ev.kind === "role"
-                    ? "cargo"
-                    : ev.kind === "contract"
-                      ? "contrato"
-                      : ev.kind === "declaration"
-                        ? "declaração"
-                        : ev.kind === "context"
-                          ? "contexto"
-                          : ev.kind ?? "";
-                return (
-                  <>
-                    {showYear && (
-                      <li class="timeline-year" aria-hidden="true">
-                        <span>{year}</span>
-                      </li>
-                    )}
-                    <li class={`timeline-item kind-${ev.kind ?? "other"}`}>
-                      <span class="timeline-dot" aria-hidden="true"></span>
-                      <div class="timeline-meta">
-                        <time class="mono tiny" datetime={ev.date}>
-                          {ev.date}
-                        </time>
-                        {kindLabel && (
-                          <span class={`pill kind-${ev.kind ?? "other"}`}>
-                            {kindLabel}
-                          </span>
-                        )}
-                      </div>
-                      <div class="timeline-event">{ev.event}</div>
-                    </li>
-                  </>
-                );
-              });
-            })()}
-          </ol>
-        </section>
-      )}
-
-      {f.editorial.notableContracts && f.editorial.notableContracts.length > 0 && (
-        <section data-reveal>
-          <h2 data-reveal>Contratos anotados</h2>
-          <p class="small muted" style="max-width:62ch;">
-            Os contratos que, pelo calendário ou pelo valor, sustentam o
-            registo acima. Links ligam à ficha do contrato no Portal BASE.
-          </p>
-          <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1rem;">
-            {f.editorial.notableContracts.map((nc: any) => {
-              const contract = f.contracts.supplier.find(
-                (c: any) => c.contractId === nc.contractId,
-              );
-              if (!contract) return null;
-              return (
-                <div class="card" data-reveal style="padding: 1rem 1.25rem;">
-                  <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap;">
-                    <div style="display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap;">
-                      <span class="mono tiny muted" style="letter-spacing:0.06em;">
-                        {formatDate(contract.signingDate)}
-                      </span>
-                      <Badge
-                        variant={badgeForProcedure(contract.procedureType)}
-                        label={shortProcedure(contract.procedureType)}
-                        title={contract.procedureType}
-                      />
-                    </div>
-                    <span class="mono" style="font-weight:500;">
-                      {contract.contractValue !== null ? formatEUR(contract.contractValue) : "—"}
-                    </span>
-                  </div>
-                  <div style="font-weight: 600; font-size: 1rem; letter-spacing:-0.01em; color: var(--fg); margin-top: 0.35rem;">
-                    {contract.buyerName}
-                  </div>
-                  <p class="small" style="margin: 0.6rem 0 0.4rem; color: var(--fg-body);">
-                    {contract.object}
-                  </p>
-                  <p class="small" style="margin: 0.6rem 0 0; color: var(--fg);">
-                    <strong style="font-weight: 600;">Nota:</strong>{" "}
-                    {nc.annotation}
-                  </p>
-                  <p class="tiny" style="margin: 0.6rem 0 0;">
-                    <IdPill
-                      value={contract.contractId}
-                      label={`ficha BASE #${contract.contractId}`}
-                      href={contract.baseUrl}
-                      external
-                      copy={false}
-                    />
-                  </p>
-                </div>
-              );
-            })}
-          </div>
-        </section>
-      )}
-
-      {f.editorial.whatToVerify && f.editorial.whatToVerify.length > 0 && (
-        <section data-reveal>
-          <h2 data-reveal>Linhas por verificar</h2>
-          <p class="small muted" style="max-width:62ch;">
-            Pistas concretas que este registo não resolve mas que merecem
-            investigação complementar por jornalistas, pela Entidade para
-            a Transparência ou por autoridades competentes.
-          </p>
-          <ul class="todo-list" aria-label="Linhas por verificar">
-            {f.editorial.whatToVerify.map((v: string) => (
-              <li>
-                <span class="todo-status" aria-hidden="true">
-                  <span class="todo-dot"></span>
-                </span>
-                <span class="todo-text">{v}</span>
-                <span class="todo-badge">em aberto</span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-    </>
-  ) : (
-    <section data-reveal>
-      <h1 style="max-width: 24ch;">{f.title}</h1>
-      <p class="lede" style="max-width: 62ch;">{f.summary}</p>
-    </section>
-  )}
-
-  <h2 data-reveal>Fontes</h2>
-  <ul class="mono small" style="line-height: 1.9; overflow-wrap: anywhere;">
-    {f.sources.map((s: string) => (
-      <li><a href={s} rel="external noopener" target="_blank" class="subtle-link">{s} ↗</a></li>
-    ))}
-  </ul>
-
-  <blockquote class="disclaimer">
-    {f.disclaimer}
-  </blockquote>
-
-  {f.editorial?.lastReviewedAt && (
-    <p class="mono tiny muted" style="letter-spacing:0.06em; margin-top:3rem;">
-      editorial revisto em {formatDate(f.editorial.lastReviewedAt)}
+  {text.omitted && (
+    <p class="small muted" style="max-width:62ch;">
+      Excertos do texto revisto. «{OMITTED}» marca as passagens sobre montantes, omitidas porque este sítio não junta
+      valores em dinheiro a uma pessoa.
     </p>
   )}
 
+  {text.narrative.length > 0 && (
+    <section>
+      <p class="eyebrow">Registo</p>
+      <div class="narrative">{text.narrative.map((paragraph) => <p>{paragraph}</p>)}</div>
+    </section>
+  )}
+
+  {timeline.length > 0 && (
+    <section>
+      <h2>Cronologia</h2>
+      <ol class="timeline">
+        {timeline.map((event) => (
+          <>
+            {event.opensYear && <li class="timeline-year" aria-hidden="true"><span>{event.year}</span></li>}
+            <li class={`timeline-item kind-${event.kind ?? "other"}`}>
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-meta">
+                <time class="mono tiny" datetime={event.date}>{event.date}</time>
+                {event.label && <span class={`pill kind-${event.kind}`}>{event.label}</span>}
+              </div>
+              <div class="timeline-event">{event.event}</div>
+            </li>
+          </>
+        ))}
+      </ol>
+    </section>
+  )}
+
+  {text.notes.length > 0 && (
+    <section>
+      <h2>Contratos anotados</h2>
+      <p class="small muted" style="max-width:62ch;">
+        Contratos da entidade a que o texto se refere. Cada número abre o registo no Portal BASE.
+      </p>
+      <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1rem;">
+        {text.notes.map(({ contract, text: note }) => (
+          <div class="card" style="padding: 1rem 1.25rem;">
+            <div style="display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap;">
+              <span class="mono tiny muted">{formatDate(contract.signingDate)}</span>
+              <Badge variant="neutral" label={shortProcedure(contract.procedureType)} title={contract.procedureType ?? undefined} />
+            </div>
+            <div style="font-weight: 600; color: var(--fg); margin-top: 0.35rem;">{contract.buyerName}</div>
+            {contract.object && <p class="small" style="margin: 0.6rem 0 0.4rem;">{contract.object}</p>}
+            {note && <p class="small" style="margin: 0.6rem 0 0;"><strong>Nota:</strong> {note}</p>}
+            <p class="tiny" style="margin: 0.6rem 0 0;">
+              <IdPill
+                value={contract.contractId}
+                label={`BASE ${contract.contractId}`}
+                href={baseContractUrl(contract.contractId)}
+                external
+                copy={false}
+              />
+            </p>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {text.questions.length > 0 && (
+    <section>
+      <h2>Linhas por verificar</h2>
+      <p class="small muted" style="max-width:62ch;">O que este registo não responde.</p>
+      <ul class="todo-list" aria-label="Linhas por verificar">
+        {text.questions.map((question) => (
+          <li>
+            <span class="todo-status" aria-hidden="true"><span class="todo-dot"></span></span>
+            <span class="todo-text">{question}</span>
+            <span class="todo-badge">em aberto</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <h2>Fontes</h2>
+  <ul class="mono small" style="line-height: 1.9; overflow-wrap: anywhere;">
+    {source.sources.map((url) => (
+      <li><a href={url} rel="external noopener" target="_blank" class="subtle-link">{url} ↗</a></li>
+    ))}
+  </ul>
+  {f.reviewedDate && <p class="mono tiny muted">texto revisto em {formatDataDate(f.reviewedDate)}</p>}
 </Base>

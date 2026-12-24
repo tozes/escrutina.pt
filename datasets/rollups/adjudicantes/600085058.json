@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085058",
   "name": "HOSPITAL DAS FORÇAS ARMADAS",
   "lifetime": {
@@ -21,12 +21,6 @@
         "nif": "500191360",
         "name": "MERCK SHARP DOHME",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 68685.46
       },
@@ -34,12 +28,6 @@
         "nif": "507925173",
         "name": "Siemens Healthcare, Unipessoal Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 42493.28
       },
@@ -47,7 +35,14 @@
         "nif": "500134960",
         "name": "SANOFI- PRODUTOS FARMACÊUTICOS,LDA.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9178
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500134960",
+        "holders": [
           {
             "holderId": 8099,
             "name": "Francisco Nuno Rocha Gonçalves"
@@ -56,9 +51,25 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9178
+        ]
+      },
+      {
+        "nif": "500191360",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
+      },
+      {
+        "nif": "507925173",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
       }
     ]
   }

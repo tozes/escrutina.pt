@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5212,
   "name": "Pedro Saraiva Gonçalves dos Santos Frazão",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5212/declaracoes",
@@ -165,89 +165,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 173,
-        "totalValueEUR": 14947042.69,
-        "ajusteDiretoCount": 147,
-        "ajusteDiretoValueEUR": 4011013.27,
-        "distinctBuyers": 91,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 27,
-        "duringLinkValueEUR": 5007841.58,
         "byYear": [
           [
             2012,
-            5,
-            230480.51
+            5
           ],
           [
             2013,
-            8,
-            360625.89
+            8
           ],
           [
             2014,
-            3,
-            70829.62
+            3
           ],
           [
             2015,
-            7,
-            107285.27
+            7
           ],
           [
             2016,
-            7,
-            268467.27
+            7
           ],
           [
             2017,
-            13,
-            465854.6
+            13
           ],
           [
             2018,
-            16,
-            320993.4
+            16
           ],
           [
             2019,
-            17,
-            354063.33
+            17
           ],
           [
             2020,
-            14,
-            492979.75
+            14
           ],
           [
             2021,
-            6,
-            217551.15
+            6
           ],
           [
             2022,
-            10,
-            301430.47
+            10
           ],
           [
             2023,
-            15,
-            534464.33
+            15
           ],
           [
             2024,
-            14,
-            3061783.14
+            14
           ],
           [
             2025,
-            19,
-            3578126.06
+            19
           ],
           [
             2026,
-            19,
-            4582107.9
+            19
           ]
         ]
       }
@@ -333,114 +312,39 @@
       "tier": "C",
       "exposure": {
         "contractCount": 13,
-        "totalValueEUR": 152631.68,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 111982.13,
-        "distinctBuyers": 4,
         "firstYear": 2019,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2019,
-            1,
-            6509.44
+            1
           ],
           [
             2020,
-            2,
-            62565.56
+            2
           ],
           [
             2021,
-            2,
-            7300.41
+            2
           ],
           [
             2022,
-            2,
-            4690.01
+            2
           ],
           [
             2023,
-            2,
-            9804.63
+            2
           ],
           [
             2024,
-            2,
-            12349.68
+            2
           ],
           [
             2025,
-            2,
-            49411.95
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "500783578",
-      "displayName": "Fomento CRL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14922,
-          "ongoing": false,
-          "declaredRole": "Docente 3º ciclo",
-          "declaredStartDate": "2007-08-31T23:00:00Z",
-          "declaredEndDate": "2022-03-01T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13755,
-          "ongoing": false,
-          "declaredRole": "Docente 3º ciclo",
-          "declaredStartDate": "2007-08-31T23:00:00Z",
-          "declaredEndDate": "2022-03-01T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13490,
-          "ongoing": false,
-          "declaredRole": "Docente 3º ciclo",
-          "declaredStartDate": "2007-08-31T23:00:00Z",
-          "declaredEndDate": "2022-03-01T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 10216,
-          "ongoing": false,
-          "declaredRole": "Docente 3º ciclo",
-          "declaredStartDate": "2007-08-31T23:00:00Z",
-          "declaredEndDate": "2022-03-01T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7121,
-          "ongoing": false,
-          "declaredRole": "Docente 3º ciclo",
-          "declaredStartDate": "2007-08-31T23:00:00Z",
-          "declaredEndDate": "2022-03-01T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4616,
-          "ongoing": false,
-          "declaredRole": "Docente 3º ciclo",
-          "declaredStartDate": "2007-08-31T23:00:00Z",
-          "declaredEndDate": "2022-03-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "504359851",
@@ -498,6 +402,63 @@
           "declaredRole": "Secretário da AG da APFN",
           "declaredStartDate": "2012-03-20T00:00:00Z",
           "declaredEndDate": "2021-03-25T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14922,
+          "ongoing": true,
+          "declaredRole": "Deputado da nação",
+          "declaredStartDate": "2022-03-29T11:55:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13755,
+          "ongoing": true,
+          "declaredRole": "Deputado da nação",
+          "declaredStartDate": "2022-03-29T11:55:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13490,
+          "ongoing": true,
+          "declaredRole": "Deputado da nação",
+          "declaredStartDate": "2022-03-29T11:55:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 10216,
+          "ongoing": true,
+          "declaredRole": "Deputado da nação",
+          "declaredStartDate": "2022-03-29T11:55:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7121,
+          "ongoing": true,
+          "declaredRole": "Deputado da nação",
+          "declaredStartDate": "2022-03-29T11:55:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4616,
+          "ongoing": true,
+          "declaredRole": "Deputado da nação",
+          "declaredStartDate": "2022-03-29T11:55:00Z",
           "declarationYear": 2025
         }
       ],
@@ -622,56 +583,61 @@
       "exposure": null
     },
     {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
+      "nif": "500783578",
+      "displayName": "Fomento CRL",
       "links": [
         {
           "kind": "activity",
           "declarationId": 14922,
-          "ongoing": true,
-          "declaredRole": "Deputado da nação",
-          "declaredStartDate": "2022-03-29T11:55:00Z",
+          "ongoing": false,
+          "declaredRole": "Docente 3º ciclo",
+          "declaredStartDate": "2007-08-31T23:00:00Z",
+          "declaredEndDate": "2022-03-01T00:00:00Z",
           "declarationYear": 2026
         },
         {
           "kind": "activity",
           "declarationId": 13755,
-          "ongoing": true,
-          "declaredRole": "Deputado da nação",
-          "declaredStartDate": "2022-03-29T11:55:00Z",
+          "ongoing": false,
+          "declaredRole": "Docente 3º ciclo",
+          "declaredStartDate": "2007-08-31T23:00:00Z",
+          "declaredEndDate": "2022-03-01T00:00:00Z",
           "declarationYear": 2026
         },
         {
           "kind": "activity",
           "declarationId": 13490,
-          "ongoing": true,
-          "declaredRole": "Deputado da nação",
-          "declaredStartDate": "2022-03-29T11:55:00Z",
+          "ongoing": false,
+          "declaredRole": "Docente 3º ciclo",
+          "declaredStartDate": "2007-08-31T23:00:00Z",
+          "declaredEndDate": "2022-03-01T00:00:00Z",
           "declarationYear": 2026
         },
         {
           "kind": "activity",
           "declarationId": 10216,
-          "ongoing": true,
-          "declaredRole": "Deputado da nação",
-          "declaredStartDate": "2022-03-29T11:55:00Z",
+          "ongoing": false,
+          "declaredRole": "Docente 3º ciclo",
+          "declaredStartDate": "2007-08-31T23:00:00Z",
+          "declaredEndDate": "2022-03-01T00:00:00Z",
           "declarationYear": 2025
         },
         {
           "kind": "activity",
           "declarationId": 7121,
-          "ongoing": true,
-          "declaredRole": "Deputado da nação",
-          "declaredStartDate": "2022-03-29T11:55:00Z",
+          "ongoing": false,
+          "declaredRole": "Docente 3º ciclo",
+          "declaredStartDate": "2007-08-31T23:00:00Z",
+          "declaredEndDate": "2022-03-01T00:00:00Z",
           "declarationYear": 2025
         },
         {
           "kind": "activity",
           "declarationId": 4616,
-          "ongoing": true,
-          "declaredRole": "Deputado da nação",
-          "declaredStartDate": "2022-03-29T11:55:00Z",
+          "ongoing": false,
+          "declaredRole": "Docente 3º ciclo",
+          "declaredStartDate": "2007-08-31T23:00:00Z",
+          "declaredEndDate": "2022-03-01T00:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -679,10 +645,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 15099674.37
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502787228",
   "name": "ADRAT - Associação de Desenvolvimento da Região do Alto Tâmega",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "502503661",
         "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 69900
       },
@@ -69,12 +63,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 28589.76
       },
@@ -82,12 +70,6 @@
         "nif": "515134465",
         "name": "AQUAVALOR - Centro de Valorização e Transferência de Tecnologia da Água - Associação",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4119,
-            "name": "Maria de Fátima Pereira Fernandes Alves"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 10406
       },
@@ -95,7 +77,46 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7158.64
+      },
+      {
+        "nif": "502976357",
+        "name": "Anjos & Associados - SROC, Lda.",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 5790
+      },
+      {
+        "nif": "600013758",
+        "name": "Universidade Politécnica de Bragança",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3943
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
+      },
+      {
+        "nif": "502976357",
+        "holders": [
+          {
+            "holderId": 5640,
+            "name": "Jorge Manuel de Almeida Campino"
+          }
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -108,28 +129,29 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7158.64
+        ]
       },
       {
-        "nif": "502976357",
-        "name": "Anjos & Associados - SROC, Lda.",
-        "tier": "A",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 5640,
-            "name": "Jorge Manuel de Almeida Campino"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 5790
+        ]
+      },
+      {
+        "nif": "515134465",
+        "holders": [
+          {
+            "holderId": 4119,
+            "name": "Maria de Fátima Pereira Fernandes Alves"
+          }
+        ]
       },
       {
         "nif": "600013758",
-        "name": "Universidade Politécnica de Bragança",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1328,
             "name": "Aida Maria Oliveira Carvalho"
@@ -146,9 +168,7 @@
             "holderId": 8832,
             "name": "Márcio Manuel Rebelo Félix"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3943
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507925270",
   "name": "ADXTUR - Agência para o Desenvolvimento Turístico das Aldeias do Xisto",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "500110379",
         "name": "Federação Portuguesa Ciclismo",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9010,
-            "name": "Delmino Albano Magalhães Pereira"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 169260
       },
@@ -74,7 +68,44 @@
         "nif": "501461108",
         "name": "Universidade de Aveiro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 99900
+      },
+      {
+        "nif": "515943703",
+        "name": "Deloitte Business Consulting, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 74500
+      },
+      {
+        "nif": "508407613",
+        "name": "Activar - Associação de Cooperação da Lousã",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 39570.73
+      },
+      {
+        "nif": "501617582",
+        "name": "Universidade de Coimbra (OE)",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 12590
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500110379",
+        "holders": [
+          {
+            "holderId": 9010,
+            "name": "Delmino Albano Magalhães Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "501461108",
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -111,49 +142,11 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 99900
-      },
-      {
-        "nif": "515943703",
-        "name": "Deloitte Business Consulting, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5654,
-            "name": "Ana Margarida Balseiro de Sousa Lopes"
-          },
-          {
-            "holderId": 6665,
-            "name": "Carolina Marques da Silva Leite"
-          },
-          {
-            "holderId": 12293,
-            "name": "Maria Margarida Soares Pisco"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74500
-      },
-      {
-        "nif": "508407613",
-        "name": "Activar - Associação de Cooperação da Lousã",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7282,
-            "name": "Luiz Rodolfo Simões Alves"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 39570.73
+        ]
       },
       {
         "nif": "501617582",
-        "name": "Universidade de Coimbra (OE)",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 352,
             "name": "Alexandre Manuel de Oliveira Soares Tavares"
@@ -222,9 +215,33 @@
             "holderId": 11683,
             "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 12590
+        ]
+      },
+      {
+        "nif": "508407613",
+        "holders": [
+          {
+            "holderId": 7282,
+            "name": "Luiz Rodolfo Simões Alves"
+          }
+        ]
+      },
+      {
+        "nif": "515943703",
+        "holders": [
+          {
+            "holderId": 5654,
+            "name": "Ana Margarida Balseiro de Sousa Lopes"
+          },
+          {
+            "holderId": 6665,
+            "name": "Carolina Marques da Silva Leite"
+          },
+          {
+            "holderId": 12293,
+            "name": "Maria Margarida Soares Pisco"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "671001302",
   "name": "Secretaria Regional de Inclusão, Trabalho e Juventude",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 82195.07
       },
@@ -49,12 +43,6 @@
         "nif": "501884955",
         "name": "NRV - Consultores de Engenharia S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5810,
-            "name": "Luís Manuel Madureira de Almeida"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 64460
       },
@@ -62,7 +50,37 @@
         "nif": "503794619",
         "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 27993.33
+      },
+      {
+        "nif": "511060408",
+        "name": "ARDITI - Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação - Associação",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10625
+      },
+      {
+        "nif": "511000235",
+        "name": "Diário de Noticias",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501884955",
+        "holders": [
+          {
+            "holderId": 5810,
+            "name": "Luís Manuel Madureira de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "503794619",
+        "holders": [
           {
             "holderId": 4361,
             "name": "Arlindo Manuel Limede de Oliveira"
@@ -71,35 +89,34 @@
             "holderId": 12333,
             "name": "José Maria de Eça de Queiroz Couceiro da Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 27993.33
+        ]
       },
       {
-        "nif": "511060408",
-        "name": "ARDITI - Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação - Associação",
-        "tier": "C",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 8113,
-            "name": "José Sílvio Moreira Fernandes"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10625
+        ]
       },
       {
         "nif": "511000235",
-        "name": "Diário de Noticias",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5862,
             "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10500
+        ]
+      },
+      {
+        "nif": "511060408",
+        "holders": [
+          {
+            "holderId": 8113,
+            "name": "José Sílvio Moreira Fernandes"
+          }
+        ]
       }
     ]
   }

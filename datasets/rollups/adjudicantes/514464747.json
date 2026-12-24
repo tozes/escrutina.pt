@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "514464747",
   "name": "Destinature - Agência para o Desenvolvimento do Turismo de Natureza",
   "lifetime": {
@@ -26,20 +26,6 @@
         "nif": "515943703",
         "name": "Deloitte Business Consulting, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5654,
-            "name": "Ana Margarida Balseiro de Sousa Lopes"
-          },
-          {
-            "holderId": 6665,
-            "name": "Carolina Marques da Silva Leite"
-          },
-          {
-            "holderId": 12293,
-            "name": "Maria Margarida Soares Pisco"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 45000
       },
@@ -47,20 +33,6 @@
         "nif": "501984046",
         "name": "IMPRESA PUBLISHING, S.A",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5115,
-            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 5334,
-            "name": "Isabel de Lima Mayer Alves Moreira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 27500
       },
@@ -68,7 +40,14 @@
         "nif": "501617582",
         "name": "Universidade de Coimbra (OE)",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 17276
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501617582",
+        "holders": [
           {
             "holderId": 352,
             "name": "Alexandre Manuel de Oliveira Soares Tavares"
@@ -137,9 +116,41 @@
             "holderId": 11683,
             "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17276
+        ]
+      },
+      {
+        "nif": "501984046",
+        "holders": [
+          {
+            "holderId": 5115,
+            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 5334,
+            "name": "Isabel de Lima Mayer Alves Moreira"
+          }
+        ]
+      },
+      {
+        "nif": "515943703",
+        "holders": [
+          {
+            "holderId": 5654,
+            "name": "Ana Margarida Balseiro de Sousa Lopes"
+          },
+          {
+            "holderId": 6665,
+            "name": "Carolina Marques da Silva Leite"
+          },
+          {
+            "holderId": 12293,
+            "name": "Maria Margarida Soares Pisco"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 824,
   "name": "António Rodrigues Torrão",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-824/declaracoes",
@@ -19,40 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501066152",
-      "displayName": "CERCI-Flor da Vida",
-      "canonicalName": "CERCI Flor da Vida - Cooperativa de Educação, Reabilitação, Capacitação e Inclusão, CRL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12158,
-          "ongoing": true,
-          "declaredRole": "Membro do Conselho de Administração da CERCI-Flor da Vida",
-          "declaredStartDate": "2020-02-14T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 72800,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2026,
-        "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 72800,
-        "byYear": [
-          [
-            2026,
-            1,
-            72800
-          ]
-        ]
-      }
-    },
-    {
       "nif": "501172475",
       "displayName": "Filarmónica Recreativa  de Aveiras de Cima",
       "canonicalName": "FILARMONICA RECREATIVA DE AVEIRAS DE CIMA",
@@ -69,24 +35,43 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 1050,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 1050,
-        "distinctBuyers": 1,
         "firstYear": 2017,
         "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2017,
-            2,
-            750
+            2
           ],
           [
             2018,
-            1,
-            300
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501066152",
+      "displayName": "CERCI-Flor da Vida",
+      "canonicalName": "CERCI Flor da Vida - Cooperativa de Educação, Reabilitação, Capacitação e Inclusão, CRL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12158,
+          "ongoing": true,
+          "declaredRole": "Membro do Conselho de Administração da CERCI-Flor da Vida",
+          "declaredStartDate": "2020-02-14T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2026,
+            1
           ]
         ]
       }
@@ -126,10 +111,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 73850
+    "companiesWithContracts": 2
   }
 }

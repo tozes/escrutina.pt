@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501069194",
   "name": "ASSOCIAÇÃO COMERCIAL E INDUSTRIAL DE GONDOMAR",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "501632085",
         "name": "Profiforma - Gabinete de Consultadoria e Formação Profissional, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2559,
-            "name": "Fernando Eirão Queiroga"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 300048.34
       },
@@ -44,7 +38,14 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -65,9 +66,16 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1500
+        ]
+      },
+      {
+        "nif": "501632085",
+        "holders": [
+          {
+            "holderId": 2559,
+            "name": "Fernando Eirão Queiroga"
+          }
+        ]
       }
     ]
   }

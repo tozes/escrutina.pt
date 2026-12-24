@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8601,
   "name": "José Bernardo Vilhena Júlio Marques Vidal",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8601/declaracoes",
@@ -67,22 +67,6 @@
       "exposure": null
     },
     {
-      "nif": "509569242",
-      "displayName": "Transparência e Integridade, Associação Cívica",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 15093,
-          "ongoing": true,
-          "declaredRole": "Secretário do Conselho de Jurisdição",
-          "declaredStartDate": "2026-11-01T18:28:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600014690",
       "displayName": "Secretaria-Geral da Prsidência do Conselho de Ministros",
       "canonicalName": "Secretaria-Geral da Presidência do Conselho de Ministros",
@@ -133,12 +117,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "509569242",
+      "displayName": "Transparência e Integridade, Associação Cívica",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15093,
+          "ongoing": true,
+          "declaredRole": "Secretário do Conselho de Jurisdição",
+          "declaredStartDate": "2026-11-01T18:28:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

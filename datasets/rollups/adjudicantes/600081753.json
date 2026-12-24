@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600081753",
   "name": "Agrupamento de Escolas de Alcácer do Sal",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "515197440",
         "name": "Doce da Terra, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10459,
-            "name": "António José Freitas Grilo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 24140
       },
@@ -39,14 +33,28 @@
         "nif": "502227281",
         "name": "M.A.R.KAYAKS, LDA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6975.61
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502227281",
+        "holders": [
           {
             "holderId": 8843,
             "name": "João Luís Pinheiro Trocado da Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6975.61
+        ]
+      },
+      {
+        "nif": "515197440",
+        "holders": [
+          {
+            "holderId": 10459,
+            "name": "António José Freitas Grilo"
+          }
+        ]
       }
     ]
   }

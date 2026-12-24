@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510010490",
   "name": "Enercoutim - Associação Empresarial de Energia Solar de Alcoutim",
   "lifetime": {
@@ -31,16 +31,6 @@
         "nif": "503794619",
         "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4361,
-            "name": "Arlindo Manuel Limede de Oliveira"
-          },
-          {
-            "holderId": 12333,
-            "name": "José Maria de Eça de Queiroz Couceiro da Costa"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 96290
       },
@@ -48,7 +38,21 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 50000
+      },
+      {
+        "nif": "504394029",
+        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6720.28
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -61,15 +65,24 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 50000
+        ]
+      },
+      {
+        "nif": "503794619",
+        "holders": [
+          {
+            "holderId": 4361,
+            "name": "Arlindo Manuel Limede de Oliveira"
+          },
+          {
+            "holderId": 12333,
+            "name": "José Maria de Eça de Queiroz Couceiro da Costa"
+          }
+        ]
       },
       {
         "nif": "504394029",
-        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3478,
             "name": "Marco André Fernandes Martins"
@@ -82,9 +95,7 @@
             "holderId": 12305,
             "name": "Eugénio Baptista da Cruz"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6720.28
+        ]
       }
     ]
   }

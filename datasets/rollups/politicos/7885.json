@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7885,
   "name": "Mariana de Jesus Rijo Trindade Mota",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7885/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "502904445",
-      "displayName": "PALETELVAS - PALETES E EMBALAGENS DE MADEIRA, UNIPESSOAL, LD",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 8238,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "513014462",
       "displayName": "OPUNTIALUSA PALMAPICOS - FIGUEIRAS ÍNDIA, FIGOS E DERIVADOS,",
       "links": [
@@ -43,7 +27,21 @@
           "declarationId": 8238,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 50000,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "502904445",
+      "displayName": "PALETELVAS - PALETES E EMBALAGENS DE MADEIRA, UNIPESSOAL, LD",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 8238,
+          "ongoing": true,
+          "declaredSharePercent": 1,
           "declarationYear": 2025
         }
       ],
@@ -51,10 +49,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

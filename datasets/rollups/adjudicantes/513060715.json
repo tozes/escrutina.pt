@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "513060715",
   "name": "SANJOTEC - Associação Científica e Tecnológica",
   "lifetime": {
@@ -26,7 +26,14 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 77817.82
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500960046",
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -55,9 +62,7 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 77817.82
+        ]
       }
     ]
   }

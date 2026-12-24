@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "680015574",
   "name": "Serviços Municipalizados de Transportes Colectivos do Barreiro",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 7101370
       },
@@ -54,7 +48,28 @@
         "nif": "500595313",
         "name": "Companhia Carris de Ferro de Lisboa, EM, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 72000
+      },
+      {
+        "nif": "503794619",
+        "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19990
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 13892
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500595313",
+        "holders": [
           {
             "holderId": 7900,
             "name": "Pedro Gonçalo de Brito Aleixo Bogas"
@@ -79,32 +94,20 @@
             "holderId": 10407,
             "name": "Francisco Manuel Cardoso Marta Pinto Machado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 72000
+        ]
       },
       {
-        "nif": "503794619",
-        "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 4361,
-            "name": "Arlindo Manuel Limede de Oliveira"
-          },
-          {
-            "holderId": 12333,
-            "name": "José Maria de Eça de Queiroz Couceiro da Costa"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19990
+        ]
       },
       {
         "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -117,9 +120,20 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13892
+        ]
+      },
+      {
+        "nif": "503794619",
+        "holders": [
+          {
+            "holderId": 4361,
+            "name": "Arlindo Manuel Limede de Oliveira"
+          },
+          {
+            "holderId": 12333,
+            "name": "José Maria de Eça de Queiroz Couceiro da Costa"
+          }
+        ]
       }
     ]
   }

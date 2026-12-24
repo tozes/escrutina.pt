@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512105413",
   "name": "Agência para a Modernização Administrativa e Qualidade do Serviço ao Cidadão - RIAC",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 12,
         "totalValueEUR": 348047.25
       },
@@ -79,12 +73,6 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 162835
       },
@@ -92,7 +80,14 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 5000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500960046",
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -121,9 +116,25 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5000
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
       }
     ]
   }

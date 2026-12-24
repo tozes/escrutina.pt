@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508424780",
   "name": "Laboratório Nacional de Energia e Geologia, IP",
   "lifetime": {
@@ -81,12 +81,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 23,
         "totalValueEUR": 863765.06
       },
@@ -94,12 +88,6 @@
         "nif": "509723560",
         "name": "WIKIBUILD SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10564,
-            "name": "João Pedro Diniz Flor de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 798768.33
       },
@@ -107,12 +95,6 @@
         "nif": "509261035",
         "name": "Amorim Pereira, Nuno Oliveira e Associados - Sociedade de Advogados, S.R.L.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9420,
-            "name": "Alberto Fernando de Paiva Amorim Pereira"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 352158.04
       },
@@ -120,12 +102,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 258661.76
       },
@@ -133,56 +109,6 @@
         "nif": "503904040",
         "name": "Fundação para a Ciência e a Tecnologia I.P.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1328,
-            "name": "Aida Maria Oliveira Carvalho"
-          },
-          {
-            "holderId": 3061,
-            "name": "José Manuel Amaral Lopes"
-          },
-          {
-            "holderId": 4361,
-            "name": "Arlindo Manuel Limede de Oliveira"
-          },
-          {
-            "holderId": 4996,
-            "name": "Pedro Nuno de Freitas Lopes Teixeira"
-          },
-          {
-            "holderId": 5452,
-            "name": "António Egrejas Leitão Amaro"
-          },
-          {
-            "holderId": 5598,
-            "name": "Francisco Duarte da Fonseca"
-          },
-          {
-            "holderId": 7874,
-            "name": "Sandra Cristina Almeida Paiva"
-          },
-          {
-            "holderId": 10066,
-            "name": "Soraia Alexandra Isidoro Saramago"
-          },
-          {
-            "holderId": 11613,
-            "name": "Ana Sofia Contreiras Soares Cordeiro"
-          },
-          {
-            "holderId": 12403,
-            "name": "Cátia Cristina Afonso Cerqueira"
-          },
-          {
-            "holderId": 12434,
-            "name": "Miguel Bastos Araújo"
-          },
-          {
-            "holderId": 12508,
-            "name": "João Carlos Simões Gonçalves Loureiro"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 180025.88
       },
@@ -190,7 +116,122 @@
         "nif": "501559094",
         "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 33576.32
+      },
+      {
+        "nif": "507031059",
+        "name": "IPAC - Instituto Português de Acreditação, IP",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 15192.02
+      },
+      {
+        "nif": "502857145",
+        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7390
+      },
+      {
+        "nif": "502245816",
+        "name": "Companhia de Seguros Mapfre",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5311.25
+      },
+      {
+        "nif": "501461108",
+        "name": "Universidade de Aveiro",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5006.53
+      },
+      {
+        "nif": "501630473",
+        "name": "CATIM",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1025.47
+      },
+      {
+        "nif": "501183671",
+        "name": "SOCIEDADE PORTUGUESA DE MATERIAIS",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 850
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 127.5
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501183671",
+        "holders": [
+          {
+            "holderId": 6167,
+            "name": "Paulo Sérgio Lopes Manteigas"
+          }
+        ]
+      },
+      {
+        "nif": "501461108",
+        "holders": [
+          {
+            "holderId": 1316,
+            "name": "Eduardo Elísio Silva Peralta Feio"
+          },
+          {
+            "holderId": 2065,
+            "name": "Paulo José de Ribeiro Moita de Macedo"
+          },
+          {
+            "holderId": 5640,
+            "name": "Jorge Manuel de Almeida Campino"
+          },
+          {
+            "holderId": 6758,
+            "name": "Sónia Maria da Silva Barbosa"
+          },
+          {
+            "holderId": 8029,
+            "name": "Sónia Marina Luiz da Silva Bastos"
+          },
+          {
+            "holderId": 9746,
+            "name": "Luís Manuel Souto de Miranda"
+          },
+          {
+            "holderId": 10136,
+            "name": "Luís Miguel Ferreira Nunes"
+          },
+          {
+            "holderId": 12326,
+            "name": "Mara Guadalupe Freire Martins"
+          },
+          {
+            "holderId": 12328,
+            "name": "Pedro Xavier Freitas de Jesus"
+          }
+        ]
+      },
+      {
+        "nif": "501559094",
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -311,133 +352,20 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 33576.32
-      },
-      {
-        "nif": "507031059",
-        "name": "IPAC - Instituto Português de Acreditação, IP",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5536,
-            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 15192.02
-      },
-      {
-        "nif": "502857145",
-        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4905,
-            "name": "Nuno Filipe Morais Pimentel Gomes"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 7963,
-            "name": "Bernardo Xavier Alabaça"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7390
-      },
-      {
-        "nif": "502245816",
-        "name": "Companhia de Seguros Mapfre",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9350,
-            "name": "Pedro Miguel Segura Gonçalves de Jesus"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5311.25
-      },
-      {
-        "nif": "501461108",
-        "name": "Universidade de Aveiro",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1316,
-            "name": "Eduardo Elísio Silva Peralta Feio"
-          },
-          {
-            "holderId": 2065,
-            "name": "Paulo José de Ribeiro Moita de Macedo"
-          },
-          {
-            "holderId": 5640,
-            "name": "Jorge Manuel de Almeida Campino"
-          },
-          {
-            "holderId": 6758,
-            "name": "Sónia Maria da Silva Barbosa"
-          },
-          {
-            "holderId": 8029,
-            "name": "Sónia Marina Luiz da Silva Bastos"
-          },
-          {
-            "holderId": 9746,
-            "name": "Luís Manuel Souto de Miranda"
-          },
-          {
-            "holderId": 10136,
-            "name": "Luís Miguel Ferreira Nunes"
-          },
-          {
-            "holderId": 12326,
-            "name": "Mara Guadalupe Freire Martins"
-          },
-          {
-            "holderId": 12328,
-            "name": "Pedro Xavier Freitas de Jesus"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5006.53
+        ]
       },
       {
         "nif": "501630473",
-        "name": "CATIM",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5776,
             "name": "Ana Catarina da Rocha Araújo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1025.47
-      },
-      {
-        "nif": "501183671",
-        "name": "SOCIEDADE PORTUGUESA DE MATERIAIS",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6167,
-            "name": "Paulo Sérgio Lopes Manteigas"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 850
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -450,9 +378,122 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 127.5
+        ]
+      },
+      {
+        "nif": "502245816",
+        "holders": [
+          {
+            "holderId": 9350,
+            "name": "Pedro Miguel Segura Gonçalves de Jesus"
+          }
+        ]
+      },
+      {
+        "nif": "502857145",
+        "holders": [
+          {
+            "holderId": 4905,
+            "name": "Nuno Filipe Morais Pimentel Gomes"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 7963,
+            "name": "Bernardo Xavier Alabaça"
+          }
+        ]
+      },
+      {
+        "nif": "503904040",
+        "holders": [
+          {
+            "holderId": 1328,
+            "name": "Aida Maria Oliveira Carvalho"
+          },
+          {
+            "holderId": 3061,
+            "name": "José Manuel Amaral Lopes"
+          },
+          {
+            "holderId": 4361,
+            "name": "Arlindo Manuel Limede de Oliveira"
+          },
+          {
+            "holderId": 4996,
+            "name": "Pedro Nuno de Freitas Lopes Teixeira"
+          },
+          {
+            "holderId": 5452,
+            "name": "António Egrejas Leitão Amaro"
+          },
+          {
+            "holderId": 5598,
+            "name": "Francisco Duarte da Fonseca"
+          },
+          {
+            "holderId": 7874,
+            "name": "Sandra Cristina Almeida Paiva"
+          },
+          {
+            "holderId": 10066,
+            "name": "Soraia Alexandra Isidoro Saramago"
+          },
+          {
+            "holderId": 11613,
+            "name": "Ana Sofia Contreiras Soares Cordeiro"
+          },
+          {
+            "holderId": 12403,
+            "name": "Cátia Cristina Afonso Cerqueira"
+          },
+          {
+            "holderId": 12434,
+            "name": "Miguel Bastos Araújo"
+          },
+          {
+            "holderId": 12508,
+            "name": "João Carlos Simões Gonçalves Loureiro"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507031059",
+        "holders": [
+          {
+            "holderId": 5536,
+            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
+          }
+        ]
+      },
+      {
+        "nif": "509261035",
+        "holders": [
+          {
+            "holderId": 9420,
+            "name": "Alberto Fernando de Paiva Amorim Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "509723560",
+        "holders": [
+          {
+            "holderId": 10564,
+            "name": "João Pedro Diniz Flor de Oliveira"
+          }
+        ]
       }
     ]
   }

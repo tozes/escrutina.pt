@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504646729",
   "name": "APPACDM de Coimbra - Associação Portuguesa de Pais e Amigos do Cidadão Deficiente Mental",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "500635609",
         "name": "CARDAN - Com. de Automóveis Representações, S.A",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12092,
-            "name": "Sandra Joana Aires Conraria Aguiar"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 65395.7
       },
@@ -49,14 +43,28 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 42772.64
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500635609",
+        "holders": [
+          {
+            "holderId": 12092,
+            "name": "Sandra Joana Aires Conraria Aguiar"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 42772.64
+        ]
       }
     ]
   }

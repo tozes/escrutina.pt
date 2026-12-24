@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503712914",
   "name": "Corane - Associação de Desenvolvimento dos Concelhos da Raia Nordestina",
   "lifetime": {
@@ -26,7 +26,28 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 3305.66
+      },
+      {
+        "nif": "508626285",
+        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 2031.25
+      },
+      {
+        "nif": "600013758",
+        "name": "Universidade Politécnica de Bragança",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1666.66
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503454109",
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -39,28 +60,20 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3305.66
+        ]
       },
       {
         "nif": "508626285",
-        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9124,
             "name": "Paulo Jorge Leitão Marcelo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2031.25
+        ]
       },
       {
         "nif": "600013758",
-        "name": "Universidade Politécnica de Bragança",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1328,
             "name": "Aida Maria Oliveira Carvalho"
@@ -77,9 +90,7 @@
             "holderId": 8832,
             "name": "Márcio Manuel Rebelo Félix"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1666.66
+        ]
       }
     ]
   }

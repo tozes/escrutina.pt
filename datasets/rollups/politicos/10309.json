@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10309,
   "name": "António Manuel Duarte Brito do Adro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10309/declaracoes",
@@ -35,38 +35,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 125000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2025,
-            1,
-            125000
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "505456451",
-      "displayName": "Tonydoadro, Comércio de Automóveis, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 12692,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "514141662",
@@ -77,7 +54,21 @@
           "declarationId": 12692,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 150000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "505456451",
+      "displayName": "Tonydoadro, Comércio de Automóveis, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 12692,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
           "declarationYear": 2026
         }
       ],
@@ -85,10 +76,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 125000
+    "companiesWithContracts": 1
   }
 }

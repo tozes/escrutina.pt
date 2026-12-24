@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506627888",
   "name": "Município de Vimioso",
   "lifetime": {
@@ -91,12 +91,6 @@
         "nif": "513005803",
         "name": "PROTERMAS - GESTÃO E EXPLORAÇÃO TERMAS, LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7137,
-            "name": "Ana Cristina Torres Varejão dos Reis"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 1763657.4
       },
@@ -104,12 +98,6 @@
         "nif": "503195758",
         "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4669,
-            "name": "André Miguel Ferreira Ribeiro"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 1608288.5
       },
@@ -117,12 +105,6 @@
         "nif": "504813480",
         "name": "Wavecom - Soluções Rádio, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5973,
-            "name": "Paulo César Lima Cavaleiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 1130707.6
       },
@@ -130,12 +112,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 328221.14
       },
@@ -143,20 +119,6 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 122812.08
       },
@@ -164,12 +126,6 @@
         "nif": "980420636",
         "name": "ZURICH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 113670.7
       },
@@ -177,12 +133,6 @@
         "nif": "514535466",
         "name": "BIZFUTURE SERVICES LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6090,
-            "name": "Hugo Manuel Ribeiro Teixeira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 94131
       },
@@ -190,12 +140,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 78690.35
       },
@@ -203,12 +147,6 @@
         "nif": "500095914",
         "name": "Rodonorte Transportes Portugueses, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11045,
-            "name": "José António Barros Monteiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 76527
       },
@@ -216,20 +154,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 51895.09
       },
@@ -237,7 +161,37 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 36508.94
+      },
+      {
+        "nif": "507857542",
+        "name": "Goldenergy - Comercializadora de Energia SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 33773.62
+      },
+      {
+        "nif": "501946594",
+        "name": "COOPERATIVA DE RADIODIFUSÃO BRIGANTIA CRL",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1545.6
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500095914",
+        "holders": [
+          {
+            "holderId": 11045,
+            "name": "José António Barros Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -270,35 +224,122 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 36508.94
+        ]
       },
       {
-        "nif": "507857542",
-        "name": "Goldenergy - Comercializadora de Energia SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "500940231",
+        "holders": [
           {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 33773.62
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
       },
       {
         "nif": "501946594",
-        "name": "COOPERATIVA DE RADIODIFUSÃO BRIGANTIA CRL",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9721,
             "name": "Ana Margarida Ferreira Mendes Soares Meneses Barbosa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1545.6
+        ]
+      },
+      {
+        "nif": "503195758",
+        "holders": [
+          {
+            "holderId": 4669,
+            "name": "André Miguel Ferreira Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504813480",
+        "holders": [
+          {
+            "holderId": 5973,
+            "name": "Paulo César Lima Cavaleiro"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "513005803",
+        "holders": [
+          {
+            "holderId": 7137,
+            "name": "Ana Cristina Torres Varejão dos Reis"
+          }
+        ]
+      },
+      {
+        "nif": "514535466",
+        "holders": [
+          {
+            "holderId": 6090,
+            "name": "Hugo Manuel Ribeiro Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "980420636",
+        "holders": [
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          }
+        ]
       }
     ]
   }

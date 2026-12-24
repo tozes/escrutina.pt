@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600067998",
   "name": "Escola Profissional de Agricultura e Desenvolvimento Rural de Vagos",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 462290
       },
@@ -59,12 +53,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 105699.59
       },
@@ -72,12 +60,6 @@
         "nif": "502117940",
         "name": "SORGAL - SOCIEDADE DE ÓLEOS E RAÇÕES, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4538,
-            "name": "Filipe Rodrigues Fernandes Antunes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 66382.18
       },
@@ -85,12 +67,6 @@
         "nif": "500131210",
         "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 65400
       },
@@ -98,14 +74,55 @@
         "nif": "503493848",
         "name": "OVARGADO, S.A",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6720
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "502117940",
+        "holders": [
+          {
+            "holderId": 4538,
+            "name": "Filipe Rodrigues Fernandes Antunes"
+          }
+        ]
+      },
+      {
+        "nif": "503493848",
+        "holders": [
           {
             "holderId": 9394,
             "name": "Lígia Maria de Sá Pode da Cruz Coelho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6720
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7609,
   "name": "Isabel Alexandra Lopes dos Santos Tomé",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7609/declaracoes",
@@ -35,59 +35,19 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 59250,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 59250,
-        "distinctBuyers": 2,
         "firstYear": 2019,
         "lastYear": 2023,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 59250,
         "byYear": [
           [
             2019,
-            2,
-            39300
+            2
           ],
           [
             2023,
-            1,
-            19950
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "502032430",
-      "displayName": "Pampilhosa Alimentar-Comércio de Produtos Alimentares",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 10636,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 1072415,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "508046017",
-      "displayName": "Proposta do Dia, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 10636,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 2000000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "513357750",
@@ -112,12 +72,40 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "502032430",
+      "displayName": "Pampilhosa Alimentar-Comércio de Produtos Alimentares",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10636,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "508046017",
+      "displayName": "Proposta do Dia, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10636,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 59250
+    "companiesWithContracts": 1
   }
 }

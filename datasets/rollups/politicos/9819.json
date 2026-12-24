@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9819,
   "name": "Maria da Conceição do Couto Henriques Velez de Lima",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9819/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "513290761",
-      "displayName": "Universidade Sénior Rainha D. Leonor",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11340,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2007-05-29T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "514874201",
       "displayName": "Associação de Cidades e Vilas Cerâmicas",
       "links": [
@@ -49,12 +33,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "513290761",
+      "displayName": "Universidade Sénior Rainha D. Leonor",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11340,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2007-05-29T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

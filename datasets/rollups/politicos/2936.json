@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2936,
   "name": "Catarina Manuela Pereira Lourenço",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2936/declaracoes",
@@ -18,6 +18,24 @@
   "mostRecentDeclarationId": 10328,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "508073111",
+      "displayName": "Freguesia de Cambeses",
+      "canonicalName": "Freguesia de Cambeses",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10328,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2022-03-01T00:00:00Z",
+          "declaredEndDate": "2025-10-24T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
     {
       "nif": "179630989",
       "displayName": "Luis Henrique Lira Vieira",
@@ -51,30 +69,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "508073111",
-      "displayName": "Freguesia de Cambeses",
-      "canonicalName": "Freguesia de Cambeses",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10328,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2022-03-01T00:00:00Z",
-          "declaredEndDate": "2025-10-24T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

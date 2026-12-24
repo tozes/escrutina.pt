@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7636,
   "name": "Cláudia Sofia Paris Vicente",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7636/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "209315407",
-      "displayName": "Prof. Liberal",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4822,
-          "ongoing": true,
-          "declaredRole": "Advogada",
-          "declaredStartDate": "2003-03-21T19:01:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "508840309",
       "displayName": "CAAD- Centro de Arbitragem Administrativa",
       "canonicalName": "CAAD - Centro de Arbitragem Administrativa",
@@ -50,12 +34,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "209315407",
+      "displayName": "Prof. Liberal",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4822,
+          "ongoing": true,
+          "declaredRole": "Advogada",
+          "declaredStartDate": "2003-03-21T19:01:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

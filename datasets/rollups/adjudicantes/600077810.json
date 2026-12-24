@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600077810",
   "name": "Agrupamento de Escolas Tenente Coronel Adão Carrapatoso",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "502046511",
         "name": "António Ezequiel Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11370,
-            "name": "Alexandra Gonçalves Morais"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 36231.97
       },
@@ -49,14 +43,28 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 11474.64
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502046511",
+        "holders": [
+          {
+            "holderId": 11370,
+            "name": "Alexandra Gonçalves Morais"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11474.64
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504759280",
   "name": "O Bem-Estar - Associação de Solidariedade Social de Gondar",
   "lifetime": {
@@ -21,7 +21,21 @@
         "nif": "502973544",
         "name": "Dolmen - Desenvolvimento Local e Regional, CRL",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19940
+      },
+      {
+        "nif": "509535950",
+        "name": "IET - Instituto Empresarial do Tâmega",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 12740
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502973544",
+        "holders": [
           {
             "holderId": 2546,
             "name": "Armando Silva Mourisco"
@@ -30,22 +44,16 @@
             "holderId": 11197,
             "name": "Fernando Gabriel Carvalho Teixeira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19940
+        ]
       },
       {
         "nif": "509535950",
-        "name": "IET - Instituto Empresarial do Tâmega",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12502,
             "name": "Luís Manuel Morais Leite Ramos"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 12740
+        ]
       }
     ]
   }

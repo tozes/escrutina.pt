@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8768,
   "name": "Sónia Maria de Faria Pereira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8768/declaracoes",
@@ -54,56 +54,6 @@
   "mostRecentDeclarationId": 12324,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "511095651",
-      "displayName": "Casa do Povo da Quinta Grande",
-      "canonicalName": "Casa do Povo da Quinta Grande",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12324,
-          "ongoing": true,
-          "declaredRole": "Presidente Assembleia Geral",
-          "declaredStartDate": "2022-02-17T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 11333,
-          "ongoing": true,
-          "declaredRole": "Presidente Assembleia Geral",
-          "declaredStartDate": "2022-12-17T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 11329,
-          "ongoing": true,
-          "declaredRole": "Presidente Assembleia Geral",
-          "declaredStartDate": "2022-02-17T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 8880,
-          "ongoing": false,
-          "declaredRole": "Presidente Assembleia Geral",
-          "declaredStartDate": "2022-02-17T00:00:00Z",
-          "declaredEndDate": "2026-02-17T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 8878,
-          "ongoing": true,
-          "declaredRole": "Presidente Assembleia Geral",
-          "declaredStartDate": "2022-02-17T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "511233620",
       "displayName": "Câmara Municipal de Câmara de Lobos",
@@ -184,12 +134,60 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "511095651",
+      "displayName": "Casa do Povo da Quinta Grande",
+      "canonicalName": "Casa do Povo da Quinta Grande",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12324,
+          "ongoing": true,
+          "declaredRole": "Presidente Assembleia Geral",
+          "declaredStartDate": "2022-02-17T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 11333,
+          "ongoing": true,
+          "declaredRole": "Presidente Assembleia Geral",
+          "declaredStartDate": "2022-12-17T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 11329,
+          "ongoing": true,
+          "declaredRole": "Presidente Assembleia Geral",
+          "declaredStartDate": "2022-02-17T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 8880,
+          "ongoing": false,
+          "declaredRole": "Presidente Assembleia Geral",
+          "declaredStartDate": "2022-02-17T00:00:00Z",
+          "declaredEndDate": "2026-02-17T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 8878,
+          "ongoing": true,
+          "declaredRole": "Presidente Assembleia Geral",
+          "declaredStartDate": "2022-02-17T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

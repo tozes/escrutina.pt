@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9550,
   "name": "Alcides Manuel Lopes de Oliveira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9550/declaracoes",
@@ -36,39 +36,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 8065,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 8065,
-        "distinctBuyers": 1,
         "firstYear": 2023,
         "lastYear": 2023,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 8065,
         "byYear": [
           [
             2023,
-            1,
-            8065
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "501111808",
-      "displayName": "Freguesia de Mira de Aire",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9366,
-          "ongoing": false,
-          "declaredRole": "Presidente Junta de Freguesia",
-          "declaredStartDate": "2017-11-17T22:36:00Z",
-          "declaredEndDate": "2029-10-13T21:46:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "503571318",
@@ -104,12 +80,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501111808",
+      "displayName": "Freguesia de Mira de Aire",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9366,
+          "ongoing": false,
+          "declaredRole": "Presidente Junta de Freguesia",
+          "declaredStartDate": "2017-11-17T22:36:00Z",
+          "declaredEndDate": "2029-10-13T21:46:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 8065
+    "companiesWithContracts": 1
   }
 }

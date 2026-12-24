@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4800,
   "name": "José Agostinho Ribau Esteves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4800/declaracoes",
@@ -19,45 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "508771935",
-      "displayName": "Comunidade Intermunicipal da Região de Aveiro",
-      "canonicalName": "Comunidade Intermunicipal da Região de Aveiro",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8568,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2002-02-14T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 7,
-        "totalValueEUR": 454581.43,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2025,
-        "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 454581.43,
-        "byYear": [
-          [
-            2025,
-            2,
-            306072.69
-          ],
-          [
-            2026,
-            5,
-            148508.74
-          ]
-        ]
-      }
-    },
-    {
       "nif": "509574254",
       "displayName": "Parque de Ciência e Inovação SA",
       "canonicalName": "PCI - Parque de Ciência e Inovação, SA",
@@ -74,39 +35,59 @@
       "tier": "B",
       "exposure": {
         "contractCount": 9,
-        "totalValueEUR": 169549.25,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 41665,
-        "distinctBuyers": 6,
         "firstYear": 2020,
         "lastYear": 2026,
-        "duringLinkCount": 9,
-        "duringLinkValueEUR": 169549.25,
         "byYear": [
           [
             2020,
-            1,
-            25000
+            1
           ],
           [
             2021,
-            2,
-            43599
+            2
           ],
           [
             2022,
-            3,
-            53405.25
+            3
           ],
           [
             2024,
-            1,
-            6050
+            1
           ],
           [
             2026,
-            2,
-            41495
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "508771935",
+      "displayName": "Comunidade Intermunicipal da Região de Aveiro",
+      "canonicalName": "Comunidade Intermunicipal da Região de Aveiro",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8568,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2002-02-14T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 7,
+        "firstYear": 2025,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2025,
+            2
+          ],
+          [
+            2026,
+            5
           ]
         ]
       }
@@ -128,24 +109,16 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 18991.78,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6159.17,
-        "distinctBuyers": 2,
         "firstYear": 2018,
         "lastYear": 2025,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 18991.78,
         "byYear": [
           [
             2018,
-            1,
-            6159.17
+            1
           ],
           [
             2025,
-            2,
-            12832.61
+            2
           ]
         ]
       }
@@ -185,10 +158,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 643122.46
+    "companiesWithContracts": 3
   }
 }

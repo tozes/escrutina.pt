@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087565",
   "name": "Direção Regional para a Promoção da Igualdade e Inclusão Social",
   "lifetime": {
@@ -31,16 +31,6 @@
         "nif": "513243305",
         "name": "A Ponte Norte, Cooperativa de Ensino e Desenvolvimento da Ribeira Grande, CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3676,
-            "name": "Sofia da Loura Inácio"
-          },
-          {
-            "holderId": 5869,
-            "name": "João Paulo Melo Dâmaso Moniz"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 176672.77
       },
@@ -48,12 +38,6 @@
         "nif": "512010919",
         "name": "Casa de Povo de Água de Pau",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7552,
-            "name": "Maria da Graça Tavares Borges"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 124700
       },
@@ -61,12 +45,6 @@
         "nif": "512015678",
         "name": "Santa Casa Misericórdia Divino Espírito Santo da Maia",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10938,
-            "name": "Hélder Fernando Pereira Tavares"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 120933.6
       },
@@ -74,7 +52,14 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 103500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -103,9 +88,38 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 103500
+        ]
+      },
+      {
+        "nif": "512010919",
+        "holders": [
+          {
+            "holderId": 7552,
+            "name": "Maria da Graça Tavares Borges"
+          }
+        ]
+      },
+      {
+        "nif": "512015678",
+        "holders": [
+          {
+            "holderId": 10938,
+            "name": "Hélder Fernando Pereira Tavares"
+          }
+        ]
+      },
+      {
+        "nif": "513243305",
+        "holders": [
+          {
+            "holderId": 3676,
+            "name": "Sofia da Loura Inácio"
+          },
+          {
+            "holderId": 5869,
+            "name": "João Paulo Melo Dâmaso Moniz"
+          }
+        ]
       }
     ]
   }

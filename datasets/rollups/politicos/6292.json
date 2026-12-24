@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6292,
   "name": "Gonçalo de Melo Portugal Saluce de Sampaio",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6292/declaracoes",
@@ -46,7 +46,6 @@
           "declarationId": 897,
           "ongoing": true,
           "declaredSharePercent": 0.0333,
-          "declaredSocialValueEUR": 149639,
           "declarationYear": 2024
         },
         {
@@ -54,61 +53,46 @@
           "declarationId": 896,
           "ongoing": true,
           "declaredSharePercent": 0.0333,
-          "declaredSocialValueEUR": 149639,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 12,
-        "totalValueEUR": 196580.36,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 196580.36,
-        "distinctBuyers": 2,
         "firstYear": 2018,
         "lastYear": 2026,
-        "duringLinkCount": 12,
-        "duringLinkValueEUR": 196580.36,
         "byYear": [
           [
             2018,
-            1,
-            15300
+            1
           ],
           [
             2019,
-            1,
-            18700
+            1
           ],
           [
             2021,
-            1,
-            18700
+            1
           ],
           [
             2022,
-            2,
-            30100
+            2
           ],
           [
             2023,
-            3,
-            39795
+            3
           ],
           [
             2024,
-            1,
-            24390.24
+            1
           ],
           [
             2025,
-            1,
-            18700
+            1
           ],
           [
             2026,
-            2,
-            30895.12
+            2
           ]
         ]
       }
@@ -122,7 +106,6 @@
           "declarationId": 6672,
           "ongoing": true,
           "declaredSharePercent": 0.125,
-          "declaredSocialValueEUR": 73820,
           "declarationYear": 2025
         }
       ],
@@ -138,7 +121,6 @@
           "declarationId": 897,
           "ongoing": true,
           "declaredSharePercent": 0.125,
-          "declaredSocialValueEUR": 73820,
           "declarationYear": 2024
         },
         {
@@ -146,39 +128,6 @@
           "declarationId": 896,
           "ongoing": true,
           "declaredSharePercent": 0.125,
-          "declaredSocialValueEUR": 73820,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "501757910",
-      "displayName": "VERSATUS TRADUÇOES TECNICAS LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 6672,
-          "ongoing": true,
-          "declaredSharePercent": 0.125,
-          "declaredSocialValueEUR": 62500,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 897,
-          "ongoing": true,
-          "declaredSharePercent": 0.125,
-          "declaredSocialValueEUR": 62500,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 896,
-          "ongoing": true,
-          "declaredSharePercent": 0.125,
-          "declaredSocialValueEUR": 62500,
           "declarationYear": 2024
         }
       ],
@@ -194,7 +143,6 @@
           "declarationId": 897,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 10000,
           "declarationYear": 2024
         },
         {
@@ -202,7 +150,35 @@
           "declarationId": 896,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 10000,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "501757910",
+      "displayName": "VERSATUS TRADUÇOES TECNICAS LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 6672,
+          "ongoing": true,
+          "declaredSharePercent": 0.125,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 897,
+          "ongoing": true,
+          "declaredSharePercent": 0.125,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 896,
+          "ongoing": true,
+          "declaredSharePercent": 0.125,
           "declarationYear": 2024
         }
       ],
@@ -210,10 +186,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 196580.36
+    "companiesWithContracts": 1
   }
 }

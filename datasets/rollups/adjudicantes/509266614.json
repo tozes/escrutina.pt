@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509266614",
   "name": "Cooperativa António Sérgio para a Economia Social",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 149522.28
       },
@@ -79,7 +73,84 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 11560
+      },
+      {
+        "nif": "503201871",
+        "name": "Turisforma - Formação Consultoria, LDA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 7510.86
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7075
+      },
+      {
+        "nif": "507346947",
+        "name": "EDIÇÕES TINTA DA CHINA LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6000
+      },
+      {
+        "nif": "501263888",
+        "name": "Edições Almedina, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5885
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5497
+      },
+      {
+        "nif": "503606251",
+        "name": "Universidade Técnica do Porto",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5000
+      },
+      {
+        "nif": "502530863",
+        "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 4331.2
+      },
+      {
+        "nif": "507857542",
+        "name": "Goldenergy - Comercializadora de Energia SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3916.99
+      },
+      {
+        "nif": "501984046",
+        "name": "IMPRESA PUBLISHING, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2000
+      },
+      {
+        "nif": "500726477",
+        "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1206.63
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -104,28 +175,29 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11560
+        ]
       },
       {
-        "nif": "503201871",
-        "name": "Turisforma - Formação Consultoria, LDA",
-        "tier": "C",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 3878,
-            "name": "Ana Carolina Pimenta de Jesus"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 7510.86
+        ]
+      },
+      {
+        "nif": "500726477",
+        "holders": [
+          {
+            "holderId": 12762,
+            "name": "Ana Teresa Vicente Custódio de Sá"
+          }
+        ]
       },
       {
         "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7864,
             "name": "Vítor Hugo Miranda Faria"
@@ -138,32 +210,11 @@
             "holderId": 12350,
             "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7075
-      },
-      {
-        "nif": "507346947",
-        "name": "EDIÇÕES TINTA DA CHINA LDA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5169,
-            "name": "Mariana Rodrigues Mortágua"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6000
+        ]
       },
       {
         "nif": "501263888",
-        "name": "Edições Almedina, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3716,
             "name": "Cátia Filipa Carreiro Sousa"
@@ -188,28 +239,66 @@
             "holderId": 11001,
             "name": "Ana Sofia Fadigas Barraca"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5885
+        ]
       },
       {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "501984046",
+        "holders": [
           {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
+            "holderId": 5115,
+            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 5334,
+            "name": "Isabel de Lima Mayer Alves Moreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5497
+        ]
+      },
+      {
+        "nif": "502530863",
+        "holders": [
+          {
+            "holderId": 628,
+            "name": "Pedro Pinto de Jesus"
+          },
+          {
+            "holderId": 4408,
+            "name": "Carlos Manuel dos Reis Alves Pereira"
+          },
+          {
+            "holderId": 6308,
+            "name": "Filipa Nunes Rúben Amaral e Almeida"
+          },
+          {
+            "holderId": 6350,
+            "name": "Carlos Manuel Soares Nunes"
+          },
+          {
+            "holderId": 7239,
+            "name": "Luís Miguel Bernardo Farrajota"
+          },
+          {
+            "holderId": 7602,
+            "name": "Inês de Drummond Ludovice Mendes Gomes"
+          }
+        ]
+      },
+      {
+        "nif": "503201871",
+        "holders": [
+          {
+            "holderId": 3878,
+            "name": "Ana Carolina Pimenta de Jesus"
+          }
+        ]
       },
       {
         "nif": "503606251",
-        "name": "Universidade Técnica do Porto",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4151,
             "name": "Francisco José Pereira de Assis Miranda"
@@ -238,89 +327,38 @@
             "holderId": 6560,
             "name": "Gabriela Maria Azevedo Pinheiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5000
+        ]
       },
       {
-        "nif": "502530863",
-        "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
-        "tier": "B",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 628,
-            "name": "Pedro Pinto de Jesus"
-          },
-          {
-            "holderId": 4408,
-            "name": "Carlos Manuel dos Reis Alves Pereira"
-          },
-          {
-            "holderId": 6308,
-            "name": "Filipa Nunes Rúben Amaral e Almeida"
-          },
-          {
-            "holderId": 6350,
-            "name": "Carlos Manuel Soares Nunes"
-          },
-          {
-            "holderId": 7239,
-            "name": "Luís Miguel Bernardo Farrajota"
-          },
-          {
-            "holderId": 7602,
-            "name": "Inês de Drummond Ludovice Mendes Gomes"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4331.2
+        ]
       },
       {
-        "nif": "507857542",
-        "name": "Goldenergy - Comercializadora de Energia SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "507346947",
+        "holders": [
           {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3916.99
-      },
-      {
-        "nif": "501984046",
-        "name": "IMPRESA PUBLISHING, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5115,
-            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
+            "holderId": 5169,
+            "name": "Mariana Rodrigues Mortágua"
           },
           {
             "holderId": 5233,
             "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 5334,
-            "name": "Isabel de Lima Mayer Alves Moreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2000
+        ]
       },
       {
-        "nif": "500726477",
-        "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
-        "tier": "B",
-        "politicians": [
+        "nif": "507857542",
+        "holders": [
           {
-            "holderId": 12762,
-            "name": "Ana Teresa Vicente Custódio de Sá"
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1206.63
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8284,
   "name": "Carla Sofia Silva Sequeira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8284/declaracoes",
@@ -28,30 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "215558014",
-      "displayName": "carla sequeira unipessoal Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 9741,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 1000000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 9729,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 1000000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "510203299",
       "displayName": "associação de prtodutores de figos da india POrtugueses",
       "links": [
@@ -73,6 +49,28 @@
         }
       ],
       "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "215558014",
+      "displayName": "carla sequeira unipessoal Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 9741,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 9729,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
       "exposure": null
     },
     {
@@ -125,10 +123,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

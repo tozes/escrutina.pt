@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5878,
   "name": "Francisco Manuel de Freitas Gomes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5878/declaracoes",
@@ -123,73 +123,35 @@
       "tier": "C",
       "exposure": {
         "contractCount": 11,
-        "totalValueEUR": 609560.15,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 497493.75,
-        "distinctBuyers": 8,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            395000
+            1
           ],
           [
             2018,
-            1,
-            18093.75
+            1
           ],
           [
             2020,
-            2,
-            34800
+            2
           ],
           [
             2023,
-            4,
-            109658.2
+            4
           ],
           [
             2024,
-            2,
-            4508.2
+            2
           ],
           [
             2026,
-            1,
-            47500
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "195563867",
-      "displayName": "Secretaria Regional do Ambiente",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 15006,
-          "ongoing": false,
-          "declaredRole": "Técnico Superior",
-          "declaredStartDate": "2020-01-01T14:58:00Z",
-          "declaredEndDate": "2023-09-30T14:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4301,
-          "ongoing": false,
-          "declaredRole": "Técnico Superior",
-          "declaredStartDate": "2020-01-01T14:58:00Z",
-          "declaredEndDate": "2023-09-30T14:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -269,12 +231,36 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "195563867",
+      "displayName": "Secretaria Regional do Ambiente",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15006,
+          "ongoing": false,
+          "declaredRole": "Técnico Superior",
+          "declaredStartDate": "2020-01-01T14:58:00Z",
+          "declaredEndDate": "2023-09-30T14:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4301,
+          "ongoing": false,
+          "declaredRole": "Técnico Superior",
+          "declaredStartDate": "2020-01-01T14:58:00Z",
+          "declaredEndDate": "2023-09-30T14:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 609560.15
+    "companiesWithContracts": 1
   }
 }

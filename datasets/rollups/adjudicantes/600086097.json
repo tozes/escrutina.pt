@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600086097",
   "name": "Agrupamento de Escolas Pinheiro e Rosa",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 2107505.52
       },
@@ -44,16 +38,6 @@
         "nif": "508371309",
         "name": "Leya, S.A",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5915,
-            "name": "José António Ribeiro de Carvalho"
-          },
-          {
-            "holderId": 6791,
-            "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 37346.13
       },
@@ -61,7 +45,14 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 14520
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -90,9 +81,29 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14520
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508371309",
+        "holders": [
+          {
+            "holderId": 5915,
+            "name": "José António Ribeiro de Carvalho"
+          },
+          {
+            "holderId": 6791,
+            "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
+          }
+        ]
       }
     ]
   }

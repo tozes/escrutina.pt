@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505309947",
   "name": "Águas do Norte Alentejano, SA",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "505103800",
         "name": "GINTEGRAL - GESTÃO AMBIENTAL, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1080,
-            "name": "Silvia Andreia Gomes da Costa"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 249625.51
       },
@@ -49,7 +43,35 @@
         "nif": "502883308",
         "name": "Cesab - Centro de Serviços do Ambiente",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 128268.8
+      },
+      {
+        "nif": "503195758",
+        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 68900.43
+      },
+      {
+        "nif": "503899550",
+        "name": "Senpapor - Construções e Obras Públicas, Lda.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 29608.89
+      },
+      {
+        "nif": "505255090",
+        "name": "VALNOR - Valorização e Tratamento de Resíduos Sólidos, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 17635
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502883308",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -66,41 +88,38 @@
             "holderId": 4122,
             "name": "Marco Filipe Pessoa de Almeida"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 128268.8
+        ]
       },
       {
         "nif": "503195758",
-        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4669,
             "name": "André Miguel Ferreira Ribeiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 68900.43
+        ]
       },
       {
         "nif": "503899550",
-        "name": "Senpapor - Construções e Obras Públicas, Lda.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1113,
             "name": "Bruno José Marchão Calha"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 29608.89
+        ]
+      },
+      {
+        "nif": "505103800",
+        "holders": [
+          {
+            "holderId": 1080,
+            "name": "Silvia Andreia Gomes da Costa"
+          }
+        ]
       },
       {
         "nif": "505255090",
-        "name": "VALNOR - Valorização e Tratamento de Resíduos Sólidos, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2516,
             "name": "Vasco António Mendonça Sequeira Estrela"
@@ -109,9 +128,7 @@
             "holderId": 3141,
             "name": "Manuel Joaquim Silva Valério"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17635
+        ]
       }
     ]
   }

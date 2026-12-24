@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6592,
   "name": "Jorge Manuel da Mata Pires",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6592/declaracoes",
@@ -103,39 +103,28 @@
       "tier": "B",
       "exposure": {
         "contractCount": 16,
-        "totalValueEUR": 657862,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 127710,
-        "distinctBuyers": 4,
         "firstYear": 2014,
         "lastYear": 2022,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 139330,
         "byYear": [
           [
             2014,
-            8,
-            398952
+            8
           ],
           [
             2016,
-            1,
-            21100
+            1
           ],
           [
             2017,
-            3,
-            98480
+            3
           ],
           [
             2018,
-            3,
-            131200
+            3
           ],
           [
             2022,
-            1,
-            8130
+            1
           ]
         ]
       }
@@ -189,49 +178,23 @@
       "tier": "B",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 361059,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 361059,
-        "distinctBuyers": 3,
         "firstYear": 2012,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            69000
+            1
           ],
           [
             2013,
-            2,
-            111228
+            2
           ],
           [
             2014,
-            3,
-            180831
+            3
           ]
         ]
       }
-    },
-    {
-      "nif": "502227842",
-      "displayName": "EHATB - Empreendimentos Hidroelétricos do Alto Tâmega",
-      "canonicalName": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11695,
-          "ongoing": true,
-          "declaredRole": "Administrador",
-          "declaredStartDate": "2026-01-01T15:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "502924055",
@@ -253,6 +216,23 @@
           "declaredRole": "Secretário Mesa Assembleia Intermunicipal",
           "declaredStartDate": "2025-01-01T22:58:00Z",
           "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "502227842",
+      "displayName": "EHATB - Empreendimentos Hidroelétricos do Alto Tâmega",
+      "canonicalName": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11695,
+          "ongoing": true,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2026-01-01T15:00:00Z",
+          "declarationYear": 2026
         }
       ],
       "tier": "B",
@@ -291,10 +271,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1018921
+    "companiesWithContracts": 2
   }
 }

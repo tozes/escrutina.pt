@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6534,
   "name": "Miguel Félix Paulo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6534/declaracoes",
@@ -19,36 +19,26 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "207005419",
-      "displayName": "Miguel Paulo - ENI",
+      "nif": "507888308",
+      "displayName": "Alliance, Unip, Lda",
       "links": [
         {
           "kind": "activity",
           "declarationId": 11136,
           "ongoing": true,
           "declaredRole": "Gerente",
-          "declaredStartDate": "2025-02-10T00:00:00Z",
+          "declaredStartDate": "2006-11-08T00:00:00Z",
           "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "501312188",
-      "displayName": "PS Rio Maior",
-      "links": [
+        },
         {
-          "kind": "activity",
+          "kind": "shareholding",
           "declarationId": 11136,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2024-10-11T23:00:00Z",
-          "declaredEndDate": "2026-10-11T23:00:00Z",
+          "ongoing": true,
+          "declaredSharePercent": 1,
           "declarationYear": 2025
         }
       ],
-      "tier": "B",
+      "tier": "A",
       "exposure": null
     },
     {
@@ -68,7 +58,6 @@
           "declarationId": 11136,
           "ongoing": true,
           "declaredSharePercent": 0.6,
-          "declaredSocialValueEUR": 1500000,
           "declarationYear": 2025
         }
       ],
@@ -76,27 +65,19 @@
       "exposure": null
     },
     {
-      "nif": "507888308",
-      "displayName": "Alliance, Unip, Lda",
+      "nif": "207005419",
+      "displayName": "Miguel Paulo - ENI",
       "links": [
         {
           "kind": "activity",
           "declarationId": 11136,
           "ongoing": true,
           "declaredRole": "Gerente",
-          "declaredStartDate": "2006-11-08T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 11136,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
+          "declaredStartDate": "2025-02-10T00:00:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "A",
+      "tier": "B",
       "exposure": null
     },
     {
@@ -116,18 +97,32 @@
           "declarationId": 11136,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 50000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "501312188",
+      "displayName": "PS Rio Maior",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11136,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2024-10-11T23:00:00Z",
+          "declaredEndDate": "2026-10-11T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502280298",
   "name": "NERE - Núcleo Empresarial da Região de Évora - Associação Empresarial",
   "lifetime": {
@@ -41,7 +41,37 @@
         "nif": "510055710",
         "name": "PACT - Parque do Alentejo de Ciência e Tecnologia, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 12300
+      },
+      {
+        "nif": "513074759",
+        "name": "Costa, Calado, Pina & Associados",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 11250
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 2457.84
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "510055710",
+        "holders": [
           {
             "holderId": 2539,
             "name": "Carlos Manuel Rodrigues Pinto de Sá"
@@ -50,35 +80,16 @@
             "holderId": 7585,
             "name": "Luís Ricardo Castilho Reinales"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12300
+        ]
       },
       {
         "nif": "513074759",
-        "name": "Costa, Calado, Pina & Associados",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5246,
             "name": "Sónia Cristina Silva dos Ramos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11250
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 2457.84
+        ]
       }
     ]
   }

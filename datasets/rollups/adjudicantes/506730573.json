@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506730573",
   "name": "Município de Vila do Bispo",
   "lifetime": {
@@ -81,7 +81,114 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 9,
+        "totalValueEUR": 450573.1
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 12,
+        "totalValueEUR": 402421.97
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 8,
+        "totalValueEUR": 227872.16
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 215368.51
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 184932
+      },
+      {
+        "nif": "501214534",
+        "name": "BPI",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 157650
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 119736.27
+      },
+      {
+        "nif": "502877472",
+        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 83897
+      },
+      {
+        "nif": "504844377",
+        "name": "Verticalgarve Reabilitação e Manutenção de Edifícios, Lda",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 71696.54
+      },
+      {
+        "nif": "512106088",
+        "name": "Blue Ocean Medical, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 43200
+      },
+      {
+        "nif": "501201920",
+        "name": "Universidade de Évora",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 27558.88
+      },
+      {
+        "nif": "508371309",
+        "name": "Leya, S.A",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 20652.99
+      },
+      {
+        "nif": "505387271",
+        "name": "Universidade do Algarve",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 18000
+      },
+      {
+        "nif": "504995650",
+        "name": "AREAL - Agência Regional de Energia e Ambiente do Algarve",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 12830
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -114,108 +221,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 450573.1
-      },
-      {
-        "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 1806,
-            "name": "Nuno Miguel Martins Rondão Moita da Costa"
-          },
-          {
-            "holderId": 5498,
-            "name": "Paulo Martins de Almeida"
-          }
-        ],
-        "contractCount": 12,
-        "totalValueEUR": 402421.97
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 227872.16
-      },
-      {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 215368.51
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 184932
-      },
-      {
-        "nif": "501214534",
-        "name": "BPI",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5206,
-            "name": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
-          },
-          {
-            "holderId": 8238,
-            "name": "Bárbara Miranda Dinis Costa Pinto"
-          },
-          {
-            "holderId": 9072,
-            "name": "Cristina Maria Nunes da Veiga Casalinho"
-          },
-          {
-            "holderId": 9790,
-            "name": "Octávio Manuel Matias Correia"
-          },
-          {
-            "holderId": 10699,
-            "name": "Mónica Cristina Lopes Piedade"
-          },
-          {
-            "holderId": 12334,
-            "name": "Francisco Maria Rosa Fialho Camacho"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 157650
+        ]
       },
       {
         "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -228,54 +238,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 119736.27
-      },
-      {
-        "nif": "502877472",
-        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 83897
-      },
-      {
-        "nif": "504844377",
-        "name": "Verticalgarve Reabilitação e Manutenção de Edifícios, Lda",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 525,
-            "name": "Francisco José Pargana da Glória Quitéria"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 71696.54
-      },
-      {
-        "nif": "512106088",
-        "name": "Blue Ocean Medical, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8878,
-            "name": "Luís Mendes Cabral"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 43200
+        ]
       },
       {
         "nif": "501201920",
-        "name": "Universidade de Évora",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2115,
             "name": "António João Coelho de Sousa"
@@ -304,32 +271,106 @@
             "holderId": 12416,
             "name": "Tiago Fernandes Teotónio Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 27558.88
+        ]
       },
       {
-        "nif": "508371309",
-        "name": "Leya, S.A",
-        "tier": "C",
-        "politicians": [
+        "nif": "501214534",
+        "holders": [
           {
-            "holderId": 5915,
-            "name": "José António Ribeiro de Carvalho"
+            "holderId": 5206,
+            "name": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
           },
           {
-            "holderId": 6791,
-            "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
+            "holderId": 8238,
+            "name": "Bárbara Miranda Dinis Costa Pinto"
+          },
+          {
+            "holderId": 9072,
+            "name": "Cristina Maria Nunes da Veiga Casalinho"
+          },
+          {
+            "holderId": 9790,
+            "name": "Octávio Manuel Matias Correia"
+          },
+          {
+            "holderId": 10699,
+            "name": "Mónica Cristina Lopes Piedade"
+          },
+          {
+            "holderId": 12334,
+            "name": "Francisco Maria Rosa Fialho Camacho"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 20652.99
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
+          {
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 1806,
+            "name": "Nuno Miguel Martins Rondão Moita da Costa"
+          },
+          {
+            "holderId": 5498,
+            "name": "Paulo Martins de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504844377",
+        "holders": [
+          {
+            "holderId": 525,
+            "name": "Francisco José Pargana da Glória Quitéria"
+          }
+        ]
+      },
+      {
+        "nif": "504995650",
+        "holders": [
+          {
+            "holderId": 6519,
+            "name": "José Pedro Henrique Cardoso"
+          },
+          {
+            "holderId": 10311,
+            "name": "Paulo Viegas Martins"
+          }
+        ]
       },
       {
         "nif": "505387271",
-        "name": "Universidade do Algarve",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 227,
             "name": "José Carlos Capucho Queimado"
@@ -374,26 +415,29 @@
             "holderId": 12336,
             "name": "Joel David Valente Guerreiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18000
+        ]
       },
       {
-        "nif": "504995650",
-        "name": "AREAL - Agência Regional de Energia e Ambiente do Algarve",
-        "tier": "B",
-        "politicians": [
+        "nif": "508371309",
+        "holders": [
           {
-            "holderId": 6519,
-            "name": "José Pedro Henrique Cardoso"
+            "holderId": 5915,
+            "name": "José António Ribeiro de Carvalho"
           },
           {
-            "holderId": 10311,
-            "name": "Paulo Viegas Martins"
+            "holderId": 6791,
+            "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 12830
+        ]
+      },
+      {
+        "nif": "512106088",
+        "holders": [
+          {
+            "holderId": 8878,
+            "name": "Luís Mendes Cabral"
+          }
+        ]
       }
     ]
   }

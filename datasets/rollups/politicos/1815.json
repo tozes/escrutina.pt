@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1815,
   "name": "Carlos Miguel Castanho Espada Teles",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1815/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "504541269",
-      "displayName": "Associação de Municípios Alentejanos para a Gestão Regional",
-      "canonicalName": "AMAGRA - Associação de Municípios Alentejanos para a Gestão Regional do Ambiente",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11737,
-          "ongoing": true,
-          "declaredRole": "Membro Conselho Executivo",
-          "declaredStartDate": "2022-06-09T12:41:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "505204445",
       "displayName": "Ambilital, EIM",
       "links": [
@@ -52,16 +35,16 @@
       "exposure": null
     },
     {
-      "nif": "505693342",
-      "displayName": "Associação de Municípios para a Gestão da Água Pública",
+      "nif": "504541269",
+      "displayName": "Associação de Municípios Alentejanos para a Gestão Regional",
+      "canonicalName": "AMAGRA - Associação de Municípios Alentejanos para a Gestão Regional do Ambiente",
       "links": [
         {
           "kind": "activity",
           "declarationId": 11737,
-          "ongoing": false,
+          "ongoing": true,
           "declaredRole": "Membro Conselho Executivo",
-          "declaredStartDate": "2021-12-07T13:38:00Z",
-          "declaredEndDate": "2022-04-04T12:39:00Z",
+          "declaredStartDate": "2022-06-09T12:41:00Z",
           "declarationYear": 2026
         }
       ],
@@ -87,6 +70,23 @@
       "exposure": null
     },
     {
+      "nif": "505693342",
+      "displayName": "Associação de Municípios para a Gestão da Água Pública",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11737,
+          "ongoing": false,
+          "declaredRole": "Membro Conselho Executivo",
+          "declaredStartDate": "2021-12-07T13:38:00Z",
+          "declaredEndDate": "2022-04-04T12:39:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "600034380",
       "displayName": "Conselho Económico e Social",
       "canonicalName": "Conselho Económico e Social",
@@ -104,10 +104,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

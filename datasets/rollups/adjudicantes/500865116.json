@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500865116",
   "name": "Cerci-Lamas - Cooperativa de Educação e Reabilitação para a Comunidade Inclusiva, CRL",
   "lifetime": {
@@ -31,20 +31,6 @@
         "nif": "507846044",
         "name": "SU Eletricidade, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 841,
-            "name": "Luís Manuel Prata Bernardo"
-          },
-          {
-            "holderId": 1742,
-            "name": "Maria Gracinda Lourenço Marçal"
-          },
-          {
-            "holderId": 5640,
-            "name": "Jorge Manuel de Almeida Campino"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 18400
       },
@@ -52,12 +38,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 6000
       },
@@ -65,20 +45,6 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 6000
       },
@@ -86,12 +52,6 @@
         "nif": "502761024",
         "name": "Lusitaniagás - Companhia de Gás do Centro, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6076,
-            "name": "Eliseu da Costa Neves"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 6000
       },
@@ -99,7 +59,23 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 5000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -132,9 +108,50 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5000
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
+      },
+      {
+        "nif": "502761024",
+        "holders": [
+          {
+            "holderId": 6076,
+            "name": "Eliseu da Costa Neves"
+          }
+        ]
+      },
+      {
+        "nif": "507846044",
+        "holders": [
+          {
+            "holderId": 841,
+            "name": "Luís Manuel Prata Bernardo"
+          },
+          {
+            "holderId": 1742,
+            "name": "Maria Gracinda Lourenço Marçal"
+          },
+          {
+            "holderId": 5640,
+            "name": "Jorge Manuel de Almeida Campino"
+          }
+        ]
       }
     ]
   }

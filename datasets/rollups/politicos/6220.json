@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6220,
   "name": "José Manuel Teixeira Cardoso",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6220/declaracoes",
@@ -18,6 +18,23 @@
   "mostRecentDeclarationId": 7688,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "507284291",
+      "displayName": "Centro Social e Paroquial de Sto Andre de Canidelo",
+      "canonicalName": "Centro Social e Paroquial de Santo André de Canidelo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7688,
+          "ongoing": true,
+          "declaredRole": "Coordenador",
+          "declaredStartDate": "2015-06-01T15:35:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "501931023",
       "displayName": "Lions Clube de Vila Nova de Gaia",
@@ -49,29 +66,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "507284291",
-      "displayName": "Centro Social e Paroquial de Sto Andre de Canidelo",
-      "canonicalName": "Centro Social e Paroquial de Santo André de Canidelo",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7688,
-          "ongoing": true,
-          "declaredRole": "Coordenador",
-          "declaredStartDate": "2015-06-01T15:35:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

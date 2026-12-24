@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501652299",
   "name": "CONFAGRI - Confederação Nacional das Cooperativas Agrícolas e do Crédito Agrícola de Portugal, CCRL",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 281377.76
       },
@@ -64,12 +58,6 @@
         "nif": "500726477",
         "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12762,
-            "name": "Ana Teresa Vicente Custódio de Sá"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 253335.25
       },
@@ -77,12 +65,6 @@
         "nif": "500075115",
         "name": "Cooperativa Agrícola de Bebedouro, CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9203,
-            "name": "José Jacírio Teixeira Veríssimo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 39980
       },
@@ -90,16 +72,6 @@
         "nif": "506907619",
         "name": "Município de Terras de Bouro",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4054,
-            "name": "Jacob Loureiro Alves"
-          },
-          {
-            "holderId": 10425,
-            "name": "Elisabete Maria Campos Gonçalves"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 39980
       },
@@ -107,12 +79,6 @@
         "nif": "500596042",
         "name": "Cooperativa Agrícola da Maia. CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 10941,
-            "name": "Manuel Tavares da Costa Cardoso Gomes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19990
       },
@@ -120,12 +86,6 @@
         "nif": "501073345",
         "name": "COOPERATIVA AGRÍCOLA DOS AGRICULTORES DE VIEIRA DO MINHO CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 10960,
-            "name": "António Afonso Ribeiro Barroso"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19990
       },
@@ -133,7 +93,57 @@
         "nif": "501155740",
         "name": "COOPAÇOS - Cooperativa Agrícola de Valpaços, C. R. L.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19990
+      },
+      {
+        "nif": "503994138",
+        "name": "Companhia Própria",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 14700
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500075115",
+        "holders": [
+          {
+            "holderId": 9203,
+            "name": "José Jacírio Teixeira Veríssimo"
+          }
+        ]
+      },
+      {
+        "nif": "500596042",
+        "holders": [
+          {
+            "holderId": 10941,
+            "name": "Manuel Tavares da Costa Cardoso Gomes"
+          }
+        ]
+      },
+      {
+        "nif": "500726477",
+        "holders": [
+          {
+            "holderId": 12762,
+            "name": "Ana Teresa Vicente Custódio de Sá"
+          }
+        ]
+      },
+      {
+        "nif": "501073345",
+        "holders": [
+          {
+            "holderId": 10960,
+            "name": "António Afonso Ribeiro Barroso"
+          }
+        ]
+      },
+      {
+        "nif": "501155740",
+        "holders": [
           {
             "holderId": 5076,
             "name": "José Manuel Teixeira Vieira"
@@ -142,22 +152,38 @@
             "holderId": 6168,
             "name": "António Joaquim de Medeiros"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19990
+        ]
       },
       {
         "nif": "503994138",
-        "name": "Companhia Própria",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 10355,
             "name": "Maria Gabriela Escobar Rodrigues Marques"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14700
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506907619",
+        "holders": [
+          {
+            "holderId": 4054,
+            "name": "Jacob Loureiro Alves"
+          },
+          {
+            "holderId": 10425,
+            "name": "Elisabete Maria Campos Gonçalves"
+          }
+        ]
       }
     ]
   }

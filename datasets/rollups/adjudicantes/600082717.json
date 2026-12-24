@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600082717",
   "name": "Direção-Geral de Coordenação e Planeamento",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "510342191",
         "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 60200
       },
@@ -84,12 +78,6 @@
         "nif": "502461969",
         "name": "CEGE - Centro de Estudos de Gestão do Instituto Superior de Economia e Gestão",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10892,
-            "name": "Eduardo Polena Pacheco Araújo Costa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 54910
       },
@@ -97,12 +85,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 15477.8
       },
@@ -110,7 +92,73 @@
         "nif": "500792887",
         "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 11488.74
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 7041.39
+      },
+      {
+        "nif": "516480430",
+        "name": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6495
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 6050
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
+          {
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500792887",
+        "holders": [
           {
             "holderId": 7864,
             "name": "Vítor Hugo Miranda Faria"
@@ -123,28 +171,38 @@
             "holderId": 12350,
             "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 11488.74
+        ]
+      },
+      {
+        "nif": "502461969",
+        "holders": [
+          {
+            "holderId": 10892,
+            "name": "Eduardo Polena Pacheco Araújo Costa"
+          }
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 7041.39
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
       },
       {
         "nif": "516480430",
-        "name": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1050,
             "name": "Mário Manuel Leal Monteiro"
@@ -185,42 +243,7 @@
             "holderId": 8260,
             "name": "António Pedro da Fonseca Delicado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6495
-      },
-      {
-        "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
-          },
-          {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
-          },
-          {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
-          },
-          {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 6050
+        ]
       }
     ]
   }

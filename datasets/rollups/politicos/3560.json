@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3560,
   "name": "Marco Paulo Oliveira Ribeiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3560/declaracoes",
@@ -19,19 +19,19 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "507528360",
-      "displayName": "Rinvest - Compra e Venda de Imóveis, Lda",
+      "nif": "513504630",
+      "displayName": "Excentrikexample unip. Lda",
       "links": [
         {
-          "kind": "shareholding",
+          "kind": "activity",
           "declarationId": 8021,
           "ongoing": true,
-          "declaredSharePercent": 0.3,
-          "declaredSocialValueEUR": 1350000,
+          "declaredRole": "Socio gerente",
+          "declaredStartDate": "2016-01-01T00:00:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "A",
+      "tier": "B",
       "exposure": null
     },
     {
@@ -52,26 +52,23 @@
       "exposure": null
     },
     {
-      "nif": "513504630",
-      "displayName": "Excentrikexample unip. Lda",
+      "nif": "507528360",
+      "displayName": "Rinvest - Compra e Venda de Imóveis, Lda",
       "links": [
         {
-          "kind": "activity",
+          "kind": "shareholding",
           "declarationId": 8021,
           "ongoing": true,
-          "declaredRole": "Socio gerente",
-          "declaredStartDate": "2016-01-01T00:00:00Z",
+          "declaredSharePercent": 0.3,
           "declarationYear": 2025
         }
       ],
-      "tier": "B",
+      "tier": "A",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

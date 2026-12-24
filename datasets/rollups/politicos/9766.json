@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9766,
   "name": "Joaquim Augusto Guiomar Lizardo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9766/declaracoes",
@@ -19,6 +19,33 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "510519199",
+      "displayName": "ASSPS-Casa dos Avós",
+      "canonicalName": "Associação de Solidariedade Social de Ponte de Sor, ASSPS",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9613,
+          "ongoing": true,
+          "declaredRole": "Presidente Assembleia",
+          "declaredStartDate": "2023-12-22T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2019,
+        "lastYear": 2019,
+        "byYear": [
+          [
+            2019,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "500923957",
       "displayName": "CRIPS",
       "canonicalName": "CRIPS – Centro de Reabilitação e Inclusão de Ponte de Sor",
@@ -36,62 +63,19 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 65000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2026,
-            1,
-            65000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "510519199",
-      "displayName": "ASSPS-Casa dos Avós",
-      "canonicalName": "Associação de Solidariedade Social de Ponte de Sor, ASSPS",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9613,
-          "ongoing": true,
-          "declaredRole": "Presidente Assembleia",
-          "declaredStartDate": "2023-12-22T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 15741.8,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 15741.8,
-        "distinctBuyers": 1,
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2019,
-            1,
-            15741.8
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 80741.8
+    "companiesWithContracts": 2
   }
 }

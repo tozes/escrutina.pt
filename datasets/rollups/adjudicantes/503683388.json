@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503683388",
   "name": "CEFOSAP - Centro de Formação Sindical e Aperfeiçoamento Profissional",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "503994138",
         "name": "Companhia Própria",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10355,
-            "name": "Maria Gabriela Escobar Rodrigues Marques"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 25120
       },
@@ -54,12 +48,6 @@
         "nif": "502183772",
         "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6766,
-            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 11000
       },
@@ -67,7 +55,28 @@
         "nif": "500122237",
         "name": "Fundação INATEL",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 7622.04
+      },
+      {
+        "nif": "500131210",
+        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5296
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1988.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500122237",
+        "holders": [
           {
             "holderId": 866,
             "name": "Armindo Manuel Costa Vilas Boas"
@@ -80,35 +89,43 @@
             "holderId": 9859,
             "name": "Paulo Alexandre Ribeiro Sabino"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 7622.04
+        ]
       },
       {
         "nif": "500131210",
-        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11161,
             "name": "Gustavo Henrique Ramos de Oliveira Lemos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5296
+        ]
+      },
+      {
+        "nif": "502183772",
+        "holders": [
+          {
+            "holderId": 6766,
+            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
+          }
+        ]
+      },
+      {
+        "nif": "503994138",
+        "holders": [
+          {
+            "holderId": 10355,
+            "name": "Maria Gabriela Escobar Rodrigues Marques"
+          }
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1988.25
+        ]
       }
     ]
   }

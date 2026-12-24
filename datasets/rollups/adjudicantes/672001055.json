@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672001055",
   "name": "SRCTE",
   "lifetime": {
@@ -21,7 +21,30 @@
         "nif": "503794619",
         "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 75000
+      },
+      {
+        "nif": "500197814",
+        "name": "MOTA-ENGIL - ENGENHARIA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 44481.52
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "503794619",
+        "holders": [
           {
             "holderId": 4361,
             "name": "Arlindo Manuel Limede de Oliveira"
@@ -30,22 +53,7 @@
             "holderId": 12333,
             "name": "José Maria de Eça de Queiroz Couceiro da Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 75000
-      },
-      {
-        "nif": "500197814",
-        "name": "MOTA-ENGIL - ENGENHARIA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 44481.52
+        ]
       }
     ]
   }

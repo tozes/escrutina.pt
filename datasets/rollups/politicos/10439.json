@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10439,
   "name": "Maria Susana Oliveira Monteiro Moura",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10439/declaracoes",
@@ -19,6 +19,22 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "518824233",
+      "displayName": "ASSOCIAÇÃO CRIA, INCLUSÃO SOCIAL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12306,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assb Geral",
+          "declaredStartDate": "2025-08-18T09:06:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "501756027",
       "displayName": "Associação de Pais",
       "links": [
@@ -34,28 +50,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "518824233",
-      "displayName": "ASSOCIAÇÃO CRIA, INCLUSÃO SOCIAL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12306,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assb Geral",
-          "declaredStartDate": "2025-08-18T09:06:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

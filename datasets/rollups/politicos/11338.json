@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11338,
   "name": "Dina Teresa Coutinho Rodrigues",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11338/declaracoes",
@@ -36,23 +36,6 @@
       "exposure": null
     },
     {
-      "nif": "505105209",
-      "displayName": "Media Capital Serviços, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14173,
-          "ongoing": false,
-          "declaredRole": "Tecnica Financeira",
-          "declaredStartDate": "2001-12-14T00:00:00Z",
-          "declaredEndDate": "2025-11-30T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "506990621",
       "displayName": "Junta de Freguesia de Samora Correia",
       "canonicalName": "Freguesia de Samora Correia",
@@ -68,12 +51,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "505105209",
+      "displayName": "Media Capital Serviços, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14173,
+          "ongoing": false,
+          "declaredRole": "Tecnica Financeira",
+          "declaredStartDate": "2001-12-14T00:00:00Z",
+          "declaredEndDate": "2025-11-30T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

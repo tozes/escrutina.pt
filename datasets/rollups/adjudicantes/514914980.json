@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "514914980",
   "name": "Associação Laboratório Colaborativo em Transformação Digital - DTX",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "515946150",
         "name": "Deloitte Corporate Finance, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8107,
-            "name": "Miguel Laranjeira Leal de Faria"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 27500
       },
@@ -39,7 +33,21 @@
         "nif": "501810285",
         "name": "El Corte Inglés Grandes Armazéns S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 15931.71
+      },
+      {
+        "nif": "502011378",
+        "name": "Universidade do Minho",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8503.67
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501810285",
+        "holders": [
           {
             "holderId": 5204,
             "name": "Pedro Filipe Mota Delgado Simões Alves"
@@ -48,15 +56,11 @@
             "holderId": 8340,
             "name": "Tânia Alexandra Martins Liberato"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15931.71
+        ]
       },
       {
         "nif": "502011378",
-        "name": "Universidade do Minho",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4431,
             "name": "Luís Miguel dos Santos Ferreira"
@@ -137,9 +141,16 @@
             "holderId": 12394,
             "name": "Alberto de Sousa Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8503.67
+        ]
+      },
+      {
+        "nif": "515946150",
+        "holders": [
+          {
+            "holderId": 8107,
+            "name": "Miguel Laranjeira Leal de Faria"
+          }
+        ]
       }
     ]
   }

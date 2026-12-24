@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672001993",
   "name": "Escola Básica e Secundária da Madalena",
   "lifetime": {
@@ -36,7 +36,21 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 615342.34
+      },
+      {
+        "nif": "506402568",
+        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 53161
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -45,22 +59,16 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 615342.34
+        ]
       },
       {
         "nif": "506402568",
-        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7980,
             "name": "António Aguiar"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 53161
+        ]
       }
     ]
   }

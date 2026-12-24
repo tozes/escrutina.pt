@@ -1,13 +1,15 @@
 ---
 /** List-page table over search-index company tuples. */
-import Badge from "./Badge.astro";
 import IdPill from "./ds/IdPill.astro";
+import LinkKindTag from "./ds/LinkKindTag.astro";
 import Sparkline from "./viz/Sparkline.astro";
 import { getEmpresaRollup } from "../lib/data";
-import { formatCompactEUR, formatCount, tierVariant } from "../lib/ui";
+import { linkLabel } from "../../../src/analysis/lib/person-guard";
+import { isPersonalNif } from "../../../src/analysis/lib/publication";
+import { formatCompactEUR, formatCount } from "../lib/ui";
 
 interface Props {
-  /** [nif, name, corpus supplier EUR, linked politicians, best tier] */
+  /** [nif, name, corpus supplier EUR, holders, link class] */
   rows: [string, string, number, number, string | null][];
   startRank: number;
 }
@@ -30,9 +32,9 @@ function seriesFor(nif: string): [number, number, number][] {
         <th class="num">#</th>
         <th>Empresa</th>
         <th>NIF</th>
-        <th>Vínculo mais forte</th>
+        <th>Tipo de ligação</th>
         <th>Atividade</th>
-        <th class="num">Políticos ligados</th>
+        <th class="num">Titulares</th>
         <th class="num">Valor (fornecedor)</th>
       </tr>
     </thead>
@@ -46,10 +48,10 @@ function seriesFor(nif: string): [number, number, number][] {
               <td>
                 <a class="cell-main" href={`/empresas/${nif}`}>{name}</a>
               </td>
-              <td><IdPill value={nif} href={`/empresas/${nif}`} copy={false} /></td>
+              <td>{isPersonalNif(nif) ? <span class="muted tiny">—</span> : <IdPill value={nif} href={`/empresas/${nif}`} copy={false} />}</td>
               <td>
                 {tier ? (
-                  <Badge variant={tierVariant(tier)} label={`tier ${tier}`} />
+                  <LinkKindTag label={linkLabel(tier)} />
                 ) : (
                   <span class="muted tiny">—</span>
                 )}

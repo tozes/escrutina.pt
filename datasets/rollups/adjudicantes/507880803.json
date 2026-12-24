@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507880803",
   "name": "Escola Superior de Enfermagem da Universidade do Porto",
   "lifetime": {
@@ -81,12 +81,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 15,
         "totalValueEUR": 572808.46
       },
@@ -94,12 +88,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 521182.86
       },
@@ -107,12 +95,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 290000
       },
@@ -120,7 +102,151 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 90288
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 80655
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 73080
+      },
+      {
+        "nif": "501489126",
+        "name": "Domingos da Silva teixeira, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 57819.73
+      },
+      {
+        "nif": "500844321",
+        "name": "BANCO SANTANDER TOTTA, S.A.",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 47000
+      },
+      {
+        "nif": "509821197",
+        "name": "Unidade Local de Saúde de São João, EPE",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 36825
+      },
+      {
+        "nif": "508142156",
+        "name": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 30600
+      },
+      {
+        "nif": "513204016",
+        "name": "Novo Banco SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 30000
+      },
+      {
+        "nif": "501413197",
+        "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19900
+      },
+      {
+        "nif": "508527864",
+        "name": "Health Cluster Portugal - Associação do Pólo de Competitividade da Saúde",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 16760.81
+      },
+      {
+        "nif": "500221103",
+        "name": "Porto Editora, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 14150.95
+      },
+      {
+        "nif": "500960046",
+        "name": "Caixa Geral de Depósitos",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 14000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
+          {
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
+          },
+          {
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500844321",
+        "holders": [
+          {
+            "holderId": 4140,
+            "name": "Bruno Alexandre Ornelas de Freitas"
+          },
+          {
+            "holderId": 9495,
+            "name": "Paulo Jorge Araújo do Vale"
+          },
+          {
+            "holderId": 9639,
+            "name": "Ricardo José Fernandes de Andrade"
+          },
+          {
+            "holderId": 9983,
+            "name": "Nuno Miguel Branco Guerreiro"
+          },
+          {
+            "holderId": 11105,
+            "name": "Amândio José Couteiro da Silva"
+          },
+          {
+            "holderId": 11462,
+            "name": "Gregória Fátima de Sousa Pereira Pita"
+          }
+        ]
+      },
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -153,158 +279,44 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 90288
+        ]
       },
       {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500960046",
+        "holders": [
           {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 80655
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 73080
-      },
-      {
-        "nif": "501489126",
-        "name": "Domingos da Silva teixeira, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5371,
-            "name": "João Diogo da Silva Semedo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 57819.73
-      },
-      {
-        "nif": "500844321",
-        "name": "BANCO SANTANDER TOTTA, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4140,
-            "name": "Bruno Alexandre Ornelas de Freitas"
+            "holderId": 2744,
+            "name": "José Fernando Mendes Martins"
           },
           {
-            "holderId": 9495,
-            "name": "Paulo Jorge Araújo do Vale"
+            "holderId": 4362,
+            "name": "Francisco Ravara Cary"
           },
           {
-            "holderId": 9639,
-            "name": "Ricardo José Fernandes de Andrade"
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
           },
           {
-            "holderId": 9983,
-            "name": "Nuno Miguel Branco Guerreiro"
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
           },
           {
-            "holderId": 11105,
-            "name": "Amândio José Couteiro da Silva"
-          },
-          {
-            "holderId": 11462,
-            "name": "Gregória Fátima de Sousa Pereira Pita"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 47000
-      },
-      {
-        "nif": "509821197",
-        "name": "Unidade Local de Saúde de São João, EPE",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          },
-          {
-            "holderId": 8118,
-            "name": "Maria João Magalhães Pereira Campos"
-          },
-          {
-            "holderId": 12196,
-            "name": "Helder David Ribeiro Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 36825
-      },
-      {
-        "nif": "508142156",
-        "name": "Unidade Local de Saúde de Gaia/Espinho, EPE",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6222,
-            "name": "Graciete Manuela Alves Lourenço"
-          },
-          {
-            "holderId": 11695,
-            "name": "Gustavo Leite Gama"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 30600
-      },
-      {
-        "nif": "513204016",
-        "name": "Novo Banco SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5362,
-            "name": "Marco Paulo Salvado Neves"
+            "holderId": 7060,
+            "name": "Martinho Manuel Casaca Azinheira"
           },
           {
             "holderId": 8224,
             "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
           },
           {
-            "holderId": 9617,
-            "name": "Gina Maria Estrela Domingues"
-          },
-          {
-            "holderId": 10852,
-            "name": "Marco António Domingos Batista"
-          },
-          {
-            "holderId": 11052,
-            "name": "Joaquim António Pinto Neves Cardoso"
-          },
-          {
-            "holderId": 11837,
-            "name": "Jorge Celestino Martins de Jesus"
+            "holderId": 9141,
+            "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 30000
+        ]
       },
       {
         "nif": "501413197",
-        "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -461,76 +473,111 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19900
+        ]
+      },
+      {
+        "nif": "501489126",
+        "holders": [
+          {
+            "holderId": 5371,
+            "name": "João Diogo da Silva Semedo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "508142156",
+        "holders": [
+          {
+            "holderId": 6222,
+            "name": "Graciete Manuela Alves Lourenço"
+          },
+          {
+            "holderId": 11695,
+            "name": "Gustavo Leite Gama"
+          }
+        ]
       },
       {
         "nif": "508527864",
-        "name": "Health Cluster Portugal - Associação do Pólo de Competitividade da Saúde",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1026,
             "name": "Júlio Manuel Ramos Maia de Oliveira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 16760.81
+        ]
       },
       {
-        "nif": "500221103",
-        "name": "Porto Editora, Lda",
-        "tier": "C",
-        "politicians": [
+        "nif": "508569974",
+        "holders": [
           {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
-          },
-          {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14150.95
+        ]
       },
       {
-        "nif": "500960046",
-        "name": "Caixa Geral de Depósitos",
-        "tier": "B",
-        "politicians": [
+        "nif": "509821197",
+        "holders": [
           {
-            "holderId": 2744,
-            "name": "José Fernando Mendes Martins"
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
           },
           {
-            "holderId": 4362,
-            "name": "Francisco Ravara Cary"
+            "holderId": 8118,
+            "name": "Maria João Magalhães Pereira Campos"
           },
           {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
+            "holderId": 12196,
+            "name": "Helder David Ribeiro Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "513204016",
+        "holders": [
           {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          },
-          {
-            "holderId": 7060,
-            "name": "Martinho Manuel Casaca Azinheira"
+            "holderId": 5362,
+            "name": "Marco Paulo Salvado Neves"
           },
           {
             "holderId": 8224,
             "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
           },
           {
-            "holderId": 9141,
-            "name": "Paulo Manuel Maia da Silva"
+            "holderId": 9617,
+            "name": "Gina Maria Estrela Domingues"
+          },
+          {
+            "holderId": 10852,
+            "name": "Marco António Domingos Batista"
+          },
+          {
+            "holderId": 11052,
+            "name": "Joaquim António Pinto Neves Cardoso"
+          },
+          {
+            "holderId": 11837,
+            "name": "Jorge Celestino Martins de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14000
+        ]
       }
     ]
   }

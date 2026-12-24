@@ -2,38 +2,26 @@
 import Base from "../../layouts/Base.astro";
 import PoliticosTable from "../../components/PoliticosTable.astro";
 import { getSearchIndex } from "../../lib/data";
-import { tierRank } from "../../lib/ui";
 
 const PAGE_SIZE = 100;
-// Strongest declared link first, then magnitude — EUR alone puts weak
-// employment links to giant suppliers on top, which misreads as guilt.
-const all = (getSearchIndex()?.p ?? [])
-  .slice()
-  .sort(
-    (a, b) =>
-      tierRank(a[5]) - tierRank(b[5]) ||
-      (b[3] || 0) - (a[3] || 0) ||
-      a[1].localeCompare(b[1], "pt"),
-  );
-const rows = all.slice(0, PAGE_SIZE);
+const all = getSearchIndex().p;
 const totalPages = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
 ---
 
 <Base
-  title="Políticos"
-  description="Todos os titulares de cargos políticos com declarações decodificadas da Entidade para a Transparência, ordenados pela exposição das empresas que declaram."
+  title="Titulares"
+  description="Titulares de cargos políticos com declarações na Entidade para a Transparência, por número de entidades declaradas que têm contratos públicos."
 >
   <p class="eyebrow">Índice · titulares de cargos políticos</p>
-  <h1>Políticos</h1>
+  <h1>Titulares</h1>
   <p class="deck">
     {all.length.toLocaleString("pt-PT")} titulares com declarações na
-    Entidade para a Transparência, ordenados pela força do vínculo declarado
-    (tier A = participação social, B = cargo dirigente, C = emprego ou apoio)
-    e depois pela exposição em contratos públicos. Use a pesquisa para
-    encontrar um titular por nome.
+    Entidade para a Transparência, por número de entidades declaradas que têm
+    contratos públicos como fornecedoras e depois por nome. Use a pesquisa
+    para encontrar um titular.
   </p>
 
-  <PoliticosTable rows={rows} startRank={1} />
+  <PoliticosTable rows={all.slice(0, PAGE_SIZE)} />
 
   {totalPages > 1 && (
     <nav class="table-pager" aria-label="Paginação">

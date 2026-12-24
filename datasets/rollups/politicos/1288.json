@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1288,
   "name": "Albino Pedro Pereira Baganha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1288/declaracoes",
@@ -19,6 +19,38 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "505037700",
+      "displayName": "Cmph - Domussocial - Empresa de Habitação e Manutenção do Mu",
+      "canonicalName": "CMPH - DomusSocial - Empresa de Habitação e Manutenção do Município do Porto, EM",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8593,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho de Administração",
+          "declaredStartDate": "2021-11-15T19:08:00Z",
+          "declaredEndDate": "2025-11-05T19:09:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2012,
+        "lastYear": 2013,
+        "byYear": [
+          [
+            2012,
+            1
+          ],
+          [
+            2013,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "505037238",
       "displayName": "Gestão e Obras do Porto, EM",
       "canonicalName": "Gestão e Obras do Porto, EM",
@@ -36,19 +68,12 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 20000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 20000,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            20000
+            1
           ]
         ]
       }
@@ -71,68 +96,19 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 15000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 15000,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            15000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "505037700",
-      "displayName": "Cmph - Domussocial - Empresa de Habitação e Manutenção do Mu",
-      "canonicalName": "CMPH - DomusSocial - Empresa de Habitação e Manutenção do Município do Porto, EM",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8593,
-          "ongoing": false,
-          "declaredRole": "Presidente do Conselho de Administração",
-          "declaredStartDate": "2021-11-15T19:08:00Z",
-          "declaredEndDate": "2025-11-05T19:09:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 11825.9,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 11825.9,
-        "distinctBuyers": 1,
-        "firstYear": 2012,
-        "lastYear": 2013,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2012,
-            1,
-            6225.9
-          ],
-          [
-            2013,
-            1,
-            5600
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 46825.9
+    "companiesWithContracts": 3
   }
 }

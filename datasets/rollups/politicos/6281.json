@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6281,
   "name": "Andreia Sofia Abrantes Oliveira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6281/declaracoes",
@@ -28,50 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "505335018",
-      "displayName": "Câmara Municapl de Vila Nova de Gaia",
-      "canonicalName": "Município de Vila Nova de Gaia",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14533,
-          "ongoing": true,
-          "declaredRole": "Dirigente intermédia de 2.º Grau (reg. subst.)",
-          "declaredStartDate": "2026-03-09T00:15:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 14,
-        "totalValueEUR": 651147.75,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 679,
-        "distinctBuyers": 2,
-        "firstYear": 2015,
-        "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 647477.45,
-        "byYear": [
-          [
-            2015,
-            1,
-            679
-          ],
-          [
-            2025,
-            9,
-            2560.1
-          ],
-          [
-            2026,
-            4,
-            647908.65
-          ]
-        ]
-      }
-    },
-    {
       "nif": "500802025",
       "displayName": "Ordem dos arquitetos - SRN",
       "canonicalName": "Ordem dos Arquitectos",
@@ -89,73 +45,90 @@
       "tier": "C",
       "exposure": {
         "contractCount": 36,
-        "totalValueEUR": 405967.56,
-        "ajusteDiretoCount": 31,
-        "ajusteDiretoValueEUR": 339347.56,
-        "distinctBuyers": 21,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 14,
-        "duringLinkValueEUR": 169720,
         "byYear": [
           [
             2016,
-            3,
-            29457.56
+            3
           ],
           [
             2017,
-            1,
-            5000
+            1
           ],
           [
             2018,
-            2,
-            13850
+            2
           ],
           [
             2020,
-            1,
-            4000
+            1
           ],
           [
             2021,
-            4,
-            43350
+            4
           ],
           [
             2022,
-            6,
-            76870
+            6
           ],
           [
             2023,
-            2,
-            34920
+            2
           ],
           [
             2024,
-            3,
-            47000
+            3
           ],
           [
             2025,
-            10,
-            107720
+            10
           ],
           [
             2026,
-            4,
-            43800
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "505335018",
+      "displayName": "Câmara Municapl de Vila Nova de Gaia",
+      "canonicalName": "Município de Vila Nova de Gaia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14533,
+          "ongoing": true,
+          "declaredRole": "Dirigente intermédia de 2.º Grau (reg. subst.)",
+          "declaredStartDate": "2026-03-09T00:15:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 14,
+        "firstYear": 2015,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2015,
+            1
+          ],
+          [
+            2025,
+            9
+          ],
+          [
+            2026,
+            4
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1057115.31
+    "companiesWithContracts": 2
   }
 }

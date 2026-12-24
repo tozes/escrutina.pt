@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600012000",
   "name": "Manutenção Militar - Messe Militar",
   "lifetime": {
@@ -26,7 +26,14 @@
         "nif": "500792615",
         "name": "Caixa Econômica Montepio Geral",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 139237.4
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500792615",
+        "holders": [
           {
             "holderId": 1619,
             "name": "Guilherme Manuel Ramalho de Abreu"
@@ -39,9 +46,7 @@
             "holderId": 10536,
             "name": "Francisco Roque Lourenço"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 139237.4
+        ]
       }
     ]
   }

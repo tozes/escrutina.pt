@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4909,
   "name": "Henrique Domingos da Silva Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4909/declaracoes",
@@ -35,59 +35,31 @@
       "tier": "C",
       "exposure": {
         "contractCount": 16,
-        "totalValueEUR": 877508,
-        "ajusteDiretoCount": 14,
-        "ajusteDiretoValueEUR": 616698,
-        "distinctBuyers": 11,
         "firstYear": 2013,
         "lastYear": 2020,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            4,
-            218363
+            4
           ],
           [
             2015,
-            7,
-            313960
+            7
           ],
           [
             2016,
-            3,
-            239920
+            3
           ],
           [
             2017,
-            1,
-            44375
+            1
           ],
           [
             2020,
-            1,
-            60890
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "600082520",
-      "displayName": "GABINETE DE PLANEAMENTO, ESTRATÉGIA, AVALIAÇÃO E RELAÇÕES IN",
-      "canonicalName": "Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7678,
-          "ongoing": true,
-          "declaredRole": "Técnico Superior Especialista em Orçamento e Finanças Públic",
-          "declaredStartDate": "2025-06-04T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600087760",
@@ -105,12 +77,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600082520",
+      "displayName": "GABINETE DE PLANEAMENTO, ESTRATÉGIA, AVALIAÇÃO E RELAÇÕES IN",
+      "canonicalName": "Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7678,
+          "ongoing": true,
+          "declaredRole": "Técnico Superior Especialista em Orçamento e Finanças Públic",
+          "declaredStartDate": "2025-06-04T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 877508
+    "companiesWithContracts": 1
   }
 }

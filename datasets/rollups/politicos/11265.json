@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11265,
   "name": "Teresa Aleixo Almeida Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11265/declaracoes",
@@ -35,69 +35,52 @@
       "tier": "B",
       "exposure": {
         "contractCount": 20,
-        "totalValueEUR": 351224.53,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 148491.56,
-        "distinctBuyers": 6,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 14,
-        "duringLinkValueEUR": 203686.47,
         "byYear": [
           [
             2014,
-            1,
-            18312.52
+            1
           ],
           [
             2015,
-            1,
-            39495
+            1
           ],
           [
             2016,
-            1,
-            64093.82
+            1
           ],
           [
             2018,
-            1,
-            9236.72
+            1
           ],
           [
             2019,
-            1,
-            8200
+            1
           ],
           [
             2021,
-            1,
-            8200
+            1
           ],
           [
             2022,
-            3,
-            22763.5
+            3
           ],
           [
             2023,
-            2,
-            30027.4
+            2
           ],
           [
             2024,
-            2,
-            37000
+            2
           ],
           [
             2025,
-            4,
-            74926.91
+            4
           ],
           [
             2026,
-            3,
-            38968.66
+            3
           ]
         ]
       }
@@ -119,53 +102,12 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 121650,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 121650,
         "byYear": [
           [
             2025,
-            1,
-            121650
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "600086305",
-      "displayName": "Teatro Municipal de Faro, E.M.",
-      "canonicalName": "TEATRO MUNICIPAL DE FARO-SM",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10741,
-          "ongoing": true,
-          "declaredRole": "Vogal do Conselho de Administração",
-          "declaredStartDate": "2021-10-14T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 15000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 15000,
-        "distinctBuyers": 1,
-        "firstYear": 2023,
-        "lastYear": 2023,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 15000,
-        "byYear": [
-          [
-            2023,
-            1,
-            15000
+            1
           ]
         ]
       }
@@ -187,28 +129,46 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 1626.02,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 1626.02,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            1,
-            1626.02
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "600086305",
+      "displayName": "Teatro Municipal de Faro, E.M.",
+      "canonicalName": "TEATRO MUNICIPAL DE FARO-SM",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10741,
+          "ongoing": true,
+          "declaredRole": "Vogal do Conselho de Administração",
+          "declaredStartDate": "2021-10-14T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2023,
+        "lastYear": 2023,
+        "byYear": [
+          [
+            2023,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 4,
-    "totalExposureEUR": 489500.55
+    "companiesWithContracts": 4
   }
 }

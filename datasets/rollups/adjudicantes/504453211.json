@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504453211",
   "name": "CEPROF - Centros Escolares de Ensino Profissional, Lda",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 360686
       },
@@ -89,7 +83,48 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 17,
+        "totalValueEUR": 89642.32
+      },
+      {
+        "nif": "504499777",
+        "name": "Galp Energia, SGPS, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 40000
+      },
+      {
+        "nif": "500221103",
+        "name": "Porto Editora, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10714.24
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 3003.31
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
+          {
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
+          },
+          {
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -122,45 +157,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 17,
-        "totalValueEUR": 89642.32
-      },
-      {
-        "nif": "504499777",
-        "name": "Galp Energia, SGPS, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 11808,
-            "name": "Maria João Borges Carioca Rodrigues"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 40000
-      },
-      {
-        "nif": "500221103",
-        "name": "Porto Editora, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
-          },
-          {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10714.24
+        ]
       },
       {
         "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -173,9 +174,25 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 3003.31
+        ]
+      },
+      {
+        "nif": "504499777",
+        "holders": [
+          {
+            "holderId": 11808,
+            "name": "Maria João Borges Carioca Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

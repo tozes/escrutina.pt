@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511270305",
   "name": "Instituto do Vinho, do Bordado e do Artesanato da Madeira, IP-RAM",
   "lifetime": {
@@ -91,12 +91,6 @@
         "nif": "511000235",
         "name": "Diário de Noticias",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5862,
-            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
-          }
-        ],
         "contractCount": 15,
         "totalValueEUR": 129806.72
       },
@@ -104,12 +98,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 105965.09
       },
@@ -117,20 +105,6 @@
         "nif": "511026340",
         "name": "Horários do Funchal - Transportes Públicos, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 599,
-            "name": "Ricardo Nuno Pestana Abreu"
-          },
-          {
-            "holderId": 1259,
-            "name": "Alejandro Marcelino Gonçalves Gonçalves"
-          },
-          {
-            "holderId": 1263,
-            "name": "Susana Maria Florença Pinto Correia"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 56899.28
       },
@@ -138,16 +112,6 @@
         "nif": "511008740",
         "name": "ITI - Sociedade de Investimento Turístico na Ilha da Madeira, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5724,
-            "name": "Micaela Gomes Camacho"
-          },
-          {
-            "holderId": 7321,
-            "name": "Luís Alberto Castanheira Lopes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 45254.48
       },
@@ -155,12 +119,6 @@
         "nif": "504052241",
         "name": "CH BUSINESS CONSULTING",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5802,
-            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 45200
       },
@@ -168,16 +126,6 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 22400
       },
@@ -185,12 +133,6 @@
         "nif": "501553045",
         "name": "VIVEIROS VITIOESTE DE HORTO POENSE - SOCIEDADE AGRÍCOLA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 816,
-            "name": "Álvaro José Monteiro Benjamim"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 18058
       },
@@ -198,7 +140,21 @@
         "nif": "500792887",
         "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 17285
+      },
+      {
+        "nif": "502265094",
+        "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500792887",
+        "holders": [
           {
             "holderId": 7864,
             "name": "Vítor Hugo Miranda Faria"
@@ -211,22 +167,95 @@
             "holderId": 12350,
             "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 17285
+        ]
+      },
+      {
+        "nif": "501553045",
+        "holders": [
+          {
+            "holderId": 816,
+            "name": "Álvaro José Monteiro Benjamim"
+          }
+        ]
       },
       {
         "nif": "502265094",
-        "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5233,
             "name": "Rui Miguel Marcelino Tavares Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3500
+        ]
+      },
+      {
+        "nif": "504052241",
+        "holders": [
+          {
+            "holderId": 5802,
+            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "511000235",
+        "holders": [
+          {
+            "holderId": 5862,
+            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "511008740",
+        "holders": [
+          {
+            "holderId": 5724,
+            "name": "Micaela Gomes Camacho"
+          },
+          {
+            "holderId": 7321,
+            "name": "Luís Alberto Castanheira Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "511026340",
+        "holders": [
+          {
+            "holderId": 599,
+            "name": "Ricardo Nuno Pestana Abreu"
+          },
+          {
+            "holderId": 1259,
+            "name": "Alejandro Marcelino Gonçalves Gonçalves"
+          },
+          {
+            "holderId": 1263,
+            "name": "Susana Maria Florença Pinto Correia"
+          }
+        ]
       }
     ]
   }

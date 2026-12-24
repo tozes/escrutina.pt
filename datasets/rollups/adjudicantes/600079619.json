@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600079619",
   "name": "Agrupamento de Escolas do Prado",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 14759.43
       },
@@ -54,7 +48,14 @@
         "nif": "502011378",
         "name": "Universidade do Minho",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 8837.4
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502011378",
+        "holders": [
           {
             "holderId": 4431,
             "name": "Luís Miguel dos Santos Ferreira"
@@ -135,9 +136,16 @@
             "holderId": 12394,
             "name": "Alberto de Sousa Martins"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 8837.4
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

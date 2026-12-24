@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672000962",
   "name": "Escola Secundária Antero de Quental",
   "lifetime": {
@@ -61,7 +61,35 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 9,
+        "totalValueEUR": 1200073.43
+      },
+      {
+        "nif": "512047707",
+        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 45441
+      },
+      {
+        "nif": "506402568",
+        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
+        "tier": "B",
+        "contractCount": 6,
+        "totalValueEUR": 9976.3
+      },
+      {
+        "nif": "512005982",
+        "name": "Sodril - Representações Insulares, Lda.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 1402.98
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -70,15 +98,29 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 1200073.43
+        ]
+      },
+      {
+        "nif": "506402568",
+        "holders": [
+          {
+            "holderId": 7980,
+            "name": "António Aguiar"
+          }
+        ]
+      },
+      {
+        "nif": "512005982",
+        "holders": [
+          {
+            "holderId": 3756,
+            "name": "Pedro Filipe Goulart Almeida"
+          }
+        ]
       },
       {
         "nif": "512047707",
-        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -91,35 +133,7 @@
             "holderId": 6965,
             "name": "João Carlos Santos Correia"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 45441
-      },
-      {
-        "nif": "506402568",
-        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7980,
-            "name": "António Aguiar"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 9976.3
-      },
-      {
-        "nif": "512005982",
-        "name": "Sodril - Representações Insulares, Lda.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3756,
-            "name": "Pedro Filipe Goulart Almeida"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 1402.98
+        ]
       }
     ]
   }

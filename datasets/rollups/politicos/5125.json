@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5125,
   "name": "Lina Maria Cardoso Lopes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5125/declaracoes",
@@ -18,80 +18,6 @@
   "mostRecentDeclarationId": 1067,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "501093982",
-      "displayName": "UGT",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 1067,
-          "ongoing": false,
-          "declaredRole": "Membro do secretariado execitivo da UGT",
-          "declaredStartDate": "2013-04-20T23:00:00Z",
-          "declaredEndDate": "2024-05-07T11:06:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 1067,
-          "ongoing": false,
-          "declaredRole": "Presidente da Comissão de Mulheres da UGT",
-          "declaredStartDate": "2013-04-20T23:00:00Z",
-          "declaredEndDate": "2019-04-20T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "501101268",
-      "displayName": "IFSC",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 1067,
-          "ongoing": true,
-          "declaredRole": "Vice Presidente do IFSC",
-          "declaredStartDate": "2020-08-26T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "501218394",
-      "displayName": "JOÃO ALBERTO LOPES & FILHOS, LDA.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 1067,
-          "ongoing": true,
-          "declaredSharePercent": 0.305,
-          "declaredSocialValueEUR": 152133,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "501316523",
-      "displayName": "Sindep",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 1067,
-          "ongoing": true,
-          "declaredRole": "Vice- Secretaria Geral",
-          "declaredStartDate": "2016-10-24T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
     {
       "nif": "600082598",
       "displayName": "CIG",
@@ -127,12 +53,83 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501101268",
+      "displayName": "IFSC",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 1067,
+          "ongoing": true,
+          "declaredRole": "Vice Presidente do IFSC",
+          "declaredStartDate": "2020-08-26T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "501218394",
+      "displayName": "JOÃO ALBERTO LOPES & FILHOS, LDA.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 1067,
+          "ongoing": true,
+          "declaredSharePercent": 0.305,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "501316523",
+      "displayName": "Sindep",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 1067,
+          "ongoing": true,
+          "declaredRole": "Vice- Secretaria Geral",
+          "declaredStartDate": "2016-10-24T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "501093982",
+      "displayName": "UGT",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 1067,
+          "ongoing": false,
+          "declaredRole": "Membro do secretariado execitivo da UGT",
+          "declaredStartDate": "2013-04-20T23:00:00Z",
+          "declaredEndDate": "2024-05-07T11:06:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 1067,
+          "ongoing": false,
+          "declaredRole": "Presidente da Comissão de Mulheres da UGT",
+          "declaredStartDate": "2013-04-20T23:00:00Z",
+          "declaredEndDate": "2019-04-20T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

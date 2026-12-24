@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502246308",
   "name": "Ipatimup-Instituto de Patologia e Imunologia Molecular da Universidade do Porto",
   "lifetime": {
@@ -36,7 +36,74 @@
         "nif": "501559094",
         "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 15915
+      },
+      {
+        "nif": "500247480",
+        "name": "Siemens, S.A.",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 9582.36
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 9550
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
+          {
+            "holderId": 4373,
+            "name": "Nuno Alexandre de Carvalho Martins"
+          },
+          {
+            "holderId": 5218,
+            "name": "Ricardo Manuel Garrido Lino"
+          },
+          {
+            "holderId": 5964,
+            "name": "Patrícia Alexandra da Silva Bento Caixinha"
+          },
+          {
+            "holderId": 6137,
+            "name": "Manuel Domingos Rodrigues Batista"
+          },
+          {
+            "holderId": 7768,
+            "name": "Jean Paulo Gil Barroca"
+          },
+          {
+            "holderId": 8255,
+            "name": "Eduardo José Stock da Cunha"
+          },
+          {
+            "holderId": 10402,
+            "name": "Joaquim Manuel Carvalho e Silva"
+          },
+          {
+            "holderId": 11411,
+            "name": "Sérgio Barbas Afonso"
+          }
+        ]
+      },
+      {
+        "nif": "501559094",
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -157,63 +224,7 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15915
-      },
-      {
-        "nif": "500247480",
-        "name": "Siemens, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 9582.36
-      },
-      {
-        "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4373,
-            "name": "Nuno Alexandre de Carvalho Martins"
-          },
-          {
-            "holderId": 5218,
-            "name": "Ricardo Manuel Garrido Lino"
-          },
-          {
-            "holderId": 5964,
-            "name": "Patrícia Alexandra da Silva Bento Caixinha"
-          },
-          {
-            "holderId": 6137,
-            "name": "Manuel Domingos Rodrigues Batista"
-          },
-          {
-            "holderId": 7768,
-            "name": "Jean Paulo Gil Barroca"
-          },
-          {
-            "holderId": 8255,
-            "name": "Eduardo José Stock da Cunha"
-          },
-          {
-            "holderId": 10402,
-            "name": "Joaquim Manuel Carvalho e Silva"
-          },
-          {
-            "holderId": 11411,
-            "name": "Sérgio Barbas Afonso"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9550
+        ]
       }
     ]
   }

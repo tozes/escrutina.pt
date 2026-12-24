@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "515388211",
   "name": "Agência Espacial Portuguesa",
   "lifetime": {
@@ -31,7 +31,28 @@
         "nif": "503794619",
         "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 115000
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19379.84
+      },
+      {
+        "nif": "518918980",
+        "name": "GovHorizon",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 12800
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503794619",
+        "holders": [
           {
             "holderId": 4361,
             "name": "Arlindo Manuel Limede de Oliveira"
@@ -40,35 +61,25 @@
             "holderId": 12333,
             "name": "José Maria de Eça de Queiroz Couceiro da Costa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 115000
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19379.84
+        ]
       },
       {
         "nif": "518918980",
-        "name": "GovHorizon",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4973,
             "name": "Pedro Luís Ferrão Tavares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12800
+        ]
       }
     ]
   }

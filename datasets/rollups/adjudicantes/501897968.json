@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501897968",
   "name": "Centro Protocolar de Formação Profissional para Jornalistas - CENJOR",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 17189.1
       },
@@ -59,12 +53,6 @@
         "nif": "503935107",
         "name": "LUSA - Agência de Notícias de Portugal S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 11374.2
       },
@@ -72,7 +60,14 @@
         "nif": "503904040",
         "name": "Fundação para a Ciência e a Tecnologia I.P.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6400
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503904040",
+        "holders": [
           {
             "holderId": 1328,
             "name": "Aida Maria Oliveira Carvalho"
@@ -121,9 +116,25 @@
             "holderId": 12508,
             "name": "João Carlos Simões Gonçalves Loureiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6400
+        ]
+      },
+      {
+        "nif": "503935107",
+        "holders": [
+          {
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

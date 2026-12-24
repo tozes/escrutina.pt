@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510762980",
   "name": "Serviços da Ação Social da Universidade de Lisboa",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 1391512.22
       },
@@ -79,12 +73,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 732913.49
       },
@@ -92,12 +80,6 @@
         "nif": "500900469",
         "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 200223.77
       },
@@ -105,12 +87,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 13,
         "totalValueEUR": 130603.42
       },
@@ -118,7 +94,42 @@
         "nif": "500051070",
         "name": "Município de Lisboa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 39244.65
+      },
+      {
+        "nif": "504963783",
+        "name": "TDGI - Tecnologia de Gestão de Imóveis, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7350
+      },
+      {
+        "nif": "501810285",
+        "name": "El Corte Inglés Grandes Armazéns S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 4501.62
+      },
+      {
+        "nif": "500745943",
+        "name": "Município de Oeiras",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 3587.28
+      },
+      {
+        "nif": "500247480",
+        "name": "Siemens, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 198.55
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500051070",
+        "holders": [
           {
             "holderId": 174,
             "name": "Pedro Miguel Tadeu Costa"
@@ -335,45 +346,29 @@
             "holderId": 12476,
             "name": "Gabriela Maria Chico de Cardoso Seara"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 39244.65
+        ]
       },
       {
-        "nif": "504963783",
-        "name": "TDGI - Tecnologia de Gestão de Imóveis, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "500247480",
+        "holders": [
           {
-            "holderId": 6591,
-            "name": "Luís de Melo Mascarenhas Nunes Cardoso"
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7350
+        ]
       },
       {
-        "nif": "501810285",
-        "name": "El Corte Inglés Grandes Armazéns S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 8340,
-            "name": "Tânia Alexandra Martins Liberato"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4501.62
+        ]
       },
       {
         "nif": "500745943",
-        "name": "Município de Oeiras",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 595,
             "name": "Alexandra Nunes Esteves Tavares de Moura"
@@ -434,22 +429,56 @@
             "holderId": 11850,
             "name": "José Carlos Barreira Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3587.28
+        ]
       },
       {
-        "nif": "500247480",
-        "name": "Siemens, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "500900469",
+        "holders": [
           {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 198.55
+        ]
+      },
+      {
+        "nif": "501810285",
+        "holders": [
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 8340,
+            "name": "Tânia Alexandra Martins Liberato"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504963783",
+        "holders": [
+          {
+            "holderId": 6591,
+            "name": "Luís de Melo Mascarenhas Nunes Cardoso"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
       }
     ]
   }

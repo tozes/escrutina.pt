@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "671001132",
   "name": "Escola Básica com Pré Escolar e Creche do Caniçal",
   "lifetime": {
@@ -61,7 +61,28 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 12,
+        "totalValueEUR": 308230.73
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13711.52
+      },
+      {
+        "nif": "511254334",
+        "name": "GestLíder Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 2785.96
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -70,35 +91,25 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 12,
-        "totalValueEUR": 308230.73
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13711.52
+        ]
       },
       {
         "nif": "511254334",
-        "name": "GestLíder Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5432,
             "name": "Maria Cristina Andrade Pedra Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2785.96
+        ]
       }
     ]
   }

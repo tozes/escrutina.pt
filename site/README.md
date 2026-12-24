@@ -25,24 +25,24 @@ over the committed datasets and findings. Live at https://escrutina.pt
 - **No money next to a person**: ds components take a `scope`; `person`, `case`
   and `declaration` only accept the typed fields of
   `../src/analysis/lib/person-guard.ts`.
-- **Signal-first ranking**: lists and feeds order by declared-link tier
-  (A = participação social, B = cargo dirigente, C = emprego/apoio) before
-  EUR, so magnitude never appears without signal strength.
+- **No person's money**: `src/analysis/lib/publication.ts` removes it before the
+  rollups are written, and `ds` components refuse it. Titulares are ordered by
+  declared entities with contracts; amounts stay with organisations.
 
 ## Data contract
 
 `src/lib/data.ts` reads JSON at build time:
 
 - `../datasets/rollups/search-index.json` — build manifest + omnibox index
-  (`p`/`e` tuples with best tier, `a` = duplicate-holder aliases)
+  (version 2: `p`/`e` tuples with link class, `a` = duplicate-holder aliases)
 - `../datasets/rollups/politicos/<holderId>.json` — per-person rollup
   (one per *person*; duplicate EpT titularidades merged, old ids redirect)
 - `../datasets/rollups/empresas/<nif>.json` — company activity profile
 - `../datasets/rollups/stats.json` — corpus stats + homepage feeds
 - `../findings/*.json` — one Finding per file (only `status: "published"`
   render; `SHOW_DRAFTS=1` to preview drafts)
-- `../datasets/politicos/entries/*.json`, `../datasets/parlamento/index.json`,
-  `../datasets/contratos/index.json` — legacy loaders + corpus stats
+- `../datasets/parlamento/index.json`, `../datasets/contratos/index.json` —
+  corpus stats
 
 Paths resolve via `resolve(process.cwd(), "..")`. Astro must be launched
 from this directory. (Don't use `import.meta.url` — Vite bundles `data.ts`
@@ -55,7 +55,7 @@ into `dist/.prerender/chunks/` at build time, breaking relative paths.)
 /findings                      filterable table of published cases
 /findings/<findingId>          one case: editorial narrative + contracts
 /politicos                     ranked directory (+ /politicos/pagina/<n>)
-/politicos/<holderId>          person: declared companies, exposure, tabs
+/politicos/<holderId>          person: overlap chart, declared links and entities, offices
 /empresas                      ranked directory (+ /empresas/pagina/<n>)
 /empresas/<nif>                company: contracts, per-year, linked politicians
 /about                         methodology
@@ -78,6 +78,8 @@ CHROME=/path/to/chrome node site/tests/explorer.mjs
 If entity pages are missing, regenerate the rollups first:
 `cd .. && bun run rollups` (needs the contracts NDJSON from the data
 release for full numbers; rollups are committed, so a plain clone builds).
+`bun run rollups:project` applies the publication rules to the committed files
+without any other data.
 
 ## Deploy
 

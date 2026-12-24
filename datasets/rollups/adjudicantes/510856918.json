@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510856918",
   "name": "Freguesia de Estrela",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "509048382",
         "name": "Ambigold, Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5291,
-            "name": "Carlos Eduardo Vasconcelos Fernandes Ribeiro dos Reis"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 132000
       },
@@ -59,12 +53,6 @@
         "nif": "502900270",
         "name": "Albuquerque Advogados, SP, RL",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9368,
-            "name": "Sara Susana Gomes Marques Guerra"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 118800
       },
@@ -72,7 +60,49 @@
         "nif": "501559094",
         "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 45000
+      },
+      {
+        "nif": "510767753",
+        "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
+        "tier": "A",
+        "contractCount": 4,
+        "totalValueEUR": 43000
+      },
+      {
+        "nif": "501810285",
+        "name": "El Corte Inglés Grandes Armazéns S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 17500
+      },
+      {
+        "nif": "508457467",
+        "name": "Science4You, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 14750
+      },
+      {
+        "nif": "508122996",
+        "name": "FUNDEC - AssociaçãoFormação e Desenvolvimento de Engenharia Civil e Arquitetura",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12500
+      },
+      {
+        "nif": "510852270",
+        "name": "Coopérnico - Cooperativa de Desenvolvimento Sustentável Crl",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501559094",
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -193,28 +223,11 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 45000
-      },
-      {
-        "nif": "510767753",
-        "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 1999,
-            "name": "António Joaquim da Silva Danado"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 43000
+        ]
       },
       {
         "nif": "501810285",
-        "name": "El Corte Inglés Grandes Armazéns S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5204,
             "name": "Pedro Filipe Mota Delgado Simões Alves"
@@ -223,48 +236,61 @@
             "holderId": 8340,
             "name": "Tânia Alexandra Martins Liberato"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 17500
+        ]
       },
       {
-        "nif": "508457467",
-        "name": "Science4You, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "502900270",
+        "holders": [
           {
-            "holderId": 5338,
-            "name": "Ivan da Costa Gonçalves"
+            "holderId": 9368,
+            "name": "Sara Susana Gomes Marques Guerra"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 14750
+        ]
       },
       {
         "nif": "508122996",
-        "name": "FUNDEC - AssociaçãoFormação e Desenvolvimento de Engenharia Civil e Arquitetura",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8299,
             "name": "João Miranda de Sousa Rego"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12500
+        ]
+      },
+      {
+        "nif": "508457467",
+        "holders": [
+          {
+            "holderId": 5338,
+            "name": "Ivan da Costa Gonçalves"
+          }
+        ]
+      },
+      {
+        "nif": "509048382",
+        "holders": [
+          {
+            "holderId": 5291,
+            "name": "Carlos Eduardo Vasconcelos Fernandes Ribeiro dos Reis"
+          }
+        ]
+      },
+      {
+        "nif": "510767753",
+        "holders": [
+          {
+            "holderId": 1999,
+            "name": "António Joaquim da Silva Danado"
+          }
+        ]
       },
       {
         "nif": "510852270",
-        "name": "Coopérnico - Cooperativa de Desenvolvimento Sustentável Crl",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5565,
             "name": "Carla Alexandra Orvalho da Silva Castelo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7000
+        ]
       }
     ]
   }

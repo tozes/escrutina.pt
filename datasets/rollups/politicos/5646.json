@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5646,
   "name": "Pedro Miguel de Azeredo Duarte",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5646/declaracoes",
@@ -82,120 +82,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "502529750",
-      "displayName": "TVI",
-      "canonicalName": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
-      "links": [
-        {
-          "kind": "other_activity",
-          "declarationId": 14733,
-          "ongoing": false,
-          "declaredRole": "Comentário",
-          "declaredStartDate": "2025-06-15T12:47:00Z",
-          "declaredEndDate": "2025-11-01T13:37:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "other_activity",
-          "declarationId": 11802,
-          "ongoing": false,
-          "declaredRole": "Comentário",
-          "declaredStartDate": "2025-06-15T12:47:00Z",
-          "declaredEndDate": "2025-11-01T13:37:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 173,
-        "totalValueEUR": 14947042.69,
-        "ajusteDiretoCount": 147,
-        "ajusteDiretoValueEUR": 4011013.27,
-        "distinctBuyers": 91,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 10,
-        "duringLinkValueEUR": 229902.63,
-        "byYear": [
-          [
-            2012,
-            5,
-            230480.51
-          ],
-          [
-            2013,
-            8,
-            360625.89
-          ],
-          [
-            2014,
-            3,
-            70829.62
-          ],
-          [
-            2015,
-            7,
-            107285.27
-          ],
-          [
-            2016,
-            7,
-            268467.27
-          ],
-          [
-            2017,
-            13,
-            465854.6
-          ],
-          [
-            2018,
-            16,
-            320993.4
-          ],
-          [
-            2019,
-            17,
-            354063.33
-          ],
-          [
-            2020,
-            14,
-            492979.75
-          ],
-          [
-            2021,
-            6,
-            217551.15
-          ],
-          [
-            2022,
-            10,
-            301430.47
-          ],
-          [
-            2023,
-            15,
-            534464.33
-          ],
-          [
-            2024,
-            14,
-            3061783.14
-          ],
-          [
-            2025,
-            19,
-            3578126.06
-          ],
-          [
-            2026,
-            19,
-            4582107.9
-          ]
-        ]
-      }
-    },
-    {
       "nif": "502586745",
       "displayName": "MSFT, Lda - Microsoft",
       "canonicalName": "MSFT, Software para Microcomputadores, Lda.",
@@ -267,84 +153,157 @@
       "tier": "B",
       "exposure": {
         "contractCount": 182,
-        "totalValueEUR": 11298394.35,
-        "ajusteDiretoCount": 167,
-        "ajusteDiretoValueEUR": 10003364.91,
-        "distinctBuyers": 60,
         "firstYear": 2012,
         "lastYear": 2025,
-        "duringLinkCount": 180,
-        "duringLinkValueEUR": 10919342.97,
         "byYear": [
           [
             2012,
-            20,
-            1297821
+            20
           ],
           [
             2013,
-            29,
-            1708197.2
+            29
           ],
           [
             2014,
-            22,
-            1408688.96
+            22
           ],
           [
             2015,
-            22,
-            1735777.08
+            22
           ],
           [
             2016,
-            17,
-            859210.17
+            17
           ],
           [
             2017,
-            10,
-            467741.96
+            10
           ],
           [
             2018,
-            15,
-            1034917.96
+            15
           ],
           [
             2019,
-            13,
-            739586.11
+            13
           ],
           [
             2020,
-            10,
-            367026
+            10
           ],
           [
             2021,
-            12,
-            779599.53
+            12
           ],
           [
             2022,
-            8,
-            391277
+            8
           ],
           [
             2023,
-            2,
-            129500
+            2
           ],
           [
             2024,
-            1,
-            319249.96
+            1
           ],
           [
             2025,
-            1,
-            59801.42
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "502529750",
+      "displayName": "TVI",
+      "canonicalName": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 14733,
+          "ongoing": false,
+          "declaredRole": "Comentário",
+          "declaredStartDate": "2025-06-15T12:47:00Z",
+          "declaredEndDate": "2025-11-01T13:37:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "other_activity",
+          "declarationId": 11802,
+          "ongoing": false,
+          "declaredRole": "Comentário",
+          "declaredStartDate": "2025-06-15T12:47:00Z",
+          "declaredEndDate": "2025-11-01T13:37:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 173,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2012,
+            5
+          ],
+          [
+            2013,
+            8
+          ],
+          [
+            2014,
+            3
+          ],
+          [
+            2015,
+            7
+          ],
+          [
+            2016,
+            7
+          ],
+          [
+            2017,
+            13
+          ],
+          [
+            2018,
+            16
+          ],
+          [
+            2019,
+            17
+          ],
+          [
+            2020,
+            14
+          ],
+          [
+            2021,
+            6
+          ],
+          [
+            2022,
+            10
+          ],
+          [
+            2023,
+            15
+          ],
+          [
+            2024,
+            14
+          ],
+          [
+            2025,
+            19
+          ],
+          [
+            2026,
+            19
           ]
         ]
       }
@@ -376,89 +335,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 166,
-        "totalValueEUR": 4329352.74,
-        "ajusteDiretoCount": 147,
-        "ajusteDiretoValueEUR": 3163770.22,
-        "distinctBuyers": 86,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 95875,
         "byYear": [
           [
             2012,
-            7,
-            96788.18
+            7
           ],
           [
             2013,
-            10,
-            141832.55
+            10
           ],
           [
             2014,
-            10,
-            229774.19
+            10
           ],
           [
             2015,
-            9,
-            183884.8
+            9
           ],
           [
             2016,
-            10,
-            87359.28
+            10
           ],
           [
             2017,
-            13,
-            323919.58
+            13
           ],
           [
             2018,
-            9,
-            127170.98
+            9
           ],
           [
             2019,
-            14,
-            296051.08
+            14
           ],
           [
             2020,
-            14,
-            315675.42
+            14
           ],
           [
             2021,
-            15,
-            431302.5
+            15
           ],
           [
             2022,
-            18,
-            464347.77
+            18
           ],
           [
             2023,
-            6,
-            207050.69
+            6
           ],
           [
             2024,
-            13,
-            481618.13
+            13
           ],
           [
             2025,
-            5,
-            395975
+            5
           ],
           [
             2026,
-            13,
-            546602.59
+            13
           ]
         ]
       }
@@ -488,74 +426,56 @@
       "tier": "B",
       "exposure": {
         "contractCount": 19,
-        "totalValueEUR": 1582319.42,
-        "ajusteDiretoCount": 9,
-        "ajusteDiretoValueEUR": 76400.76,
-        "distinctBuyers": 10,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 1509553.58,
         "byYear": [
           [
             2012,
-            1,
-            45000
+            1
           ],
           [
             2013,
-            1,
-            530.16
+            1
           ],
           [
             2016,
-            1,
-            232.15
+            1
           ],
           [
             2017,
-            2,
-            10409.4
+            2
           ],
           [
             2018,
-            1,
-            262.3
+            1
           ],
           [
             2019,
-            1,
-            466.75
+            1
           ],
           [
             2021,
-            2,
-            1549.72
+            2
           ],
           [
             2022,
-            2,
-            10294.72
+            2
           ],
           [
             2023,
-            1,
-            2190.48
+            1
           ],
           [
             2024,
-            4,
-            1210.16
+            4
           ],
           [
             2025,
-            1,
-            620
+            1
           ],
           [
             2026,
-            2,
-            1509553.58
+            2
           ]
         ]
       }
@@ -641,22 +561,230 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 6500,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6500,
-        "distinctBuyers": 1,
         "firstYear": 2016,
         "lastYear": 2016,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 6500,
         "byYear": [
           [
             2016,
-            1,
-            6500
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "500935165",
+      "displayName": "Câmara de Comércio e Indústria Árabe-Portuguesa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14742,
+          "ongoing": false,
+          "declaredRole": "Membro da Direção",
+          "declaredStartDate": "2023-09-01T15:40:00Z",
+          "declaredEndDate": "2024-04-01T15:40:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14741,
+          "ongoing": false,
+          "declaredRole": "Membro da Direção",
+          "declaredStartDate": "2023-09-01T15:40:00Z",
+          "declaredEndDate": "2024-04-01T15:40:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14733,
+          "ongoing": false,
+          "declaredRole": "Membro da Direção",
+          "declaredStartDate": "2023-09-01T15:40:00Z",
+          "declaredEndDate": "2024-04-01T15:40:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 11802,
+          "ongoing": false,
+          "declaredRole": "Membro da Direção",
+          "declaredStartDate": "2023-09-01T15:40:00Z",
+          "declaredEndDate": "2024-04-01T15:40:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6524,
+          "ongoing": false,
+          "declaredRole": "Membro da Direção",
+          "declaredStartDate": "2023-09-01T15:40:00Z",
+          "declaredEndDate": "2024-04-01T15:40:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4485,
+          "ongoing": false,
+          "declaredRole": "Membro da Direção",
+          "declaredStartDate": "2023-09-01T15:40:00Z",
+          "declaredEndDate": "2024-04-01T15:40:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2987,
+          "ongoing": false,
+          "declaredRole": "Membro da Direção",
+          "declaredStartDate": "2023-09-01T15:40:00Z",
+          "declaredEndDate": "2024-04-01T15:40:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 806,
+          "ongoing": false,
+          "declaredRole": "Membro da Direção",
+          "declaredStartDate": "2023-09-01T15:40:00Z",
+          "declaredEndDate": "2024-04-01T15:40:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "500835934",
+      "displayName": "CIP",
+      "canonicalName": "CIP-CONFEDERAÇAO DA INDUSTRIA PORTUGUESA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14742,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2023-04-01T15:34:00Z",
+          "declaredEndDate": "2024-04-01T15:39:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14741,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2023-04-01T15:34:00Z",
+          "declaredEndDate": "2024-04-01T15:39:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14733,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2023-04-01T15:34:00Z",
+          "declaredEndDate": "2024-04-01T15:39:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 11802,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2023-04-01T15:34:00Z",
+          "declaredEndDate": "2024-04-01T15:39:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6524,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2023-04-01T15:34:00Z",
+          "declaredEndDate": "2024-04-01T15:39:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4485,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2023-04-01T15:34:00Z",
+          "declaredEndDate": "2024-04-01T15:39:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2987,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2023-04-01T15:34:00Z",
+          "declaredEndDate": "2024-04-01T15:39:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 806,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2023-04-01T15:34:00Z",
+          "declaredEndDate": "2024-04-01T15:39:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "600014690",
+      "displayName": "Governo da República",
+      "canonicalName": "Secretaria-Geral da Presidência do Conselho de Ministros",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14742,
+          "ongoing": false,
+          "declaredRole": "Ministro dos Assuntos Parlamentares",
+          "declaredStartDate": "2024-04-02T10:09:00Z",
+          "declaredEndDate": "2025-06-05T10:10:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14741,
+          "ongoing": false,
+          "declaredRole": "Ministro dos Assuntos Parlamentares",
+          "declaredStartDate": "2024-04-02T10:09:00Z",
+          "declaredEndDate": "2025-06-05T10:10:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14733,
+          "ongoing": false,
+          "declaredRole": "Ministro dos Assuntos Parlamentares",
+          "declaredStartDate": "2024-04-02T10:09:00Z",
+          "declaredEndDate": "2025-06-05T10:10:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 11802,
+          "ongoing": false,
+          "declaredRole": "Ministro dos Assuntos Parlamentares",
+          "declaredStartDate": "2024-04-02T10:09:00Z",
+          "declaredEndDate": "2025-06-05T10:10:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6524,
+          "ongoing": false,
+          "declaredRole": "Ministro dos Assuntos Parlamentares",
+          "declaredStartDate": "2024-04-02T10:09:00Z",
+          "declaredEndDate": "2025-06-05T10:10:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "500835012",
@@ -746,167 +874,6 @@
       "exposure": null
     },
     {
-      "nif": "500835934",
-      "displayName": "CIP",
-      "canonicalName": "CIP-CONFEDERAÇAO DA INDUSTRIA PORTUGUESA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14742,
-          "ongoing": false,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2023-04-01T15:34:00Z",
-          "declaredEndDate": "2024-04-01T15:39:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14741,
-          "ongoing": false,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2023-04-01T15:34:00Z",
-          "declaredEndDate": "2024-04-01T15:39:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14733,
-          "ongoing": false,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2023-04-01T15:34:00Z",
-          "declaredEndDate": "2024-04-01T15:39:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 11802,
-          "ongoing": false,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2023-04-01T15:34:00Z",
-          "declaredEndDate": "2024-04-01T15:39:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6524,
-          "ongoing": false,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2023-04-01T15:34:00Z",
-          "declaredEndDate": "2024-04-01T15:39:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4485,
-          "ongoing": false,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2023-04-01T15:34:00Z",
-          "declaredEndDate": "2024-04-01T15:39:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2987,
-          "ongoing": false,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2023-04-01T15:34:00Z",
-          "declaredEndDate": "2024-04-01T15:39:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 806,
-          "ongoing": false,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2023-04-01T15:34:00Z",
-          "declaredEndDate": "2024-04-01T15:39:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "500935165",
-      "displayName": "Câmara de Comércio e Indústria Árabe-Portuguesa",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14742,
-          "ongoing": false,
-          "declaredRole": "Membro da Direção",
-          "declaredStartDate": "2023-09-01T15:40:00Z",
-          "declaredEndDate": "2024-04-01T15:40:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14741,
-          "ongoing": false,
-          "declaredRole": "Membro da Direção",
-          "declaredStartDate": "2023-09-01T15:40:00Z",
-          "declaredEndDate": "2024-04-01T15:40:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14733,
-          "ongoing": false,
-          "declaredRole": "Membro da Direção",
-          "declaredStartDate": "2023-09-01T15:40:00Z",
-          "declaredEndDate": "2024-04-01T15:40:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 11802,
-          "ongoing": false,
-          "declaredRole": "Membro da Direção",
-          "declaredStartDate": "2023-09-01T15:40:00Z",
-          "declaredEndDate": "2024-04-01T15:40:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6524,
-          "ongoing": false,
-          "declaredRole": "Membro da Direção",
-          "declaredStartDate": "2023-09-01T15:40:00Z",
-          "declaredEndDate": "2024-04-01T15:40:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4485,
-          "ongoing": false,
-          "declaredRole": "Membro da Direção",
-          "declaredStartDate": "2023-09-01T15:40:00Z",
-          "declaredEndDate": "2024-04-01T15:40:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2987,
-          "ongoing": false,
-          "declaredRole": "Membro da Direção",
-          "declaredStartDate": "2023-09-01T15:40:00Z",
-          "declaredEndDate": "2024-04-01T15:40:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 806,
-          "ongoing": false,
-          "declaredRole": "Membro da Direção",
-          "declaredStartDate": "2023-09-01T15:40:00Z",
-          "declaredEndDate": "2024-04-01T15:40:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "504669788",
       "displayName": "Universidade Europeia",
       "canonicalName": "ENSILIS - EDUCAÇÃO E FORMAÇÃO UNIPESSOAL LDA",
@@ -986,66 +953,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600014690",
-      "displayName": "Governo da República",
-      "canonicalName": "Secretaria-Geral da Presidência do Conselho de Ministros",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14742,
-          "ongoing": false,
-          "declaredRole": "Ministro dos Assuntos Parlamentares",
-          "declaredStartDate": "2024-04-02T10:09:00Z",
-          "declaredEndDate": "2025-06-05T10:10:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14741,
-          "ongoing": false,
-          "declaredRole": "Ministro dos Assuntos Parlamentares",
-          "declaredStartDate": "2024-04-02T10:09:00Z",
-          "declaredEndDate": "2025-06-05T10:10:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14733,
-          "ongoing": false,
-          "declaredRole": "Ministro dos Assuntos Parlamentares",
-          "declaredStartDate": "2024-04-02T10:09:00Z",
-          "declaredEndDate": "2025-06-05T10:10:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 11802,
-          "ongoing": false,
-          "declaredRole": "Ministro dos Assuntos Parlamentares",
-          "declaredStartDate": "2024-04-02T10:09:00Z",
-          "declaredEndDate": "2025-06-05T10:10:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6524,
-          "ongoing": false,
-          "declaredRole": "Ministro dos Assuntos Parlamentares",
-          "declaredStartDate": "2024-04-02T10:09:00Z",
-          "declaredEndDate": "2025-06-05T10:10:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 10,
-    "companiesWithContracts": 5,
-    "totalExposureEUR": 32163609.2
+    "companiesWithContracts": 5
   }
 }

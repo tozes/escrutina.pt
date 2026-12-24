@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3165,
   "name": "Cristina de Fátima Silva Calisto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3165/declaracoes",
@@ -28,6 +28,49 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "512061076",
+      "displayName": "Santa Casa da Misericórdia de Lagoa Santo António",
+      "canonicalName": "Santa Casa da Misericórdia de Santo António da Lagoa - Açores",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15089,
+          "ongoing": true,
+          "declaredRole": "Presidente Assembleia Geral",
+          "declaredStartDate": "2020-07-24T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 15075,
+          "ongoing": true,
+          "declaredRole": "Presidente Assembleia Geral",
+          "declaredStartDate": "2020-07-24T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 4,
+        "firstYear": 2015,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2015,
+            1
+          ],
+          [
+            2025,
+            2
+          ],
+          [
+            2026,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "512096481",
       "displayName": "MUSAMI",
       "canonicalName": "MUSAMI - Operações Municipais do Ambiente, EIM, SA",
@@ -54,81 +97,20 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 939315.96,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 86805.96,
-        "distinctBuyers": 2,
         "firstYear": 2021,
         "lastYear": 2024,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 939315.96,
         "byYear": [
           [
             2021,
-            1,
-            45627.94
+            1
           ],
           [
             2022,
-            1,
-            41178.02
+            1
           ],
           [
             2024,
-            1,
-            852510
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "512061076",
-      "displayName": "Santa Casa da Misericórdia de Lagoa Santo António",
-      "canonicalName": "Santa Casa da Misericórdia de Santo António da Lagoa - Açores",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 15089,
-          "ongoing": true,
-          "declaredRole": "Presidente Assembleia Geral",
-          "declaredStartDate": "2020-07-24T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 15075,
-          "ongoing": true,
-          "declaredRole": "Presidente Assembleia Geral",
-          "declaredStartDate": "2020-07-24T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 108158.2,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 108158.2,
-        "distinctBuyers": 2,
-        "firstYear": 2015,
-        "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 93336,
-        "byYear": [
-          [
-            2015,
-            1,
-            14822.2
-          ],
-          [
-            2025,
-            2,
-            39613.5
-          ],
-          [
-            2026,
-            1,
-            53722.5
+            1
           ]
         ]
       }
@@ -158,47 +140,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 1650,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 1650,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            1,
-            1650
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "510133088",
-      "displayName": "NONAGON",
-      "canonicalName": "Nonagon - Parque de Ciência e Tecnologia de S. Miguel",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 15089,
-          "ongoing": true,
-          "declaredRole": "Vogal da Assembleia Geral",
-          "declaredStartDate": "2021-07-22T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 15075,
-          "ongoing": true,
-          "declaredRole": "Vogal da Assembleia Geral",
-          "declaredStartDate": "2021-07-22T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "512042195",
@@ -250,12 +200,35 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "510133088",
+      "displayName": "NONAGON",
+      "canonicalName": "Nonagon - Parque de Ciência e Tecnologia de S. Miguel",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15089,
+          "ongoing": true,
+          "declaredRole": "Vogal da Assembleia Geral",
+          "declaredStartDate": "2021-07-22T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 15075,
+          "ongoing": true,
+          "declaredRole": "Vogal da Assembleia Geral",
+          "declaredStartDate": "2021-07-22T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 1049124.16
+    "companiesWithContracts": 3
   }
 }

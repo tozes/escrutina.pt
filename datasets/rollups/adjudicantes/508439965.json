@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508439965",
   "name": "CooLabora, CRL",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 11359.92
       },
@@ -69,7 +63,21 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 8,
+        "totalValueEUR": 7930.5
+      },
+      {
+        "nif": "502083514",
+        "name": "Universidade da Beira Interior",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 2400
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -90,15 +98,11 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 7930.5
+        ]
       },
       {
         "nif": "502083514",
-        "name": "Universidade da Beira Interior",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1250,
             "name": "Pedro Manuel Figueiredo Neto"
@@ -119,9 +123,16 @@
             "holderId": 7471,
             "name": "Ana Isabel de Jesus Martinho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2400
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600030865",
   "name": "Comissão Nacional de Eleições",
   "lifetime": {
@@ -46,7 +46,135 @@
         "nif": "502529750",
         "name": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 79898.62
+      },
+      {
+        "nif": "500225680",
+        "name": "Rádio e Televisão de Portugal, SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 63419.23
+      },
+      {
+        "nif": "502461969",
+        "name": "CEGE - Centro de Estudos de Gestão do Instituto Superior de Economia e Gestão",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 26500
+      },
+      {
+        "nif": "501940626",
+        "name": "SIC - SOCIEDADE INDEPENDENTE DE COMUNICAÇÃO S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 22645.02
+      },
+      {
+        "nif": "502736208",
+        "name": "Faculdade de Direito da Universidade de Lisboa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7326
+      },
+      {
+        "nif": "511008872",
+        "name": "M&J PESTANA-Sociedade de Turismo da Madeira, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6704.64
+      },
+      {
+        "nif": "502535369",
+        "name": "Global Noticias - Media Group, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5659.2
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500225680",
+        "holders": [
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 5671,
+            "name": "Telmo Augusto Gomes de Noronha Correia"
+          },
+          {
+            "holderId": 5950,
+            "name": "Marisa Isabel dos Santos Matias"
+          },
+          {
+            "holderId": 6714,
+            "name": "Isabel Maria Estrada Carvalhais"
+          },
+          {
+            "holderId": 7292,
+            "name": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
+          },
+          {
+            "holderId": 10086,
+            "name": "André Filipe Serreira Agostinho"
+          },
+          {
+            "holderId": 10348,
+            "name": "Pedro Jorge Ribeiro Teichgräber"
+          },
+          {
+            "holderId": 11465,
+            "name": "Rita Sofia Vieira da Mota"
+          }
+        ]
+      },
+      {
+        "nif": "501940626",
+        "holders": [
+          {
+            "holderId": 5169,
+            "name": "Mariana Rodrigues Mortágua"
+          },
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 5210,
+            "name": "Pedro Nuno de Oliveira Santos"
+          },
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          },
+          {
+            "holderId": 5939,
+            "name": "Maria Cristina Pacheco Rodrigues"
+          },
+          {
+            "holderId": 6868,
+            "name": "Catarina Soares Martins"
+          },
+          {
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
+          }
+        ]
+      },
+      {
+        "nif": "502461969",
+        "holders": [
+          {
+            "holderId": 10892,
+            "name": "Eduardo Polena Pacheco Araújo Costa"
+          }
+        ]
+      },
+      {
+        "nif": "502529750",
+        "holders": [
           {
             "holderId": 1769,
             "name": "Rui de Carvalho de Araújo Moreira"
@@ -107,106 +235,32 @@
             "holderId": 7525,
             "name": "Bernardino José Torrão Soares"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 79898.62
+        ]
       },
       {
-        "nif": "500225680",
-        "name": "Rádio e Televisão de Portugal, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "502535369",
+        "holders": [
           {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
+            "holderId": 5169,
+            "name": "Mariana Rodrigues Mortágua"
           },
           {
             "holderId": 5671,
             "name": "Telmo Augusto Gomes de Noronha Correia"
           },
           {
-            "holderId": 5950,
-            "name": "Marisa Isabel dos Santos Matias"
+            "holderId": 5843,
+            "name": "Bruno Miguel Pedrosa Ventura"
           },
           {
-            "holderId": 6714,
-            "name": "Isabel Maria Estrada Carvalhais"
-          },
-          {
-            "holderId": 7292,
-            "name": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
-          },
-          {
-            "holderId": 10086,
-            "name": "André Filipe Serreira Agostinho"
-          },
-          {
-            "holderId": 10348,
-            "name": "Pedro Jorge Ribeiro Teichgräber"
-          },
-          {
-            "holderId": 11465,
-            "name": "Rita Sofia Vieira da Mota"
+            "holderId": 8809,
+            "name": "António José Martins Seguro"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 63419.23
-      },
-      {
-        "nif": "502461969",
-        "name": "CEGE - Centro de Estudos de Gestão do Instituto Superior de Economia e Gestão",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10892,
-            "name": "Eduardo Polena Pacheco Araújo Costa"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 26500
-      },
-      {
-        "nif": "501940626",
-        "name": "SIC - SOCIEDADE INDEPENDENTE DE COMUNICAÇÃO S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5169,
-            "name": "Mariana Rodrigues Mortágua"
-          },
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 5210,
-            "name": "Pedro Nuno de Oliveira Santos"
-          },
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          },
-          {
-            "holderId": 5939,
-            "name": "Maria Cristina Pacheco Rodrigues"
-          },
-          {
-            "holderId": 6868,
-            "name": "Catarina Soares Martins"
-          },
-          {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 22645.02
+        ]
       },
       {
         "nif": "502736208",
-        "name": "Faculdade de Direito da Universidade de Lisboa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2661,
             "name": "Ricardo Manuel Nogueira Bernardes"
@@ -279,47 +333,16 @@
             "holderId": 12375,
             "name": "Maria Paula Bonifácio Ribeiro de Faria"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7326
+        ]
       },
       {
         "nif": "511008872",
-        "name": "M&J PESTANA-Sociedade de Turismo da Madeira, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7321,
             "name": "Luís Alberto Castanheira Lopes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6704.64
-      },
-      {
-        "nif": "502535369",
-        "name": "Global Noticias - Media Group, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5169,
-            "name": "Mariana Rodrigues Mortágua"
-          },
-          {
-            "holderId": 5671,
-            "name": "Telmo Augusto Gomes de Noronha Correia"
-          },
-          {
-            "holderId": 5843,
-            "name": "Bruno Miguel Pedrosa Ventura"
-          },
-          {
-            "holderId": 8809,
-            "name": "António José Martins Seguro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5659.2
+        ]
       }
     ]
   }

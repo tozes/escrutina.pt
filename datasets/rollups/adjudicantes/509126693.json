@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509126693",
   "name": "Fundação Cidade de Guimarães",
   "lifetime": {
@@ -26,16 +26,6 @@
         "nif": "503190985",
         "name": "A Oficina Centro de Artes e Mesteres Tradicionais de Guimarães, CIPRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8079,
-            "name": "Paulo Rui Lopes Pereira da Silva"
-          },
-          {
-            "holderId": 8108,
-            "name": "João Miguel Castro de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 100000
       },
@@ -43,12 +33,6 @@
         "nif": "502265094",
         "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          }
-        ],
         "contractCount": 16,
         "totalValueEUR": 96094.52
       },
@@ -56,7 +40,114 @@
         "nif": "501984046",
         "name": "IMPRESA PUBLISHING, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 10,
+        "totalValueEUR": 94220
+      },
+      {
+        "nif": "502011378",
+        "name": "Universidade do Minho",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 25000
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 24918.5
+      },
+      {
+        "nif": "503578126",
+        "name": "Associação Musical das Beiras",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 21000
+      },
+      {
+        "nif": "501461108",
+        "name": "Universidade de Aveiro",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 11110
+      },
+      {
+        "nif": "508184258",
+        "name": "iRN - Instituto dos Registos e Notariado",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3750
+      },
+      {
+        "nif": "503024554",
+        "name": "Rádio Noticias, Produções e Publicidade, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3650
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500792887",
+        "holders": [
+          {
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
+          },
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          },
+          {
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
+          }
+        ]
+      },
+      {
+        "nif": "501461108",
+        "holders": [
+          {
+            "holderId": 1316,
+            "name": "Eduardo Elísio Silva Peralta Feio"
+          },
+          {
+            "holderId": 2065,
+            "name": "Paulo José de Ribeiro Moita de Macedo"
+          },
+          {
+            "holderId": 5640,
+            "name": "Jorge Manuel de Almeida Campino"
+          },
+          {
+            "holderId": 6758,
+            "name": "Sónia Maria da Silva Barbosa"
+          },
+          {
+            "holderId": 8029,
+            "name": "Sónia Marina Luiz da Silva Bastos"
+          },
+          {
+            "holderId": 9746,
+            "name": "Luís Manuel Souto de Miranda"
+          },
+          {
+            "holderId": 10136,
+            "name": "Luís Miguel Ferreira Nunes"
+          },
+          {
+            "holderId": 12326,
+            "name": "Mara Guadalupe Freire Martins"
+          },
+          {
+            "holderId": 12328,
+            "name": "Pedro Xavier Freitas de Jesus"
+          }
+        ]
+      },
+      {
+        "nif": "501984046",
+        "holders": [
           {
             "holderId": 5115,
             "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
@@ -69,15 +160,11 @@
             "holderId": 5334,
             "name": "Isabel de Lima Mayer Alves Moreira"
           }
-        ],
-        "contractCount": 10,
-        "totalValueEUR": 94220
+        ]
       },
       {
         "nif": "502011378",
-        "name": "Universidade do Minho",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4431,
             "name": "Luís Miguel dos Santos Ferreira"
@@ -158,119 +245,20 @@
             "holderId": 12394,
             "name": "Alberto de Sousa Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25000
+        ]
       },
       {
-        "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "502265094",
+        "holders": [
           {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          },
-          {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 24918.5
-      },
-      {
-        "nif": "503578126",
-        "name": "Associação Musical das Beiras",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7442,
-            "name": "Anabela Fernandes da Graça"
-          },
-          {
-            "holderId": 8265,
-            "name": "Delfim dos Santos Bismarck Álvares Ferreira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21000
-      },
-      {
-        "nif": "501461108",
-        "name": "Universidade de Aveiro",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1316,
-            "name": "Eduardo Elísio Silva Peralta Feio"
-          },
-          {
-            "holderId": 2065,
-            "name": "Paulo José de Ribeiro Moita de Macedo"
-          },
-          {
-            "holderId": 5640,
-            "name": "Jorge Manuel de Almeida Campino"
-          },
-          {
-            "holderId": 6758,
-            "name": "Sónia Maria da Silva Barbosa"
-          },
-          {
-            "holderId": 8029,
-            "name": "Sónia Marina Luiz da Silva Bastos"
-          },
-          {
-            "holderId": 9746,
-            "name": "Luís Manuel Souto de Miranda"
-          },
-          {
-            "holderId": 10136,
-            "name": "Luís Miguel Ferreira Nunes"
-          },
-          {
-            "holderId": 12326,
-            "name": "Mara Guadalupe Freire Martins"
-          },
-          {
-            "holderId": 12328,
-            "name": "Pedro Xavier Freitas de Jesus"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11110
-      },
-      {
-        "nif": "508184258",
-        "name": "iRN - Instituto dos Registos e Notariado",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5550,
-            "name": "Adolfo Viana Soares dos Reis"
-          },
-          {
-            "holderId": 8535,
-            "name": "Maria da Conceição Gonçalves Ferreira"
-          },
-          {
-            "holderId": 12181,
-            "name": "Carlos Alberto Tavares Salomão"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3750
+        ]
       },
       {
         "nif": "503024554",
-        "name": "Rádio Noticias, Produções e Publicidade, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4979,
             "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
@@ -287,9 +275,50 @@
             "holderId": 5646,
             "name": "Pedro Miguel de Azeredo Duarte"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3650
+        ]
+      },
+      {
+        "nif": "503190985",
+        "holders": [
+          {
+            "holderId": 8079,
+            "name": "Paulo Rui Lopes Pereira da Silva"
+          },
+          {
+            "holderId": 8108,
+            "name": "João Miguel Castro de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "503578126",
+        "holders": [
+          {
+            "holderId": 7442,
+            "name": "Anabela Fernandes da Graça"
+          },
+          {
+            "holderId": 8265,
+            "name": "Delfim dos Santos Bismarck Álvares Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "508184258",
+        "holders": [
+          {
+            "holderId": 5550,
+            "name": "Adolfo Viana Soares dos Reis"
+          },
+          {
+            "holderId": 8535,
+            "name": "Maria da Conceição Gonçalves Ferreira"
+          },
+          {
+            "holderId": 12181,
+            "name": "Carlos Alberto Tavares Salomão"
+          }
+        ]
       }
     ]
   }

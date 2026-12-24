@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5902,
   "name": "João José Rodrigues Tilly",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5902/declaracoes",
@@ -86,7 +86,6 @@
           "kind": "support",
           "declarationId": 14257,
           "ongoing": false,
-          "declaredRole": "525,80€",
           "declaredStartDate": "2025-01-01T00:00:00Z",
           "declaredEndDate": "2025-12-31T00:00:00Z",
           "declarationYear": 2026
@@ -111,95 +110,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 10,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": null,
         "lastYear": null,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2026,
-            1,
-            10
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "515540420",
-      "displayName": "Partido CHEGA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14257,
-          "ongoing": true,
-          "declaredRole": "Membro do Conselho Nacional do partido CHEGA",
-          "declaredStartDate": "2024-01-01T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6845,
-          "ongoing": true,
-          "declaredRole": "Membro do Conselho Nacional do partido CHEGA",
-          "declaredStartDate": "2024-01-01T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2916,
-          "ongoing": true,
-          "declaredRole": "Membro do Conselho Nacional do partido CHEGA",
-          "declaredStartDate": "2024-01-01T00:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2171,
-          "ongoing": true,
-          "declaredRole": "Membro do Conselho Nacional do partido CHEGA",
-          "declaredStartDate": "2024-01-01T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14257,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6845,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2916,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600084388",
@@ -254,12 +173,83 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14257,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6845,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2916,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "515540420",
+      "displayName": "Partido CHEGA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14257,
+          "ongoing": true,
+          "declaredRole": "Membro do Conselho Nacional do partido CHEGA",
+          "declaredStartDate": "2024-01-01T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6845,
+          "ongoing": true,
+          "declaredRole": "Membro do Conselho Nacional do partido CHEGA",
+          "declaredStartDate": "2024-01-01T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2916,
+          "ongoing": true,
+          "declaredRole": "Membro do Conselho Nacional do partido CHEGA",
+          "declaredStartDate": "2024-01-01T00:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2171,
+          "ongoing": true,
+          "declaredRole": "Membro do Conselho Nacional do partido CHEGA",
+          "declaredStartDate": "2024-01-01T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 10
+    "companiesWithContracts": 1
   }
 }

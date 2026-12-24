@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502530863",
   "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 631491.92
       },
@@ -79,7 +73,65 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 391630.87
+      },
+      {
+        "nif": "502095857",
+        "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 353659.3
+      },
+      {
+        "nif": "507857542",
+        "name": "Goldenergy - Comercializadora de Energia SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 135118.97
+      },
+      {
+        "nif": "506532224",
+        "name": "Brand P - Gestão de Marketing, Lda",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 38323.63
+      },
+      {
+        "nif": "501413197",
+        "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 13000
+      },
+      {
+        "nif": "506925579",
+        "name": "EDUGEP - CONCEPÇÃO, DESENVOLVIMENTO E GESTÃO DE PROJECTOS DE NATUREZA EDUCACIONAL, SOCIAL E CULTURAL, LDA.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6982.5
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 22
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -92,54 +144,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 391630.87
-      },
-      {
-        "nif": "502095857",
-        "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11565,
-            "name": "Ricardo Filipe Carvalho de Figueiredo"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 353659.3
-      },
-      {
-        "nif": "507857542",
-        "name": "Goldenergy - Comercializadora de Energia SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 135118.97
-      },
-      {
-        "nif": "506532224",
-        "name": "Brand P - Gestão de Marketing, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11848,
-            "name": "Isabel Margarida Afonso da Silva Baptista"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 38323.63
+        ]
       },
       {
         "nif": "501413197",
-        "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -296,35 +305,52 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13000
+        ]
+      },
+      {
+        "nif": "502095857",
+        "holders": [
+          {
+            "holderId": 11565,
+            "name": "Ricardo Filipe Carvalho de Figueiredo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506532224",
+        "holders": [
+          {
+            "holderId": 11848,
+            "name": "Isabel Margarida Afonso da Silva Baptista"
+          }
+        ]
       },
       {
         "nif": "506925579",
-        "name": "EDUGEP - CONCEPÇÃO, DESENVOLVIMENTO E GESTÃO DE PROJECTOS DE NATUREZA EDUCACIONAL, SOCIAL E CULTURAL, LDA.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1942,
             "name": "Manuel Augusto Peixoto Bandarra"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6982.5
+        ]
       },
       {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "507857542",
+        "holders": [
           {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22
+        ]
       }
     ]
   }

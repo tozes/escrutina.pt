@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600080102",
   "name": "Agrupamento de Escolas de Santa Cruz da Trapa, São Pedro do Sul",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 43068.53
       },
@@ -39,7 +33,23 @@
         "nif": "680033548",
         "name": "Universidade Politécnica de Viseu",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 3600
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "680033548",
+        "holders": [
           {
             "holderId": 5802,
             "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
@@ -68,9 +78,7 @@
             "holderId": 11563,
             "name": "Luís Manuel Fernandes Simões"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3600
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504256360",
   "name": "Amato Lusitano - Associação de Desenvolvimento",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "500095914",
         "name": "Rodonorte Transportes Portugueses, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11045,
-            "name": "José António Barros Monteiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 149575.5
       },
@@ -54,12 +48,6 @@
         "nif": "501547517",
         "name": "Centro Social Paroq. Cebolais de Cima",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11424,
-            "name": "João Nunes Sobreira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 134192
       },
@@ -67,7 +55,32 @@
         "nif": "504152980",
         "name": "Universidade Politécnica de Castelo Branco",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 45625.5
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500095914",
+        "holders": [
+          {
+            "holderId": 11045,
+            "name": "José António Barros Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "501547517",
+        "holders": [
+          {
+            "holderId": 11424,
+            "name": "João Nunes Sobreira"
+          }
+        ]
+      },
+      {
+        "nif": "504152980",
+        "holders": [
           {
             "holderId": 1341,
             "name": "Luís Filipe Reis dos Santos"
@@ -96,9 +109,7 @@
             "holderId": 12491,
             "name": "Daniela Dias José"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 45625.5
+        ]
       }
     ]
   }

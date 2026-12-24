@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "513115234",
   "name": "Douro Generation - Associação de Desenvolvimento",
   "lifetime": {
@@ -26,7 +26,21 @@
         "nif": "502514531",
         "name": "MAIÊUTICA - Cooperativa de Ensino Superior, CRL",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 70000
+      },
+      {
+        "nif": "508774128",
+        "name": "Associação para o Desenvolvimento do Régia-Douro Park",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 45000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502514531",
+        "holders": [
           {
             "holderId": 6113,
             "name": "Márcia Isabel Duarte Passos Resende"
@@ -47,15 +61,11 @@
             "holderId": 11913,
             "name": "Blandina Maria da Silva Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 70000
+        ]
       },
       {
         "nif": "508774128",
-        "name": "Associação para o Desenvolvimento do Régia-Douro Park",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5014,
             "name": "Isabel Cristina Fernandes Rodrigues Ferreira"
@@ -64,9 +74,7 @@
             "holderId": 8213,
             "name": "Alexandre Manuel Mouta Favaios"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 45000
+        ]
       }
     ]
   }

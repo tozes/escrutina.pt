@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5648,
   "name": "Maria Margarida Blasco Martins Augusto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5648/declaracoes",
@@ -37,84 +37,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "502547952",
-      "displayName": "Associação Portuguesa de Apoio à Vítima",
-      "canonicalName": "Associação Portuguesa de Apoio à Vítima",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6696,
-          "ongoing": false,
-          "declaredRole": "Vogal da Direção da APAV",
-          "declaredStartDate": "2024-01-10T00:00:00Z",
-          "declaredEndDate": "2024-03-31T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4270,
-          "ongoing": false,
-          "declaredRole": "Vogal da Direção da APAV",
-          "declaredStartDate": "2024-01-10T00:00:00Z",
-          "declaredEndDate": "2024-03-31T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 832,
-          "ongoing": false,
-          "declaredRole": "Vogal da Direção da APAV",
-          "declaredStartDate": "2024-01-10T00:00:00Z",
-          "declaredEndDate": "2024-03-31T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 9,
-        "totalValueEUR": 252049,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 65389,
-        "distinctBuyers": 7,
-        "firstYear": 2013,
-        "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2013,
-            2,
-            19860
-          ],
-          [
-            2018,
-            1,
-            1150
-          ],
-          [
-            2022,
-            2,
-            30879
-          ],
-          [
-            2023,
-            1,
-            7150
-          ],
-          [
-            2024,
-            1,
-            7500
-          ],
-          [
-            2026,
-            2,
-            185510
-          ]
-        ]
-      }
-    },
-    {
       "nif": "500792968",
       "displayName": "Caixa Geral de Aposentações",
       "canonicalName": "Caixa Geral de Aposentações",
@@ -150,39 +72,94 @@
       "tier": "C",
       "exposure": {
         "contractCount": 10,
-        "totalValueEUR": 224672.97,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 224672.97,
-        "distinctBuyers": 2,
         "firstYear": 2012,
         "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            2,
-            125458
+            2
           ],
           [
             2013,
-            3,
-            66207
+            3
           ],
           [
             2014,
-            3,
-            24298.51
+            3
           ],
           [
             2015,
-            1,
-            5323.89
+            1
           ],
           [
             2018,
-            1,
-            3385.57
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "502547952",
+      "displayName": "Associação Portuguesa de Apoio à Vítima",
+      "canonicalName": "Associação Portuguesa de Apoio à Vítima",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6696,
+          "ongoing": false,
+          "declaredRole": "Vogal da Direção da APAV",
+          "declaredStartDate": "2024-01-10T00:00:00Z",
+          "declaredEndDate": "2024-03-31T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4270,
+          "ongoing": false,
+          "declaredRole": "Vogal da Direção da APAV",
+          "declaredStartDate": "2024-01-10T00:00:00Z",
+          "declaredEndDate": "2024-03-31T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 832,
+          "ongoing": false,
+          "declaredRole": "Vogal da Direção da APAV",
+          "declaredStartDate": "2024-01-10T00:00:00Z",
+          "declaredEndDate": "2024-03-31T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 9,
+        "firstYear": 2013,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2013,
+            2
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2022,
+            2
+          ],
+          [
+            2023,
+            1
+          ],
+          [
+            2024,
+            1
+          ],
+          [
+            2026,
+            2
           ]
         ]
       }
@@ -224,10 +201,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 476721.97
+    "companiesWithContracts": 2
   }
 }

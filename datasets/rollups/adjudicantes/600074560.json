@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600074560",
   "name": "Agrupamento de Escolas Pedro Jacques de Magalhães, Vila Franca de Xira",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "680021892",
         "name": "Serviços Municipalizados de Água e Saneamento de Vila Franca de Xira",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9122,
-            "name": "Marina Estêvão Tiago"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 28584.99
       },
@@ -49,14 +43,28 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 87.56
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 87.56
+        ]
+      },
+      {
+        "nif": "680021892",
+        "holders": [
+          {
+            "holderId": 9122,
+            "name": "Marina Estêvão Tiago"
+          }
+        ]
       }
     ]
   }

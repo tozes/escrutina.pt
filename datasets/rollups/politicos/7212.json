@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7212,
   "name": "Lucinda Manuela de Freitas Dâmaso",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7212/declaracoes",
@@ -27,6 +27,31 @@
   "mostRecentDeclarationId": 14513,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "600034380",
+      "displayName": "CES",
+      "canonicalName": "Conselho Económico e Social",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14513,
+          "ongoing": true,
+          "declaredRole": "conselho economico e social",
+          "declaredStartDate": "2013-09-14T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 3014,
+          "ongoing": true,
+          "declaredRole": "conselho economico e social",
+          "declaredStartDate": "2013-09-14T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
     {
       "nif": "501072195",
       "displayName": "sindicato dos professores da zona norte",
@@ -67,37 +92,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600034380",
-      "displayName": "CES",
-      "canonicalName": "Conselho Económico e Social",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14513,
-          "ongoing": true,
-          "declaredRole": "conselho economico e social",
-          "declaredStartDate": "2013-09-14T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 3014,
-          "ongoing": true,
-          "declaredRole": "conselho economico e social",
-          "declaredStartDate": "2013-09-14T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

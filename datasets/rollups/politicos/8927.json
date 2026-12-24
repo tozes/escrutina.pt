@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8927,
   "name": "António Manuel Andrade Gonçalves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8927/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "511240112",
-      "displayName": "Câmara Municipal de São Vicente",
-      "canonicalName": "Município de São Vicente",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9040,
-          "ongoing": true,
-          "declaredRole": "Vereador em pelouro",
-          "declaredStartDate": "2025-10-25T13:36:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "514970421",
       "displayName": "António Gonçalves Consulting - LDA",
       "links": [
@@ -52,55 +35,6 @@
           "declarationId": 9040,
           "ongoing": true,
           "declaredSharePercent": 0.0002,
-          "declaredSocialValueEUR": 100,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "516811100",
-      "displayName": "Números Acolhedores - LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9040,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2022-05-02T15:04:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "517004445",
-      "displayName": "Notable Perimeter - LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9040,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2022-06-29T15:06:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "517190915",
-      "displayName": "Graciela Lima, Unipessoal, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 9040,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 100000,
           "declarationYear": 2025
         }
       ],
@@ -124,18 +58,79 @@
           "declarationId": 9040,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 27805000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "511240112",
+      "displayName": "Câmara Municipal de São Vicente",
+      "canonicalName": "Município de São Vicente",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9040,
+          "ongoing": true,
+          "declaredRole": "Vereador em pelouro",
+          "declaredStartDate": "2025-10-25T13:36:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "517190915",
+      "displayName": "Graciela Lima, Unipessoal, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 9040,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "517004445",
+      "displayName": "Notable Perimeter - LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9040,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2022-06-29T15:06:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "516811100",
+      "displayName": "Números Acolhedores - LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9040,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2022-05-02T15:04:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506340473",
   "name": "Biocant - Associação de Transferência de Tecnologia",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 105708.68
       },
@@ -49,16 +43,6 @@
         "nif": "504843354",
         "name": "Associação Beira Atlântico Parque",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7624,
-            "name": "Pedro António Vaz Cardoso"
-          },
-          {
-            "holderId": 7703,
-            "name": "Gonçalo Henrique de Aguiar Magalhães"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 10800
       },
@@ -66,12 +50,6 @@
         "nif": "500399670",
         "name": "Quilaban, S.A",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 9458.93
       },
@@ -79,7 +57,30 @@
         "nif": "500745684",
         "name": "Fundação Calouste Gulbenkian",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7420
+      },
+      {
+        "nif": "980420636",
+        "name": "ZURICH",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 5003.82
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500399670",
+        "holders": [
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          }
+        ]
+      },
+      {
+        "nif": "500745684",
+        "holders": [
           {
             "holderId": 1050,
             "name": "Mário Manuel Leal Monteiro"
@@ -124,22 +125,38 @@
             "holderId": 12508,
             "name": "João Carlos Simões Gonçalves Loureiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7420
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504843354",
+        "holders": [
+          {
+            "holderId": 7624,
+            "name": "Pedro António Vaz Cardoso"
+          },
+          {
+            "holderId": 7703,
+            "name": "Gonçalo Henrique de Aguiar Magalhães"
+          }
+        ]
       },
       {
         "nif": "980420636",
-        "name": "ZURICH",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2355,
             "name": "Luís Filipe dos Santos Alberto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 5003.82
+        ]
       }
     ]
   }

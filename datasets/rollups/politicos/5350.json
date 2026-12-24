@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5350,
   "name": "João Fernando Cotrim de Figueiredo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5350/declaracoes",
@@ -46,104 +46,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "503677442",
-      "displayName": "Monte da Pedra Torta Lda.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13055,
-          "ongoing": false,
-          "declaredRole": "Sócio-gerente",
-          "declaredStartDate": "2000-10-26T23:00:00Z",
-          "declaredEndDate": "2021-04-01T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 13055,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 475000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7375,
-          "ongoing": false,
-          "declaredRole": "Sócio-gerente",
-          "declaredStartDate": "2000-10-26T23:00:00Z",
-          "declaredEndDate": "2021-04-01T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 7375,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 475000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 3127,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 475000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 244,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 475000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "510346812",
-      "displayName": "Faber Ventures",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13055,
-          "ongoing": true,
-          "declaredSharePercent": 0.0366,
-          "declaredSocialValueEUR": 15000000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 7375,
-          "ongoing": true,
-          "declaredSharePercent": 0.0366,
-          "declaredSocialValueEUR": 15000000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 3127,
-          "ongoing": true,
-          "declaredSharePercent": 0.0366,
-          "declaredSocialValueEUR": 15000000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 244,
-          "ongoing": true,
-          "declaredSharePercent": 0.0366,
-          "declaredSocialValueEUR": 15000000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "600054128",
       "displayName": "Assembleia da República",
       "canonicalName": "Assembleia da República",
@@ -169,12 +71,100 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "510346812",
+      "displayName": "Faber Ventures",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13055,
+          "ongoing": true,
+          "declaredSharePercent": 0.0366,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 7375,
+          "ongoing": true,
+          "declaredSharePercent": 0.0366,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 3127,
+          "ongoing": true,
+          "declaredSharePercent": 0.0366,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 244,
+          "ongoing": true,
+          "declaredSharePercent": 0.0366,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "503677442",
+      "displayName": "Monte da Pedra Torta Lda.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13055,
+          "ongoing": false,
+          "declaredRole": "Sócio-gerente",
+          "declaredStartDate": "2000-10-26T23:00:00Z",
+          "declaredEndDate": "2021-04-01T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 13055,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7375,
+          "ongoing": false,
+          "declaredRole": "Sócio-gerente",
+          "declaredStartDate": "2000-10-26T23:00:00Z",
+          "declaredEndDate": "2021-04-01T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 7375,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 3127,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 244,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

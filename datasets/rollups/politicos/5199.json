@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5199,
   "name": "Paulo César Rios de Oliveira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5199/declaracoes",
@@ -36,22 +36,31 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 8100,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 8100,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2019,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 8100,
         "byYear": [
           [
             2019,
-            1,
-            8100
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "515649940",
+      "displayName": "Campo Grande – Comunicação e Gestão, Lda.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 1120,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2019-09-18T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "500835934",
@@ -88,39 +97,6 @@
       "exposure": null
     },
     {
-      "nif": "507053940",
-      "displayName": "Fundação Renal Portuguesa",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 1120,
-          "ongoing": false,
-          "declaredRole": "Vogal",
-          "declaredStartDate": "2020-09-30T23:00:00Z",
-          "declaredEndDate": "2024-06-03T11:19:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "515649940",
-      "displayName": "Campo Grande – Comunicação e Gestão, Lda.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 1120,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2019-09-18T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "516614452",
       "displayName": "F.I.B.E. Fórum Internacional Brasil Europa",
       "links": [
@@ -136,12 +112,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "507053940",
+      "displayName": "Fundação Renal Portuguesa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 1120,
+          "ongoing": false,
+          "declaredRole": "Vogal",
+          "declaredStartDate": "2020-09-30T23:00:00Z",
+          "declaredEndDate": "2024-06-03T11:19:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 8100
+    "companiesWithContracts": 1
   }
 }

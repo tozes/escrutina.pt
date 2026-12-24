@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4158,
   "name": "Helga Miranda de Magalhães Lima",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4158/declaracoes",
@@ -82,68 +82,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "515545180",
-      "displayName": "Unidade Local de Saúde de Braga, EPE",
-      "canonicalName": "Unidade Local Saúde de Braga, E.P.E.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13149,
-          "ongoing": false,
-          "declaredRole": "Vogal Executiva",
-          "declaredStartDate": "2024-01-22T16:49:00Z",
-          "declaredEndDate": "2025-03-18T16:50:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13030,
-          "ongoing": true,
-          "declaredRole": "Vogal Executiva",
-          "declaredStartDate": "2024-01-22T15:26:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7127,
-          "ongoing": false,
-          "declaredRole": "Vogal Executiva",
-          "declaredStartDate": "2024-01-22T00:00:00Z",
-          "declaredEndDate": "2025-03-18T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 154763.95,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 147843.95,
-        "distinctBuyers": 3,
-        "firstYear": 2020,
-        "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 6500,
-        "byYear": [
-          [
-            2020,
-            2,
-            147843.95
-          ],
-          [
-            2022,
-            1,
-            420
-          ],
-          [
-            2026,
-            1,
-            6500
-          ]
-        ]
-      }
-    },
-    {
       "nif": "508878462",
       "displayName": "Unidade Local de Saúde Entre o Douro e Vouga E.P.E.",
       "canonicalName": "Unidade Local de Saúde de Entre O Douro e Vouga, E.P.E",
@@ -179,58 +117,96 @@
       "tier": "B",
       "exposure": {
         "contractCount": 17,
-        "totalValueEUR": 36002.46,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 34442.46,
-        "distinctBuyers": 5,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 19981,
         "byYear": [
           [
             2014,
-            1,
-            3778
+            1
           ],
           [
             2015,
-            2,
-            6045.7
+            2
           ],
           [
             2018,
-            1,
-            2835.36
+            1
           ],
           [
             2022,
-            3,
-            360
+            3
           ],
           [
             2023,
-            1,
-            19981
+            1
           ],
           [
             2025,
-            8,
-            1802.4
+            8
           ],
           [
             2026,
-            1,
-            1200
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "515545180",
+      "displayName": "Unidade Local de Saúde de Braga, EPE",
+      "canonicalName": "Unidade Local Saúde de Braga, E.P.E.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13149,
+          "ongoing": false,
+          "declaredRole": "Vogal Executiva",
+          "declaredStartDate": "2024-01-22T16:49:00Z",
+          "declaredEndDate": "2025-03-18T16:50:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13030,
+          "ongoing": true,
+          "declaredRole": "Vogal Executiva",
+          "declaredStartDate": "2024-01-22T15:26:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7127,
+          "ongoing": false,
+          "declaredRole": "Vogal Executiva",
+          "declaredStartDate": "2024-01-22T00:00:00Z",
+          "declaredEndDate": "2025-03-18T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 4,
+        "firstYear": 2020,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2020,
+            2
+          ],
+          [
+            2022,
+            1
+          ],
+          [
+            2026,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 190766.41
+    "companiesWithContracts": 2
   }
 }

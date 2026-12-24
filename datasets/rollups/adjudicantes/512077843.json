@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512077843",
   "name": "Portos dos Açores, SA",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 42988000
       },
@@ -74,12 +68,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 746817.63
       },
@@ -87,20 +75,6 @@
         "nif": "512047707",
         "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          },
-          {
-            "holderId": 4343,
-            "name": "Francisco Manuel Sousa Botelho"
-          },
-          {
-            "holderId": 6965,
-            "name": "João Carlos Santos Correia"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 485237.74
       },
@@ -108,12 +82,6 @@
         "nif": "512103380",
         "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3629,
-            "name": "Miguel Ângelo Couto Bernardo"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 312254
       },
@@ -121,12 +89,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 259558.08
       },
@@ -134,12 +96,6 @@
         "nif": "502503661",
         "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 87500
       },
@@ -147,12 +103,6 @@
         "nif": "504527380",
         "name": "TIS PT - CONSULTORES EM TRANSPORTES, INOVAÇÃO E SISTEMAS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4956,
-            "name": "Frederico André Branco dos Reis Francisco"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 87500
       },
@@ -160,7 +110,37 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 86500
+      },
+      {
+        "nif": "503095303",
+        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 45000
+      },
+      {
+        "nif": "512046468",
+        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 27258
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -173,35 +153,87 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 86500
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
       },
       {
         "nif": "503095303",
-        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5871,
             "name": "Eva Luna Brás Pinho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 45000
+        ]
+      },
+      {
+        "nif": "504527380",
+        "holders": [
+          {
+            "holderId": 4956,
+            "name": "Frederico André Branco dos Reis Francisco"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
       },
       {
         "nif": "512046468",
-        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 27258
+        ]
+      },
+      {
+        "nif": "512047707",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          },
+          {
+            "holderId": 4343,
+            "name": "Francisco Manuel Sousa Botelho"
+          },
+          {
+            "holderId": 6965,
+            "name": "João Carlos Santos Correia"
+          }
+        ]
+      },
+      {
+        "nif": "512103380",
+        "holders": [
+          {
+            "holderId": 3629,
+            "name": "Miguel Ângelo Couto Bernardo"
+          }
+        ]
       }
     ]
   }

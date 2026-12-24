@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500971285",
   "name": "AEBraga - Associação Empresarial de Braga",
   "lifetime": {
@@ -56,7 +56,65 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 62799.48
+      },
+      {
+        "nif": "501082522",
+        "name": "Universidade Católica Portuguesa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 37500
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 31880
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 26619.2
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 25531.28
+      },
+      {
+        "nif": "510571913",
+        "name": "IPDT - Instituto de Planeamento e Desenvolvimento do Turismo",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5600
+      },
+      {
+        "nif": "513447660",
+        "name": "APCP - Associação Portuguesa dos Contratos Públicos",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8.5
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -89,15 +147,28 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 62799.48
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
       },
       {
         "nif": "501082522",
-        "name": "Universidade Católica Portuguesa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -282,82 +353,34 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 37500
-      },
-      {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 31880
-      },
-      {
-        "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 26619.2
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 25531.28
+        ]
       },
       {
         "nif": "510571913",
-        "name": "IPDT - Instituto de Planeamento e Desenvolvimento do Turismo",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4903,
             "name": "Paulo Manuel Roque Águas"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5600
+        ]
       },
       {
         "nif": "513447660",
-        "name": "APCP - Associação Portuguesa dos Contratos Públicos",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8041,
             "name": "Fernando Alberto Pedroso e Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8.5
+        ]
       }
     ]
   }

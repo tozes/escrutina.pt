@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600073270",
   "name": "Direção-Geral do Emprego e das Relações de Trabalho",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 45200.08
       },
@@ -89,12 +83,6 @@
         "nif": "510342191",
         "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 43800
       },
@@ -102,12 +90,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 28095.76
       },
@@ -115,7 +97,49 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 25967.72
+      },
+      {
+        "nif": "502736208",
+        "name": "Faculdade de Direito da Universidade de Lisboa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19000
+      },
+      {
+        "nif": "504992392",
+        "name": "Instituto de Direito do Trabalho",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 17500
+      },
+      {
+        "nif": "501903623",
+        "name": "Citeforma-C.Form.P.T.E.C.Serviços",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 16560
+      },
+      {
+        "nif": "501510184",
+        "name": "ISCTE - Instituto Universitário de Lisboa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 11800
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 923.99
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -140,122 +164,37 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 25967.72
+        ]
       },
       {
-        "nif": "502736208",
-        "name": "Faculdade de Direito da Universidade de Lisboa",
-        "tier": "B",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 2661,
-            "name": "Ricardo Manuel Nogueira Bernardes"
-          },
-          {
-            "holderId": 4165,
-            "name": "Julieta Dias Ribeiro do Carmo Ribeiro"
-          },
-          {
-            "holderId": 4955,
-            "name": "Tiago Barreto Caldeira Antunes"
-          },
-          {
-            "holderId": 5115,
-            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
-          },
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 5452,
-            "name": "António Egrejas Leitão Amaro"
-          },
-          {
-            "holderId": 5632,
-            "name": "Maria do Rosário Valente Rebelo Pinto Palma Ramalho"
-          },
-          {
-            "holderId": 5765,
-            "name": "Maria Teresa da Silva Morais"
-          },
-          {
-            "holderId": 6739,
-            "name": "Manuel Pedro Cunha da Silva Pereira"
-          },
-          {
-            "holderId": 6972,
-            "name": "Lourenço Caldeira Ferreira"
-          },
-          {
-            "holderId": 6977,
-            "name": "Ricardo João da Silva Marcos"
-          },
-          {
-            "holderId": 7202,
-            "name": "Susana Antas Fernandes Videira Branco"
-          },
-          {
-            "holderId": 7230,
-            "name": "Paula Cristina de Oliveira Braz Ribeiro Machado Xavier"
-          },
-          {
-            "holderId": 7770,
-            "name": "Raquel Alexandra de Jesus Gil Martins Brízida Castro"
-          },
-          {
-            "holderId": 7983,
-            "name": "João Pedro Oliveira de Miranda"
-          },
-          {
-            "holderId": 8290,
-            "name": "Joaquim Pedro Formigal Cardoso da Costa"
-          },
-          {
-            "holderId": 12302,
-            "name": "Marco Alexandre da Silva Capitão Costa Ferreira"
-          },
-          {
-            "holderId": 12375,
-            "name": "Maria Paula Bonifácio Ribeiro de Faria"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19000
+        ]
       },
       {
-        "nif": "504992392",
-        "name": "Instituto de Direito do Trabalho",
-        "tier": "C",
-        "politicians": [
+        "nif": "500792887",
+        "holders": [
           {
-            "holderId": 4890,
-            "name": "Teresa Maria da Silva Fernandes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17500
-      },
-      {
-        "nif": "501903623",
-        "name": "Citeforma-C.Form.P.T.E.C.Serviços",
-        "tier": "C",
-        "politicians": [
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
+          },
           {
-            "holderId": 7962,
-            "name": "Pedro Manuel Martins dos Santos"
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          },
+          {
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16560
+        ]
       },
       {
         "nif": "501510184",
-        "name": "ISCTE - Instituto Universitário de Lisboa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2154,
             "name": "Rui Pedro Soares Ferreira"
@@ -340,30 +279,120 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11800
+        ]
       },
       {
-        "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "501903623",
+        "holders": [
           {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          },
-          {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
+            "holderId": 7962,
+            "name": "Pedro Manuel Martins dos Santos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 923.99
+        ]
+      },
+      {
+        "nif": "502736208",
+        "holders": [
+          {
+            "holderId": 2661,
+            "name": "Ricardo Manuel Nogueira Bernardes"
+          },
+          {
+            "holderId": 4165,
+            "name": "Julieta Dias Ribeiro do Carmo Ribeiro"
+          },
+          {
+            "holderId": 4955,
+            "name": "Tiago Barreto Caldeira Antunes"
+          },
+          {
+            "holderId": 5115,
+            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
+          },
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 5452,
+            "name": "António Egrejas Leitão Amaro"
+          },
+          {
+            "holderId": 5632,
+            "name": "Maria do Rosário Valente Rebelo Pinto Palma Ramalho"
+          },
+          {
+            "holderId": 5765,
+            "name": "Maria Teresa da Silva Morais"
+          },
+          {
+            "holderId": 6739,
+            "name": "Manuel Pedro Cunha da Silva Pereira"
+          },
+          {
+            "holderId": 6972,
+            "name": "Lourenço Caldeira Ferreira"
+          },
+          {
+            "holderId": 6977,
+            "name": "Ricardo João da Silva Marcos"
+          },
+          {
+            "holderId": 7202,
+            "name": "Susana Antas Fernandes Videira Branco"
+          },
+          {
+            "holderId": 7230,
+            "name": "Paula Cristina de Oliveira Braz Ribeiro Machado Xavier"
+          },
+          {
+            "holderId": 7770,
+            "name": "Raquel Alexandra de Jesus Gil Martins Brízida Castro"
+          },
+          {
+            "holderId": 7983,
+            "name": "João Pedro Oliveira de Miranda"
+          },
+          {
+            "holderId": 8290,
+            "name": "Joaquim Pedro Formigal Cardoso da Costa"
+          },
+          {
+            "holderId": 12302,
+            "name": "Marco Alexandre da Silva Capitão Costa Ferreira"
+          },
+          {
+            "holderId": 12375,
+            "name": "Maria Paula Bonifácio Ribeiro de Faria"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504992392",
+        "holders": [
+          {
+            "holderId": 4890,
+            "name": "Teresa Maria da Silva Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
       }
     ]
   }

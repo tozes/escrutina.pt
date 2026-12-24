@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504755412",
   "name": "Escola Profissional de Viticultura e Enologia da Beira Litoral",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "502379707",
         "name": "SOSEL - CORRETORES DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 46022.55
       },
@@ -39,14 +33,28 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502379707",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
       }
     ]
   }

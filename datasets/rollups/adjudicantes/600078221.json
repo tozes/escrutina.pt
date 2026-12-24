@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600078221",
   "name": "Agrupamento de Escolas de Montelongo, Fafe",
   "lifetime": {
@@ -51,7 +51,21 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 84672.23
+      },
+      {
+        "nif": "502141999",
+        "name": "Domingos Teixeira & Ca, Lda",
+        "tier": "A",
+        "contractCount": 4,
+        "totalValueEUR": 57521.58
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -80,15 +94,11 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 84672.23
+        ]
       },
       {
         "nif": "502141999",
-        "name": "Domingos Teixeira & Ca, Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2859,
             "name": "Inácio Manuel da Mota Oliveira"
@@ -101,9 +111,7 @@
             "holderId": 11215,
             "name": "Miguel Fernando Cunha Teixeira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 57521.58
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10945,
   "name": "Gabriel Marques Quitério",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10945/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "204621852",
-      "displayName": "Profissional liberal",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10492,
-          "ongoing": true,
-          "declaredRole": "Advogado",
-          "declaredStartDate": "2003-07-26T21:29:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "508649870",
       "displayName": "Junta de freguesia de Olhão",
       "links": [
@@ -50,12 +34,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "204621852",
+      "displayName": "Profissional liberal",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10492,
+          "ongoing": true,
+          "declaredRole": "Advogado",
+          "declaredStartDate": "2003-07-26T21:29:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

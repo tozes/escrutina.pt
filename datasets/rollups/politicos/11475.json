@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11475,
   "name": "José Manuel Braga de Sousa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11475/declaracoes",
@@ -35,49 +35,23 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 23267.39,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6780.24,
-        "distinctBuyers": 2,
         "firstYear": 2019,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 8474,
         "byYear": [
           [
             2019,
-            1,
-            6780.24
+            1
           ],
           [
             2025,
-            1,
-            8013.15
+            1
           ],
           [
             2026,
-            1,
-            8474
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "500868514",
-      "displayName": "SANTA CASA DA MISERICÓRDIA DE PAREDES DE COURA",
-      "canonicalName": "Santa Casa da Misericórdia de Paredes de Coura",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11730,
-          "ongoing": true,
-          "declaredRole": "VOGAL",
-          "declaredStartDate": "2007-12-31T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "507648510",
@@ -95,12 +69,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "500868514",
+      "displayName": "SANTA CASA DA MISERICÓRDIA DE PAREDES DE COURA",
+      "canonicalName": "Santa Casa da Misericórdia de Paredes de Coura",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11730,
+          "ongoing": true,
+          "declaredRole": "VOGAL",
+          "declaredStartDate": "2007-12-31T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 23267.39
+    "companiesWithContracts": 1
   }
 }

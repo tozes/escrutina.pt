@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10213,
   "name": "Hélio Romeu Monteiro Pereira Martins",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10213/declaracoes",
@@ -19,6 +19,33 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "508960886",
+      "displayName": "ECOMUSEU DO BARROSO",
+      "canonicalName": "Ecomuseu - Associação de Barroso",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10882,
+          "ongoing": true,
+          "declaredRole": "TESOUREIRO",
+          "declaredStartDate": "2019-11-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2012,
+        "lastYear": 2012,
+        "byYear": [
+          [
+            2012,
+            2
+          ]
+        ]
+      }
+    },
+    {
       "nif": "501320245",
       "displayName": "GRUPO DESPORTIVO DE BOTICAS",
       "canonicalName": "Grupo Desportivo Boticas",
@@ -36,62 +63,19 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 90000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 90000,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2012,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            90000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "508960886",
-      "displayName": "ECOMUSEU DO BARROSO",
-      "canonicalName": "Ecomuseu - Associação de Barroso",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10882,
-          "ongoing": true,
-          "declaredRole": "TESOUREIRO",
-          "declaredStartDate": "2019-11-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 80000,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 80000,
-        "distinctBuyers": 1,
-        "firstYear": 2012,
-        "lastYear": 2012,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2012,
-            2,
-            80000
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 170000
+    "companiesWithContracts": 2
   }
 }

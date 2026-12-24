@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6845,
   "name": "António José Martins Louro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6845/declaracoes",
@@ -35,84 +35,64 @@
       "tier": "B",
       "exposure": {
         "contractCount": 17,
-        "totalValueEUR": 360334.2,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 150165.2,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 17,
-        "duringLinkValueEUR": 360334.2,
         "byYear": [
           [
             2013,
-            1,
-            25000
+            1
           ],
           [
             2014,
-            2,
-            26000
+            2
           ],
           [
             2015,
-            1,
-            20000
+            1
           ],
           [
             2016,
-            1,
-            30000
+            1
           ],
           [
             2017,
-            1,
-            20000
+            1
           ],
           [
             2018,
-            1,
-            20000
+            1
           ],
           [
             2019,
-            1,
-            24442
+            1
           ],
           [
             2020,
-            2,
-            33692
+            2
           ],
           [
             2021,
-            1,
-            24442
+            1
           ],
           [
             2022,
-            1,
-            24442
+            1
           ],
           [
             2023,
-            2,
-            34438
+            2
           ],
           [
             2024,
-            1,
-            30553
+            1
           ],
           [
             2025,
-            1,
-            27410
+            1
           ],
           [
             2026,
-            1,
-            19915.2
+            1
           ]
         ]
       }
@@ -134,19 +114,12 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 188076,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 188076,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 188076,
         "byYear": [
           [
             2026,
-            1,
-            188076
+            1
           ]
         ]
       }
@@ -168,38 +141,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 63500,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2018,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 63500,
         "byYear": [
           [
             2018,
-            1,
-            63500
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "503376698",
-      "displayName": "Centro de Dia e Apoio à Terceira Idade de Vales",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2641,
-          "ongoing": true,
-          "declaredRole": "Presidente da Mesa da Assembleia Geral",
-          "declaredStartDate": "2016-05-31T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "503386715",
@@ -232,12 +182,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "503376698",
+      "displayName": "Centro de Dia e Apoio à Terceira Idade de Vales",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2641,
+          "ongoing": true,
+          "declaredRole": "Presidente da Mesa da Assembleia Geral",
+          "declaredStartDate": "2016-05-31T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 611910.2
+    "companiesWithContracts": 3
   }
 }

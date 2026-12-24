@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506436535",
   "name": "Associação Turismo do Algarve - ATA",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "501209174",
         "name": "SISGARBE,LDA.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7059,
-            "name": "Ana Luisa Bárbara dos Santos Reis"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 135853.13
       },
@@ -59,12 +53,6 @@
         "nif": "516427920",
         "name": "FAR SOCIEDADE DE ADVOGADOS SP RL",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 6686,
-            "name": "Heloísa Bárbara Madeira e Madeira"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 73400
       },
@@ -72,7 +60,35 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 26331.84
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 11066.46
+      },
+      {
+        "nif": "502245816",
+        "name": "Companhia de Seguros Mapfre",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9386.17
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9166.55
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -93,49 +109,20 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 26331.84
+        ]
       },
       {
-        "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "501209174",
+        "holders": [
           {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
+            "holderId": 7059,
+            "name": "Ana Luisa Bárbara dos Santos Reis"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11066.46
-      },
-      {
-        "nif": "502245816",
-        "name": "Companhia de Seguros Mapfre",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9350,
-            "name": "Pedro Miguel Segura Gonçalves de Jesus"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9386.17
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -148,9 +135,42 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9166.55
+        ]
+      },
+      {
+        "nif": "502245816",
+        "holders": [
+          {
+            "holderId": 9350,
+            "name": "Pedro Miguel Segura Gonçalves de Jesus"
+          }
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
+      },
+      {
+        "nif": "516427920",
+        "holders": [
+          {
+            "holderId": 6686,
+            "name": "Heloísa Bárbara Madeira e Madeira"
+          }
+        ]
       }
     ]
   }

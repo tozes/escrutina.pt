@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500823863",
   "name": "Fundação António Cupertino de Miranda",
   "lifetime": {
@@ -26,128 +26,6 @@
         "nif": "501559094",
         "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7,
-            "name": "Helena Cristina de Matos Canhão"
-          },
-          {
-            "holderId": 1821,
-            "name": "Maria Lúcia da Conceição Abrantes Amaral"
-          },
-          {
-            "holderId": 2089,
-            "name": "António Carlos Bárbara Grilo"
-          },
-          {
-            "holderId": 2706,
-            "name": "Sónia Manuela de Castro Félix Regula"
-          },
-          {
-            "holderId": 3202,
-            "name": "Ana Paula Pereira Cosme Franco Barata Salgueiro"
-          },
-          {
-            "holderId": 3203,
-            "name": "Maria de Fátima Pereira Ruivo Duarte Coelho"
-          },
-          {
-            "holderId": 4829,
-            "name": "Ana Paula Mecheiro de Almeida Martins Silvestre Correia"
-          },
-          {
-            "holderId": 4965,
-            "name": "Bernardo Forjaz Vieira Ivo Cruz"
-          },
-          {
-            "holderId": 5135,
-            "name": "Alexandre Tiedtke Quintanilha"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 5252,
-            "name": "Tiago da Mota Veiga Moreira de Sá"
-          },
-          {
-            "holderId": 5662,
-            "name": "Hélder Manuel Gomes dos Reis"
-          },
-          {
-            "holderId": 6357,
-            "name": "António Pedro de Nobre Carmona Rodrigues"
-          },
-          {
-            "holderId": 6637,
-            "name": "João Eduardo Cura Mariano Esteves"
-          },
-          {
-            "holderId": 6721,
-            "name": "Pedro Manuel Tavares Lopes de Andrade Saraiva"
-          },
-          {
-            "holderId": 6725,
-            "name": "Mário José Gomes de Freitas Centeno"
-          },
-          {
-            "holderId": 6894,
-            "name": "Francisco Goiana Godinho da Silva"
-          },
-          {
-            "holderId": 7224,
-            "name": "António Miguel Pinto de Oliveira Gomes Rua"
-          },
-          {
-            "holderId": 7586,
-            "name": "Henrique Alberto Martins Figueiredo"
-          },
-          {
-            "holderId": 7806,
-            "name": "Pedro Gramaxo de Carvalho Siza Vieira"
-          },
-          {
-            "holderId": 7813,
-            "name": "Francisca Eugénia da Silva Dias Van Dunem"
-          },
-          {
-            "holderId": 8199,
-            "name": "José Manuel Leitão Sardinha"
-          },
-          {
-            "holderId": 8299,
-            "name": "João Miranda de Sousa Rego"
-          },
-          {
-            "holderId": 8784,
-            "name": "Mariana Campos Carvalho Coelho"
-          },
-          {
-            "holderId": 9071,
-            "name": "Manuel Inácio Veladas Dias"
-          },
-          {
-            "holderId": 9886,
-            "name": "Carlos Nuno Alves de Oliveira"
-          },
-          {
-            "holderId": 10372,
-            "name": "João Filipe Lourenço Monteiro"
-          },
-          {
-            "holderId": 11829,
-            "name": "Carla Marina Prazeres Marques"
-          },
-          {
-            "holderId": 11843,
-            "name": "João Tiago Fernandes Serra"
-          },
-          {
-            "holderId": 12149,
-            "name": "António Luís Lowndes Marques de Araújo Vicente"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 66300
       },
@@ -155,7 +33,21 @@
         "nif": "501413197",
         "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 43500
+      },
+      {
+        "nif": "515213063",
+        "name": "Partículas Narrativas - Comunicação e Imagem Unipessoal Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 13715
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501413197",
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -312,22 +204,141 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 43500
+        ]
+      },
+      {
+        "nif": "501559094",
+        "holders": [
+          {
+            "holderId": 7,
+            "name": "Helena Cristina de Matos Canhão"
+          },
+          {
+            "holderId": 1821,
+            "name": "Maria Lúcia da Conceição Abrantes Amaral"
+          },
+          {
+            "holderId": 2089,
+            "name": "António Carlos Bárbara Grilo"
+          },
+          {
+            "holderId": 2706,
+            "name": "Sónia Manuela de Castro Félix Regula"
+          },
+          {
+            "holderId": 3202,
+            "name": "Ana Paula Pereira Cosme Franco Barata Salgueiro"
+          },
+          {
+            "holderId": 3203,
+            "name": "Maria de Fátima Pereira Ruivo Duarte Coelho"
+          },
+          {
+            "holderId": 4829,
+            "name": "Ana Paula Mecheiro de Almeida Martins Silvestre Correia"
+          },
+          {
+            "holderId": 4965,
+            "name": "Bernardo Forjaz Vieira Ivo Cruz"
+          },
+          {
+            "holderId": 5135,
+            "name": "Alexandre Tiedtke Quintanilha"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 5252,
+            "name": "Tiago da Mota Veiga Moreira de Sá"
+          },
+          {
+            "holderId": 5662,
+            "name": "Hélder Manuel Gomes dos Reis"
+          },
+          {
+            "holderId": 6357,
+            "name": "António Pedro de Nobre Carmona Rodrigues"
+          },
+          {
+            "holderId": 6637,
+            "name": "João Eduardo Cura Mariano Esteves"
+          },
+          {
+            "holderId": 6721,
+            "name": "Pedro Manuel Tavares Lopes de Andrade Saraiva"
+          },
+          {
+            "holderId": 6725,
+            "name": "Mário José Gomes de Freitas Centeno"
+          },
+          {
+            "holderId": 6894,
+            "name": "Francisco Goiana Godinho da Silva"
+          },
+          {
+            "holderId": 7224,
+            "name": "António Miguel Pinto de Oliveira Gomes Rua"
+          },
+          {
+            "holderId": 7586,
+            "name": "Henrique Alberto Martins Figueiredo"
+          },
+          {
+            "holderId": 7806,
+            "name": "Pedro Gramaxo de Carvalho Siza Vieira"
+          },
+          {
+            "holderId": 7813,
+            "name": "Francisca Eugénia da Silva Dias Van Dunem"
+          },
+          {
+            "holderId": 8199,
+            "name": "José Manuel Leitão Sardinha"
+          },
+          {
+            "holderId": 8299,
+            "name": "João Miranda de Sousa Rego"
+          },
+          {
+            "holderId": 8784,
+            "name": "Mariana Campos Carvalho Coelho"
+          },
+          {
+            "holderId": 9071,
+            "name": "Manuel Inácio Veladas Dias"
+          },
+          {
+            "holderId": 9886,
+            "name": "Carlos Nuno Alves de Oliveira"
+          },
+          {
+            "holderId": 10372,
+            "name": "João Filipe Lourenço Monteiro"
+          },
+          {
+            "holderId": 11829,
+            "name": "Carla Marina Prazeres Marques"
+          },
+          {
+            "holderId": 11843,
+            "name": "João Tiago Fernandes Serra"
+          },
+          {
+            "holderId": 12149,
+            "name": "António Luís Lowndes Marques de Araújo Vicente"
+          }
+        ]
       },
       {
         "nif": "515213063",
-        "name": "Partículas Narrativas - Comunicação e Imagem Unipessoal Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8067,
             "name": "José Carlos do Lago Gonçalves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13715
+        ]
       }
     ]
   }

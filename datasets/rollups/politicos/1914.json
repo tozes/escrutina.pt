@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1914,
   "name": "Élia Fátima da Silva Rodrigues Ribeiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1914/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "511084226",
-      "displayName": "Grupo Desportivo Azinhaga",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6505,
-          "ongoing": true,
-          "declaredRole": "Secretária da Mesa da Assembleia Geral",
-          "declaredStartDate": "2024-07-31T10:53:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "511230010",
       "displayName": "Associação Casa do Voluntário",
       "canonicalName": "Associação Casa do Voluntário",
@@ -49,6 +33,22 @@
         }
       ],
       "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "511084226",
+      "displayName": "Grupo Desportivo Azinhaga",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6505,
+          "ongoing": true,
+          "declaredRole": "Secretária da Mesa da Assembleia Geral",
+          "declaredStartDate": "2024-07-31T10:53:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
       "exposure": null
     },
     {
@@ -79,10 +79,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

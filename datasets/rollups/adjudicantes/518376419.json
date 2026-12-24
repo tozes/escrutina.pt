@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "518376419",
   "name": "Agit - Agência Para a Gestão do Sistema Intermodal da Região de Coimbra, E.I.M., S.A",
   "lifetime": {
@@ -26,16 +26,6 @@
         "nif": "516150359",
         "name": "TML - Transportes Metropolitanos de Lisboa, EMT, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7374,
-            "name": "Paula Cristina de Jesus dos Santos e Castro"
-          },
-          {
-            "holderId": 7780,
-            "name": "Joaquim Manuel da Cruz Valente"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 345414.95
       },
@@ -43,7 +33,14 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 8613.5
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501378669",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -56,9 +53,20 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8613.5
+        ]
+      },
+      {
+        "nif": "516150359",
+        "holders": [
+          {
+            "holderId": 7374,
+            "name": "Paula Cristina de Jesus dos Santos e Castro"
+          },
+          {
+            "holderId": 7780,
+            "name": "Joaquim Manuel da Cruz Valente"
+          }
+        ]
       }
     ]
   }

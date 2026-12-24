@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600077705",
   "name": "Agrupamento de Escolas de Ansião",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "503994138",
         "name": "Companhia Própria",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10355,
-            "name": "Maria Gabriela Escobar Rodrigues Marques"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 47104
       },
@@ -59,7 +53,39 @@
         "nif": "506971244",
         "name": "Universidade de Leiria e Oeste",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 11210
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 708
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "503994138",
+        "holders": [
+          {
+            "holderId": 10355,
+            "name": "Maria Gabriela Escobar Rodrigues Marques"
+          }
+        ]
+      },
+      {
+        "nif": "506971244",
+        "holders": [
           {
             "holderId": 3336,
             "name": "Jorge Alexandre Barroca de Sousa Varela"
@@ -96,22 +122,7 @@
             "holderId": 11756,
             "name": "Ricardo de Jesus Gomes"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 11210
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 708
+        ]
       }
     ]
   }

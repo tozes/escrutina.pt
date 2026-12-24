@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5767,
   "name": "Bruno Jorge Viegas Vitorino",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5767/declaracoes",
@@ -123,52 +123,80 @@
       "tier": "C",
       "exposure": {
         "contractCount": 15,
-        "totalValueEUR": 185849.11,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 182868.18,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 351.49,
         "byYear": [
           [
             2013,
-            6,
-            42462.62
+            6
           ],
           [
             2014,
-            1,
-            46684.69
+            1
           ],
           [
             2015,
-            1,
-            46684.69
+            1
           ],
           [
             2016,
-            1,
-            46684.69
+            1
           ],
           [
             2021,
-            4,
-            351.49
+            4
           ],
           [
             2025,
-            1,
-            1447.16
+            1
           ],
           [
             2026,
-            1,
-            1533.77
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13959,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13958,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6480,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 1115,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "500835012",
@@ -237,7 +265,6 @@
           "declarationId": 13959,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2026
         },
         {
@@ -263,7 +290,6 @@
           "declarationId": 13958,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2026
         },
         {
@@ -289,7 +315,6 @@
           "declarationId": 6480,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         },
         {
@@ -315,7 +340,6 @@
           "declarationId": 1115,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2024
         },
         {
@@ -341,59 +365,15 @@
           "declarationId": 265,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13959,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13958,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6480,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 1115,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 185849.11
+    "companiesWithContracts": 1
   }
 }

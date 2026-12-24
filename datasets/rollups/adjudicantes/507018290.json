@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507018290",
   "name": "Freguesia da Cela",
   "lifetime": {
@@ -31,14 +31,19 @@
         "nif": "500870578",
         "name": "Matos & Neves",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 262142
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500870578",
+        "holders": [
           {
             "holderId": 8470,
             "name": "Jorge Marcelo Bernardino Ferreira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 262142
+        ]
       }
     ]
   }

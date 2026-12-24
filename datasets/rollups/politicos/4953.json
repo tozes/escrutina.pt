@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4953,
   "name": "António Manuel Veiga dos Santos Mendonça Mendes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4953/declaracoes",
@@ -106,6 +106,31 @@
   },
   "companies": [
     {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12300,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2025-04-01T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4883,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-04-01T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "501312188",
       "displayName": "Partido Socilista",
       "links": [
@@ -125,31 +150,6 @@
           "declaredRole": "Secretário Nacional",
           "declaredStartDate": "2024-01-13T00:00:00Z",
           "declaredEndDate": "2025-07-04T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12300,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2025-04-01T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4883,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-04-01T23:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -220,10 +220,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

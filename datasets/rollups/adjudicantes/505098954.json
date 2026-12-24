@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505098954",
   "name": "EAS - Empresa de Ambiente na Saúde, Unipessoal, Lda",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "505253739",
         "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6113,
-            "name": "Márcia Isabel Duarte Passos Resende"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 29200
       },
@@ -44,12 +38,6 @@
         "nif": "502737808",
         "name": "Castanheira, Almeida, Pereira Mateus Ferreira e Associados - Sociedade de Advogados, RL, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12159,
-            "name": "Luís Filipe Carvalho Pereira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 18000
       },
@@ -57,12 +45,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 7185.6
       },
@@ -70,7 +52,23 @@
         "nif": "503157562",
         "name": "MARL - Mercado Abastecedor da Região de Lisboa, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502737808",
+        "holders": [
+          {
+            "holderId": 12159,
+            "name": "Luís Filipe Carvalho Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "503157562",
+        "holders": [
           {
             "holderId": 5554,
             "name": "Jorge Proença dos Reis"
@@ -83,9 +81,25 @@
             "holderId": 6306,
             "name": "João Diogo Santos Moura"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6000
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505253739",
+        "holders": [
+          {
+            "holderId": 6113,
+            "name": "Márcia Isabel Duarte Passos Resende"
+          }
+        ]
       }
     ]
   }

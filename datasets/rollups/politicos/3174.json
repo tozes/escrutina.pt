@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3174,
   "name": "Carlos Manuel Martins Condesso",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3174/declaracoes",
@@ -35,39 +35,28 @@
       "tier": "B",
       "exposure": {
         "contractCount": 13,
-        "totalValueEUR": 463854.24,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 64902.24,
-        "distinctBuyers": 5,
         "firstYear": 2012,
         "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            20288.62
+            1
           ],
           [
             2013,
-            1,
-            20288.62
+            1
           ],
           [
             2014,
-            8,
-            398952
+            8
           ],
           [
             2016,
-            1,
-            4400
+            1
           ],
           [
             2018,
-            2,
-            19925
+            2
           ]
         ]
       }
@@ -89,63 +78,20 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 103390,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 28990,
-        "distinctBuyers": 2,
         "firstYear": 2022,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 103390,
         "byYear": [
           [
             2022,
-            1,
-            9990
+            1
           ],
           [
             2023,
-            1,
-            19000
+            1
           ],
           [
             2026,
-            1,
-            74400
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "503518689",
-      "displayName": "Associação de Municipios do Douro Superior",
-      "canonicalName": "Associação de Municípios do Douro Superior de Fins Específicos",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9962,
-          "ongoing": true,
-          "declaredRole": "Presidente Assembleia Geral",
-          "declaredStartDate": "2025-11-17T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 19500,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19500,
-        "distinctBuyers": 1,
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2021,
-            1,
-            19500
+            1
           ]
         ]
       }
@@ -167,19 +113,39 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 8540,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 8540,
-        "distinctBuyers": 1,
         "firstYear": 2016,
         "lastYear": 2016,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2016,
-            1,
-            8540
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "503518689",
+      "displayName": "Associação de Municipios do Douro Superior",
+      "canonicalName": "Associação de Municípios do Douro Superior de Fins Específicos",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9962,
+          "ongoing": true,
+          "declaredRole": "Presidente Assembleia Geral",
+          "declaredStartDate": "2025-11-17T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2021,
+        "lastYear": 2021,
+        "byYear": [
+          [
+            2021,
+            1
           ]
         ]
       }
@@ -202,10 +168,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 4,
-    "totalExposureEUR": 595284.24
+    "companiesWithContracts": 4
   }
 }

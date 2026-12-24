@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9300,
   "name": "José Guedes da Silva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9300/declaracoes",
@@ -35,22 +35,6 @@
       "exposure": null
     },
     {
-      "nif": "501308580",
-      "displayName": "Vicentinos Associação Recreativa e Cultural",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11992,
-          "ongoing": true,
-          "declaredRole": "secretário de mesa assembleia",
-          "declaredStartDate": "2021-12-30T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "501731946",
       "displayName": "Bugalho Centro de Convivio",
       "canonicalName": "O Bugalho - Associação para Animação dos Tempos Livres de Crianças e Idosos",
@@ -83,12 +67,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "501308580",
+      "displayName": "Vicentinos Associação Recreativa e Cultural",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11992,
+          "ongoing": true,
+          "declaredRole": "secretário de mesa assembleia",
+          "declaredStartDate": "2021-12-30T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

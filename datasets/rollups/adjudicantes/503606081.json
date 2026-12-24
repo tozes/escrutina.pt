@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503606081",
   "name": "CIFOTIE - Centro Internacional de Formação dos Trabalhadores da Indústria e Energia",
   "lifetime": {
@@ -31,7 +31,14 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 19,
+        "totalValueEUR": 67332.38
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -44,9 +51,7 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 19,
-        "totalValueEUR": 67332.38
+        ]
       }
     ]
   }

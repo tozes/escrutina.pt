@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600083942",
   "name": "DIREÇÃO-GERAL DE ARMAMENTO E INFRAESTRUTURAS DE DEFESA",
   "lifetime": {
@@ -36,7 +36,78 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 515000
+      },
+      {
+        "nif": "500131210",
+        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 453996.88
+      },
+      {
+        "nif": "512012032",
+        "name": "Empresa de Electricidade dos Açores, S.A.",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 130903.95
+      },
+      {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 88000
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 50155.16
+      },
+      {
+        "nif": "511131828",
+        "name": "CLCM - comp. logistica de combustiveis da madeira, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 11950
+      },
+      {
+        "nif": "507396081",
+        "name": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 11142.84
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -45,28 +116,42 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 515000
+        ]
       },
       {
-        "nif": "500131210",
-        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 453996.88
+        ]
+      },
+      {
+        "nif": "507396081",
+        "holders": [
+          {
+            "holderId": 5660,
+            "name": "João Alexandre da Silva Lopes"
+          },
+          {
+            "holderId": 11812,
+            "name": "Ana Maria Loureiro Raimundo"
+          }
+        ]
+      },
+      {
+        "nif": "511131828",
+        "holders": [
+          {
+            "holderId": 3422,
+            "name": "João Pedro Barreto de Sousa"
+          }
+        ]
       },
       {
         "nif": "512012032",
-        "name": "Empresa de Electricidade dos Açores, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -91,69 +176,7 @@
             "holderId": 9874,
             "name": "Luís Gabriel Madruga Magalhães"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 130903.95
-      },
-      {
-        "nif": "504193279",
-        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 88000
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 50155.16
-      },
-      {
-        "nif": "511131828",
-        "name": "CLCM - comp. logistica de combustiveis da madeira, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3422,
-            "name": "João Pedro Barreto de Sousa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11950
-      },
-      {
-        "nif": "507396081",
-        "name": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5660,
-            "name": "João Alexandre da Silva Lopes"
-          },
-          {
-            "holderId": 11812,
-            "name": "Ana Maria Loureiro Raimundo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11142.84
+        ]
       }
     ]
   }

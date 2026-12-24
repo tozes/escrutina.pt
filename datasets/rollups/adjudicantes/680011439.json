@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "680011439",
   "name": "Direção Regional de Agricultura e Pescas do Alentejo",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 12,
         "totalValueEUR": 442957.27
       },
@@ -79,12 +73,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 250939.14
       },
@@ -92,12 +80,6 @@
         "nif": "510342191",
         "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 236155
       },
@@ -105,12 +87,6 @@
         "nif": "502117940",
         "name": "SORGAL - SOCIEDADE DE ÓLEOS E RAÇÕES, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4538,
-            "name": "Filipe Rodrigues Fernandes Antunes"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 29128
       },
@@ -118,12 +94,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 24746.65
       },
@@ -131,12 +101,6 @@
         "nif": "505812630",
         "name": "ADREPES - Associação de Desenvolvimento Regional da Península de Setúbal",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12054,
-            "name": "Ângela Maria Gomes Teles de Matos Cremon de Lemos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 24500
       },
@@ -144,16 +108,6 @@
         "nif": "503092584",
         "name": "Associação CCG / ZGDV - Centro de Computação Gráfica",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7171,
-            "name": "Vítor Manuel de Freitas Moreira"
-          },
-          {
-            "holderId": 8108,
-            "name": "João Miguel Castro de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 18450
       },
@@ -161,7 +115,23 @@
         "nif": "500730733",
         "name": "Fundação Eugénio de Almeida",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 5500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500730733",
+        "holders": [
           {
             "holderId": 5675,
             "name": "Ana Maria Severino de Almeida e Paiva"
@@ -170,9 +140,65 @@
             "holderId": 10544,
             "name": "David Emanuel Vieira da Silva Prazeres"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5500
+        ]
+      },
+      {
+        "nif": "502117940",
+        "holders": [
+          {
+            "holderId": 4538,
+            "name": "Filipe Rodrigues Fernandes Antunes"
+          }
+        ]
+      },
+      {
+        "nif": "503092584",
+        "holders": [
+          {
+            "holderId": 7171,
+            "name": "Vítor Manuel de Freitas Moreira"
+          },
+          {
+            "holderId": 8108,
+            "name": "João Miguel Castro de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505812630",
+        "holders": [
+          {
+            "holderId": 12054,
+            "name": "Ângela Maria Gomes Teles de Matos Cremon de Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
       }
     ]
   }

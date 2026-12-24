@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5113,
   "name": "Jorge Paulo da Silva Oliveira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5113/declaracoes",
@@ -129,27 +129,82 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 94183.14,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 13821.14,
-        "distinctBuyers": 4,
         "firstYear": 2012,
         "lastYear": 2024,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 80362,
         "byYear": [
           [
             2012,
-            1,
-            13821.14
+            1
           ],
           [
             2024,
-            3,
-            80362
+            3
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6753,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6753,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-27T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2575,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declaredEndDate": "2022-03-27T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2575,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-27T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 541,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declaredEndDate": "2022-03-27T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 541,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-27T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "510841090",
@@ -243,75 +298,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6753,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declaredEndDate": "2025-06-01T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6753,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-27T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2575,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declaredEndDate": "2022-03-27T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2575,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-27T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 541,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declaredEndDate": "2022-03-27T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 541,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-27T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 94183.14
+    "companiesWithContracts": 1
   }
 }

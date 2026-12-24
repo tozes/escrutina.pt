@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "680018140",
   "name": "SERVIÇOS MUNICIPALIZADOS -",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "512097585",
         "name": "Resiaçores - Gestão de Resíduos dos Açores, Lda.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12297,
-            "name": "Sara Maria Grácio Cerdeira"
-          }
-        ],
         "contractCount": 14,
         "totalValueEUR": 444552.5
       },
@@ -69,28 +63,6 @@
         "nif": "501525882",
         "name": "Banco Comercial Português S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4592,
-            "name": "Francisco Alves Laranjeira"
-          },
-          {
-            "holderId": 5652,
-            "name": "Pedro Trigo de Morais de Albuquerque Reis"
-          },
-          {
-            "holderId": 5658,
-            "name": "José Maria Gonçalves Pereira Brandão de Brito"
-          },
-          {
-            "holderId": 5818,
-            "name": "Alberto Jorge Torres da Silva Fonseca"
-          },
-          {
-            "holderId": 8672,
-            "name": "Rui Manuel Estrela da Silva"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 123400
       },
@@ -98,20 +70,6 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 1806,
-            "name": "Nuno Miguel Martins Rondão Moita da Costa"
-          },
-          {
-            "holderId": 5498,
-            "name": "Paulo Martins de Almeida"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 32879
       },
@@ -119,24 +77,6 @@
         "nif": "509620515",
         "name": "Teramb-Empresa Municipal de Gestão e Valorização Ambiental da Ilha Terceira, EM",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 358,
-            "name": "Ricky Joe Baptista"
-          },
-          {
-            "holderId": 3600,
-            "name": "Paulo Alexandre Silva Lima"
-          },
-          {
-            "holderId": 3610,
-            "name": "Sónia Alexandra Valadão da Silva"
-          },
-          {
-            "holderId": 4124,
-            "name": "José Gabriel do Álamo de Meneses"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 29450
       },
@@ -144,7 +84,14 @@
         "nif": "500844321",
         "name": "BANCO SANTANDER TOTTA, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 15900
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500844321",
+        "holders": [
           {
             "holderId": 4140,
             "name": "Bruno Alexandre Ornelas de Freitas"
@@ -169,9 +116,79 @@
             "holderId": 11462,
             "name": "Gregória Fátima de Sousa Pereira Pita"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 15900
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
+          {
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 1806,
+            "name": "Nuno Miguel Martins Rondão Moita da Costa"
+          },
+          {
+            "holderId": 5498,
+            "name": "Paulo Martins de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "501525882",
+        "holders": [
+          {
+            "holderId": 4592,
+            "name": "Francisco Alves Laranjeira"
+          },
+          {
+            "holderId": 5652,
+            "name": "Pedro Trigo de Morais de Albuquerque Reis"
+          },
+          {
+            "holderId": 5658,
+            "name": "José Maria Gonçalves Pereira Brandão de Brito"
+          },
+          {
+            "holderId": 5818,
+            "name": "Alberto Jorge Torres da Silva Fonseca"
+          },
+          {
+            "holderId": 8672,
+            "name": "Rui Manuel Estrela da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "509620515",
+        "holders": [
+          {
+            "holderId": 358,
+            "name": "Ricky Joe Baptista"
+          },
+          {
+            "holderId": 3600,
+            "name": "Paulo Alexandre Silva Lima"
+          },
+          {
+            "holderId": 3610,
+            "name": "Sónia Alexandra Valadão da Silva"
+          },
+          {
+            "holderId": 4124,
+            "name": "José Gabriel do Álamo de Meneses"
+          }
+        ]
+      },
+      {
+        "nif": "512097585",
+        "holders": [
+          {
+            "holderId": 12297,
+            "name": "Sara Maria Grácio Cerdeira"
+          }
+        ]
       }
     ]
   }

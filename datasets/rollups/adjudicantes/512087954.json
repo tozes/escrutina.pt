@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512087954",
   "name": "SATA - Gestão de Aeródromos, SA",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "512016410",
         "name": "Associação Humanitária de Bombeiros Voluntários da Ilha Graciosa",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5434,
-            "name": "Tiago Miguel dos Anjos Correia"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 10506700
       },
@@ -74,20 +68,6 @@
         "nif": "512047707",
         "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          },
-          {
-            "holderId": 4343,
-            "name": "Francisco Manuel Sousa Botelho"
-          },
-          {
-            "holderId": 6965,
-            "name": "João Carlos Santos Correia"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 388394.29
       },
@@ -95,12 +75,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 363687.29
       },
@@ -108,12 +82,6 @@
         "nif": "500247480",
         "name": "Siemens, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 132103.82
       },
@@ -121,7 +89,69 @@
         "nif": "504448064",
         "name": "Navegação Aérea de Portugal - Nav Portugal, EPE",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 59674.73
+      },
+      {
+        "nif": "512046468",
+        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 42681.19
+      },
+      {
+        "nif": "501884955",
+        "name": "NRV - Consultores de Engenharia S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 27000.01
+      },
+      {
+        "nif": "512012032",
+        "name": "Empresa de Electricidade dos Açores, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 23194.84
+      },
+      {
+        "nif": "600085740",
+        "name": "Secretaria Regional do Turismo, Mobilidade e Infraestruturas",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 2120
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "501884955",
+        "holders": [
+          {
+            "holderId": 5810,
+            "name": "Luís Manuel Madureira de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "504448064",
+        "holders": [
           {
             "holderId": 2167,
             "name": "Pedro Gonçalo Roque Ângelo"
@@ -134,41 +164,11 @@
             "holderId": 11588,
             "name": "Rui Pedro Soares Dias Marçal"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 59674.73
-      },
-      {
-        "nif": "512046468",
-        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 42681.19
-      },
-      {
-        "nif": "501884955",
-        "name": "NRV - Consultores de Engenharia S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5810,
-            "name": "Luís Manuel Madureira de Almeida"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 27000.01
+        ]
       },
       {
         "nif": "512012032",
-        "name": "Empresa de Electricidade dos Açores, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -193,15 +193,46 @@
             "holderId": 9874,
             "name": "Luís Gabriel Madruga Magalhães"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 23194.84
+        ]
+      },
+      {
+        "nif": "512016410",
+        "holders": [
+          {
+            "holderId": 5434,
+            "name": "Tiago Miguel dos Anjos Correia"
+          }
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
+      },
+      {
+        "nif": "512047707",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          },
+          {
+            "holderId": 4343,
+            "name": "Francisco Manuel Sousa Botelho"
+          },
+          {
+            "holderId": 6965,
+            "name": "João Carlos Santos Correia"
+          }
+        ]
       },
       {
         "nif": "600085740",
-        "name": "Secretaria Regional do Turismo, Mobilidade e Infraestruturas",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 670,
             "name": "José da Terra Carlos"
@@ -218,9 +249,7 @@
             "holderId": 5012,
             "name": "Maria Fernanda da Silva Rodrigues"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 2120
+        ]
       }
     ]
   }

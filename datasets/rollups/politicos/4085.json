@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4085,
   "name": "Sérgio Miguel dos Santos Soares",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4085/declaracoes",
@@ -19,24 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506735524",
-      "displayName": "MUNICÍPIO DE VALE DE CAMBRA",
-      "canonicalName": "Município de Vale de Cambra",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11714,
-          "ongoing": false,
-          "declaredRole": "FISCAL",
-          "declaredStartDate": "2022-09-30T23:00:00Z",
-          "declaredEndDate": "2025-10-31T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "506844978",
       "displayName": "JUNTA DE FREGUESIA",
       "canonicalName": "Freguesia de São Pedro de Castelões",
@@ -53,12 +35,28 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "506735524",
+      "displayName": "MUNICÍPIO DE VALE DE CAMBRA",
+      "canonicalName": "Município de Vale de Cambra",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11714,
+          "ongoing": false,
+          "declaredRole": "FISCAL",
+          "declaredStartDate": "2022-09-30T23:00:00Z",
+          "declaredEndDate": "2025-10-31T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

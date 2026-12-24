@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "516839268",
   "name": "BIKINNOV - Bike Value Innovation Center - Association",
   "lifetime": {
@@ -31,7 +31,30 @@
         "nif": "515943703",
         "name": "Deloitte Business Consulting, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 385500
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12282.72
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "515943703",
+        "holders": [
           {
             "holderId": 5654,
             "name": "Ana Margarida Balseiro de Sousa Lopes"
@@ -44,22 +67,7 @@
             "holderId": 12293,
             "name": "Maria Margarida Soares Pisco"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 385500
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12282.72
+        ]
       }
     ]
   }

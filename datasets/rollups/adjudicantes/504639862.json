@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504639862",
   "name": "Zendensino - Cooperativa de Ensino IPRL",
   "lifetime": {
@@ -46,20 +46,6 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 46937.48
       },
@@ -67,12 +53,6 @@
         "nif": "510445020",
         "name": "SOUSA PINHEIRO & MONTENEGRO, SOCIEDADE DE ADVOGADOS, SP, RL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5630,
-            "name": "Luís Filipe Montenegro Cardoso de Morais Esteves"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 31900
       },
@@ -80,7 +60,30 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 30526.48
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1577.99
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -93,22 +96,33 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 30526.48
+        ]
       },
       {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "503454109",
+        "holders": [
           {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1577.99
+        ]
+      },
+      {
+        "nif": "510445020",
+        "holders": [
+          {
+            "holderId": 5630,
+            "name": "Luís Filipe Montenegro Cardoso de Morais Esteves"
+          }
+        ]
       }
     ]
   }

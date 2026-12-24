@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501494170",
   "name": "Instituto Hidrográfico",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 776167.67
       },
@@ -84,12 +78,6 @@
         "nif": "507031059",
         "name": "IPAC - Instituto Português de Acreditação, IP",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5536,
-            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 47684.4
       },
@@ -97,20 +85,6 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 21537.55
       },
@@ -118,12 +92,6 @@
         "nif": "504441361",
         "name": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6717,
-            "name": "Ana Paula de Sousa Freitas Madureira Serra"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19400
       },
@@ -131,12 +99,6 @@
         "nif": "503994138",
         "name": "Companhia Própria",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10355,
-            "name": "Maria Gabriela Escobar Rodrigues Marques"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 18550.2
       },
@@ -144,7 +106,28 @@
         "nif": "500278725",
         "name": "TAP AIR PORTUGAL",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 10271.1
+      },
+      {
+        "nif": "501469460",
+        "name": "MDS - Corretor de Seguros, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8191.43
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5878.33
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500278725",
+        "holders": [
           {
             "holderId": 7602,
             "name": "Inês de Drummond Ludovice Mendes Gomes"
@@ -157,28 +140,20 @@
             "holderId": 12582,
             "name": "José Eduardo Russo Moreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 10271.1
+        ]
       },
       {
-        "nif": "501469460",
-        "name": "MDS - Corretor de Seguros, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8191.43
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -211,9 +186,60 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5878.33
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
+      },
+      {
+        "nif": "503994138",
+        "holders": [
+          {
+            "holderId": 10355,
+            "name": "Maria Gabriela Escobar Rodrigues Marques"
+          }
+        ]
+      },
+      {
+        "nif": "504441361",
+        "holders": [
+          {
+            "holderId": 6717,
+            "name": "Ana Paula de Sousa Freitas Madureira Serra"
+          }
+        ]
+      },
+      {
+        "nif": "507031059",
+        "holders": [
+          {
+            "holderId": 5536,
+            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
+          }
+        ]
       }
     ]
   }

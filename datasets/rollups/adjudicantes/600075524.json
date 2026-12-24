@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600075524",
   "name": "Agrupamento de Escolas Cego do Maio, Póvoa de Varzim",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 130628.92
       },
@@ -69,12 +63,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 44576.39
       },
@@ -82,7 +70,50 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 39000
+      },
+      {
+        "nif": "500221103",
+        "name": "Porto Editora, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2491.12
+      },
+      {
+        "nif": "513130152",
+        "name": "Penguin Random House Grupo Editorial, Unipessoal Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1542.93
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
+          {
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
+          },
+          {
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -111,39 +142,25 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 39000
+        ]
       },
       {
-        "nif": "500221103",
-        "name": "Porto Editora, Lda",
-        "tier": "C",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
-          },
-          {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2491.12
+        ]
       },
       {
         "nif": "513130152",
-        "name": "Penguin Random House Grupo Editorial, Unipessoal Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5915,
             "name": "José António Ribeiro de Carvalho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1542.93
+        ]
       }
     ]
   }

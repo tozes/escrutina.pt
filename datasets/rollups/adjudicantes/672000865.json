@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672000865",
   "name": "Escola Secundária da Ribeira Grande, Ribeira Grande",
   "lifetime": {
@@ -56,7 +56,35 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 1010526.72
+      },
+      {
+        "nif": "512005982",
+        "name": "Sodril - Representações Insulares, Lda.",
+        "tier": "B",
+        "contractCount": 5,
+        "totalValueEUR": 13216.04
+      },
+      {
+        "nif": "506402568",
+        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 3780
+      },
+      {
+        "nif": "512036845",
+        "name": "ACCIONAL AÇÕES PROMOÇÕES REPRESENTAÇÕES Lda",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 2541
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -65,48 +93,34 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 1010526.72
-      },
-      {
-        "nif": "512005982",
-        "name": "Sodril - Representações Insulares, Lda.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3756,
-            "name": "Pedro Filipe Goulart Almeida"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 13216.04
+        ]
       },
       {
         "nif": "506402568",
-        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7980,
             "name": "António Aguiar"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 3780
+        ]
+      },
+      {
+        "nif": "512005982",
+        "holders": [
+          {
+            "holderId": 3756,
+            "name": "Pedro Filipe Goulart Almeida"
+          }
+        ]
       },
       {
         "nif": "512036845",
-        "name": "ACCIONAL AÇÕES PROMOÇÕES REPRESENTAÇÕES Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 2541
+        ]
       }
     ]
   }

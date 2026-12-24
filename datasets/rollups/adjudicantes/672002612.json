@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672002612",
   "name": "Escola Básica Integrada da Lagoa",
   "lifetime": {
@@ -61,7 +61,35 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 308651.89
+      },
+      {
+        "nif": "506402568",
+        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
+        "tier": "B",
+        "contractCount": 7,
+        "totalValueEUR": 167532.73
+      },
+      {
+        "nif": "512005982",
+        "name": "Sodril - Representações Insulares, Lda.",
+        "tier": "B",
+        "contractCount": 7,
+        "totalValueEUR": 11156.04
+      },
+      {
+        "nif": "512046573",
+        "name": "Centro Social e Cultural da Atalhada",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1650
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -70,48 +98,34 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 308651.89
+        ]
       },
       {
         "nif": "506402568",
-        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7980,
             "name": "António Aguiar"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 167532.73
+        ]
       },
       {
         "nif": "512005982",
-        "name": "Sodril - Representações Insulares, Lda.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3756,
             "name": "Pedro Filipe Goulart Almeida"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 11156.04
+        ]
       },
       {
         "nif": "512046573",
-        "name": "Centro Social e Cultural da Atalhada",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3165,
             "name": "Cristina de Fátima Silva Calisto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1650
+        ]
       }
     ]
   }

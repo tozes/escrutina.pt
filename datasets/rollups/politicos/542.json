@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 542,
   "name": "Fernando Simão de Góis",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-542/declaracoes",
@@ -28,6 +28,28 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "517864690",
+      "displayName": "MID - Madeira Island Drive, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10305,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2500,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "511086040",
       "displayName": "Naturnorte - Gest. de Equip. e Prest. Serviços EM, SA",
       "canonicalName": "Naturnorte - Gestão de Equipamentos Coletivos e Prestação de Serviços, E. M., S. A.",
@@ -51,36 +73,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "517864690",
-      "displayName": "MID - Madeira Island Drive, Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 10305,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2500,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504534840",
   "name": "ETEPA - Escola Tecnológica e Profissional Albicastrense, Sociedade Unipessoal, Lda.",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "500401608",
         "name": "Rendiconta-Gabinete Técnico de Economia e Contabilidade, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 9657,
-            "name": "Luís Manuel dos Santos Correia"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 82943
       },
@@ -59,14 +53,28 @@
         "nif": "500095914",
         "name": "Rodonorte Transportes Portugueses, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1294
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500095914",
+        "holders": [
           {
             "holderId": 11045,
             "name": "José António Barros Monteiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1294
+        ]
+      },
+      {
+        "nif": "500401608",
+        "holders": [
+          {
+            "holderId": 9657,
+            "name": "Luís Manuel dos Santos Correia"
+          }
+        ]
       }
     ]
   }

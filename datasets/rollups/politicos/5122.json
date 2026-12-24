@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5122,
   "name": "José Miguel Mafra Iglésias",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5122/declaracoes",
@@ -45,22 +45,6 @@
   "mostRecentDeclarationId": 6599,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "509383122",
-      "displayName": "Associação de Ciclismo da Madeira",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 713,
-          "ongoing": true,
-          "declaredRole": "Presidente da Mesa da Assembleia Geral",
-          "declaredStartDate": "2014-12-15T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "600054128",
       "displayName": "Assembleia da República",
@@ -166,12 +150,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "509383122",
+      "displayName": "Associação de Ciclismo da Madeira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 713,
+          "ongoing": true,
+          "declaredRole": "Presidente da Mesa da Assembleia Geral",
+          "declaredStartDate": "2014-12-15T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

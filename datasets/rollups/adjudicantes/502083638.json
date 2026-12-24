@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502083638",
   "name": "Comissão Vitivinícola da Bairrada",
   "lifetime": {
@@ -31,7 +31,28 @@
         "nif": "501461108",
         "name": "Universidade de Aveiro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 21000
+      },
+      {
+        "nif": "507946626",
+        "name": "Associação da Rota da Bairrada",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19950
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9198
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501461108",
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -68,15 +89,20 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21000
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "507946626",
-        "name": "Associação da Rota da Bairrada",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2511,
             "name": "António Jorge Fernandes Franco"
@@ -93,22 +119,7 @@
             "holderId": 6933,
             "name": "Jorge Eduardo Ferreira Sampaio "
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19950
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9198
+        ]
       }
     ]
   }

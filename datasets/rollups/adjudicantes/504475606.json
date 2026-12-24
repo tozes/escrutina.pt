@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504475606",
   "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
   "lifetime": {
@@ -31,16 +31,6 @@
         "nif": "501804625",
         "name": "Associação para o Desenvolvimento do Instituto Superior Técnico",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7220,
-            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
-          },
-          {
-            "holderId": 9071,
-            "name": "Manuel Inácio Veladas Dias"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 23575
       },
@@ -48,7 +38,21 @@
         "nif": "501413197",
         "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      },
+      {
+        "nif": "505002892",
+        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501413197",
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -205,22 +209,29 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
+        ]
+      },
+      {
+        "nif": "501804625",
+        "holders": [
+          {
+            "holderId": 7220,
+            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
+          },
+          {
+            "holderId": 9071,
+            "name": "Manuel Inácio Veladas Dias"
+          }
+        ]
       },
       {
         "nif": "505002892",
-        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5684,
             "name": "Alberto Manuel Rodrigues da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503975281",
   "name": "Associação das Termas de Portugal",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504474170",
         "name": "FNWAY CONSULTING, LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7801,
-            "name": "João Jorge Arêde Correia Neves"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 60975
       },
@@ -44,36 +38,6 @@
         "nif": "680033548",
         "name": "Universidade Politécnica de Viseu",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5802,
-            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
-          },
-          {
-            "holderId": 6059,
-            "name": "Carlos Silva Santiago"
-          },
-          {
-            "holderId": 7314,
-            "name": "Vítor Miguel do Amaral Figueiredo"
-          },
-          {
-            "holderId": 8040,
-            "name": "Adriana Helena da Silva Rodrigues"
-          },
-          {
-            "holderId": 8555,
-            "name": "Helena Isabel Lourenço Henriques Rodrigues"
-          },
-          {
-            "holderId": 10244,
-            "name": "Miguel Ângelo Sousa Dias Ferreira da Mota"
-          },
-          {
-            "holderId": 11563,
-            "name": "Luís Manuel Fernandes Simões"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 55400.25
       },
@@ -81,20 +45,6 @@
         "nif": "506817997",
         "name": "Termalistur - Termas de S. Pedro do Sul, EM, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1277,
-            "name": "Sofia Bernardo das Neves"
-          },
-          {
-            "holderId": 4292,
-            "name": "Victor Jorge Paiva Leal"
-          },
-          {
-            "holderId": 7316,
-            "name": "Teresa Cristina Castanheira de Almeida Sobrinho"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 21138.21
       },
@@ -102,7 +52,14 @@
         "nif": "501617582",
         "name": "Universidade de Coimbra (OE)",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19442
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501617582",
+        "holders": [
           {
             "holderId": 352,
             "name": "Alexandre Manuel de Oliveira Soares Tavares"
@@ -171,9 +128,66 @@
             "holderId": 11683,
             "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19442
+        ]
+      },
+      {
+        "nif": "504474170",
+        "holders": [
+          {
+            "holderId": 7801,
+            "name": "João Jorge Arêde Correia Neves"
+          }
+        ]
+      },
+      {
+        "nif": "506817997",
+        "holders": [
+          {
+            "holderId": 1277,
+            "name": "Sofia Bernardo das Neves"
+          },
+          {
+            "holderId": 4292,
+            "name": "Victor Jorge Paiva Leal"
+          },
+          {
+            "holderId": 7316,
+            "name": "Teresa Cristina Castanheira de Almeida Sobrinho"
+          }
+        ]
+      },
+      {
+        "nif": "680033548",
+        "holders": [
+          {
+            "holderId": 5802,
+            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
+          },
+          {
+            "holderId": 6059,
+            "name": "Carlos Silva Santiago"
+          },
+          {
+            "holderId": 7314,
+            "name": "Vítor Miguel do Amaral Figueiredo"
+          },
+          {
+            "holderId": 8040,
+            "name": "Adriana Helena da Silva Rodrigues"
+          },
+          {
+            "holderId": 8555,
+            "name": "Helena Isabel Lourenço Henriques Rodrigues"
+          },
+          {
+            "holderId": 10244,
+            "name": "Miguel Ângelo Sousa Dias Ferreira da Mota"
+          },
+          {
+            "holderId": 11563,
+            "name": "Luís Manuel Fernandes Simões"
+          }
+        ]
       }
     ]
   }

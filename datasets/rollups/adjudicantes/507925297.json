@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507925297",
   "name": "Agência de Desenvolvimento Gardunha 21",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "507197895",
         "name": "Viverfundão - Promoção e Gestão das Condições Estruturais e Infraestruturais para o Concelho do Fundão, E. M.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 83627.24
       },
@@ -49,7 +43,14 @@
         "nif": "504756117",
         "name": "ADSI - Agência para o Desenvolvimento da Sociedade de Informação e do Conhecimento",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 57180
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504756117",
+        "holders": [
           {
             "holderId": 6394,
             "name": "Eduardo António Rebelo Pinto"
@@ -58,9 +59,16 @@
             "holderId": 11093,
             "name": "Ana Carolina Cunha Videira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 57180
+        ]
+      },
+      {
+        "nif": "507197895",
+        "holders": [
+          {
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6012,
   "name": "Sónia Cristina de Sousa Monteiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6012/declaracoes",
@@ -60,41 +60,6 @@
     "committeeCount": 8
   },
   "companies": [
-    {
-      "nif": "222654023",
-      "displayName": "Sónia Cristina de Sousa Monteiro",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8176,
-          "ongoing": false,
-          "declaredRole": "Administrativo",
-          "declaredStartDate": "2024-02-01T11:12:00Z",
-          "declaredEndDate": "2024-03-15T11:12:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6603,
-          "ongoing": false,
-          "declaredRole": "Administrativo",
-          "declaredStartDate": "2024-02-01T11:12:00Z",
-          "declaredEndDate": "2024-03-15T11:12:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2504,
-          "ongoing": false,
-          "declaredRole": "Administrativo",
-          "declaredStartDate": "2024-02-01T11:12:00Z",
-          "declaredEndDate": "2024-03-15T11:12:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "515118842",
       "displayName": "Anexxa Empresa de Trabalho Temporário, Lda",
@@ -171,12 +136,45 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "222654023",
+      "displayName": "Sónia Cristina de Sousa Monteiro",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8176,
+          "ongoing": false,
+          "declaredRole": "Administrativo",
+          "declaredStartDate": "2024-02-01T11:12:00Z",
+          "declaredEndDate": "2024-03-15T11:12:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6603,
+          "ongoing": false,
+          "declaredRole": "Administrativo",
+          "declaredStartDate": "2024-02-01T11:12:00Z",
+          "declaredEndDate": "2024-03-15T11:12:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2504,
+          "ongoing": false,
+          "declaredRole": "Administrativo",
+          "declaredStartDate": "2024-02-01T11:12:00Z",
+          "declaredEndDate": "2024-03-15T11:12:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

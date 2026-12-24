@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600078132",
   "name": "Agrupamento de Escolas Rosa Ramalho - Barcelos",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 10803.31
       },
@@ -44,7 +38,70 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 13,
+        "totalValueEUR": 2000
+      },
+      {
+        "nif": "508371309",
+        "name": "Leya, S.A",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 792.87
+      },
+      {
+        "nif": "500221103",
+        "name": "Porto Editora, Lda",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 745.26
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 12,
+        "totalValueEUR": 338.74
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 43,
+        "totalValueEUR": 140.67
+      },
+      {
+        "nif": "500960046",
+        "name": "Caixa Geral de Depósitos",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 87.26
+      },
+      {
+        "nif": "505584760",
+        "name": "Município de Barcelos",
+        "tier": "B",
+        "contractCount": 7,
+        "totalValueEUR": 81.69
+      },
+      {
+        "nif": "501617582",
+        "name": "Universidade de Coimbra (OE)",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 75
+      },
+      {
+        "nif": "501984046",
+        "name": "IMPRESA PUBLISHING, S.A",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 56.05
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -69,32 +126,11 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 13,
-        "totalValueEUR": 2000
-      },
-      {
-        "nif": "508371309",
-        "name": "Leya, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5915,
-            "name": "José António Ribeiro de Carvalho"
-          },
-          {
-            "holderId": 6791,
-            "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 792.87
+        ]
       },
       {
         "nif": "500221103",
-        "name": "Porto Editora, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -103,15 +139,20 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 745.26
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
       },
       {
         "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7864,
             "name": "Vítor Hugo Miranda Faria"
@@ -124,28 +165,11 @@
             "holderId": 12350,
             "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 12,
-        "totalValueEUR": 338.74
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 43,
-        "totalValueEUR": 140.67
+        ]
       },
       {
         "nif": "500960046",
-        "name": "Caixa Geral de Depósitos",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -174,84 +198,11 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 87.26
-      },
-      {
-        "nif": "505584760",
-        "name": "Município de Barcelos",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 888,
-            "name": "José Luís Dias Pereira"
-          },
-          {
-            "holderId": 1132,
-            "name": "Maria Arminda da Silva Cruz"
-          },
-          {
-            "holderId": 3104,
-            "name": "Liliana Carina Barreiro Faria"
-          },
-          {
-            "holderId": 3134,
-            "name": "Domingos Alberto Meneses Costa"
-          },
-          {
-            "holderId": 4693,
-            "name": "Paulo Jorge Dantas Fagundes"
-          },
-          {
-            "holderId": 5291,
-            "name": "Carlos Eduardo Vasconcelos Fernandes Ribeiro dos Reis"
-          },
-          {
-            "holderId": 6371,
-            "name": "Domingos Ribeiro Pereira"
-          },
-          {
-            "holderId": 7172,
-            "name": "Sara Cristina Rebelo Magalhães"
-          },
-          {
-            "holderId": 8082,
-            "name": "Ricardo Barroso da Silva"
-          },
-          {
-            "holderId": 8826,
-            "name": "João Paulo da Costa Araújo"
-          },
-          {
-            "holderId": 9147,
-            "name": "Maria Elisabete Barreto da Silva"
-          },
-          {
-            "holderId": 9290,
-            "name": "Hernâni Vítor Ferreira Loureiro"
-          },
-          {
-            "holderId": 11682,
-            "name": "Filipe Senra de Oliveira"
-          },
-          {
-            "holderId": 11803,
-            "name": "Tânia Cristina Macedo Ferreira"
-          },
-          {
-            "holderId": 12031,
-            "name": "Isabel Catarina Silva Costa"
-          }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 81.69
+        ]
       },
       {
         "nif": "501617582",
-        "name": "Universidade de Coimbra (OE)",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 352,
             "name": "Alexandre Manuel de Oliveira Soares Tavares"
@@ -320,15 +271,11 @@
             "holderId": 11683,
             "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 75
+        ]
       },
       {
         "nif": "501984046",
-        "name": "IMPRESA PUBLISHING, S.A",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5115,
             "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
@@ -341,9 +288,94 @@
             "holderId": 5334,
             "name": "Isabel de Lima Mayer Alves Moreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 56.05
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505584760",
+        "holders": [
+          {
+            "holderId": 888,
+            "name": "José Luís Dias Pereira"
+          },
+          {
+            "holderId": 1132,
+            "name": "Maria Arminda da Silva Cruz"
+          },
+          {
+            "holderId": 3104,
+            "name": "Liliana Carina Barreiro Faria"
+          },
+          {
+            "holderId": 3134,
+            "name": "Domingos Alberto Meneses Costa"
+          },
+          {
+            "holderId": 4693,
+            "name": "Paulo Jorge Dantas Fagundes"
+          },
+          {
+            "holderId": 5291,
+            "name": "Carlos Eduardo Vasconcelos Fernandes Ribeiro dos Reis"
+          },
+          {
+            "holderId": 6371,
+            "name": "Domingos Ribeiro Pereira"
+          },
+          {
+            "holderId": 7172,
+            "name": "Sara Cristina Rebelo Magalhães"
+          },
+          {
+            "holderId": 8082,
+            "name": "Ricardo Barroso da Silva"
+          },
+          {
+            "holderId": 8826,
+            "name": "João Paulo da Costa Araújo"
+          },
+          {
+            "holderId": 9147,
+            "name": "Maria Elisabete Barreto da Silva"
+          },
+          {
+            "holderId": 9290,
+            "name": "Hernâni Vítor Ferreira Loureiro"
+          },
+          {
+            "holderId": 11682,
+            "name": "Filipe Senra de Oliveira"
+          },
+          {
+            "holderId": 11803,
+            "name": "Tânia Cristina Macedo Ferreira"
+          },
+          {
+            "holderId": 12031,
+            "name": "Isabel Catarina Silva Costa"
+          }
+        ]
+      },
+      {
+        "nif": "508371309",
+        "holders": [
+          {
+            "holderId": 5915,
+            "name": "José António Ribeiro de Carvalho"
+          },
+          {
+            "holderId": 6791,
+            "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
+          }
+        ]
       }
     ]
   }

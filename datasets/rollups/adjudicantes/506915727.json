@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506915727",
   "name": "Freguesia do Sado",
   "lifetime": {
@@ -36,7 +36,35 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 80290.8
+      },
+      {
+        "nif": "501489126",
+        "name": "Domingos da Silva teixeira, S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 34620
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10728
+      },
+      {
+        "nif": "510767753",
+        "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 6000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -69,48 +97,34 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 80290.8
+        ]
       },
       {
         "nif": "501489126",
-        "name": "Domingos da Silva teixeira, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5371,
             "name": "João Diogo da Silva Semedo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 34620
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10728
+        ]
       },
       {
         "nif": "510767753",
-        "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1999,
             "name": "António Joaquim da Silva Danado"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 6000
+        ]
       }
     ]
   }

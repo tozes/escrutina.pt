@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9236,
   "name": "António Miguel Afonso Fernandes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9236/declaracoes",
@@ -19,19 +19,20 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "509323316",
-      "displayName": "Malhada da Serra Lda",
+      "nif": "517028298",
+      "displayName": "AEGAIG Caniçal (Oleiros)",
+      "canonicalName": "Associação da Entidade Gestora da AIGP do Caniçal Oleiros",
       "links": [
         {
-          "kind": "other_activity",
+          "kind": "activity",
           "declarationId": 10808,
           "ongoing": true,
-          "declaredRole": "Serviços agrícolas",
-          "declaredStartDate": "2024-11-04T16:12:00Z",
+          "declaredRole": "Administrativo",
+          "declaredStartDate": "2025-04-01T15:09:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "C",
+      "tier": "B",
       "exposure": null
     },
     {
@@ -53,27 +54,24 @@
       "exposure": null
     },
     {
-      "nif": "517028298",
-      "displayName": "AEGAIG Caniçal (Oleiros)",
-      "canonicalName": "Associação da Entidade Gestora da AIGP do Caniçal Oleiros",
+      "nif": "509323316",
+      "displayName": "Malhada da Serra Lda",
       "links": [
         {
-          "kind": "activity",
+          "kind": "other_activity",
           "declarationId": 10808,
           "ongoing": true,
-          "declaredRole": "Administrativo",
-          "declaredStartDate": "2025-04-01T15:09:00Z",
+          "declaredRole": "Serviços agrícolas",
+          "declaredStartDate": "2024-11-04T16:12:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "B",
+      "tier": "C",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11497,
   "name": "José António de Sousa e Freitas Câmara",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11497/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "511049420",
-      "displayName": "Recolhimento do Bom Jesus da Ribeira",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12735,
-          "ongoing": true,
-          "declaredRole": "Secretário da Direção",
-          "declaredStartDate": "2018-11-04T17:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "515542245",
       "displayName": "Pilar e António, Lda",
       "links": [
@@ -49,12 +33,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "511049420",
+      "displayName": "Recolhimento do Bom Jesus da Ribeira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12735,
+          "ongoing": true,
+          "declaredRole": "Secretário da Direção",
+          "declaredStartDate": "2018-11-04T17:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

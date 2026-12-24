@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507024427",
   "name": "Freguesia de Olho Marinho",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "501464301",
         "name": "Caixa Central de Crédito Agrí­cola Mútuo, CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4976,
-            "name": "João Nuno Marques de Carvalho Mendes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 25792.37
       },
@@ -39,7 +33,28 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 2747.94
+      },
+      {
+        "nif": "502176482",
+        "name": "Associação Nacional de Freguesias",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 203.6
+      },
+      {
+        "nif": "503281239",
+        "name": "LeaderOeste - Associação para o Desenvolvimento e Promoção Rural do Oeste",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 60
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -52,15 +67,20 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2747.94
+        ]
+      },
+      {
+        "nif": "501464301",
+        "holders": [
+          {
+            "holderId": 4976,
+            "name": "João Nuno Marques de Carvalho Mendes"
+          }
+        ]
       },
       {
         "nif": "502176482",
-        "name": "Associação Nacional de Freguesias",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 469,
             "name": "Marco Paulo Pinto da Cunha"
@@ -133,22 +153,16 @@
             "holderId": 6523,
             "name": "Álvaro Miguel Peixinho Alambre Bila"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 203.6
+        ]
       },
       {
         "nif": "503281239",
-        "name": "LeaderOeste - Associação para o Desenvolvimento e Promoção Rural do Oeste",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4806,
             "name": "Pedro Miguel Ferreira Folgado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 60
+        ]
       }
     ]
   }

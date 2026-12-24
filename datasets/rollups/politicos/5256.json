@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5256,
   "name": "Carla Catarina Moreira Fernandes ",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5256/declaracoes",
@@ -35,24 +35,6 @@
       "exposure": null
     },
     {
-      "nif": "507815238",
-      "displayName": "FREGUESIA DE VILARINHO DO BAIRRO",
-      "canonicalName": "Freguesia de Vilarinho do Bairro",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7829,
-          "ongoing": false,
-          "declaredRole": "TESOUREIRA",
-          "declaredStartDate": "2013-09-30T23:00:00Z",
-          "declaredEndDate": "2025-11-03T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "513163093",
       "displayName": "ESCRIT. CONTAB. CARLA FERNANDES LDA",
       "links": [
@@ -69,18 +51,33 @@
           "declarationId": 7829,
           "ongoing": true,
           "declaredSharePercent": 0.9,
-          "declaredSocialValueEUR": 135000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "507815238",
+      "displayName": "FREGUESIA DE VILARINHO DO BAIRRO",
+      "canonicalName": "Freguesia de Vilarinho do Bairro",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7829,
+          "ongoing": false,
+          "declaredRole": "TESOUREIRA",
+          "declaredStartDate": "2013-09-30T23:00:00Z",
+          "declaredEndDate": "2025-11-03T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

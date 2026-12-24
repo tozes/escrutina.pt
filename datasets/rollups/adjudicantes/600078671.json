@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600078671",
   "name": "Agrupamento de Escolas André de Gouveia, Évora",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 530156.81
       },
@@ -64,7 +58,30 @@
         "nif": "502978481",
         "name": "FUNDAÇÃO ALENTEJO",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 23480
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6150.96
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "502978481",
+        "holders": [
           {
             "holderId": 2160,
             "name": "Hélder da Costa Cabecinha"
@@ -73,22 +90,16 @@
             "holderId": 5180,
             "name": "Norberto António Lopes Patinho"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 23480
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6150.96
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10367,
   "name": "Ana Rita dos Santos Soares",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10367/declaracoes",
@@ -19,40 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "510833071",
-      "displayName": "junta de Freguesia de Encosta do Sol",
-      "canonicalName": "Freguesia de Encosta do Sol",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11602,
-          "ongoing": true,
-          "declaredRole": "vogal",
-          "declaredStartDate": "2021-10-21T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 4500,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 4500,
-        "distinctBuyers": 1,
-        "firstYear": 2018,
-        "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2018,
-            1,
-            4500
-          ]
-        ]
-      }
-    },
-    {
       "nif": "504229257",
       "displayName": "CENTRO SOCIAL PAROQUIAL DE SÃO BRÁS",
       "canonicalName": "Centro Social Paroquial de São Brás",
@@ -69,45 +35,65 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 960.4,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 960.4,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 960.4,
         "byYear": [
           [
             2026,
-            1,
-            960.4
+            1
           ]
         ]
       }
     },
     {
-      "nif": "501496602",
-      "displayName": "Associação Unitária de Pensionistas Reformados e Idosos da B",
+      "nif": "510833071",
+      "displayName": "junta de Freguesia de Encosta do Sol",
+      "canonicalName": "Freguesia de Encosta do Sol",
       "links": [
         {
           "kind": "activity",
           "declarationId": 11602,
           "ongoing": true,
-          "declaredRole": "Secretário",
-          "declaredStartDate": "2023-12-16T00:00:00Z",
+          "declaredRole": "vogal",
+          "declaredStartDate": "2021-10-21T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2018,
+        "lastYear": 2018,
+        "byYear": [
+          [
+            2018,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "509120911",
+      "displayName": "Associação Amavita Foot",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11602,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2020-12-29T00:00:00Z",
           "declarationYear": 2025
         },
         {
           "kind": "activity",
           "declarationId": 11602,
           "ongoing": true,
-          "declaredRole": "Instrutora",
-          "declaredStartDate": "2016-03-01T00:00:00Z",
+          "declaredRole": "Instrutora de danças",
+          "declaredStartDate": "2025-05-01T23:00:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "C",
+      "tier": "B",
       "exposure": null
     },
     {
@@ -143,27 +129,27 @@
       "exposure": null
     },
     {
-      "nif": "509120911",
-      "displayName": "Associação Amavita Foot",
+      "nif": "501496602",
+      "displayName": "Associação Unitária de Pensionistas Reformados e Idosos da B",
       "links": [
         {
           "kind": "activity",
           "declarationId": 11602,
           "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2020-12-29T00:00:00Z",
+          "declaredRole": "Secretário",
+          "declaredStartDate": "2023-12-16T00:00:00Z",
           "declarationYear": 2025
         },
         {
           "kind": "activity",
           "declarationId": 11602,
           "ongoing": true,
-          "declaredRole": "Instrutora de danças",
-          "declaredStartDate": "2025-05-01T23:00:00Z",
+          "declaredRole": "Instrutora",
+          "declaredStartDate": "2016-03-01T00:00:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "B",
+      "tier": "C",
       "exposure": null
     },
     {
@@ -183,7 +169,6 @@
           "declarationId": 11602,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 50000,
           "declarationYear": 2025
         }
       ],
@@ -191,10 +176,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 7,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 5460.4
+    "companiesWithContracts": 2
   }
 }

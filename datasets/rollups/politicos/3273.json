@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3273,
   "name": "João Ricardo Sousa Almeida",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3273/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "257227954",
-      "displayName": "João Ricardo Sousa Almeida",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11498,
-          "ongoing": true,
-          "declaredRole": "Agricultor",
-          "declaredStartDate": "2019-04-23T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "507151097",
       "displayName": "Freguesia de Mata de Lobos",
       "canonicalName": "Freguesia de Mata de Lobos",
@@ -51,12 +35,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "257227954",
+      "displayName": "João Ricardo Sousa Almeida",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11498,
+          "ongoing": true,
+          "declaredRole": "Agricultor",
+          "declaredStartDate": "2019-04-23T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

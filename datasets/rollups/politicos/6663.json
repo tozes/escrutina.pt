@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6663,
   "name": "Vera da Conceição Silva Rocha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6663/declaracoes",
@@ -18,6 +18,22 @@
   "mostRecentDeclarationId": 7909,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "516452312",
+      "displayName": "R2COMPANY LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7909,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2021-06-01T14:27:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
     {
       "nif": "507088140",
       "displayName": "Rodofafe Lda.",
@@ -49,28 +65,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "516452312",
-      "displayName": "R2COMPANY LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7909,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2021-06-01T14:27:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

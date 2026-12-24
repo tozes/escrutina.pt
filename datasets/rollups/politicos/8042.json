@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8042,
   "name": "Ana Isabel Pereira Ferreira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8042/declaracoes",
@@ -43,6 +43,37 @@
   },
   "companies": [
     {
+      "nif": "501102752",
+      "displayName": "Camara Municipal de Amarante",
+      "canonicalName": "Município de Amarante",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8182,
+          "ongoing": true,
+          "declaredRole": "Membro da Assembleia Municipal",
+          "declaredStartDate": "2025-10-27T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 4,
+        "firstYear": null,
+        "lastYear": null,
+        "byYear": [
+          [
+            2021,
+            2
+          ],
+          [
+            2022,
+            2
+          ]
+        ]
+      }
+    },
+    {
       "nif": "501328106",
       "displayName": "Uniãode freguesias de Amarante",
       "canonicalName": "Centro Cultural de Amarante",
@@ -60,34 +91,24 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 47124.52,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 47124.52,
-        "distinctBuyers": 2,
         "firstYear": 2015,
         "lastYear": 2022,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 17924.52,
         "byYear": [
           [
             2015,
-            1,
-            9200
+            1
           ],
           [
             2017,
-            1,
-            20000
+            1
           ],
           [
             2018,
-            1,
-            10000
+            1
           ],
           [
             2022,
-            1,
-            7924.52
+            1
           ]
         ]
       }
@@ -119,24 +140,16 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 15500,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 15500,
-        "distinctBuyers": 1,
         "firstYear": 2022,
         "lastYear": 2024,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 15500,
         "byYear": [
           [
             2022,
-            1,
-            9175
+            1
           ],
           [
             2024,
-            1,
-            6325
+            1
           ]
         ]
       }
@@ -168,58 +181,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 5040.65,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 5040.65,
-        "distinctBuyers": 1,
         "firstYear": 2015,
         "lastYear": 2015,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 5040.65,
         "byYear": [
           [
             2015,
-            1,
-            5040.65
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "501102752",
-      "displayName": "Camara Municipal de Amarante",
-      "canonicalName": "Município de Amarante",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8182,
-          "ongoing": true,
-          "declaredRole": "Membro da Assembleia Municipal",
-          "declaredStartDate": "2025-10-27T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 210,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": null,
-        "lastYear": null,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2021,
-            2,
-            105
-          ],
-          [
-            2022,
-            2,
-            105
+            1
           ]
         ]
       }
@@ -252,10 +219,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 4,
-    "totalExposureEUR": 67875.17
+    "companiesWithContracts": 4
   }
 }

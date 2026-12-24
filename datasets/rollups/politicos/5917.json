@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5917,
   "name": "Mariana da Silva Cruz",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5917/declaracoes",
@@ -44,32 +44,54 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 15153.33,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 15153.33,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2021,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 5520,
         "byYear": [
           [
             2019,
-            1,
-            7533.33
+            1
           ],
           [
             2020,
-            1,
-            2100
+            1
           ],
           [
             2021,
-            1,
-            5520
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "503533726",
+      "displayName": "Banco Credibom, S.A",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12407,
+          "ongoing": true,
+          "declaredRole": "Recovery management assistant",
+          "declaredStartDate": "2023-10-02T18:30:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "502070609",
+      "displayName": "Eclove",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 12407,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "256734089",
@@ -87,44 +109,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "502070609",
-      "displayName": "Eclove",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 12407,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "503533726",
-      "displayName": "Banco Credibom, S.A",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12407,
-          "ongoing": true,
-          "declaredRole": "Recovery management assistant",
-          "declaredStartDate": "2023-10-02T18:30:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 15153.33
+    "companiesWithContracts": 1
   }
 }

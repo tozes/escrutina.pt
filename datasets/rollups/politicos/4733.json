@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4733,
   "name": "José Castro Novais",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4733/declaracoes",
@@ -28,36 +28,26 @@
           "declarationId": 7954,
           "ongoing": true,
           "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 100000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 66120,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 66120,
-        "distinctBuyers": 2,
         "firstYear": 2012,
         "lastYear": 2017,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 66120,
         "byYear": [
           [
             2012,
-            1,
-            46008
+            1
           ],
           [
             2016,
-            1,
-            5112
+            1
           ],
           [
             2017,
-            1,
-            15000
+            1
           ]
         ]
       }
@@ -79,7 +69,6 @@
           "declarationId": 7954,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 150000,
           "declarationYear": 2025
         }
       ],
@@ -87,10 +76,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 66120
+    "companiesWithContracts": 1
   }
 }

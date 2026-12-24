@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1250,
   "name": "Pedro Manuel Figueiredo Neto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1250/declaracoes",
@@ -53,108 +53,71 @@
       "tier": "C",
       "exposure": {
         "contractCount": 87,
-        "totalValueEUR": 2171003.47,
-        "ajusteDiretoCount": 63,
-        "ajusteDiretoValueEUR": 934754.09,
-        "distinctBuyers": 37,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 39940,
         "byYear": [
           [
             2012,
-            3,
-            21051.31
+            3
           ],
           [
             2013,
-            6,
-            83979.36
+            6
           ],
           [
             2014,
-            2,
-            13898
+            2
           ],
           [
             2015,
-            3,
-            54645.12
+            3
           ],
           [
             2016,
-            3,
-            83418
+            3
           ],
           [
             2017,
-            8,
-            185189.7
+            8
           ],
           [
             2018,
-            5,
-            135408.53
+            5
           ],
           [
             2019,
-            7,
-            223589.48
+            7
           ],
           [
             2020,
-            4,
-            457765
+            4
           ],
           [
             2021,
-            9,
-            157970.08
+            9
           ],
           [
             2022,
-            8,
-            82350
+            8
           ],
           [
             2023,
-            5,
-            243950
+            5
           ],
           [
             2024,
-            9,
-            91810
+            9
           ],
           [
             2025,
-            7,
-            207565
+            7
           ],
           [
             2026,
-            8,
-            128413.89
+            8
           ]
         ]
       }
-    },
-    {
-      "nif": "516038745",
-      "displayName": "QUINTA RIBEIRA DE ALPREADE, LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14817,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 12500,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "519266455",
@@ -165,7 +128,21 @@
           "declarationId": 14817,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 25000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "516038745",
+      "displayName": "QUINTA RIBEIRA DE ALPREADE, LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14817,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
           "declarationYear": 2026
         }
       ],
@@ -181,7 +158,6 @@
           "declarationId": 14817,
           "ongoing": true,
           "declaredSharePercent": 0.49,
-          "declaredSocialValueEUR": 12250,
           "declarationYear": 2026
         }
       ],
@@ -189,10 +165,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 2171003.47
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8518,
   "name": "Cláudia Manuela Ramos Vieira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8518/declaracoes",
@@ -28,6 +28,21 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "513084428",
+      "displayName": "Cavirol Log",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13640,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "501554521",
       "displayName": "Cavirol, Lda",
       "links": [
@@ -36,7 +51,6 @@
           "declarationId": 13640,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 1250000,
           "declarationYear": 2026
         }
       ],
@@ -58,28 +72,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "513084428",
-      "displayName": "Cavirol Log",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13640,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

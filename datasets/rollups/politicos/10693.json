@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10693,
   "name": "Telmo Alexandre Rainho Marques",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10693/declaracoes",
@@ -19,6 +19,21 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "517313138",
+      "displayName": "Rainho Marques - Sol. Limp Prof Unip., Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 11193,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "510840027",
       "displayName": "UF Sebal e Belide",
       "canonicalName": "União das Freguesias de Sebal e Belide",
@@ -35,28 +50,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "517313138",
-      "displayName": "Rainho Marques - Sol. Limp Prof Unip., Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 11193,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

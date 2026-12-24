@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505954702",
   "name": "FACULDADE DE CIÊNCIAS E TECNOLOGIA DA UNIVERSIDADE NOVA DE LISBOA",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "501797173",
         "name": "UNINOVA - Instituto de Desenvolvimento de Novas Tecnologias",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6167,
-            "name": "Paulo Sérgio Lopes Manteigas"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 156040
       },
@@ -59,12 +53,6 @@
         "nif": "501738916",
         "name": "NIPPON GASES PORTUGAL - UNIPESSOAL, LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1391,
-            "name": "Alexandre José Lourenço Carvalho"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 97336
       },
@@ -72,12 +60,6 @@
         "nif": "504646788",
         "name": "APPACDM DE LISBOA - Associação Portuguesa de Pais e Amigos do Cidadão Deficiente Mental",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9329,
-            "name": "Luís Miguel Borges Fernandes"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 89200
       },
@@ -85,12 +67,6 @@
         "nif": "513010661",
         "name": "NOVA.ID.FCT - Associação para a Inovação e Desenvolvimento da FCT",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4973,
-            "name": "Pedro Luís Ferrão Tavares"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74500
       },
@@ -98,7 +74,79 @@
         "nif": "501507930",
         "name": "Instituto Superior Técnico",
         "tier": "C",
-        "politicians": [
+        "contractCount": 9,
+        "totalValueEUR": 46418.77
+      },
+      {
+        "nif": "600018571",
+        "name": "Faculdade de Ciências Médicas da Universidade Nova de Lisboa",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 29385.96
+      },
+      {
+        "nif": "501984046",
+        "name": "IMPRESA PUBLISHING, S.A",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 21492
+      },
+      {
+        "nif": "504527380",
+        "name": "TIS PT - CONSULTORES EM TRANSPORTES, INOVAÇÃO E SISTEMAS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 14900
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13000
+      },
+      {
+        "nif": "503794619",
+        "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12500
+      },
+      {
+        "nif": "507031059",
+        "name": "IPAC - Instituto Português de Acreditação, IP",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5144.94
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5028
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 880
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501507930",
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -143,28 +191,29 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 46418.77
+        ]
       },
       {
-        "nif": "600018571",
-        "name": "Faculdade de Ciências Médicas da Universidade Nova de Lisboa",
-        "tier": "B",
-        "politicians": [
+        "nif": "501738916",
+        "holders": [
           {
-            "holderId": 5141,
-            "name": "Maria Antónia Moreno Areias de Almeida Santos"
+            "holderId": 1391,
+            "name": "Alexandre José Lourenço Carvalho"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 29385.96
+        ]
+      },
+      {
+        "nif": "501797173",
+        "holders": [
+          {
+            "holderId": 6167,
+            "name": "Paulo Sérgio Lopes Manteigas"
+          }
+        ]
       },
       {
         "nif": "501984046",
-        "name": "IMPRESA PUBLISHING, S.A",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5115,
             "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
@@ -177,41 +226,20 @@
             "holderId": 5334,
             "name": "Isabel de Lima Mayer Alves Moreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21492
+        ]
       },
       {
-        "nif": "504527380",
-        "name": "TIS PT - CONSULTORES EM TRANSPORTES, INOVAÇÃO E SISTEMAS, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "503640549",
+        "holders": [
           {
-            "holderId": 4956,
-            "name": "Frederico André Branco dos Reis Francisco"
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14900
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13000
+        ]
       },
       {
         "nif": "503794619",
-        "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4361,
             "name": "Arlindo Manuel Limede de Oliveira"
@@ -220,48 +248,61 @@
             "holderId": 12333,
             "name": "José Maria de Eça de Queiroz Couceiro da Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12500
+        ]
       },
       {
-        "nif": "507031059",
-        "name": "IPAC - Instituto Português de Acreditação, IP",
-        "tier": "C",
-        "politicians": [
+        "nif": "504527380",
+        "holders": [
           {
-            "holderId": 5536,
-            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
+            "holderId": 4956,
+            "name": "Frederico André Branco dos Reis Francisco"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5144.94
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5028
+        ]
       },
       {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "504646788",
+        "holders": [
           {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+            "holderId": 9329,
+            "name": "Luís Miguel Borges Fernandes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 880
+        ]
+      },
+      {
+        "nif": "507031059",
+        "holders": [
+          {
+            "holderId": 5536,
+            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
+          }
+        ]
+      },
+      {
+        "nif": "513010661",
+        "holders": [
+          {
+            "holderId": 4973,
+            "name": "Pedro Luís Ferrão Tavares"
+          }
+        ]
+      },
+      {
+        "nif": "600018571",
+        "holders": [
+          {
+            "holderId": 5141,
+            "name": "Maria Antónia Moreno Areias de Almeida Santos"
+          }
+        ]
       }
     ]
   }

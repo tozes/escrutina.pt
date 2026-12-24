@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5008,
   "name": "Hugo Alexandre Polido Pires",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5008/declaracoes",
@@ -19,20 +19,21 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501312188",
-      "displayName": "Partido Socialista",
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
       "links": [
         {
           "kind": "activity",
           "declarationId": 1111,
           "ongoing": false,
-          "declaredRole": "Secretário Nacional do Partido Socialista",
-          "declaredStartDate": "2015-11-21T11:59:00Z",
-          "declaredEndDate": "2021-10-01T10:59:00Z",
+          "declaredRole": "Deputado à Assembleia da República",
+          "declaredStartDate": "2015-10-24T11:03:00Z",
+          "declaredEndDate": "2023-01-04T12:04:00Z",
           "declarationYear": 2024
         }
       ],
-      "tier": "B",
+      "tier": "C",
       "exposure": null
     },
     {
@@ -87,28 +88,25 @@
       "exposure": null
     },
     {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
+      "nif": "501312188",
+      "displayName": "Partido Socialista",
       "links": [
         {
           "kind": "activity",
           "declarationId": 1111,
           "ongoing": false,
-          "declaredRole": "Deputado à Assembleia da República",
-          "declaredStartDate": "2015-10-24T11:03:00Z",
-          "declaredEndDate": "2023-01-04T12:04:00Z",
+          "declaredRole": "Secretário Nacional do Partido Socialista",
+          "declaredStartDate": "2015-11-21T11:59:00Z",
+          "declaredEndDate": "2021-10-01T10:59:00Z",
           "declarationYear": 2024
         }
       ],
-      "tier": "C",
+      "tier": "B",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

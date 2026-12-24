@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3676,
   "name": "Sofia da Loura Inácio",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3676/declaracoes",
@@ -90,54 +90,40 @@
       "tier": "C",
       "exposure": {
         "contractCount": 29,
-        "totalValueEUR": 1971334.01,
-        "ajusteDiretoCount": 26,
-        "ajusteDiretoValueEUR": 1170046.01,
-        "distinctBuyers": 2,
         "firstYear": 2015,
         "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2015,
-            3,
-            111895
+            3
           ],
           [
             2016,
-            5,
-            253039.44
+            5
           ],
           [
             2017,
-            6,
-            348430
+            6
           ],
           [
             2018,
-            4,
-            135860
+            4
           ],
           [
             2019,
-            6,
-            566540
+            6
           ],
           [
             2020,
-            3,
-            378896.8
+            3
           ],
           [
             2023,
-            1,
-            27468.22
+            1
           ],
           [
             2024,
-            1,
-            149204.55
+            1
           ]
         ]
       }
@@ -175,79 +161,27 @@
       "tier": "B",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 231733.64,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 13543.64,
-        "distinctBuyers": 1,
         "firstYear": 2020,
         "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2020,
-            1,
-            65880
+            1
           ],
           [
             2021,
-            1,
-            74490
+            1
           ],
           [
             2022,
-            2,
-            51943.64
+            2
           ],
           [
             2024,
-            1,
-            39420
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "512013322",
-      "displayName": "Lotaçor - Serviço de Lotas dos Açores, S.A.",
-      "canonicalName": "Lotaçor - Serviço de Lotas dos Açores, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14739,
-          "ongoing": false,
-          "declaredRole": "Vogal Não Executiva",
-          "declaredStartDate": "2024-09-02T16:38:00Z",
-          "declaredEndDate": "2026-07-31T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13786,
-          "ongoing": true,
-          "declaredRole": "Vogal Não Executiva",
-          "declaredStartDate": "2024-09-02T16:38:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13288,
-          "ongoing": true,
-          "declaredRole": "Vogal Não Executiva",
-          "declaredStartDate": "2024-09-02T16:38:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6768,
-          "ongoing": true,
-          "declaredRole": "Vogal Não Executiva",
-          "declaredStartDate": "2024-09-02T16:38:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "512015260",
@@ -257,7 +191,7 @@
           "kind": "support",
           "declarationId": 14739,
           "ongoing": true,
-          "declaredRole": "Despesas de deslocação (cerca de 55€/mês)",
+          "declaredRole": "Despesas de deslocação (cerca de […]/mês)",
           "declaredStartDate": "2018-09-03T00:00:00Z",
           "declarationYear": 2026
         },
@@ -265,7 +199,7 @@
           "kind": "support",
           "declarationId": 13786,
           "ongoing": true,
-          "declaredRole": "Despesas de deslocação (cerca de 90€/mês)",
+          "declaredRole": "Despesas de deslocação (cerca de […]/mês)",
           "declaredStartDate": "2018-09-03T00:00:00Z",
           "declarationYear": 2026
         },
@@ -273,7 +207,7 @@
           "kind": "support",
           "declarationId": 13288,
           "ongoing": true,
-          "declaredRole": "Despesas de deslocação (cerca de 90€/mês)",
+          "declaredRole": "Despesas de deslocação (cerca de […]/mês)",
           "declaredStartDate": "2018-09-03T00:00:00Z",
           "declarationYear": 2026
         },
@@ -281,7 +215,7 @@
           "kind": "support",
           "declarationId": 6768,
           "ongoing": true,
-          "declaredRole": "Despesas de deslocação (cerca de 90€/mês)",
+          "declaredRole": "Despesas de deslocação (cerca de […]/mês)",
           "declaredStartDate": "2018-09-03T00:00:00Z",
           "declarationYear": 2025
         },
@@ -289,7 +223,7 @@
           "kind": "support",
           "declarationId": 2832,
           "ongoing": true,
-          "declaredRole": "Despesas de deslocação (cerca de 90€/mês)",
+          "declaredRole": "Despesas de deslocação (cerca de […]/mês)",
           "declaredStartDate": "2018-09-03T00:00:00Z",
           "declarationYear": 2024
         }
@@ -377,12 +311,52 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "512013322",
+      "displayName": "Lotaçor - Serviço de Lotas dos Açores, S.A.",
+      "canonicalName": "Lotaçor - Serviço de Lotas dos Açores, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14739,
+          "ongoing": false,
+          "declaredRole": "Vogal Não Executiva",
+          "declaredStartDate": "2024-09-02T16:38:00Z",
+          "declaredEndDate": "2026-07-31T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13786,
+          "ongoing": true,
+          "declaredRole": "Vogal Não Executiva",
+          "declaredStartDate": "2024-09-02T16:38:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13288,
+          "ongoing": true,
+          "declaredRole": "Vogal Não Executiva",
+          "declaredStartDate": "2024-09-02T16:38:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6768,
+          "ongoing": true,
+          "declaredRole": "Vogal Não Executiva",
+          "declaredStartDate": "2024-09-02T16:38:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 2203067.65
+    "companiesWithContracts": 2
   }
 }

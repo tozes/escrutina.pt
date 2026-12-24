@@ -2,9 +2,11 @@
 /**
  * The frame of every full chart: title and extent, sentence, drawing, legend,
  * dated source, table and tools. The slot holds one element per view, marked
- * with data-medida when there are two measures. scripts/charts.ts runs it.
+ * with data-medida when there are two measures. Views that are growing parts of
+ * the same rows share one drawing, whose panels carry data-painel, and one
+ * table. scripts/charts.ts runs it.
  */
-import { assertChart, chartCsv, MEASURES, type ChartProps, type Measure } from "../../../../src/analysis/lib/explorer";
+import { assertChart, chartCsv, chartCsvLines, MEASURES, type ChartProps, type Measure } from "../../../../src/analysis/lib/explorer";
 import type { DataTableProps } from "../../../../src/analysis/lib/person-guard";
 import { formatCount } from "../../lib/ui";
 import ChartLegend from "./ChartLegend.astro";
@@ -21,14 +23,25 @@ assertChart(Astro.props);
 const { id, group = "", title, extent, subject, stamp, scope, unit, image = true } = Astro.props;
 const uid = ["g", id, group].filter(Boolean).join("-");
 const measures = Astro.props.views.flatMap((v) => (v.measure ? [v.measure as Measure] : []));
+const all = Astro.props.views.at(-1)!;
+const inParts = all.portion !== undefined;
 const views = Astro.props.views.map((view, i) => ({
   ...view,
   name: [uid, view.measure].filter(Boolean).join("-"),
-  shown: { "data-medida": view.measure, hidden: i > 0 },
+  extent: view.extent ?? extent,
+  // Without JavaScript everything is drawn, so the last part is the one described.
+  shown: { "data-medida": view.measure, "data-parte": view.portion, hidden: inParts ? view !== all : i > 0 },
   count: `${formatCount(view.rows.length)} ${view.rows.length === 1 ? "linha" : "linhas"}`,
-  file: ["escrutina", Astro.props.file, id, view.measure, stamp.date].filter(Boolean).join("-"),
+  file: ["escrutina", Astro.props.file, id, view.measure ?? view.portion, stamp.date].filter(Boolean).join("-"),
 }));
-const files = Object.fromEntries(views.map((v) => [v.measure ?? "", { name: v.file, csv: chartCsv(v, stamp) }]));
+/** Only the last part carries lines; the others are its first ones. */
+const files = Object.fromEntries(views.map((v, i) => [
+  v.measure ?? v.portion ?? "",
+  inParts
+    ? { name: v.file, rows: v.rows.length, ...(i === views.length - 1 && { lines: chartCsvLines(v, stamp) }) }
+    : { name: v.file, csv: chartCsv(v, stamp) },
+]));
+const tables = inParts ? views.slice(-1).map((v) => ({ ...v, shown: {} })) : views;
 const table = (v: (typeof views)[number]) =>
   ({
     id: `${v.name}-tabela`, scope, stamp, caption: title, empty: "Sem linhas.", columns: v.columns,
@@ -36,22 +49,30 @@ const table = (v: (typeof views)[number]) =>
   }) as DataTableProps;
 ---
 
-<figure class="ds-cartao g" id={uid} data-figura data-grupo={group} data-assunto={subject} aria-labelledby={`${uid}-titulo`}>
+<figure class="ds-cartao g" id={uid} data-figura data-grupo={group} data-assunto={subject} data-partes={inParts ? id : undefined} aria-labelledby={`${uid}-titulo`}>
   <figcaption>
     <div class="g-topo">
       <h3 class="ds-titulo" id={`${uid}-titulo`}>{title}</h3>
-      <p class="g-ambito">{extent}</p>
+      {inParts
+        ? views.map((v) => <p class="g-ambito" {...v.shown}>{v.extent}</p>)
+        : <p class="g-ambito">{extent}</p>}
       {measures.length > 1 && <MeasureSwitch measures={measures} />}
     </div>
     {views.map((v) => <p class="g-frase" data-nome-medida={v.measure && MEASURES[v.measure as Measure].label} {...v.shown}>{v.sentence}</p>)}
   </figcaption>
   <div class="g-corpo"><slot /></div>
+  {inParts && (
+    <p class="g-mais">
+      <button type="button" class="botao" data-mostra-parte={all.portion}>Mostrar {all.extent}</button>
+      <button type="button" class="botao" data-mostra-parte="" hidden>Mostrar menos</button>
+    </p>
+  )}
   {views.map((v) => <div {...v.shown}><ChartLegend id={`${v.name}-legenda`} items={v.legend} /></div>)}
   <SourceStamp {...stamp} />
   <slot name="nota" />
   <details class="g-tabela" data-ver-tabela>
     <summary>Ver como tabela {views.map((v) => <span class="ds-conta" {...v.shown}>{v.count}</span>)}</summary>
-    {views.map((v) => <div {...v.shown}><DataTable {...table(v)} /></div>)}
+    {tables.map((v) => <div {...v.shown}><DataTable {...table(v)} /></div>)}
   </details>
   <div class="g-accoes">
     {views.map((v) => <button type="button" class="g-accao" data-exportar {...v.shown}>Exportar CSV · {v.count}</button>)}
@@ -65,7 +86,7 @@ const table = (v: (typeof views)[number]) =>
     {
       views.map((v) => (
         <dl {...v.shown}>
-          <div><dt>Dados</dt><dd>{title} [{extent}]</dd></div>
+          <div><dt>Dados</dt><dd>{title} [{v.extent}]</dd></div>
           <div><dt>De</dt><dd>{subject}</dd></div>
           {v.measure && <div><dt>Medida</dt><dd>{MEASURES[v.measure as Measure].label}</dd></div>}
           <div><dt>Filtros</dt><dd>{v.filter}</dd></div>

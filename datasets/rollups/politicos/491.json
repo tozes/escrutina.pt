@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 491,
   "name": "Eurico José Oliveira Tavares",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-491/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "503909602",
-      "displayName": "STASSA",
-      "canonicalName": "S.Tiago - Associação de Solidariedade Social de Areias",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11162,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2024-12-30T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "510834604",
       "displayName": "Areias, Sequeirô, Lama e Palmeira",
       "links": [
@@ -51,12 +34,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "503909602",
+      "displayName": "STASSA",
+      "canonicalName": "S.Tiago - Associação de Solidariedade Social de Areias",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11162,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2024-12-30T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

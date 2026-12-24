@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8585,
   "name": "Hugo Rúben Ribeiro Nunes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8585/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "517675765",
-      "displayName": "Resultados Imponentes Unipessoal, Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 8644,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 200000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "671000624",
       "displayName": "ALRAM",
       "canonicalName": "Assembleia Legislativa da Região Autónoma da Madeira",
@@ -50,12 +34,25 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "517675765",
+      "displayName": "Resultados Imponentes Unipessoal, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 8644,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

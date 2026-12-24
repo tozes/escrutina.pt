@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511201419",
   "name": "MPE - Madeira Parques Empresariais, Sociedade Gestora, SA",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 41764.68
       },
@@ -54,12 +48,6 @@
         "nif": "501278699",
         "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7788,
-            "name": "Luís Manuel Gonçalves Marques Mendes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 7792.44
       },
@@ -67,12 +55,6 @@
         "nif": "503888460",
         "name": "Tabique - Engenharia, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12072,
-            "name": "Fernando Manuel de Almeida Santos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 5750
       },
@@ -80,7 +62,23 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1179.96
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501278699",
+        "holders": [
+          {
+            "holderId": 7788,
+            "name": "Luís Manuel Gonçalves Marques Mendes"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -93,9 +91,25 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1179.96
+        ]
+      },
+      {
+        "nif": "503888460",
+        "holders": [
+          {
+            "holderId": 12072,
+            "name": "Fernando Manuel de Almeida Santos"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

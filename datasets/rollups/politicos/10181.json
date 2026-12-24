@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10181,
   "name": "José Francisco Sobral Abrantes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10181/declaracoes",
@@ -19,40 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "508136644",
-      "displayName": "IFAP",
-      "canonicalName": "Instituto de Financiamento da Agricultura e Pescas, IP",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 10213,
-          "ongoing": true,
-          "declaredRole": "AGRICULTURA",
-          "declaredStartDate": "2026-01-01T16:28:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 22497,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 22497,
-        "distinctBuyers": 1,
-        "firstYear": 2013,
-        "lastYear": 2013,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2013,
-            1,
-            22497
-          ]
-        ]
-      }
-    },
-    {
       "nif": "501442600",
       "displayName": "IEFP",
       "canonicalName": "Centro de Emprego e Formação Profissional de Bragança",
@@ -70,34 +36,51 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 21724.27,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 21724.27,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            3,
-            4835.35
+            3
           ],
           [
             2015,
-            1,
-            6267.68
+            1
           ],
           [
             2016,
-            1,
-            4476.31
+            1
           ],
           [
             2017,
-            1,
-            6144.93
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "508136644",
+      "displayName": "IFAP",
+      "canonicalName": "Instituto de Financiamento da Agricultura e Pescas, IP",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 10213,
+          "ongoing": true,
+          "declaredRole": "AGRICULTURA",
+          "declaredStartDate": "2026-01-01T16:28:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2013,
+        "lastYear": 2013,
+        "byYear": [
+          [
+            2013,
+            1
           ]
         ]
       }
@@ -119,10 +102,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 44221.27
+    "companiesWithContracts": 2
   }
 }

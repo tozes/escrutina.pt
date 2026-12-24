@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8069,
   "name": "Lina Raquel Maia Pinheiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8069/declaracoes",
@@ -43,22 +43,6 @@
   },
   "companies": [
     {
-      "nif": "513532528",
-      "displayName": "VilaNovaAcessories, S.A",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13984,
-          "ongoing": true,
-          "declaredRole": "Logista",
-          "declaredStartDate": "2021-12-22T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600054128",
       "displayName": "Assembleia da Republica",
       "canonicalName": "Assembleia da República",
@@ -74,12 +58,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "513532528",
+      "displayName": "VilaNovaAcessories, S.A",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13984,
+          "ongoing": true,
+          "declaredRole": "Logista",
+          "declaredStartDate": "2021-12-22T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

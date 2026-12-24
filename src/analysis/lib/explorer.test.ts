@@ -161,11 +161,12 @@ describe("chart rows: corrections below zero", () => {
     const labels = (values: number[], distinct: number, valueEUR: number, measure: "valor" | "contratos" = "valor") =>
       shareRows(values.map((v, i) => part(`50000000${i}`, `N${i}`, 1, v)), { count: distinct, valueEUR, distinct }, measure, noun)
         .legend.map((l) => l.label);
-    const [own, rest, none] = ["parte do valor", "restantes, em conjunto", "sem barra: zero ou menos"] as const;
+    const [own, rest, one, none] = ["parte do valor", "restantes, em conjunto", "o restante", "sem barra: zero ou menos"] as const;
     expect(labels([5, 4], 2, 9)).toEqual([own]);
-    expect(labels([5, 4], 3, 10)).toEqual([own, rest]);
+    expect(labels([5, 4], 4, 10)).toEqual([own, rest]);
+    expect(labels([5, 4], 3, 10)).toEqual([own, one]);
     expect(labels([5, -4], 2, 1)).toEqual([own, none]);
-    expect(labels([5, 4], 3, 9)).toEqual([own, rest, none]);
+    expect(labels([5, 4], 3, 9)).toEqual([own, one, none]);
     expect(labels([0], 1, 0)).toEqual([none]);
     expect(labels([0], 1, 0, "contratos")).toEqual(["parte dos contratos"]);
   });
@@ -202,6 +203,23 @@ describe("design system: chart frame", () => {
     expect(problem({ views: [] })).toBe("sem linhas");
     expect(problem({ views: [open.views[0], open.views[0]] })).toBe("medidas inválidas");
     expect(problem({ views: [open.views[0], { ...open.views[1], measure: undefined }] })).toBe("medidas inválidas");
+  });
+
+  test("parts are the first rows of the whole, each one longer, without measures", () => {
+    const keyed = ["a", "b", "c"].map((key) => ({ key, cells: { entity: key } }));
+    const part = (portion: string | undefined, rows: typeof keyed, over: object = {}) => ({ ...text, portion, columns: [field("entity")], rows, ...over });
+    const check = (...views: object[]) => chartProblem({ ...frame, scope: "person", views } as unknown as ChartProps);
+    expect(check(part("1", keyed.slice(0, 1)), part("todas", keyed))).toBeNull();
+    for (const views of [
+      [part("1", keyed.slice(1, 2)), part("todas", keyed)],
+      [part("3", keyed), part("todas", keyed)],
+      [part("1", keyed.slice(0, 1)), part("1", keyed)],
+      [part(undefined, keyed.slice(0, 1)), part("todas", keyed)],
+      [part("a b", keyed.slice(0, 1)), part("todas", keyed)],
+      [part("1", keyed.slice(0, 1), { measure: "valor" }), part("todas", keyed)],
+    ]) expect(check(...views)).toBe("partes inválidas");
+    expect(check(part("1", keyed.slice(0, 1), { extent: " " }), part("todas", keyed))).toBe("texto em falta");
+    expect(check(part("1", keyed.slice(0, 1), { extent: "5 €" }), part("todas", keyed))).toBe("marca de moeda");
   });
 
   test.each(["person", "case", "declaration"] as const)("%s: a chart takes counts and refuses money", (scope) => {

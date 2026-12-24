@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4924,
   "name": "Alexandra Isabel Marques Rodrigues Correia",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4924/declaracoes",
@@ -28,61 +28,21 @@
           "declarationId": 14422,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 50000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 55169,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 18462,
-        "distinctBuyers": 1,
         "firstYear": 2022,
         "lastYear": 2022,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 55169,
         "byYear": [
           [
             2022,
-            2,
-            55169
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "514252227",
-      "displayName": "HoturWine Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14422,
-          "ongoing": true,
-          "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "516148419",
-      "displayName": "Quinta dos Manteiros",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14422,
-          "ongoing": true,
-          "declaredSharePercent": 0.1666,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "517638754",
@@ -110,12 +70,40 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "514252227",
+      "displayName": "HoturWine Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14422,
+          "ongoing": true,
+          "declaredSharePercent": 0.3333,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "516148419",
+      "displayName": "Quinta dos Manteiros",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14422,
+          "ongoing": true,
+          "declaredSharePercent": 0.1666,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 55169
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504595067",
   "name": "Escola Profissional Amar Terra Verde, Lda",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 120310
       },
@@ -69,7 +63,56 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 86068.01
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 66249.34
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 62508.16
+      },
+      {
+        "nif": "513204016",
+        "name": "Novo Banco SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 52000
+      },
+      {
+        "nif": "503888460",
+        "name": "Tabique - Engenharia, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 12900
+      },
+      {
+        "nif": "507130090",
+        "name": "Cepcom - Comercio de Equipamentos e Telecomunicações, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 11492.64
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7839.51
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -82,28 +125,28 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 86068.01
+        ]
       },
       {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "501689168",
+        "holders": [
           {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 66249.34
+        ]
       },
       {
         "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -116,15 +159,47 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 62508.16
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "503888460",
+        "holders": [
+          {
+            "holderId": 12072,
+            "name": "Fernando Manuel de Almeida Santos"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507130090",
+        "holders": [
+          {
+            "holderId": 9507,
+            "name": "Ângelo Miguel Ferreira Marques"
+          }
+        ]
       },
       {
         "nif": "513204016",
-        "name": "Novo Banco SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5362,
             "name": "Marco Paulo Salvado Neves"
@@ -149,56 +224,7 @@
             "holderId": 11837,
             "name": "Jorge Celestino Martins de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 52000
-      },
-      {
-        "nif": "503888460",
-        "name": "Tabique - Engenharia, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12072,
-            "name": "Fernando Manuel de Almeida Santos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12900
-      },
-      {
-        "nif": "507130090",
-        "name": "Cepcom - Comercio de Equipamentos e Telecomunicações, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9507,
-            "name": "Ângelo Miguel Ferreira Marques"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11492.64
-      },
-      {
-        "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7839.51
+        ]
       }
     ]
   }

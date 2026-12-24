@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600082970",
   "name": "Agrupamento de Escolas Padre João Coelho Cabanita, Loulé",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "513199039",
         "name": "VANIA RONQUILHO, UNIPESSOAL, LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10925,
-            "name": "Carlos Alberto Lúcio Ronquilho"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 276713.99
       },
@@ -64,12 +58,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 144870.56
       },
@@ -77,7 +65,23 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 53329.86
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -106,9 +110,16 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 53329.86
+        ]
+      },
+      {
+        "nif": "513199039",
+        "holders": [
+          {
+            "holderId": 10925,
+            "name": "Carlos Alberto Lúcio Ronquilho"
+          }
+        ]
       }
     ]
   }

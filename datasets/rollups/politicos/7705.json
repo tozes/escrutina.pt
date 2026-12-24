@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7705,
   "name": "João Vasconcelos Barros Rodrigues",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7705/declaracoes",
@@ -28,6 +28,73 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "504807706",
+      "displayName": "IB - Agência para a Dinamização Económica, E.M.",
+      "canonicalName": "IB - Agência para a Dinamização Económica, EM",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12762,
+          "ongoing": true,
+          "declaredRole": "PRESIDENTE DO CONSELHO DE ADMINISTRAÇÃO",
+          "declaredStartDate": "2026-01-08T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 48,
+        "firstYear": 2014,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2014,
+            2
+          ],
+          [
+            2016,
+            2
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2019,
+            3
+          ],
+          [
+            2020,
+            4
+          ],
+          [
+            2021,
+            5
+          ],
+          [
+            2022,
+            7
+          ],
+          [
+            2023,
+            6
+          ],
+          [
+            2024,
+            5
+          ],
+          [
+            2025,
+            6
+          ],
+          [
+            2026,
+            7
+          ]
+        ]
+      }
+    },
+    {
       "nif": "504807684",
       "displayName": "TUB - TRANSPORTES URBANOS DE BRAGA, E.M.",
       "canonicalName": "TUB - Transportes Urbanos de Braga, EM",
@@ -53,148 +120,48 @@
       "tier": "B",
       "exposure": {
         "contractCount": 32,
-        "totalValueEUR": 4549888.76,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 181022.06,
-        "distinctBuyers": 5,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 24,
-        "duringLinkValueEUR": 4430269.78,
         "byYear": [
           [
             2012,
-            1,
-            5374.91
+            1
           ],
           [
             2013,
-            6,
-            67074.26
+            6
           ],
           [
             2016,
-            1,
-            47169.81
+            1
           ],
           [
             2019,
-            1,
-            4400.64
+            1
           ],
           [
             2021,
-            2,
-            22485
+            2
           ],
           [
             2022,
-            1,
-            19900
+            1
           ],
           [
             2023,
-            4,
-            40178.46
+            4
           ],
           [
             2024,
-            8,
-            2198080.81
+            8
           ],
           [
             2025,
-            4,
-            820928.82
+            4
           ],
           [
             2026,
-            4,
-            1324296.05
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "504807706",
-      "displayName": "IB - Agência para a Dinamização Económica, E.M.",
-      "canonicalName": "IB - Agência para a Dinamização Económica, EM",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12762,
-          "ongoing": true,
-          "declaredRole": "PRESIDENTE DO CONSELHO DE ADMINISTRAÇÃO",
-          "declaredStartDate": "2026-01-08T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 48,
-        "totalValueEUR": 3433892.96,
-        "ajusteDiretoCount": 35,
-        "ajusteDiretoValueEUR": 745757.36,
-        "distinctBuyers": 20,
-        "firstYear": 2014,
-        "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 876781.88,
-        "byYear": [
-          [
-            2014,
-            2,
-            76921.02
-          ],
-          [
-            2016,
-            2,
-            48500
-          ],
-          [
-            2018,
-            1,
-            6806.43
-          ],
-          [
-            2019,
-            3,
-            19887.5
-          ],
-          [
-            2020,
-            4,
-            83910.56
-          ],
-          [
-            2021,
-            5,
-            319356.99
-          ],
-          [
-            2022,
-            7,
-            80296.44
-          ],
-          [
-            2023,
-            6,
-            804489.75
-          ],
-          [
-            2024,
-            5,
-            309147.67
-          ],
-          [
-            2025,
-            6,
-            807794.72
-          ],
-          [
-            2026,
-            7,
-            876781.88
+            4
           ]
         ]
       }
@@ -225,43 +192,31 @@
       "tier": "B",
       "exposure": {
         "contractCount": 12,
-        "totalValueEUR": 1798336.4,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2023,
         "lastYear": 2026,
-        "duringLinkCount": 12,
-        "duringLinkValueEUR": 1798336.4,
         "byYear": [
           [
             2023,
-            3,
-            495041
+            3
           ],
           [
             2024,
-            3,
-            251000
+            3
           ],
           [
             2025,
-            4,
-            615650.4
+            4
           ],
           [
             2026,
-            2,
-            436645
+            2
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 9782118.12
+    "companiesWithContracts": 3
   }
 }

@@ -3,12 +3,11 @@ import Base from "../layouts/Base.astro";
 import Disclaimer from "../components/ds/Disclaimer.astro";
 import Icon from "../components/ds/Icon.astro";
 import StatPanel from "../components/ds/StatPanel.astro";
-import { contractPeriod, getCorpusStats, getSiteStats } from "../lib/data";
+import { contractPeriod, getSiteStats, listFindings, listParlamentoLegislatures } from "../lib/data";
 import { formatCount } from "../lib/ui";
 
-const corpus = getCorpusStats();
+const legislatures = listParlamentoLegislatures();
 const site = getSiteStats();
-if (!site) throw new Error("datasets/rollups/stats.json em falta");
 
 const SECTIONS = [
   ["o-que-faz", "O que este projeto faz"],
@@ -101,10 +100,10 @@ const SOURCES = [
       { label: "Entidades declaradas", value: formatCount(site.corpus.companiesTracked), note: "com NIF" },
       {
         label: "Registos parlamentares",
-        value: formatCount(corpus.parlamentoDeputyRecords),
-        note: `${corpus.parlamentoLegislatures} legislaturas`,
+        value: formatCount(legislatures.reduce((sum, l) => sum + l.deputyCount, 0)),
+        note: `${legislatures.length} legislaturas`,
       },
-      { label: "Casos publicados", value: formatCount(corpus.findings) },
+      { label: "Casos publicados", value: formatCount(listFindings().length) },
     ]}
   />
 

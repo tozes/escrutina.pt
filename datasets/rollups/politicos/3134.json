@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3134,
   "name": "Domingos Alberto Meneses Costa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3134/declaracoes",
@@ -35,43 +35,19 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 81.69,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 81.69,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            4,
-            46.68
+            4
           ],
           [
             2019,
-            3,
-            35.01
+            3
           ]
         ]
       }
-    },
-    {
-      "nif": "149859937",
-      "displayName": "Rosa da Conceição Linhares Meneses",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7448,
-          "ongoing": true,
-          "declaredRole": "Mecânico",
-          "declaredStartDate": "2015-01-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "508984009",
@@ -89,12 +65,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "149859937",
+      "displayName": "Rosa da Conceição Linhares Meneses",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7448,
+          "ongoing": true,
+          "declaredRole": "Mecânico",
+          "declaredStartDate": "2015-01-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 81.69
+    "companiesWithContracts": 1
   }
 }

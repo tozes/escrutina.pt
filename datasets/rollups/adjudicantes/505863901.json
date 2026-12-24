@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505863901",
   "name": "ÁGUAS DE TRÁS-OS-MONTES E ALTO DOURO, S.A.",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "505103800",
         "name": "GINTEGRAL - GESTÃO AMBIENTAL, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1080,
-            "name": "Silvia Andreia Gomes da Costa"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 593190.28
       },
@@ -49,12 +43,6 @@
         "nif": "500635781",
         "name": "Capsfil - Carlos Augusto Pinto dos Santos & Filhos SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5868,
-            "name": "Gilberto Milton Fonseca Vieira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 81399.9
       },
@@ -62,12 +50,6 @@
         "nif": "500833982",
         "name": "F.Fonseca,S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5989,
-            "name": "Tiago Lopes Maia"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74914
       },
@@ -75,12 +57,6 @@
         "nif": "502095857",
         "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11565,
-            "name": "Ricardo Filipe Carvalho de Figueiredo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 66349.62
       },
@@ -88,12 +64,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 46026.73
       },
@@ -101,20 +71,6 @@
         "nif": "504394029",
         "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3478,
-            "name": "Marco André Fernandes Martins"
-          },
-          {
-            "holderId": 5635,
-            "name": "Paulo José Martins Raposo Lopes Marcelo"
-          },
-          {
-            "holderId": 12305,
-            "name": "Eugénio Baptista da Cruz"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 28124.16
       },
@@ -122,7 +78,39 @@
         "nif": "501345361",
         "name": "Universidade de Trás-os-Montes e Alto Douro",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 18750
+      },
+      {
+        "nif": "505988283",
+        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5600
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500635781",
+        "holders": [
+          {
+            "holderId": 5868,
+            "name": "Gilberto Milton Fonseca Vieira"
+          }
+        ]
+      },
+      {
+        "nif": "500833982",
+        "holders": [
+          {
+            "holderId": 5989,
+            "name": "Tiago Lopes Maia"
+          }
+        ]
+      },
+      {
+        "nif": "501345361",
+        "holders": [
           {
             "holderId": 3707,
             "name": "Emídio Ferreira dos Santos Gomes"
@@ -159,22 +147,60 @@
             "holderId": 12517,
             "name": "João Manuel Pereira Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18750
+        ]
+      },
+      {
+        "nif": "502095857",
+        "holders": [
+          {
+            "holderId": 11565,
+            "name": "Ricardo Filipe Carvalho de Figueiredo"
+          }
+        ]
+      },
+      {
+        "nif": "504394029",
+        "holders": [
+          {
+            "holderId": 3478,
+            "name": "Marco André Fernandes Martins"
+          },
+          {
+            "holderId": 5635,
+            "name": "Paulo José Martins Raposo Lopes Marcelo"
+          },
+          {
+            "holderId": 12305,
+            "name": "Eugénio Baptista da Cruz"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505103800",
+        "holders": [
+          {
+            "holderId": 1080,
+            "name": "Silvia Andreia Gomes da Costa"
+          }
+        ]
       },
       {
         "nif": "505988283",
-        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5249,
             "name": "Susana Isabel Quintal Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5600
+        ]
       }
     ]
   }

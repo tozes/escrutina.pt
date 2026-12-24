@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8448,
   "name": "Daniel Joaquim Andrade Teles",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8448/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "200452517",
-      "displayName": "DANIEL TELES",
-      "links": [
-        {
-          "kind": "other_activity",
-          "declarationId": 13096,
-          "ongoing": true,
-          "declaredRole": "PROFISSIONAL LIBERAL",
-          "declaredStartDate": "1994-01-02T17:14:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "506829138",
       "displayName": "Câmara Municipal de Santa Marta de Penaguião",
       "canonicalName": "Município de Santa Marta de Penaguião",
@@ -51,12 +35,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "200452517",
+      "displayName": "DANIEL TELES",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 13096,
+          "ongoing": true,
+          "declaredRole": "PROFISSIONAL LIBERAL",
+          "declaredStartDate": "1994-01-02T17:14:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

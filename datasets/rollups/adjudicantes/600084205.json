@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600084205",
   "name": "Agrupamento de Escolas de Terras de Bouro",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "501957855",
         "name": "Frijobel Indústria e Comércio Alimentar, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9320,
-            "name": "Paulo Alexandre dos Santos Matias"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 12835.24
       },
@@ -44,14 +38,28 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 1268.17
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501957855",
+        "holders": [
+          {
+            "holderId": 9320,
+            "name": "Paulo Alexandre dos Santos Matias"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 1268.17
+        ]
       }
     ]
   }

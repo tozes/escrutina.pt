@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6788,
   "name": "Paulo Alexandre Matos Cunha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6788/declaracoes",
@@ -86,64 +86,48 @@
       "tier": "C",
       "exposure": {
         "contractCount": 12,
-        "totalValueEUR": 408344.19,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 144594.19,
-        "distinctBuyers": 9,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 216800,
         "byYear": [
           [
             2012,
-            1,
-            15000
+            1
           ],
           [
             2013,
-            1,
-            9500
+            1
           ],
           [
             2014,
-            1,
-            38695
+            1
           ],
           [
             2018,
-            1,
-            27750
+            1
           ],
           [
             2019,
-            1,
-            32000
+            1
           ],
           [
             2020,
-            1,
-            18699.19
+            1
           ],
           [
             2021,
-            2,
-            67100
+            2
           ],
           [
             2023,
-            1,
-            154100
+            1
           ],
           [
             2025,
-            2,
-            39500
+            2
           ],
           [
             2026,
-            1,
-            6000
+            1
           ]
         ]
       }
@@ -189,37 +173,95 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 118570.5,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 84820.5,
-        "distinctBuyers": 6,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 118570.5,
         "byYear": [
           [
             2013,
-            3,
-            63015.5
+            3
           ],
           [
             2019,
-            1,
-            19500
+            1
           ],
           [
             2021,
-            1,
-            2305
+            1
           ],
           [
             2026,
-            1,
-            33750
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "516617281",
+      "displayName": "PAEC, Apoios à Gestão, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14550,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2021-11-01T22:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14550,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6866,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2021-11-01T22:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6866,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2664,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2021-11-01T19:33:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2664,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2534,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2021-11-01T22:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2534,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "205106323",
@@ -262,78 +304,6 @@
       "exposure": null
     },
     {
-      "nif": "516617281",
-      "displayName": "PAEC, Apoios à Gestão, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14550,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2021-11-01T22:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 14550,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 100000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6866,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2021-11-01T22:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6866,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 100000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2664,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2021-11-01T19:33:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2664,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 100000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2534,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2021-11-01T22:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2534,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 100000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "516740873",
       "displayName": "Paulo Cunha, José Dinis & Associados",
       "links": [
@@ -342,7 +312,6 @@
           "declarationId": 14550,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2026
         },
         {
@@ -350,7 +319,6 @@
           "declarationId": 6866,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2025
         },
         {
@@ -358,7 +326,6 @@
           "declarationId": 2664,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2024
         },
         {
@@ -366,7 +333,6 @@
           "declarationId": 2534,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2024
         }
       ],
@@ -374,10 +340,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 526914.69
+    "companiesWithContracts": 2
   }
 }

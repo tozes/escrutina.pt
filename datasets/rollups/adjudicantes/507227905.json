@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507227905",
   "name": "Freguesia de Seiça",
   "lifetime": {
@@ -26,14 +26,19 @@
         "nif": "500870578",
         "name": "Matos & Neves",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 68138
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500870578",
+        "holders": [
           {
             "holderId": 8470,
             "name": "Jorge Marcelo Bernardino Ferreira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 68138
+        ]
       }
     ]
   }

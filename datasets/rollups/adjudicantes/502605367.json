@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502605367",
   "name": "Terras Dentro - Associação para o Desenvolvimento Integrado",
   "lifetime": {
@@ -46,20 +46,6 @@
         "nif": "504236091",
         "name": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2095,
-            "name": "Augusta Manuel Pereira de Jesus Cachoupo"
-          },
-          {
-            "holderId": 4127,
-            "name": "João Maria Aranha Grilo"
-          },
-          {
-            "holderId": 6679,
-            "name": "Isabel Luísa Caldeira Gonçalves Ferreira Cardoso Manso Preto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 31500
       },
@@ -67,12 +53,6 @@
         "nif": "503214124",
         "name": "Confraria Gastronómica do Alentejo",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5246,
-            "name": "Sónia Cristina Silva dos Ramos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 27550
       },
@@ -80,7 +60,14 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 19929.2
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -93,9 +80,33 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 19929.2
+        ]
+      },
+      {
+        "nif": "503214124",
+        "holders": [
+          {
+            "holderId": 5246,
+            "name": "Sónia Cristina Silva dos Ramos"
+          }
+        ]
+      },
+      {
+        "nif": "504236091",
+        "holders": [
+          {
+            "holderId": 2095,
+            "name": "Augusta Manuel Pereira de Jesus Cachoupo"
+          },
+          {
+            "holderId": 4127,
+            "name": "João Maria Aranha Grilo"
+          },
+          {
+            "holderId": 6679,
+            "name": "Isabel Luísa Caldeira Gonçalves Ferreira Cardoso Manso Preto"
+          }
+        ]
       }
     ]
   }

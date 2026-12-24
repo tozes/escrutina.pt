@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5337,
   "name": "Isaura Maria Elias Crisóstomo Bernardino Morais",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5337/declaracoes",
@@ -77,44 +77,32 @@
       "tier": "B",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 46696.83,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 17432.68,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 29264.15,
         "byYear": [
           [
             2013,
-            1,
-            4187.62
+            1
           ],
           [
             2014,
-            1,
-            4415.02
+            1
           ],
           [
             2015,
-            1,
-            4415.02
+            1
           ],
           [
             2016,
-            1,
-            4415.02
+            1
           ],
           [
             2025,
-            1,
-            19264.15
+            1
           ],
           [
             2026,
-            1,
-            10000
+            1
           ]
         ]
       }
@@ -133,6 +121,23 @@
         }
       ],
       "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15050,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
       "exposure": null
     },
     {
@@ -190,29 +195,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 15050,
-          "ongoing": true,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 46696.83
+    "companiesWithContracts": 1
   }
 }

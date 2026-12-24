@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501273433",
   "name": "Município de Almeirim",
   "lifetime": {
@@ -86,12 +86,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 2255999.73
       },
@@ -99,7 +93,122 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 8,
+        "totalValueEUR": 2162117.78
+      },
+      {
+        "nif": "500960046",
+        "name": "Caixa Geral de Depósitos",
+        "tier": "B",
+        "contractCount": 5,
+        "totalValueEUR": 834496.85
+      },
+      {
+        "nif": "503715450",
+        "name": "ISPT Industrial Services, S.A",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 551609.84
+      },
+      {
+        "nif": "500870578",
+        "name": "Matos & Neves",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 350415.72
+      },
+      {
+        "nif": "500221103",
+        "name": "Porto Editora, Lda",
+        "tier": "C",
+        "contractCount": 13,
+        "totalValueEUR": 156041.97
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 109470.76
+      },
+      {
+        "nif": "505323184",
+        "name": "Espalha Ideias - Actividades de Tempos Livres, L.da",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 95241.6
+      },
+      {
+        "nif": "502183772",
+        "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
+        "tier": "B",
+        "contractCount": 6,
+        "totalValueEUR": 82950
+      },
+      {
+        "nif": "507857542",
+        "name": "Goldenergy - Comercializadora de Energia SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 78220.56
+      },
+      {
+        "nif": "508602289",
+        "name": "Wonderlevel Partners, Lda",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 59700
+      },
+      {
+        "nif": "501525882",
+        "name": "Banco Comercial Português S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 48421.2
+      },
+      {
+        "nif": "510786839",
+        "name": "Instituto de Avaliação Educativa, I.P.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5650
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
+          {
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
+          },
+          {
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500870578",
+        "holders": [
+          {
+            "holderId": 8470,
+            "name": "Jorge Marcelo Bernardino Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -112,15 +221,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 2162117.78
+        ]
       },
       {
         "nif": "500960046",
-        "name": "Caixa Geral de Depósitos",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -149,123 +254,11 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 834496.85
-      },
-      {
-        "nif": "503715450",
-        "name": "ISPT Industrial Services, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7013,
-            "name": "Ricardo Jorge Lopes Fernandes"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 551609.84
-      },
-      {
-        "nif": "500870578",
-        "name": "Matos & Neves",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8470,
-            "name": "Jorge Marcelo Bernardino Ferreira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 350415.72
-      },
-      {
-        "nif": "500221103",
-        "name": "Porto Editora, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
-          },
-          {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
-          }
-        ],
-        "contractCount": 13,
-        "totalValueEUR": 156041.97
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 109470.76
-      },
-      {
-        "nif": "505323184",
-        "name": "Espalha Ideias - Actividades de Tempos Livres, L.da",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11055,
-            "name": "Regina Marisa Farinha Fernandes"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 95241.6
-      },
-      {
-        "nif": "502183772",
-        "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6766,
-            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 82950
-      },
-      {
-        "nif": "507857542",
-        "name": "Goldenergy - Comercializadora de Energia SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 78220.56
-      },
-      {
-        "nif": "508602289",
-        "name": "Wonderlevel Partners, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6216,
-            "name": "João Manuel Varandas Fernandes"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 59700
+        ]
       },
       {
         "nif": "501525882",
-        "name": "Banco Comercial Português S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4592,
             "name": "Francisco Alves Laranjeira"
@@ -286,22 +279,70 @@
             "holderId": 8672,
             "name": "Rui Manuel Estrela da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 48421.2
+        ]
+      },
+      {
+        "nif": "502183772",
+        "holders": [
+          {
+            "holderId": 6766,
+            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
+          }
+        ]
+      },
+      {
+        "nif": "503715450",
+        "holders": [
+          {
+            "holderId": 7013,
+            "name": "Ricardo Jorge Lopes Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505323184",
+        "holders": [
+          {
+            "holderId": 11055,
+            "name": "Regina Marisa Farinha Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "508602289",
+        "holders": [
+          {
+            "holderId": 6216,
+            "name": "João Manuel Varandas Fernandes"
+          }
+        ]
       },
       {
         "nif": "510786839",
-        "name": "Instituto de Avaliação Educativa, I.P.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 23,
             "name": "Anabela Barreira Antunes Serrão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5650
+        ]
       }
     ]
   }

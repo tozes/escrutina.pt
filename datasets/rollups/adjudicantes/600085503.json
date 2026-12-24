@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085503",
   "name": "Agrupamento de Escolas Fernão de Magalhães, Chaves",
   "lifetime": {
@@ -26,14 +26,19 @@
         "nif": "502245816",
         "name": "Companhia de Seguros Mapfre",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 727.76
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502245816",
+        "holders": [
           {
             "holderId": 9350,
             "name": "Pedro Miguel Segura Gonçalves de Jesus"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 727.76
+        ]
       }
     ]
   }

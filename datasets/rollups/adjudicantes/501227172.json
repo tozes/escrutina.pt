@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501227172",
   "name": "Irmandade da Santa Casa da Misericórdia de Castro Daire",
   "lifetime": {
@@ -31,14 +31,19 @@
         "nif": "508716110",
         "name": "Isojofer",
         "tier": "A",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 416496.01
+      }
+    ],
+    "holders": [
+      {
+        "nif": "508716110",
+        "holders": [
           {
             "holderId": 2937,
             "name": "José Fernandes"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 416496.01
+        ]
       }
     ]
   }

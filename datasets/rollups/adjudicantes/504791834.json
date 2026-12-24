@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504791834",
   "name": "CRPG - Centro de Reabilitação Profissional",
   "lifetime": {
@@ -71,20 +71,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 512641.21
       },
@@ -92,20 +78,6 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 297855
       },
@@ -113,7 +85,95 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 226220.2
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 211284.8
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 131712.69
+      },
+      {
+        "nif": "508569974",
+        "name": "COPS - Companhia Operacional de Segurança, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 130648.34
+      },
+      {
+        "nif": "500131210",
+        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 60000
+      },
+      {
+        "nif": "504763202",
+        "name": "Águas de Gaia, EM, SA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 27292.93
+      },
+      {
+        "nif": "510474357",
+        "name": "MOBINTEG - SOLUÇÕES EMPRESARIAIS DE MOBILIDADE, LDA.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 13986
+      },
+      {
+        "nif": "501413197",
+        "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5750
+      },
+      {
+        "nif": "501105026",
+        "name": "AESE",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5470
+      },
+      {
+        "nif": "509744036",
+        "name": "IPPS-IUL - Instituto para as Políticas Públicas e Sociais",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -142,101 +202,49 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 226220.2
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500940231",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 211284.8
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 131712.69
-      },
-      {
-        "nif": "508569974",
-        "name": "COPS - Companhia Operacional de Segurança, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 130648.34
-      },
-      {
-        "nif": "500131210",
-        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 60000
-      },
-      {
-        "nif": "504763202",
-        "name": "Águas de Gaia, EM, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4301,
-            "name": "João Pedro Teixeira Brito da Silva"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
           },
           {
-            "holderId": 9279,
-            "name": "Fernando Barbosa Alves Pereira"
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
           },
           {
-            "holderId": 12405,
-            "name": "Joana Dourado Assoreira Almendra"
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 27292.93
+        ]
       },
       {
-        "nif": "510474357",
-        "name": "MOBINTEG - SOLUÇÕES EMPRESARIAIS DE MOBILIDADE, LDA.",
-        "tier": "A",
-        "politicians": [
+        "nif": "501105026",
+        "holders": [
           {
-            "holderId": 5637,
-            "name": "Cláudia Sofia Gomes Monteiro de Aguiar"
+            "holderId": 5005,
+            "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
+          },
+          {
+            "holderId": 5775,
+            "name": "Francisco José Miranda Rodrigues"
+          },
+          {
+            "holderId": 6650,
+            "name": "Alexandra Margarida Vieira Reis"
+          },
+          {
+            "holderId": 12337,
+            "name": "Jorge Gustavo Paupério Ribeirinho Machado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13986
+        ]
       },
       {
         "nif": "501413197",
-        "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -393,40 +401,63 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5750
+        ]
       },
       {
-        "nif": "501105026",
-        "name": "AESE",
-        "tier": "C",
-        "politicians": [
+        "nif": "501689168",
+        "holders": [
           {
-            "holderId": 5005,
-            "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
           },
           {
-            "holderId": 5775,
-            "name": "Francisco José Miranda Rodrigues"
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
           },
           {
-            "holderId": 6650,
-            "name": "Alexandra Margarida Vieira Reis"
-          },
-          {
-            "holderId": 12337,
-            "name": "Jorge Gustavo Paupério Ribeirinho Machado"
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5470
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504763202",
+        "holders": [
+          {
+            "holderId": 4301,
+            "name": "João Pedro Teixeira Brito da Silva"
+          },
+          {
+            "holderId": 9279,
+            "name": "Fernando Barbosa Alves Pereira"
+          },
+          {
+            "holderId": 12405,
+            "name": "Joana Dourado Assoreira Almendra"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
       },
       {
         "nif": "509744036",
-        "name": "IPPS-IUL - Instituto para as Políticas Públicas e Sociais",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1344,
             "name": "César Augusto Gundersen Rodrigues Pestana"
@@ -463,9 +494,16 @@
             "holderId": 8335,
             "name": "Daniel Alexandre Teixeira Salgueiro da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5000
+        ]
+      },
+      {
+        "nif": "510474357",
+        "holders": [
+          {
+            "holderId": 5637,
+            "name": "Cláudia Sofia Gomes Monteiro de Aguiar"
+          }
+        ]
       }
     ]
   }

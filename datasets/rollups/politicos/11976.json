@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11976,
   "name": "Carlos Magno Valença Ferreira Walter de Magalhães",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11976/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "515540420",
-      "displayName": "Partido CHEGA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13767,
-          "ongoing": true,
-          "declaredRole": "Secretário-Geral Adjunto",
-          "declaredStartDate": "2023-09-01T17:04:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600017613",
       "displayName": "Ministério da Justiça",
       "canonicalName": "Secretaria-Geral do Ministério da Justiça",
@@ -51,12 +35,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "515540420",
+      "displayName": "Partido CHEGA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13767,
+          "ongoing": true,
+          "declaredRole": "Secretário-Geral Adjunto",
+          "declaredStartDate": "2023-09-01T17:04:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5856,
   "name": "Cristóvão Duarte Nunes Guerreiro Norte",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5856/declaracoes",
@@ -158,153 +158,43 @@
       "tier": "B",
       "exposure": {
         "contractCount": 19,
-        "totalValueEUR": 6748.92,
-        "ajusteDiretoCount": 19,
-        "ajusteDiretoValueEUR": 6748.92,
-        "distinctBuyers": 3,
         "firstYear": 2012,
         "lastYear": 2023,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 1495.4,
         "byYear": [
           [
             2012,
-            5,
-            718.5
+            5
           ],
           [
             2014,
-            1,
-            731.5
+            1
           ],
           [
             2015,
-            3,
-            1170.4
+            3
           ],
           [
             2016,
-            3,
-            1737.9
+            3
           ],
           [
             2017,
-            1,
-            292.6
+            1
           ],
           [
             2019,
-            2,
-            602.62
+            2
           ],
           [
             2022,
-            1,
-            747.7
+            1
           ],
           [
             2023,
-            3,
-            747.7
+            3
           ]
         ]
       }
-    },
-    {
-      "nif": "501225005",
-      "displayName": "Sporting Clube Farense",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14269,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2018-05-05T15:21:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13498,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2018-05-05T15:21:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5426,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2018-05-05T15:21:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2515,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2018-05-05T15:21:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 556,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2018-05-05T15:21:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "501664963",
-      "displayName": "Associação de Ténis do Algarve",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14269,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2023-04-11T15:24:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13498,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2023-04-11T15:24:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5426,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2023-04-11T15:24:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2515,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2023-04-11T15:24:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 556,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2023-04-11T15:24:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -358,12 +248,106 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501664963",
+      "displayName": "Associação de Ténis do Algarve",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14269,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2023-04-11T15:24:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13498,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2023-04-11T15:24:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5426,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2023-04-11T15:24:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2515,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2023-04-11T15:24:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 556,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2023-04-11T15:24:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "501225005",
+      "displayName": "Sporting Clube Farense",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14269,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2018-05-05T15:21:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13498,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2018-05-05T15:21:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5426,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2018-05-05T15:21:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2515,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2018-05-05T15:21:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 556,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2018-05-05T15:21:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 6748.92
+    "companiesWithContracts": 1
   }
 }

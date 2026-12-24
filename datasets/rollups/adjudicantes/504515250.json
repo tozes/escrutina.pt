@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504515250",
   "name": "Profigaia - Sociedade de Educação e Formação Tecnológica e Profissional, Lda",
   "lifetime": {
@@ -66,7 +66,56 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 149500
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 92848.12
+      },
+      {
+        "nif": "501810285",
+        "name": "El Corte Inglés Grandes Armazéns S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 79000
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 74084.94
+      },
+      {
+        "nif": "503009482",
+        "name": "Abreu & Associados – Sociedade de Advogados, SP, RL",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 54450
+      },
+      {
+        "nif": "502535369",
+        "name": "Global Noticias - Media Group, SA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 40000
+      },
+      {
+        "nif": "518022145",
+        "name": "NOTÍCIAS ILIMITADAS, SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 32000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -87,45 +136,11 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 149500
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 92848.12
-      },
-      {
-        "nif": "501810285",
-        "name": "El Corte Inglés Grandes Armazéns S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 8340,
-            "name": "Tânia Alexandra Martins Liberato"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 79000
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -158,28 +173,24 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74084.94
+        ]
       },
       {
-        "nif": "503009482",
-        "name": "Abreu & Associados – Sociedade de Advogados, SP, RL",
-        "tier": "C",
-        "politicians": [
+        "nif": "501810285",
+        "holders": [
           {
-            "holderId": 5645,
-            "name": "Manuel Castro de Almeida"
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 8340,
+            "name": "Tânia Alexandra Martins Liberato"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 54450
+        ]
       },
       {
         "nif": "502535369",
-        "name": "Global Noticias - Media Group, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5169,
             "name": "Mariana Rodrigues Mortágua"
@@ -196,15 +207,29 @@
             "holderId": 8809,
             "name": "António José Martins Seguro"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 40000
+        ]
+      },
+      {
+        "nif": "503009482",
+        "holders": [
+          {
+            "holderId": 5645,
+            "name": "Manuel Castro de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "518022145",
-        "name": "NOTÍCIAS ILIMITADAS, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9010,
             "name": "Delmino Albano Magalhães Pereira"
@@ -213,9 +238,7 @@
             "holderId": 10754,
             "name": "Miguel Pedro Pires Ribeiro Antunes Guimarães"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 32000
+        ]
       }
     ]
   }

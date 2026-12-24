@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504547593",
   "name": "INESC ID - Instituto de Engenharia de Sistemas e Computadores, Investigação e Desenvolvimento em Lisboa",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "505002892",
         "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5684,
-            "name": "Alberto Manuel Rodrigues da Silva"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 106485.37
       },
@@ -49,12 +43,6 @@
         "nif": "600016234",
         "name": "Instituto Superior de Engenharia de Lisboa",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8152,
-            "name": "José Manuel Peixoto do Nascimento"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 10000
       },
@@ -62,12 +50,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 8576
       },
@@ -75,7 +57,14 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501689168",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -88,9 +77,34 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505002892",
+        "holders": [
+          {
+            "holderId": 5684,
+            "name": "Alberto Manuel Rodrigues da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "600016234",
+        "holders": [
+          {
+            "holderId": 8152,
+            "name": "José Manuel Peixoto do Nascimento"
+          }
+        ]
       }
     ]
   }

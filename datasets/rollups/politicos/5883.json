@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5883,
   "name": "Gonçalo Nuno Raio Valente e Henrique",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5883/declaracoes",
@@ -78,6 +78,48 @@
     "committeeCount": 6
   },
   "companies": [
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da Républica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14987,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7885,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-03-20T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6843,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4612,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "223962384",
       "displayName": "Gonçalo Nuno Raio valente e Henrique",
@@ -178,6 +220,42 @@
         }
       ],
       "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "517063247",
+      "displayName": "IMOVP",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14987,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 7885,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6843,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 4612,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
       "exposure": null
     },
     {
@@ -300,94 +378,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "517063247",
-      "displayName": "IMOVP",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14987,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 25000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 7885,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 500,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6843,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 500,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 4612,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 500,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da Républica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14987,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7885,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declaredEndDate": "2025-03-20T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6843,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4612,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

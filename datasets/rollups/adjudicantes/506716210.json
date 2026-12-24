@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506716210",
   "name": "Município de Castro Daire",
   "lifetime": {
@@ -71,7 +71,114 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 531022.26
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 242271.71
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 156033.02
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 44892.43
+      },
+      {
+        "nif": "503195758",
+        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 39000
+      },
+      {
+        "nif": "502883308",
+        "name": "Cesab - Centro de Serviços do Ambiente",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 31403.72
+      },
+      {
+        "nif": "507797400",
+        "name": "MicroChem - Ensaios e Análises Técnicas Lda.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 25436.25
+      },
+      {
+        "nif": "503075736",
+        "name": "A2O - Água, Ambiente e Organização, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 23712.5
+      },
+      {
+        "nif": "501108300",
+        "name": "Inerbeiral - Agregados e Betuminosos Lda",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 21210.31
+      },
+      {
+        "nif": "515742392",
+        "name": "Th1nk Mate, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 19500
+      },
+      {
+        "nif": "505103800",
+        "name": "GINTEGRAL - GESTÃO AMBIENTAL, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 14430
+      },
+      {
+        "nif": "501525882",
+        "name": "Banco Comercial Português S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 14137.23
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13462.02
+      },
+      {
+        "nif": "505253739",
+        "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -84,41 +191,20 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 531022.26
+        ]
       },
       {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "501108300",
+        "holders": [
           {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+            "holderId": 2359,
+            "name": "Nuno Paulo Ferreira Marques"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 242271.71
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 156033.02
+        ]
       },
       {
         "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -131,118 +217,11 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 44892.43
-      },
-      {
-        "nif": "503195758",
-        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4669,
-            "name": "André Miguel Ferreira Ribeiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 39000
-      },
-      {
-        "nif": "502883308",
-        "name": "Cesab - Centro de Serviços do Ambiente",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 2509,
-            "name": "João Manuel Ventura Grilo de Melo Lobo"
-          },
-          {
-            "holderId": 2554,
-            "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
-          },
-          {
-            "holderId": 4122,
-            "name": "Marco Filipe Pessoa de Almeida"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 31403.72
-      },
-      {
-        "nif": "507797400",
-        "name": "MicroChem - Ensaios e Análises Técnicas Lda.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9703,
-            "name": "José Miguel de Vasconcelos Aguiar Soares"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25436.25
-      },
-      {
-        "nif": "503075736",
-        "name": "A2O - Água, Ambiente e Organização, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12222,
-            "name": "Joana da Costa Baptista Gomes Barrocas"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 23712.5
-      },
-      {
-        "nif": "501108300",
-        "name": "Inerbeiral - Agregados e Betuminosos Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2359,
-            "name": "Nuno Paulo Ferreira Marques"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21210.31
-      },
-      {
-        "nif": "515742392",
-        "name": "Th1nk Mate, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5880,
-            "name": "Francisco Sérgio Covelinhas Lopes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19500
-      },
-      {
-        "nif": "505103800",
-        "name": "GINTEGRAL - GESTÃO AMBIENTAL, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1080,
-            "name": "Silvia Andreia Gomes da Costa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14430
+        ]
       },
       {
         "nif": "501525882",
-        "name": "Banco Comercial Português S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4592,
             "name": "Francisco Alves Laranjeira"
@@ -263,35 +242,100 @@
             "holderId": 8672,
             "name": "Rui Manuel Estrela da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14137.23
+        ]
       },
       {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "502883308",
+        "holders": [
           {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 2509,
+            "name": "João Manuel Ventura Grilo de Melo Lobo"
+          },
+          {
+            "holderId": 2554,
+            "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
+          },
+          {
+            "holderId": 4122,
+            "name": "Marco Filipe Pessoa de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13462.02
+        ]
+      },
+      {
+        "nif": "503075736",
+        "holders": [
+          {
+            "holderId": 12222,
+            "name": "Joana da Costa Baptista Gomes Barrocas"
+          }
+        ]
+      },
+      {
+        "nif": "503195758",
+        "holders": [
+          {
+            "holderId": 4669,
+            "name": "André Miguel Ferreira Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505103800",
+        "holders": [
+          {
+            "holderId": 1080,
+            "name": "Silvia Andreia Gomes da Costa"
+          }
+        ]
       },
       {
         "nif": "505253739",
-        "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6113,
             "name": "Márcia Isabel Duarte Passos Resende"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000
+        ]
+      },
+      {
+        "nif": "507797400",
+        "holders": [
+          {
+            "holderId": 9703,
+            "name": "José Miguel de Vasconcelos Aguiar Soares"
+          }
+        ]
+      },
+      {
+        "nif": "515742392",
+        "holders": [
+          {
+            "holderId": 5880,
+            "name": "Francisco Sérgio Covelinhas Lopes"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512059420",
   "name": "Coliseu Micaelense - Sociedade de Promoção e Dinamização de Eventos Culturais, Sociais e Recreativos, EM, SA",
   "lifetime": {
@@ -21,7 +21,60 @@
         "nif": "509811825",
         "name": "Booktailors - The Book Company, Unipessoal, Lda.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 258620.69
+      },
+      {
+        "nif": "503604577",
+        "name": "MC - Media Consulting Consultores de Imagem e Comunicação, S.A.,",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 222500
+      },
+      {
+        "nif": "512036845",
+        "name": "ACCIONAL AÇÕES PROMOÇÕES REPRESENTAÇÕES Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 74500
+      },
+      {
+        "nif": "505253739",
+        "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 55000
+      },
+      {
+        "nif": "512013632",
+        "name": "Nova Gráfica - Artes Gráficas",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 27504
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503604577",
+        "holders": [
+          {
+            "holderId": 174,
+            "name": "Pedro Miguel Tadeu Costa"
+          }
+        ]
+      },
+      {
+        "nif": "505253739",
+        "holders": [
+          {
+            "holderId": 6113,
+            "name": "Márcia Isabel Duarte Passos Resende"
+          }
+        ]
+      },
+      {
+        "nif": "509811825",
+        "holders": [
           {
             "holderId": 2600,
             "name": "Rui André Catarino Fernandes Rodrigues Gonçalves"
@@ -34,61 +87,25 @@
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 258620.69
-      },
-      {
-        "nif": "503604577",
-        "name": "MC - Media Consulting Consultores de Imagem e Comunicação, S.A.,",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 174,
-            "name": "Pedro Miguel Tadeu Costa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 222500
-      },
-      {
-        "nif": "512036845",
-        "name": "ACCIONAL AÇÕES PROMOÇÕES REPRESENTAÇÕES Lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74500
-      },
-      {
-        "nif": "505253739",
-        "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6113,
-            "name": "Márcia Isabel Duarte Passos Resende"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 55000
+        ]
       },
       {
         "nif": "512013632",
-        "name": "Nova Gráfica - Artes Gráficas",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2226,
             "name": "Pedro Miguel da Silva Melo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 27504
+        ]
+      },
+      {
+        "nif": "512036845",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
       }
     ]
   }

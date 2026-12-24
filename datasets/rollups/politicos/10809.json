@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10809,
   "name": "Rosa Maria Farinha Martins",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10809/declaracoes",
@@ -52,101 +52,27 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 52413.17,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 52413.17,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2016,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            2,
-            12702.4
+            2
           ],
           [
             2014,
-            1,
-            5140.8
+            1
           ],
           [
             2015,
-            2,
-            12582.76
+            2
           ],
           [
             2016,
-            2,
-            21987.21
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "207738742",
-      "displayName": "Rosa Maria Farinha Martins",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13608,
-          "ongoing": true,
-          "declaredRole": "66220,7220,55201,01491",
-          "declaredStartDate": "1997-01-02T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 10401,
-          "ongoing": true,
-          "declaredRole": "66220,7220,55201,01491",
-          "declaredStartDate": "1997-01-02T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "506235300",
-      "displayName": "Vilreiconta, Lda.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13608,
-          "ongoing": true,
-          "declaredRole": "Sócia Gerente",
-          "declaredStartDate": "2002-12-18T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 13608,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 10401,
-          "ongoing": true,
-          "declaredRole": "Sócia Gerente",
-          "declaredStartDate": "2002-12-18T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 10401,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "507748328",
@@ -172,12 +98,70 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "207738742",
+      "displayName": "Rosa Maria Farinha Martins",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13608,
+          "ongoing": true,
+          "declaredStartDate": "1997-01-02T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 10401,
+          "ongoing": true,
+          "declaredStartDate": "1997-01-02T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "506235300",
+      "displayName": "Vilreiconta, Lda.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13608,
+          "ongoing": true,
+          "declaredRole": "Sócia Gerente",
+          "declaredStartDate": "2002-12-18T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 13608,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 10401,
+          "ongoing": true,
+          "declaredRole": "Sócia Gerente",
+          "declaredStartDate": "2002-12-18T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 10401,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 52413.17
+    "companiesWithContracts": 1
   }
 }

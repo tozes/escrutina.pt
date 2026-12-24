@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4981,
   "name": "João Paulo Moreira Correia",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4981/declaracoes",
@@ -153,32 +153,95 @@
       "tier": "C",
       "exposure": {
         "contractCount": 14,
-        "totalValueEUR": 651147.75,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 679,
-        "distinctBuyers": 2,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 679,
         "byYear": [
           [
             2015,
-            1,
-            679
+            1
           ],
           [
             2025,
-            9,
-            2560.1
+            9
           ],
           [
             2026,
-            4,
-            647908.65
+            4
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12676,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T23:48:00Z",
+          "declaredEndDate": "2025-06-02T22:49:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7000,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2013-07-15T17:50:00Z",
+          "declaredEndDate": "2022-03-29T17:51:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 3137,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2013-07-15T17:50:00Z",
+          "declaredEndDate": "2022-03-29T17:51:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 3136,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2013-07-15T17:50:00Z",
+          "declaredEndDate": "2022-03-29T17:51:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2563,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2013-07-15T17:50:00Z",
+          "declaredEndDate": "2022-03-29T17:51:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 876,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2013-07-15T17:50:00Z",
+          "declaredEndDate": "2022-03-29T17:51:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 875,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2013-07-15T17:50:00Z",
+          "declaredEndDate": "2022-03-29T17:51:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "212152165",
@@ -331,78 +394,6 @@
       "exposure": null
     },
     {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12676,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T23:48:00Z",
-          "declaredEndDate": "2025-06-02T22:49:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7000,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2013-07-15T17:50:00Z",
-          "declaredEndDate": "2022-03-29T17:51:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 3137,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2013-07-15T17:50:00Z",
-          "declaredEndDate": "2022-03-29T17:51:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 3136,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2013-07-15T17:50:00Z",
-          "declaredEndDate": "2022-03-29T17:51:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2563,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2013-07-15T17:50:00Z",
-          "declaredEndDate": "2022-03-29T17:51:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 876,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2013-07-15T17:50:00Z",
-          "declaredEndDate": "2022-03-29T17:51:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 875,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2013-07-15T17:50:00Z",
-          "declaredEndDate": "2022-03-29T17:51:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600087760",
       "displayName": "XXIII Governo Constitucional",
       "canonicalName": "Gabinete da Ministra da Cultura, Juventude e Desporto",
@@ -475,10 +466,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 651147.75
+    "companiesWithContracts": 1
   }
 }

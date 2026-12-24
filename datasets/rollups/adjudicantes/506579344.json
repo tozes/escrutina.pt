@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506579344",
   "name": "Tagusvalley - Associação para a Promoção e Desenvolvimento do Tecnopolo do Vale do Tejo",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 14496.12
       },
@@ -59,12 +53,6 @@
         "nif": "510585310",
         "name": "BGI S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 6560,
-            "name": "Gabriela Maria Azevedo Pinheiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 10000
       },
@@ -72,7 +60,28 @@
         "nif": "504085840",
         "name": "A.LOGOS - ASSOCIAÇÃO PARA O DESENVOLVIMENTO DE ASSESSORIA E ENSAIOS TÉCNICOS",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7000
+      },
+      {
+        "nif": "509720382",
+        "name": "Media 360, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3996.92
+      },
+      {
+        "nif": "506199150",
+        "name": "Turitubuci - Agência de Viagens e Turismo, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 2752.86
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504085840",
+        "holders": [
           {
             "holderId": 2516,
             "name": "Vasco António Mendonça Sequeira Estrela"
@@ -81,35 +90,43 @@
             "holderId": 12062,
             "name": "Pedro José Lopes Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7000
+        ]
       },
       {
-        "nif": "509720382",
-        "name": "Media 360, Lda.",
-        "tier": "C",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 1277,
-            "name": "Sofia Bernardo das Neves"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3996.92
+        ]
       },
       {
         "nif": "506199150",
-        "name": "Turitubuci - Agência de Viagens e Turismo, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 10757,
             "name": "João António Pinelas Rijo Marques Morgado"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 2752.86
+        ]
+      },
+      {
+        "nif": "509720382",
+        "holders": [
+          {
+            "holderId": 1277,
+            "name": "Sofia Bernardo das Neves"
+          }
+        ]
+      },
+      {
+        "nif": "510585310",
+        "holders": [
+          {
+            "holderId": 6560,
+            "name": "Gabriela Maria Azevedo Pinheiro"
+          }
+        ]
       }
     ]
   }

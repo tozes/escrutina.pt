@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503852090",
   "name": "EMPORDEF - Empresa Portuguesa de Defesa SGPS, S. A.",
   "lifetime": {
@@ -41,7 +41,58 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 207000
+      },
+      {
+        "nif": "503794619",
+        "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 182999
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 83100
+      },
+      {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 55000
+      },
+      {
+        "nif": "501385932",
+        "name": "BANCO ESPIRITO SANTO DE INVESTIMENTO, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 25000
+      },
+      {
+        "nif": "505253739",
+        "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -54,15 +105,20 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 207000
+        ]
+      },
+      {
+        "nif": "501385932",
+        "holders": [
+          {
+            "holderId": 3211,
+            "name": "José Manuel Silva Rocha"
+          }
+        ]
       },
       {
         "nif": "503794619",
-        "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4361,
             "name": "Arlindo Manuel Limede de Oliveira"
@@ -71,28 +127,11 @@
             "holderId": 12333,
             "name": "José Maria de Eça de Queiroz Couceiro da Costa"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 182999
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 83100
+        ]
       },
       {
         "nif": "504193279",
-        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5120,
             "name": "Alexandre Damasceno da Silva Poço"
@@ -101,35 +140,16 @@
             "holderId": 11630,
             "name": "Joana Cristina Veiga Carvalho Barbosa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 55000
-      },
-      {
-        "nif": "501385932",
-        "name": "BANCO ESPIRITO SANTO DE INVESTIMENTO, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3211,
-            "name": "José Manuel Silva Rocha"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25000
+        ]
       },
       {
         "nif": "505253739",
-        "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6113,
             "name": "Márcia Isabel Duarte Passos Resende"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
       }
     ]
   }

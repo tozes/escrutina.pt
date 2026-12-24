@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 992,
   "name": "Luís Paulo Carreira Fonseca da Costa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-992/declaracoes",
@@ -19,50 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "508354617",
-      "displayName": "Comunidade Intermunicipal da Região de Coimbra",
-      "canonicalName": "Comunidade Intermunicipal da Região de Coimbra",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13142,
-          "ongoing": true,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2021-10-25T19:35:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 7,
-        "totalValueEUR": 1568656.04,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 37409.53,
-        "distinctBuyers": 4,
-        "firstYear": 2019,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 1494818.08,
-        "byYear": [
-          [
-            2019,
-            1,
-            5474
-          ],
-          [
-            2020,
-            5,
-            68363.96
-          ],
-          [
-            2025,
-            1,
-            1494818.08
-          ]
-        ]
-      }
-    },
-    {
       "nif": "503508780",
       "displayName": "Serra do Açor - Assoc. Desenvolv. Regional",
       "canonicalName": "ADESA - Associação Desenvolvimento da Serra do Açor",
@@ -79,32 +35,74 @@
       "tier": "B",
       "exposure": {
         "contractCount": 19,
-        "totalValueEUR": 1514956.24,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 42938.72,
-        "distinctBuyers": 4,
         "firstYear": 2024,
         "lastYear": 2026,
-        "duringLinkCount": 19,
-        "duringLinkValueEUR": 1514956.24,
         "byYear": [
           [
             2024,
-            3,
-            171610.54
+            3
           ],
           [
             2025,
-            8,
-            615397.82
+            8
           ],
           [
             2026,
-            8,
-            727947.88
+            8
           ]
         ]
       }
+    },
+    {
+      "nif": "508354617",
+      "displayName": "Comunidade Intermunicipal da Região de Coimbra",
+      "canonicalName": "Comunidade Intermunicipal da Região de Coimbra",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13142,
+          "ongoing": true,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2021-10-25T19:35:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 7,
+        "firstYear": 2019,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2019,
+            1
+          ],
+          [
+            2020,
+            5
+          ],
+          [
+            2025,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "515892742",
+      "displayName": "F S A - FLORESTA DA SERRA DO AÇOR - ASSOCIAÇÃO",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13142,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2020-03-07T20:37:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "510192777",
@@ -123,34 +121,15 @@
           "declarationId": 13142,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "515892742",
-      "displayName": "F S A - FLORESTA DA SERRA DO AÇOR - ASSOCIAÇÃO",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13142,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2020-03-07T20:37:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 3083612.28
+    "companiesWithContracts": 2
   }
 }

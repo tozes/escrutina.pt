@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511010362",
   "name": "Associação Promotora do Ensino Livre",
   "lifetime": {
@@ -91,7 +91,102 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 652221.92
+      },
+      {
+        "nif": "511026340",
+        "name": "Horários do Funchal - Transportes Públicos, SA",
+        "tier": "B",
+        "contractCount": 12,
+        "totalValueEUR": 546903
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 7,
+        "totalValueEUR": 266420.51
+      },
+      {
+        "nif": "511007116",
+        "name": "TIIM - TRANSPORTES INTEGRADOS E INTERMODAIS DA MADEIRA, S.A.",
+        "tier": "B",
+        "contractCount": 11,
+        "totalValueEUR": 168753
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 117899.85
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 8,
+        "totalValueEUR": 102394.12
+      },
+      {
+        "nif": "500069514",
+        "name": "Companhia de Seguros Allianz Portugal, S.A",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 37460.27
+      },
+      {
+        "nif": "508371309",
+        "name": "Leya, S.A",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 26271.41
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 20912.75
+      },
+      {
+        "nif": "511254334",
+        "name": "GestLíder Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 3179.92
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          },
+          {
+            "holderId": 2425,
+            "name": "Manuel Lima Soares"
+          },
+          {
+            "holderId": 10478,
+            "name": "Luís Miguel Gonçalves da Paixão"
+          }
+        ]
+      },
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -100,36 +195,11 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 652221.92
-      },
-      {
-        "nif": "511026340",
-        "name": "Horários do Funchal - Transportes Públicos, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 599,
-            "name": "Ricardo Nuno Pestana Abreu"
-          },
-          {
-            "holderId": 1259,
-            "name": "Alejandro Marcelino Gonçalves Gonçalves"
-          },
-          {
-            "holderId": 1263,
-            "name": "Susana Maria Florença Pinto Correia"
-          }
-        ],
-        "contractCount": 12,
-        "totalValueEUR": 546903
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -162,15 +232,67 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 266420.51
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508371309",
+        "holders": [
+          {
+            "holderId": 5915,
+            "name": "José António Ribeiro de Carvalho"
+          },
+          {
+            "holderId": 6791,
+            "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
+          }
+        ]
       },
       {
         "nif": "511007116",
-        "name": "TIIM - TRANSPORTES INTEGRADOS E INTERMODAIS DA MADEIRA, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 598,
             "name": "Duarte Leovigildo de Faria Sousa"
@@ -187,123 +309,33 @@
             "holderId": 10991,
             "name": "Bruno Desidério Pinto Correia de Sousa"
           }
-        ],
-        "contractCount": 11,
-        "totalValueEUR": 168753
+        ]
       },
       {
-        "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "511026340",
+        "holders": [
           {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
+            "holderId": 599,
+            "name": "Ricardo Nuno Pestana Abreu"
           },
           {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
+            "holderId": 1259,
+            "name": "Alejandro Marcelino Gonçalves Gonçalves"
           },
           {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
+            "holderId": 1263,
+            "name": "Susana Maria Florença Pinto Correia"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 117899.85
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 102394.12
-      },
-      {
-        "nif": "500069514",
-        "name": "Companhia de Seguros Allianz Portugal, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          },
-          {
-            "holderId": 2425,
-            "name": "Manuel Lima Soares"
-          },
-          {
-            "holderId": 10478,
-            "name": "Luís Miguel Gonçalves da Paixão"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 37460.27
-      },
-      {
-        "nif": "508371309",
-        "name": "Leya, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5915,
-            "name": "José António Ribeiro de Carvalho"
-          },
-          {
-            "holderId": 6791,
-            "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 26271.41
-      },
-      {
-        "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20912.75
+        ]
       },
       {
         "nif": "511254334",
-        "name": "GestLíder Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5432,
             "name": "Maria Cristina Andrade Pedra Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3179.92
+        ]
       }
     ]
   }

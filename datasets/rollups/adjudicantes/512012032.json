@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512012032",
   "name": "Empresa de Electricidade dos Açores, S.A.",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 43168617.24
       },
@@ -89,12 +83,6 @@
         "nif": "500247480",
         "name": "Siemens, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 37640173.07
       },
@@ -102,12 +90,6 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 15,
         "totalValueEUR": 24079571.66
       },
@@ -115,12 +97,6 @@
         "nif": "515673579",
         "name": "SIEMENS ENERGY, UNIPESSOAL LDA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12292,
-            "name": "Maria Antonieta Facha Loureiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 23982020.06
       },
@@ -128,20 +104,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 8341486.79
       },
@@ -149,20 +111,6 @@
         "nif": "512047707",
         "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          },
-          {
-            "holderId": 4343,
-            "name": "Francisco Manuel Sousa Botelho"
-          },
-          {
-            "holderId": 6965,
-            "name": "João Carlos Santos Correia"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 8154729.89
       },
@@ -170,12 +118,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 7520382.71
       },
@@ -183,7 +125,94 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 5584718.34
+      },
+      {
+        "nif": "500069514",
+        "name": "Companhia de Seguros Allianz Portugal, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1451119.14
+      },
+      {
+        "nif": "508659892",
+        "name": "Ilha das Essências, Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 159375
+      },
+      {
+        "nif": "501884955",
+        "name": "NRV - Consultores de Engenharia S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19980
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12307.5
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          },
+          {
+            "holderId": 2425,
+            "name": "Manuel Lima Soares"
+          },
+          {
+            "holderId": 10478,
+            "name": "Luís Miguel Gonçalves da Paixão"
+          }
+        ]
+      },
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -216,77 +245,86 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 5584718.34
+        ]
       },
       {
-        "nif": "500069514",
-        "name": "Companhia de Seguros Allianz Portugal, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
-          },
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
           },
           {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
           },
           {
-            "holderId": 2425,
-            "name": "Manuel Lima Soares"
-          },
-          {
-            "holderId": 10478,
-            "name": "Luís Miguel Gonçalves da Paixão"
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1451119.14
-      },
-      {
-        "nif": "508659892",
-        "name": "Ilha das Essências, Lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 9874,
-            "name": "Luís Gabriel Madruga Magalhães"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 159375
+        ]
       },
       {
         "nif": "501884955",
-        "name": "NRV - Consultores de Engenharia S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5810,
             "name": "Luís Manuel Madureira de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19980
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12307.5
+        ]
+      },
+      {
+        "nif": "508659892",
+        "holders": [
+          {
+            "holderId": 9874,
+            "name": "Luís Gabriel Madruga Magalhães"
+          }
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
+      },
+      {
+        "nif": "512047707",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          },
+          {
+            "holderId": 4343,
+            "name": "Francisco Manuel Sousa Botelho"
+          },
+          {
+            "holderId": 6965,
+            "name": "João Carlos Santos Correia"
+          }
+        ]
+      },
+      {
+        "nif": "515673579",
+        "holders": [
+          {
+            "holderId": 12292,
+            "name": "Maria Antonieta Facha Loureiro"
+          }
+        ]
       }
     ]
   }

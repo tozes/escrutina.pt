@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508824966",
   "name": "ADP Valor, Baía do Tejo - Seixal, ACE",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "500512884",
         "name": "Egeo Tecnologia e Ambiente, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11014,
-            "name": "Vasco Miguel Cordeiro Lopes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 10336202.17
       },
@@ -54,12 +48,6 @@
         "nif": "507461150",
         "name": "SISAV  - SIST.INTEGR. TRAT. ELIMIN RESÍD, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2549,
-            "name": "Paulo Jorge Mira Lucas Cegonho Queimado"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 10336202.17
       },
@@ -67,12 +55,6 @@
         "nif": "506554791",
         "name": "ECODEAL - Gestão Integral de Resíduos Industriais, S.A",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2549,
-            "name": "Paulo Jorge Mira Lucas Cegonho Queimado"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 7949765.9
       },
@@ -80,14 +62,46 @@
         "nif": "503838160",
         "name": "GIBB Portugal, Consultores de Engenharia, Gestão e Ambiente, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 47270.01
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500512884",
+        "holders": [
+          {
+            "holderId": 11014,
+            "name": "Vasco Miguel Cordeiro Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "503838160",
+        "holders": [
           {
             "holderId": 8252,
             "name": "João Pedro Cortez de Morais Rodrigues"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 47270.01
+        ]
+      },
+      {
+        "nif": "506554791",
+        "holders": [
+          {
+            "holderId": 2549,
+            "name": "Paulo Jorge Mira Lucas Cegonho Queimado"
+          }
+        ]
+      },
+      {
+        "nif": "507461150",
+        "holders": [
+          {
+            "holderId": 2549,
+            "name": "Paulo Jorge Mira Lucas Cegonho Queimado"
+          }
+        ]
       }
     ]
   }

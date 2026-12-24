@@ -1,23 +1,13 @@
 ---
 /**
- * The real network signal in the tier-A graph: connected components with
- * 3+ nodes (a politician with several companies, or a company shared by
- * several politicians). Each is small enough to label every node, so each
- * card is a legible bipartite mini-graph — companies left (squares),
- * politicians right (circles). The 1:1 majority is shown elsewhere.
+ * Connected groups of three or more in the declared shareholdings: a holder
+ * with several entities, or an entity declared by several holders. Entities on
+ * the left (squares), holders on the right (circles). Largest group first.
  */
-import { formatCompactEUR } from "../../lib/ui";
-
-interface Pair {
-  holderId: number;
-  politicoName: string;
-  companyNif: string;
-  companyName: string;
-  totalValueEUR: number;
-}
+import type { SharePair } from "../../../../src/analysis/lib/publication";
 
 interface Props {
-  pairs: Pair[];
+  pairs: SharePair[];
   max?: number;
 }
 
@@ -41,7 +31,7 @@ function union(a: string, b: string) {
 }
 for (const p of pairs) union(`p${p.holderId}`, `e${p.companyNif}`);
 
-const byComp = new Map<string, Pair[]>();
+const byComp = new Map<string, SharePair[]>();
 for (const p of pairs) {
   const root = find(`p${p.holderId}`);
   const arr = byComp.get(root) ?? [];
@@ -50,26 +40,24 @@ for (const p of pairs) {
 }
 
 interface Cluster {
-  companies: { nif: string; name: string; value: number }[];
+  companies: { nif: string; name: string }[];
   politicians: { holderId: number; name: string }[];
   edges: { c: number; p: number }[];
-  totalValue: number;
   nodes: number;
 }
 const clusters: Cluster[] = [];
 for (const comp of byComp.values()) {
-  const companies = new Map<string, { nif: string; name: string; value: number }>();
+  const companies = new Map<string, { nif: string; name: string }>();
   const politicians = new Map<number, { holderId: number; name: string }>();
   for (const p of comp) {
     companies.set(p.companyNif, {
       nif: p.companyNif,
       name: p.companyName,
-      value: p.totalValueEUR,
     });
     politicians.set(p.holderId, { holderId: p.holderId, name: p.politicoName });
   }
   if (companies.size + politicians.size < 3) continue;
-  const cList = Array.from(companies.values()).sort((a, b) => b.value - a.value);
+  const cList = Array.from(companies.values()).sort((a, b) => a.name.localeCompare(b.name, "pt"));
   const pList = Array.from(politicians.values()).sort((a, b) => a.name.localeCompare(b.name, "pt"));
   const cIdx = new Map(cList.map((c, i) => [c.nif, i]));
   const pIdx = new Map(pList.map((p, i) => [p.holderId, i]));
@@ -77,12 +65,10 @@ for (const comp of byComp.values()) {
     companies: cList,
     politicians: pList,
     edges: comp.map((p) => ({ c: cIdx.get(p.companyNif)!, p: pIdx.get(p.holderId)! })),
-    // Company exposure is company-scoped; sum distinct companies, not pairs.
-    totalValue: cList.reduce((a, c) => a + c.value, 0),
     nodes: cList.length + pList.length,
   });
 }
-clusters.sort((a, b) => b.totalValue - a.totalValue);
+clusters.sort((a, b) => b.nodes - a.nodes || a.companies[0]!.name.localeCompare(b.companies[0]!.name, "pt"));
 const shown = clusters.slice(0, max);
 const hidden = clusters.length - shown.length;
 
@@ -121,7 +107,7 @@ const trunc = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1) + "…
               />
             ))}
             {cl.companies.map((c, i) => (
-              <a href={`/empresas/${c.nif}`} data-tip={`${c.name} · ${formatCompactEUR(c.value)} em contratos`}>
+              <a href={`/empresas/${c.nif}`} data-tip={c.name}>
                 <rect
                   x={cx - 5}
                   y={yOf(i, cl.companies.length) - 5}
@@ -167,7 +153,6 @@ const trunc = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1) + "…
               {cl.politicians.length} titular{cl.politicians.length === 1 ? "" : "es"} ·{" "}
               {cl.companies.length} empresa{cl.companies.length === 1 ? "" : "s"}
             </span>
-            <span class="num">{formatCompactEUR(cl.totalValue)}</span>
           </div>
         </div>
       );
@@ -175,8 +160,8 @@ const trunc = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1) + "…
   </div>
   {hidden > 0 && (
     <p class="tiny muted" style="margin-top:0.75rem;">
-      + {hidden} grupo{hidden === 1 ? "" : "s"} de menor valor — todos os pares
-      estão na faixa abaixo e em <a href="/politicos">/politicos</a>.
+      e mais {hidden} grupo{hidden === 1 ? "" : "s"}. Cada titular e cada
+      entidade têm a sua página.
     </p>
   )}
 </div>

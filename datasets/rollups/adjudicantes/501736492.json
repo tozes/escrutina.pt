@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501736492",
   "name": "Quercus - Associação Nacional de Conservação da Natureza",
   "lifetime": {
@@ -21,7 +21,28 @@
         "nif": "501461108",
         "name": "Universidade de Aveiro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 466428.2
+      },
+      {
+        "nif": "502011378",
+        "name": "Universidade do Minho",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 466428.2
+      },
+      {
+        "nif": "600013758",
+        "name": "Universidade Politécnica de Bragança",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 466428.2
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501461108",
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -58,15 +79,11 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 466428.2
+        ]
       },
       {
         "nif": "502011378",
-        "name": "Universidade do Minho",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4431,
             "name": "Luís Miguel dos Santos Ferreira"
@@ -147,15 +164,11 @@
             "holderId": 12394,
             "name": "Alberto de Sousa Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 466428.2
+        ]
       },
       {
         "nif": "600013758",
-        "name": "Universidade Politécnica de Bragança",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1328,
             "name": "Aida Maria Oliveira Carvalho"
@@ -172,9 +185,7 @@
             "holderId": 8832,
             "name": "Márcio Manuel Rebelo Félix"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 466428.2
+        ]
       }
     ]
   }

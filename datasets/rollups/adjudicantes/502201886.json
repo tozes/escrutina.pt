@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502201886",
   "name": "Centro Tecnológico das Indústrias Têxtil e do Vestuário de Portugal - CITEVE",
   "lifetime": {
@@ -31,7 +31,84 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 383032.67
+      },
+      {
+        "nif": "500635609",
+        "name": "CARDAN - Com. de Automóveis Representações, S.A",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 67401.96
+      },
+      {
+        "nif": "507031059",
+        "name": "IPAC - Instituto Português de Acreditação, IP",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 31500
+      },
+      {
+        "nif": "502011378",
+        "name": "Universidade do Minho",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 29100
+      },
+      {
+        "nif": "502723157",
+        "name": "Associação para o Museu dos Transportes e Comunicações",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 28730
+      },
+      {
+        "nif": "503024554",
+        "name": "Rádio Noticias, Produções e Publicidade, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 17800
+      },
+      {
+        "nif": "508643759",
+        "name": "F. Iniciativas - Consultadoria e Gestão, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 17000
+      },
+      {
+        "nif": "500833982",
+        "name": "F.Fonseca,S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 15390
+      },
+      {
+        "nif": "501082522",
+        "name": "Universidade Católica Portuguesa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 14500
+      },
+      {
+        "nif": "501449752",
+        "name": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13300
+      },
+      {
+        "nif": "503939668",
+        "name": "IdD - Portugal Defense, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6166.12
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -52,194 +129,29 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 383032.67
+        ]
       },
       {
         "nif": "500635609",
-        "name": "CARDAN - Com. de Automóveis Representações, S.A",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12092,
             "name": "Sandra Joana Aires Conraria Aguiar"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 67401.96
-      },
-      {
-        "nif": "507031059",
-        "name": "IPAC - Instituto Português de Acreditação, IP",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5536,
-            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 31500
-      },
-      {
-        "nif": "502011378",
-        "name": "Universidade do Minho",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4431,
-            "name": "Luís Miguel dos Santos Ferreira"
-          },
-          {
-            "holderId": 5282,
-            "name": "Bruno Armando Aragão Henriques"
-          },
-          {
-            "holderId": 5526,
-            "name": "Mónica Maria Bessa Correia"
-          },
-          {
-            "holderId": 5649,
-            "name": "Fernando Manuel de Almeida Alexandre"
-          },
-          {
-            "holderId": 5663,
-            "name": "Carlos Eduardo Almeida de Abreu Amorim"
-          },
-          {
-            "holderId": 6341,
-            "name": "Vítor Patrício Rodrigues Ribeiro"
-          },
-          {
-            "holderId": 6477,
-            "name": "Ricardo Nuno Moreira Coutinho de Almeida Arroja"
-          },
-          {
-            "holderId": 6680,
-            "name": "Nuno César Viana Azevedo"
-          },
-          {
-            "holderId": 6721,
-            "name": "Pedro Manuel Tavares Lopes de Andrade Saraiva"
-          },
-          {
-            "holderId": 7138,
-            "name": "Joana Rita de Sousa Covelo de Abreu"
-          },
-          {
-            "holderId": 7874,
-            "name": "Sandra Cristina Almeida Paiva"
-          },
-          {
-            "holderId": 7923,
-            "name": "Hernâni Varanda Gerós"
-          },
-          {
-            "holderId": 8098,
-            "name": "Cláudia Sofia Sarrico Ferreira da Silva"
-          },
-          {
-            "holderId": 8215,
-            "name": "Maria da Conceição Albuquerque Cardoso Reis Ventura"
-          },
-          {
-            "holderId": 9585,
-            "name": "Carlos Alberto da Fonte Videira"
-          },
-          {
-            "holderId": 10372,
-            "name": "João Filipe Lourenço Monteiro"
-          },
-          {
-            "holderId": 10596,
-            "name": "Nuno Filipe da Silva Fernandes de Castro"
-          },
-          {
-            "holderId": 10597,
-            "name": "João Manuel Cardoso Rosas"
-          },
-          {
-            "holderId": 12092,
-            "name": "Sandra Joana Aires Conraria Aguiar"
-          },
-          {
-            "holderId": 12394,
-            "name": "Alberto de Sousa Martins"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 29100
-      },
-      {
-        "nif": "502723157",
-        "name": "Associação para o Museu dos Transportes e Comunicações",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5776,
-            "name": "Ana Catarina da Rocha Araújo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 28730
-      },
-      {
-        "nif": "503024554",
-        "name": "Rádio Noticias, Produções e Publicidade, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4979,
-            "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
-          },
-          {
-            "holderId": 5115,
-            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
-          },
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 5646,
-            "name": "Pedro Miguel de Azeredo Duarte"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17800
-      },
-      {
-        "nif": "508643759",
-        "name": "F. Iniciativas - Consultadoria e Gestão, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8340,
-            "name": "Tânia Alexandra Martins Liberato"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17000
+        ]
       },
       {
         "nif": "500833982",
-        "name": "F.Fonseca,S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5989,
             "name": "Tiago Lopes Maia"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 15390
+        ]
       },
       {
         "nif": "501082522",
-        "name": "Universidade Católica Portuguesa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -424,28 +336,135 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14500
+        ]
       },
       {
         "nif": "501449752",
-        "name": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3589,
             "name": "Vítor Bruno Fitas Preto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13300
+        ]
+      },
+      {
+        "nif": "502011378",
+        "holders": [
+          {
+            "holderId": 4431,
+            "name": "Luís Miguel dos Santos Ferreira"
+          },
+          {
+            "holderId": 5282,
+            "name": "Bruno Armando Aragão Henriques"
+          },
+          {
+            "holderId": 5526,
+            "name": "Mónica Maria Bessa Correia"
+          },
+          {
+            "holderId": 5649,
+            "name": "Fernando Manuel de Almeida Alexandre"
+          },
+          {
+            "holderId": 5663,
+            "name": "Carlos Eduardo Almeida de Abreu Amorim"
+          },
+          {
+            "holderId": 6341,
+            "name": "Vítor Patrício Rodrigues Ribeiro"
+          },
+          {
+            "holderId": 6477,
+            "name": "Ricardo Nuno Moreira Coutinho de Almeida Arroja"
+          },
+          {
+            "holderId": 6680,
+            "name": "Nuno César Viana Azevedo"
+          },
+          {
+            "holderId": 6721,
+            "name": "Pedro Manuel Tavares Lopes de Andrade Saraiva"
+          },
+          {
+            "holderId": 7138,
+            "name": "Joana Rita de Sousa Covelo de Abreu"
+          },
+          {
+            "holderId": 7874,
+            "name": "Sandra Cristina Almeida Paiva"
+          },
+          {
+            "holderId": 7923,
+            "name": "Hernâni Varanda Gerós"
+          },
+          {
+            "holderId": 8098,
+            "name": "Cláudia Sofia Sarrico Ferreira da Silva"
+          },
+          {
+            "holderId": 8215,
+            "name": "Maria da Conceição Albuquerque Cardoso Reis Ventura"
+          },
+          {
+            "holderId": 9585,
+            "name": "Carlos Alberto da Fonte Videira"
+          },
+          {
+            "holderId": 10372,
+            "name": "João Filipe Lourenço Monteiro"
+          },
+          {
+            "holderId": 10596,
+            "name": "Nuno Filipe da Silva Fernandes de Castro"
+          },
+          {
+            "holderId": 10597,
+            "name": "João Manuel Cardoso Rosas"
+          },
+          {
+            "holderId": 12092,
+            "name": "Sandra Joana Aires Conraria Aguiar"
+          },
+          {
+            "holderId": 12394,
+            "name": "Alberto de Sousa Martins"
+          }
+        ]
+      },
+      {
+        "nif": "502723157",
+        "holders": [
+          {
+            "holderId": 5776,
+            "name": "Ana Catarina da Rocha Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "503024554",
+        "holders": [
+          {
+            "holderId": 4979,
+            "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
+          },
+          {
+            "holderId": 5115,
+            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
+          },
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 5646,
+            "name": "Pedro Miguel de Azeredo Duarte"
+          }
+        ]
       },
       {
         "nif": "503939668",
-        "name": "IdD - Portugal Defense, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1302,
             "name": "Maria José Gomes Monteiro Jesus de Almeida"
@@ -454,9 +473,25 @@
             "holderId": 5374,
             "name": "Luís Miguel Silva Ribeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6166.12
+        ]
+      },
+      {
+        "nif": "507031059",
+        "holders": [
+          {
+            "holderId": 5536,
+            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
+          }
+        ]
+      },
+      {
+        "nif": "508643759",
+        "holders": [
+          {
+            "holderId": 8340,
+            "name": "Tânia Alexandra Martins Liberato"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2645,
   "name": "Nuno Pedro dos Santos Borges Marques",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2645/declaracoes",
@@ -36,64 +36,23 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 8547.54,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 8547.54,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2022,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 411.98,
         "byYear": [
           [
             2013,
-            1,
-            7723.58
+            1
           ],
           [
             2016,
-            1,
-            411.98
+            1
           ],
           [
             2022,
-            1,
-            411.98
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "211619094",
-      "displayName": "Trabalho independente",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7700,
-          "ongoing": true,
-          "declaredRole": "Consultor e Formador/E-formador",
-          "declaredStartDate": "2020-06-06T20:23:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "503616419",
-      "displayName": "Pedro & Nuno, Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 7700,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 1496394,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "505932512",
@@ -112,12 +71,41 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "503616419",
+      "displayName": "Pedro & Nuno, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 7700,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "211619094",
+      "displayName": "Trabalho independente",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7700,
+          "ongoing": true,
+          "declaredRole": "Consultor e Formador/E-formador",
+          "declaredStartDate": "2020-06-06T20:23:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 8547.54
+    "companiesWithContracts": 1
   }
 }

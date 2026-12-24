@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4960,
   "name": "Eduardo Nuno Rodrigues e Pinheiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4960/declaracoes",
@@ -97,7 +97,6 @@
           "declarationId": 6655,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         },
         {
@@ -105,7 +104,6 @@
           "declarationId": 6653,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         },
         {
@@ -113,7 +111,6 @@
           "declarationId": 4368,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         },
         {
@@ -121,7 +118,6 @@
           "declarationId": 3056,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2024
         },
         {
@@ -129,96 +125,76 @@
           "declarationId": 2742,
           "ongoing": true,
           "declaredSharePercent": 0.65,
-          "declaredSocialValueEUR": 325000,
-          "viaSpouse": true,
-          "declarationYear": 2024
+          "declarationYear": 2024,
+          "viaSpouse": true
         },
         {
           "kind": "shareholding",
           "declarationId": 691,
           "ongoing": true,
           "declaredSharePercent": 0.65,
-          "declaredSocialValueEUR": 325000,
-          "viaSpouse": true,
-          "declarationYear": 2024
+          "declarationYear": 2024,
+          "viaSpouse": true
         },
         {
           "kind": "shareholding",
           "declarationId": 689,
           "ongoing": true,
           "declaredSharePercent": 0.65,
-          "declaredSocialValueEUR": 325000,
-          "viaSpouse": true,
-          "declarationYear": 2024
+          "declarationYear": 2024,
+          "viaSpouse": true
         }
       ],
       "tier": "A",
       "viaSpouse": true,
       "exposure": {
         "contractCount": 137,
-        "totalValueEUR": 5459435.3,
-        "ajusteDiretoCount": 82,
-        "ajusteDiretoValueEUR": 1688370,
-        "distinctBuyers": 64,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 137,
-        "duringLinkValueEUR": 5459435.3,
         "byYear": [
           [
             2016,
-            9,
-            234000
+            9
           ],
           [
             2017,
-            9,
-            846021.01
+            9
           ],
           [
             2018,
-            3,
-            108650
+            3
           ],
           [
             2019,
-            12,
-            772186.28
+            12
           ],
           [
             2020,
-            11,
-            289690
+            11
           ],
           [
             2021,
-            10,
-            285440
+            10
           ],
           [
             2022,
-            14,
-            490463
+            14
           ],
           [
             2023,
-            22,
-            772000
+            22
           ],
           [
             2024,
-            10,
-            358960
+            10
           ],
           [
             2025,
-            20,
-            459240
+            20
           ],
           [
             2026,
-            17,
-            842785.01
+            17
           ]
         ]
       }
@@ -305,10 +281,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 5459435.3
+    "companiesWithContracts": 1
   }
 }

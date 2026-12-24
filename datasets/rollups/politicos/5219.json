@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5219,
   "name": "Ricardo Miguel Furtado Pinheiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5219/declaracoes",
@@ -70,87 +70,6 @@
   },
   "companies": [
     {
-      "nif": "506634051",
-      "displayName": "Delta Serviços",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13643,
-          "ongoing": false,
-          "declaredRole": "Gestor de Projeto",
-          "declaredStartDate": "2025-07-01T21:28:00Z",
-          "declaredEndDate": "2026-02-25T22:28:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "516978276",
-      "displayName": "Ljmmagro, lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13643,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 5273,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 4983,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2609,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 532,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "519018125",
-      "displayName": "Ibergreen SC, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13643,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "600054128",
       "displayName": "Assembleia da Républica",
       "canonicalName": "Assembleia da República",
@@ -212,12 +131,85 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "506634051",
+      "displayName": "Delta Serviços",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13643,
+          "ongoing": false,
+          "declaredRole": "Gestor de Projeto",
+          "declaredStartDate": "2025-07-01T21:28:00Z",
+          "declaredEndDate": "2026-02-25T22:28:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "519018125",
+      "displayName": "Ibergreen SC, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13643,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "516978276",
+      "displayName": "Ljmmagro, lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13643,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 5273,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 4983,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2609,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 532,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

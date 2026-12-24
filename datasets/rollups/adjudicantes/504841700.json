@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504841700",
   "name": "Varzim Lazer - Empresa Municipal de Gestão de Equipamentos Desportivos e de Lazer, EM",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 605408
       },
@@ -54,12 +48,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 304000
       },
@@ -67,12 +55,6 @@
         "nif": "513854525",
         "name": "Os Golfinhos, Associação de Nadadores Salvadores",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10628,
-            "name": "Francisca Mendes Catarino"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 71000
       },
@@ -80,7 +62,23 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 16500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -89,9 +87,25 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 16500
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "513854525",
+        "holders": [
+          {
+            "holderId": 10628,
+            "name": "Francisca Mendes Catarino"
+          }
+        ]
       }
     ]
   }

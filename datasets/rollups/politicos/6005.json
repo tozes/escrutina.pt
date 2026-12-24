@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6005,
   "name": "Filipe Manuel Fonseca Marques",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6005/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "502263300",
-      "displayName": "Fábrica da Igreja Paroquial de Curvos",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8472,
-          "ongoing": false,
-          "declaredRole": "Tesoureiro",
-          "declaredStartDate": "2023-01-06T00:00:00Z",
-          "declaredEndDate": "2025-06-26T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "502622393",
       "displayName": "Centro Social e Paroquial de Curvos",
       "canonicalName": "Centro Social da Paróquia de Curvos",
@@ -52,12 +35,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "502263300",
+      "displayName": "Fábrica da Igreja Paroquial de Curvos",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8472,
+          "ongoing": false,
+          "declaredRole": "Tesoureiro",
+          "declaredStartDate": "2023-01-06T00:00:00Z",
+          "declaredEndDate": "2025-06-26T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

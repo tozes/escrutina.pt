@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5954,
   "name": "Maurício Teixeira Marques",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5954/declaracoes",
@@ -93,74 +93,56 @@
       "tier": "B",
       "exposure": {
         "contractCount": 32,
-        "totalValueEUR": 1549357.66,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 180768.38,
-        "distinctBuyers": 2,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 10,
-        "duringLinkValueEUR": 919841.76,
         "byYear": [
           [
             2015,
-            1,
-            22314.5
+            1
           ],
           [
             2016,
-            1,
-            25600
+            1
           ],
           [
             2017,
-            1,
-            25600
+            1
           ],
           [
             2018,
-            2,
-            25249.89
+            2
           ],
           [
             2019,
-            2,
-            39970
+            2
           ],
           [
             2020,
-            1,
-            41399.99
+            1
           ],
           [
             2021,
-            5,
-            82066.4
+            5
           ],
           [
             2022,
-            9,
-            367315.12
+            9
           ],
           [
             2023,
-            7,
-            284750.56
+            7
           ],
           [
             2024,
-            1,
-            209346.8
+            1
           ],
           [
             2025,
-            1,
-            208960.4
+            1
           ],
           [
             2026,
-            1,
-            216784
+            1
           ]
         ]
       }
@@ -190,29 +172,20 @@
       "tier": "C",
       "exposure": {
         "contractCount": 11,
-        "totalValueEUR": 449688.8,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 43013.56,
-        "distinctBuyers": 2,
         "firstYear": 2024,
         "lastYear": 2026,
-        "duringLinkCount": 11,
-        "duringLinkValueEUR": 449688.8,
         "byYear": [
           [
             2024,
-            2,
-            130795
+            2
           ],
           [
             2025,
-            4,
-            189315.5
+            4
           ],
           [
             2026,
-            5,
-            129578.3
+            5
           ]
         ]
       }
@@ -237,6 +210,56 @@
           "declaredRole": "Diretor",
           "declaredStartDate": "2024-12-04T16:35:00Z",
           "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da Republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7103,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T16:11:00Z",
+          "declaredEndDate": "2025-06-02T15:11:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "509686567",
+      "displayName": "Neves Jesus  & Fonseca Antunes Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7103,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2023-04-01T16:45:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4447,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2023-04-01T16:45:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2774,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2023-04-01T16:45:00Z",
+          "declarationYear": 2024
         }
       ],
       "tier": "B",
@@ -278,38 +301,6 @@
       "exposure": null
     },
     {
-      "nif": "509686567",
-      "displayName": "Neves Jesus  & Fonseca Antunes Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7103,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2023-04-01T16:45:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4447,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2023-04-01T16:45:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2774,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2023-04-01T16:45:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "515720534",
       "displayName": "Vribante Pulsar, Lda",
       "links": [
@@ -327,7 +318,6 @@
           "declarationId": 7103,
           "ongoing": true,
           "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 50000,
           "declarationYear": 2025
         },
         {
@@ -344,7 +334,6 @@
           "declarationId": 4447,
           "ongoing": true,
           "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 50000,
           "declarationYear": 2025
         },
         {
@@ -361,36 +350,15 @@
           "declarationId": 2774,
           "ongoing": true,
           "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 50000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da Republica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7103,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T16:11:00Z",
-          "declaredEndDate": "2025-06-02T15:11:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 7,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1999046.46
+    "companiesWithContracts": 2
   }
 }

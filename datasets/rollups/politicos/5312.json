@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5312,
   "name": "Gabriel Sérgio Mithá Ribeiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5312/declaracoes",
@@ -70,68 +70,6 @@
   },
   "companies": [
     {
-      "nif": "501129863",
-      "displayName": "Bombeiros Voluntários de Alcochete",
-      "canonicalName": "Associação Humanitária de Bombeiros Voluntários de Alcochete",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 4433,
-          "ongoing": true,
-          "declaredRole": "Apoio",
-          "declaredStartDate": "2021-09-01T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "support",
-          "declarationId": 2243,
-          "ongoing": true,
-          "declaredRole": "Apoio",
-          "declaredStartDate": "2021-09-01T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 216211.18,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 39471,
-        "distinctBuyers": 1,
-        "firstYear": 2022,
-        "lastYear": 2026,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 216211.18,
-        "byYear": [
-          [
-            2022,
-            1,
-            28413
-          ],
-          [
-            2023,
-            1,
-            31042
-          ],
-          [
-            2024,
-            2,
-            50742
-          ],
-          [
-            2025,
-            2,
-            53937
-          ],
-          [
-            2026,
-            2,
-            52077.18
-          ]
-        ]
-      }
-    },
-    {
       "nif": "501111999",
       "displayName": "Bombeiros Voluntários de Almada",
       "canonicalName": "BOMBEIROS VOLUNTÁRIOS DE ALMADA",
@@ -172,34 +110,75 @@
       "tier": "C",
       "exposure": {
         "contractCount": 9,
-        "totalValueEUR": 80836,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 17840,
-        "distinctBuyers": 2,
         "firstYear": 2021,
         "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 55336,
         "byYear": [
           [
             2021,
-            2,
-            25500
+            2
           ],
           [
             2022,
-            1,
-            7260
+            1
           ],
           [
             2025,
-            2,
-            21620
+            2
           ],
           [
             2026,
-            4,
-            26456
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501129863",
+      "displayName": "Bombeiros Voluntários de Alcochete",
+      "canonicalName": "Associação Humanitária de Bombeiros Voluntários de Alcochete",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 4433,
+          "ongoing": true,
+          "declaredRole": "Apoio",
+          "declaredStartDate": "2021-09-01T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "support",
+          "declarationId": 2243,
+          "ongoing": true,
+          "declaredRole": "Apoio",
+          "declaredStartDate": "2021-09-01T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 8,
+        "firstYear": 2022,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2022,
+            1
+          ],
+          [
+            2023,
+            1
+          ],
+          [
+            2024,
+            2
+          ],
+          [
+            2025,
+            2
+          ],
+          [
+            2026,
+            2
           ]
         ]
       }
@@ -229,32 +208,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 17384,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 17384,
-        "distinctBuyers": 1,
         "firstYear": 2016,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2016,
-            1,
-            7700
+            1
           ],
           [
             2018,
-            1,
-            7160
+            1
           ],
           [
             2019,
-            1,
-            2524
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14016,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2025-09-20T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6637,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4433,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2243,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "501661239",
@@ -340,57 +355,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14016,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2025-09-20T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6637,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4433,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2243,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 314431.18
+    "companiesWithContracts": 3
   }
 }

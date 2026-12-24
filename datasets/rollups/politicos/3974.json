@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3974,
   "name": "Pedro Guilherme Madeira Mena Esteves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3974/declaracoes",
@@ -19,20 +19,26 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "505941350",
-      "displayName": "Munícipio de Santarém",
-      "canonicalName": "Município de Santarém",
+      "nif": "508401720",
+      "displayName": "Go Imobiliária, Lda.",
       "links": [
         {
           "kind": "activity",
           "declarationId": 8675,
           "ongoing": true,
-          "declaredRole": "Presidente junta",
-          "declaredStartDate": "2025-10-30T00:00:00Z",
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2011-07-06T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 8675,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
           "declarationYear": 2025
         }
       ],
-      "tier": "B",
+      "tier": "A",
       "exposure": null
     },
     {
@@ -53,34 +59,25 @@
       "exposure": null
     },
     {
-      "nif": "508401720",
-      "displayName": "Go Imobiliária, Lda.",
+      "nif": "505941350",
+      "displayName": "Munícipio de Santarém",
+      "canonicalName": "Município de Santarém",
       "links": [
         {
           "kind": "activity",
           "declarationId": 8675,
           "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2011-07-06T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 8675,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
+          "declaredRole": "Presidente junta",
+          "declaredStartDate": "2025-10-30T00:00:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "A",
+      "tier": "B",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

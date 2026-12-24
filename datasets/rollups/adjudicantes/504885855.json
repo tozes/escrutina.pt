@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504885855",
   "name": "CASFIG - Coordenação de Âmbito Social e Financeiro das Habitações do Município de Guimarães, E.M., Unipessoal, Lda.",
   "lifetime": {
@@ -31,7 +31,35 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 24118.77
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13756.32
+      },
+      {
+        "nif": "505993082",
+        "name": "Vimágua - Empresa de Água e Saneamento de Guimarães e Vizela, EIM, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 13705.9
+      },
+      {
+        "nif": "507846044",
+        "name": "SU Eletricidade, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13469.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500960046",
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -60,28 +88,20 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 24118.77
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13756.32
+        ]
       },
       {
         "nif": "505993082",
-        "name": "Vimágua - Empresa de Água e Saneamento de Guimarães e Vizela, EIM, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3136,
             "name": "Vitor Hugo Machado da Costa Salgado de Abreu"
@@ -94,15 +114,11 @@
             "holderId": 3595,
             "name": "Maria Agostinha Ribeiro de Freitas"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13705.9
+        ]
       },
       {
         "nif": "507846044",
-        "name": "SU Eletricidade, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 841,
             "name": "Luís Manuel Prata Bernardo"
@@ -115,9 +131,7 @@
             "holderId": 5640,
             "name": "Jorge Manuel de Almeida Campino"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13469.25
+        ]
       }
     ]
   }

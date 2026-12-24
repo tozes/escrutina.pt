@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3983,
   "name": "Bruno Manuel Rodrigues Veiga",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3983/declaracoes",
@@ -35,6 +35,29 @@
       "exposure": null
     },
     {
+      "nif": "514857706",
+      "displayName": "Finibragança, Unipessoal Lda.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9570,
+          "ongoing": true,
+          "declaredRole": "Sócio-gerente",
+          "declaredStartDate": "2018-03-28T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 9570,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "507175204",
       "displayName": "Junta de Freguesia de Babe",
       "canonicalName": "Freguesia de Babe",
@@ -52,30 +75,6 @@
       "exposure": null
     },
     {
-      "nif": "514857706",
-      "displayName": "Finibragança, Unipessoal Lda.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9570,
-          "ongoing": true,
-          "declaredRole": "Sócio-gerente",
-          "declaredStartDate": "2018-03-28T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 9570,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "517888122",
       "displayName": "Suporte Seguro, Unipessoal Lda.",
       "links": [
@@ -84,7 +83,6 @@
           "declarationId": 9570,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         }
       ],
@@ -92,10 +90,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

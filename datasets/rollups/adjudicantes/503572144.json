@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503572144",
   "name": "ADRIMINHO - Associação de Desenvolvimento Rural Integrado do Vale do Minho",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "506290840",
         "name": "Comédias do Minho - Associação para a Promoção de Atividades Culturais no Vale do Minho",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9781,
-            "name": "Tiago Manuel Pereira da Cunha"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 55000
       },
@@ -44,7 +38,28 @@
         "nif": "503761877",
         "name": "Instituto Politécnico de Viana do Castelo",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7000
+      },
+      {
+        "nif": "508626285",
+        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 2031.25
+      },
+      {
+        "nif": "507488954",
+        "name": "Carlos Raleiras PGM - Projectos Globais de Média, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1249.94
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503761877",
+        "holders": [
           {
             "holderId": 346,
             "name": "David Paulo Torres Macário"
@@ -57,35 +72,34 @@
             "holderId": 10466,
             "name": "Álvaro José da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7000
+        ]
       },
       {
-        "nif": "508626285",
-        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
-        "tier": "A",
-        "politicians": [
+        "nif": "506290840",
+        "holders": [
           {
-            "holderId": 9124,
-            "name": "Paulo Jorge Leitão Marcelo"
+            "holderId": 9781,
+            "name": "Tiago Manuel Pereira da Cunha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2031.25
+        ]
       },
       {
         "nif": "507488954",
-        "name": "Carlos Raleiras PGM - Projectos Globais de Média, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11934,
             "name": "José Luís da Costa Mendes Ribeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1249.94
+        ]
+      },
+      {
+        "nif": "508626285",
+        "holders": [
+          {
+            "holderId": 9124,
+            "name": "Paulo Jorge Leitão Marcelo"
+          }
+        ]
       }
     ]
   }

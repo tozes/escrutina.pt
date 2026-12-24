@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1765,
   "name": "Pedro Nuno Sousa Melo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1765/declaracoes",
@@ -52,53 +52,36 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 939315.96,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 86805.96,
-        "distinctBuyers": 2,
         "firstYear": 2021,
         "lastYear": 2024,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 939315.96,
         "byYear": [
           [
             2021,
-            1,
-            45627.94
+            1
           ],
           [
             2022,
-            1,
-            41178.02
+            1
           ],
           [
             2024,
-            1,
-            852510
+            1
           ]
         ]
       }
     },
     {
-      "nif": "512021333",
-      "displayName": "Concelho administração da AMRAA",
-      "canonicalName": "Associação de Municípios da Região Autónoma dos Açores",
+      "nif": "512042195",
+      "displayName": "ASDEPR",
+      "canonicalName": "ASDEPR - Associação para o Desenvolvimento e Promoção Rural",
       "links": [
         {
           "kind": "activity",
           "declarationId": 12520,
           "ongoing": true,
           "declaredRole": "Membro",
-          "declaredStartDate": "2025-11-25T01:00:00Z",
+          "declaredStartDate": "2025-11-05T12:17:00Z",
           "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 84,
-          "ongoing": true,
-          "declaredRole": "Membro",
-          "declaredStartDate": "2021-11-12T17:03:00Z",
-          "declarationYear": 2024
         }
       ],
       "tier": "C",
@@ -130,27 +113,33 @@
       "exposure": null
     },
     {
-      "nif": "512042195",
-      "displayName": "ASDEPR",
-      "canonicalName": "ASDEPR - Associação para o Desenvolvimento e Promoção Rural",
+      "nif": "512021333",
+      "displayName": "Concelho administração da AMRAA",
+      "canonicalName": "Associação de Municípios da Região Autónoma dos Açores",
       "links": [
         {
           "kind": "activity",
           "declarationId": 12520,
           "ongoing": true,
           "declaredRole": "Membro",
-          "declaredStartDate": "2025-11-05T12:17:00Z",
+          "declaredStartDate": "2025-11-25T01:00:00Z",
           "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 84,
+          "ongoing": true,
+          "declaredRole": "Membro",
+          "declaredStartDate": "2021-11-12T17:03:00Z",
+          "declarationYear": 2024
         }
       ],
       "tier": "C",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 939315.96
+    "companiesWithContracts": 1
   }
 }

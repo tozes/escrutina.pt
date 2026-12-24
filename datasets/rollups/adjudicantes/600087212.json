@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087212",
   "name": "Centro Jurídico do Estado",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "502523760",
         "name": "ADNOVAIMS",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9071,
-            "name": "Manuel Inácio Veladas Dias"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 115000
       },
@@ -64,7 +58,62 @@
         "nif": "506512495",
         "name": "Instituto de Ciências Juridico-Políticas",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 35750
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 7,
+        "totalValueEUR": 7591.04
+      },
+      {
+        "nif": "516480430",
+        "name": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6000
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 450.24
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "502523760",
+        "holders": [
+          {
+            "holderId": 9071,
+            "name": "Manuel Inácio Veladas Dias"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506512495",
+        "holders": [
           {
             "holderId": 1355,
             "name": "Ana Cristina Raposo Freire Bordalo Ramos Preto"
@@ -85,28 +134,11 @@
             "holderId": 7276,
             "name": "Maria José Reis Rangel de Mesquita"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 35750
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 7591.04
+        ]
       },
       {
         "nif": "516480430",
-        "name": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1050,
             "name": "Mário Manuel Leal Monteiro"
@@ -147,22 +179,7 @@
             "holderId": 8260,
             "name": "António Pedro da Fonseca Delicado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6000
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 450.24
+        ]
       }
     ]
   }

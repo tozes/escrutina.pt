@@ -9,19 +9,26 @@ import {
   type DataTableProps,
   type LinkLabel,
   type SafeText,
+  type YearCounts,
 } from "../../../../src/analysis/lib/person-guard";
 import { formatCount, formatDataDate, formatExactEUR, formatShare } from "../../lib/ui";
 import LinkKindTag from "./LinkKindTag.astro";
 import SourceStamp from "./SourceStamp.astro";
+import Sparkline from "./Sparkline.astro";
 
 type Props = DataTableProps;
-type Value = string | number | SafeText | null | undefined;
+type Value = string | number | SafeText | YearCounts | null | undefined;
 
 assertDataTable(Astro.props);
 const { id, caption, empty, stamp } = Astro.props;
 
-const plain = (text: Value): string =>
-  text == null ? "" : typeof text === "object" ? text.map(plain).join(" ") : String(text);
+const isSeries = (value: Value): value is YearCounts => typeof value === "object" && value !== null && "counts" in value;
+/** What sorting reads; a series is ordered by its total. */
+const plain = (value: Value): string => {
+  if (value == null) return "";
+  if (isSeries(value)) return String(value.counts.reduce((sum, n) => sum + n, 0));
+  return typeof value === "object" ? value.map(plain).join(" ") : String(value);
+};
 
 function format(type: string, value: Value): string {
   if (value == null) return "—";
@@ -60,7 +67,7 @@ const rows = Astro.props.rows.map((row) => {
                 aria-sort="none"
                 data-coluna={c.key}
                 data-num={c.numeric ? "" : undefined}
-                data-primeira={c.numeric || c.type === "date" ? "descending" : "ascending"}
+                data-primeira={c.numeric || c.type === "date" || c.type === "series" ? "descending" : "ascending"}
               >
                 <button type="button" class="ds-ordenar" data-ordenar>
                   {c.label}
@@ -93,6 +100,8 @@ const rows = Astro.props.rows.map((row) => {
                       rel={href.startsWith("/") ? undefined : "external noopener"}
                       target={href.startsWith("/") ? undefined : "_blank"}
                     >{text}</a>
+                  ) : isSeries(value) ? (
+                    <Sparkline {...value} />
                   ) : column.type === "link" && value != null ? (
                     <LinkKindTag label={value as LinkLabel} />
                   ) : (

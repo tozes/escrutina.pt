@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504131680",
   "name": "Associação para a Formação Tecnológica e Profissional da Beira Interior",
   "lifetime": {
@@ -51,28 +51,6 @@
         "nif": "502083514",
         "name": "Universidade da Beira Interior",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1250,
-            "name": "Pedro Manuel Figueiredo Neto"
-          },
-          {
-            "holderId": 5324,
-            "name": "Hugo Daniel Alves Martins de Carvalho"
-          },
-          {
-            "holderId": 6894,
-            "name": "Francisco Goiana Godinho da Silva"
-          },
-          {
-            "holderId": 7464,
-            "name": "Mário Lino Barata Raposo"
-          },
-          {
-            "holderId": 7471,
-            "name": "Ana Isabel de Jesus Martinho"
-          }
-        ],
         "contractCount": 12,
         "totalValueEUR": 627693.48
       },
@@ -80,7 +58,21 @@
         "nif": "502011378",
         "name": "Universidade do Minho",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 99368
+      },
+      {
+        "nif": "506215695",
+        "name": "Município do Fundão",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 26165
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502011378",
+        "holders": [
           {
             "holderId": 4431,
             "name": "Luís Miguel dos Santos Ferreira"
@@ -161,15 +153,36 @@
             "holderId": 12394,
             "name": "Alberto de Sousa Martins"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 99368
+        ]
+      },
+      {
+        "nif": "502083514",
+        "holders": [
+          {
+            "holderId": 1250,
+            "name": "Pedro Manuel Figueiredo Neto"
+          },
+          {
+            "holderId": 5324,
+            "name": "Hugo Daniel Alves Martins de Carvalho"
+          },
+          {
+            "holderId": 6894,
+            "name": "Francisco Goiana Godinho da Silva"
+          },
+          {
+            "holderId": 7464,
+            "name": "Mário Lino Barata Raposo"
+          },
+          {
+            "holderId": 7471,
+            "name": "Ana Isabel de Jesus Martinho"
+          }
+        ]
       },
       {
         "nif": "506215695",
-        "name": "Município do Fundão",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 498,
             "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
@@ -190,9 +203,7 @@
             "holderId": 10868,
             "name": "Pedro Miguel Tavares Silveira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 26165
+        ]
       }
     ]
   }

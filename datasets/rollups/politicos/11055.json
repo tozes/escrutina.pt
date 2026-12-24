@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11055,
   "name": "Regina Marisa Farinha Fernandes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11055/declaracoes",
@@ -35,89 +35,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 136,
-        "totalValueEUR": 17110338.93,
-        "ajusteDiretoCount": 35,
-        "ajusteDiretoValueEUR": 1528503.07,
-        "distinctBuyers": 53,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 10,
-        "duringLinkValueEUR": 2069887.35,
         "byYear": [
           [
             2012,
-            1,
-            498821.7
+            1
           ],
           [
             2013,
-            4,
-            225372.36
+            4
           ],
           [
             2014,
-            8,
-            482852.82
+            8
           ],
           [
             2015,
-            8,
-            973898.45
+            8
           ],
           [
             2016,
-            9,
-            804208.39
+            9
           ],
           [
             2017,
-            7,
-            679970.86
+            7
           ],
           [
             2018,
-            13,
-            966153.08
+            13
           ],
           [
             2019,
-            12,
-            2188924.24
+            12
           ],
           [
             2020,
-            12,
-            455465.31
+            12
           ],
           [
             2021,
-            13,
-            1553680.7
+            13
           ],
           [
             2022,
-            13,
-            1358886.98
+            13
           ],
           [
             2023,
-            9,
-            929650.48
+            9
           ],
           [
             2024,
-            15,
-            3708507.79
+            15
           ],
           [
             2025,
-            4,
-            753048.92
+            4
           ],
           [
             2026,
-            8,
-            1530896.85
+            8
           ]
         ]
       }
@@ -140,50 +119,23 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 45695,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 45695,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2022,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            1,
-            15840
+            1
           ],
           [
             2020,
-            1,
-            14525
+            1
           ],
           [
             2022,
-            1,
-            15330
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "506972712",
-      "displayName": "Freguesia Várzea dos Cavaleiros",
-      "canonicalName": "Freguesia de Várzea dos Cavaleiros",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9652,
-          "ongoing": false,
-          "declaredRole": "Secretária",
-          "declaredStartDate": "2022-01-01T00:00:00Z",
-          "declaredEndDate": "2025-09-29T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600075281",
@@ -202,12 +154,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "506972712",
+      "displayName": "Freguesia Várzea dos Cavaleiros",
+      "canonicalName": "Freguesia de Várzea dos Cavaleiros",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9652,
+          "ongoing": false,
+          "declaredRole": "Secretária",
+          "declaredStartDate": "2022-01-01T00:00:00Z",
+          "declaredEndDate": "2025-09-29T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 17156033.93
+    "companiesWithContracts": 2
   }
 }

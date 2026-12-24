@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501178236",
   "name": "Seminário de Nossa Senhora do Rosário de Vilar",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "500095914",
         "name": "Rodonorte Transportes Portugueses, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11045,
-            "name": "José António Barros Monteiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 226746.6
       },
@@ -39,12 +33,6 @@
         "nif": "505253739",
         "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6113,
-            "name": "Márcia Isabel Duarte Passos Resende"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 72000
       },
@@ -52,20 +40,6 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 6287.64
       },
@@ -73,7 +47,23 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 902.4
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500095914",
+        "holders": [
+          {
+            "holderId": 11045,
+            "name": "José António Barros Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -86,9 +76,33 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 902.4
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
+      },
+      {
+        "nif": "505253739",
+        "holders": [
+          {
+            "holderId": 6113,
+            "name": "Márcia Isabel Duarte Passos Resende"
+          }
+        ]
       }
     ]
   }

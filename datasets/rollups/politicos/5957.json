@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5957,
   "name": "Carlos Manuel Pereira Coelho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5957/declaracoes",
@@ -19,24 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "511235461",
-      "displayName": "Câmara Municipal da Ponta do Sol",
-      "canonicalName": "Município de Ponta do Sol",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8130,
-          "ongoing": false,
-          "declaredRole": "Presidente Assembleia Municipal",
-          "declaredStartDate": "2021-10-14T23:00:00Z",
-          "declaredEndDate": "2025-10-29T17:06:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "671000624",
       "displayName": "Assembleia Legislativa da RAM",
       "canonicalName": "Assembleia Legislativa da Região Autónoma da Madeira",
@@ -53,12 +35,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "511235461",
+      "displayName": "Câmara Municipal da Ponta do Sol",
+      "canonicalName": "Município de Ponta do Sol",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8130,
+          "ongoing": false,
+          "declaredRole": "Presidente Assembleia Municipal",
+          "declaredStartDate": "2021-10-14T23:00:00Z",
+          "declaredEndDate": "2025-10-29T17:06:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

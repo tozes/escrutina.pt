@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8380,
   "name": "José Carlos Pereira de Almeida Soares",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8380/declaracoes",
@@ -28,54 +28,57 @@
           "declarationId": 11793,
           "ongoing": true,
           "declaredSharePercent": 0.7,
-          "declaredSocialValueEUR": 27000000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 56762.96,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 56762.96,
-        "distinctBuyers": 2,
         "firstYear": 2014,
         "lastYear": 2023,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 56762.96,
         "byYear": [
           [
             2014,
-            1,
-            9000
+            1
           ],
           [
             2015,
-            1,
-            9000
+            1
           ],
           [
             2016,
-            1,
-            10200
+            1
           ],
           [
             2017,
-            1,
-            9350
+            1
           ],
           [
             2021,
-            1,
-            11010
+            1
           ],
           [
             2023,
-            1,
-            8202.96
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "502051124",
+      "displayName": "Kiwicoop, CRL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11793,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "1988-07-22T10:49:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "139442286",
@@ -100,28 +103,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "502051124",
-      "displayName": "Kiwicoop, CRL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11793,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "1988-07-22T10:49:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 56762.96
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10198,
   "name": "Rui Manuel de Sousa Cerqueira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10198/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "500852308",
-      "displayName": "Santa Casa da Misericordia de S, Bento de Arnoia",
-      "canonicalName": "Irmandade da Santa Casa da Misericórdia de São Bento de Arnoia",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11366,
-          "ongoing": true,
-          "declaredRole": "Vice Presidente Assembleia Geral",
-          "declaredStartDate": "2014-01-01T13:18:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "505082020",
       "displayName": "Clinica Dentaria Rui Cerqueira Lda",
       "links": [
@@ -52,18 +35,32 @@
           "declarationId": 11366,
           "ongoing": true,
           "declaredSharePercent": 0.4,
-          "declaredSocialValueEUR": 200000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "500852308",
+      "displayName": "Santa Casa da Misericordia de S, Bento de Arnoia",
+      "canonicalName": "Irmandade da Santa Casa da Misericórdia de São Bento de Arnoia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11366,
+          "ongoing": true,
+          "declaredRole": "Vice Presidente Assembleia Geral",
+          "declaredStartDate": "2014-01-01T13:18:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

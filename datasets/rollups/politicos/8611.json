@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8611,
   "name": "Robert Miguel Andrade de Castro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8611/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "307983900",
-      "displayName": "Auxílio Maternal do Funchal",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8687,
-          "ongoing": true,
-          "declaredRole": "Secretário do Conselho Fiscal",
-          "declaredStartDate": "2021-12-01T17:28:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "511067453",
       "displayName": "Adenorma",
       "canonicalName": "Adenorma - Associação de Desenvolvimento da Costa Norte da Madeira",
@@ -50,12 +34,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "307983900",
+      "displayName": "Auxílio Maternal do Funchal",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8687,
+          "ongoing": true,
+          "declaredRole": "Secretário do Conselho Fiscal",
+          "declaredStartDate": "2021-12-01T17:28:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

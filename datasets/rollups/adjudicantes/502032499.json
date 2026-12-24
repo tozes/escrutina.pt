@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502032499",
   "name": "CONFECOOP - Confederação Cooperativa Portuguesa, CCRL",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "512049718",
         "name": "Cresaçor - Cooperativa Regional de Economia Solidaria, CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12404,
-            "name": "Célia Otelinda Borges Pereira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 4950
       },
@@ -44,14 +38,28 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 2791.17
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 2791.17
+        ]
+      },
+      {
+        "nif": "512049718",
+        "holders": [
+          {
+            "holderId": 12404,
+            "name": "Célia Otelinda Borges Pereira"
+          }
+        ]
       }
     ]
   }

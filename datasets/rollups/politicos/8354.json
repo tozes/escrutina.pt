@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8354,
   "name": "Susana Gabriela Meireles Campos Nunes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8354/declaracoes",
@@ -19,6 +19,85 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "503149241",
+      "displayName": "Associação para o Desenvolvimento das Comunidades Locais",
+      "canonicalName": "Associação para o Desenvolvimento das Comunidades Locais",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10056,
+          "ongoing": true,
+          "declaredRole": "Diretora Tecnica",
+          "declaredStartDate": "1997-06-08T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 28,
+        "firstYear": 2013,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2013,
+            1
+          ],
+          [
+            2014,
+            1
+          ],
+          [
+            2015,
+            1
+          ],
+          [
+            2016,
+            2
+          ],
+          [
+            2017,
+            2
+          ],
+          [
+            2018,
+            5
+          ],
+          [
+            2019,
+            3
+          ],
+          [
+            2020,
+            1
+          ],
+          [
+            2021,
+            2
+          ],
+          [
+            2022,
+            4
+          ],
+          [
+            2023,
+            2
+          ],
+          [
+            2024,
+            1
+          ],
+          [
+            2025,
+            1
+          ],
+          [
+            2026,
+            2
+          ]
+        ]
+      }
+    },
+    {
       "nif": "505948605",
       "displayName": "Câmara Municipal de Guimarães",
       "canonicalName": "Município de Guimarães",
@@ -36,127 +115,19 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 1499803.58,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2026,
-            1,
-            1499803.58
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "503149241",
-      "displayName": "Associação para o Desenvolvimento das Comunidades Locais",
-      "canonicalName": "Associação para o Desenvolvimento das Comunidades Locais",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10056,
-          "ongoing": true,
-          "declaredRole": "Diretora Tecnica",
-          "declaredStartDate": "1997-06-08T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 28,
-        "totalValueEUR": 348349.84,
-        "ajusteDiretoCount": 11,
-        "ajusteDiretoValueEUR": 145521.02,
-        "distinctBuyers": 4,
-        "firstYear": 2013,
-        "lastYear": 2026,
-        "duringLinkCount": 28,
-        "duringLinkValueEUR": 348349.84,
-        "byYear": [
-          [
-            2013,
-            1,
-            30000
-          ],
-          [
-            2014,
-            1,
-            9990
-          ],
-          [
-            2015,
-            1,
-            15300
-          ],
-          [
-            2016,
-            2,
-            16121.6
-          ],
-          [
-            2017,
-            2,
-            28014.1
-          ],
-          [
-            2018,
-            5,
-            48976.02
-          ],
-          [
-            2019,
-            3,
-            22300
-          ],
-          [
-            2020,
-            1,
-            6000
-          ],
-          [
-            2021,
-            2,
-            21075
-          ],
-          [
-            2022,
-            4,
-            53346.9
-          ],
-          [
-            2023,
-            2,
-            35262.5
-          ],
-          [
-            2024,
-            1,
-            27610
-          ],
-          [
-            2025,
-            1,
-            14835.42
-          ],
-          [
-            2026,
-            2,
-            19518.3
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1848153.42
+    "companiesWithContracts": 2
   }
 }

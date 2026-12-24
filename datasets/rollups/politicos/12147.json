@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12147,
   "name": "Eduardo Miguel Castanheira Abrantes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12147/declaracoes",
@@ -19,30 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "502253762",
-      "displayName": "Tinturaria de Texteis TTL, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14022,
-          "ongoing": true,
-          "declaredRole": "Administrador",
-          "declaredStartDate": "2023-03-20T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 14022,
-          "ongoing": true,
-          "declaredSharePercent": 0.2268,
-          "declaredSocialValueEUR": 1131273,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "502784911",
       "displayName": "Euroralex, Confecções SA",
       "links": [
@@ -59,7 +35,29 @@
           "declarationId": 14022,
           "ongoing": true,
           "declaredSharePercent": 0.2268,
-          "declaredSocialValueEUR": 22680000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "502253762",
+      "displayName": "Tinturaria de Texteis TTL, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14022,
+          "ongoing": true,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2023-03-20T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14022,
+          "ongoing": true,
+          "declaredSharePercent": 0.2268,
           "declarationYear": 2026
         }
       ],
@@ -67,10 +65,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

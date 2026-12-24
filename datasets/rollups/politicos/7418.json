@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7418,
   "name": "Carla Alexandra Nunes Botelho Santos de Albuquerque Azevedo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7418/declaracoes",
@@ -28,6 +28,24 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "600020339",
+      "displayName": "Procuradoria-Geral da República",
+      "canonicalName": "Procuradoria-Geral da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12666,
+          "ongoing": false,
+          "declaredRole": "Secretária-Geral",
+          "declaredStartDate": "2024-12-17T00:00:00Z",
+          "declaredEndDate": "2025-10-31T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "600014193",
       "displayName": "Tribunal Constitucional",
       "canonicalName": "Tribunal Constitucional",
@@ -53,30 +71,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600020339",
-      "displayName": "Procuradoria-Geral da República",
-      "canonicalName": "Procuradoria-Geral da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12666,
-          "ongoing": false,
-          "declaredRole": "Secretária-Geral",
-          "declaredStartDate": "2024-12-17T00:00:00Z",
-          "declaredEndDate": "2025-10-31T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

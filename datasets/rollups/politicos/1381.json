@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1381,
   "name": "António Germano Amorim Rodrigues Moure",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1381/declaracoes",
@@ -35,23 +35,6 @@
       "exposure": null
     },
     {
-      "nif": "506811913",
-      "displayName": "Municipio de Ponte de Lima",
-      "canonicalName": "Município de Ponte de Lima",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7960,
-          "ongoing": true,
-          "declaredRole": "Assistente Técnico",
-          "declaredStartDate": "2009-09-13T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "507166779",
       "displayName": "Junta de Freguesia de Bertiandos",
       "canonicalName": "Freguesia de Bertiandos",
@@ -68,12 +51,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "506811913",
+      "displayName": "Municipio de Ponte de Lima",
+      "canonicalName": "Município de Ponte de Lima",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7960,
+          "ongoing": true,
+          "declaredRole": "Assistente Técnico",
+          "declaredStartDate": "2009-09-13T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

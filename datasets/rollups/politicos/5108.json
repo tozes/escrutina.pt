@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5108,
   "name": "Jorge Manuel do Nascimento Botelho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5108/declaracoes",
@@ -61,68 +61,6 @@
   },
   "companies": [
     {
-      "nif": "501067191",
-      "displayName": "Município de Tavira",
-      "canonicalName": "Municipio de Tavira",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13709,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2013-10-13T23:00:00Z",
-          "declaredEndDate": "2019-10-23T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7047,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2013-10-13T23:00:00Z",
-          "declaredEndDate": "2019-10-23T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2747,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2013-10-13T23:00:00Z",
-          "declaredEndDate": "2019-10-23T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 548,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2013-10-13T23:00:00Z",
-          "declaredEndDate": "2019-10-23T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 125000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2025,
-            1,
-            125000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "502971096",
       "displayName": "Comunidade Intermunicipal do Algarve",
       "canonicalName": "CI-AMAL-Comunidade Intermunicipal do Algarve",
@@ -167,44 +105,74 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 78137.28,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2025,
-            1,
-            61308
+            1
           ],
           [
             2026,
-            1,
-            16829.28
+            1
           ]
         ]
       }
     },
     {
-      "nif": "517638827",
-      "displayName": "Comissão de Coordenação e Desenvolvimento do Algarve",
-      "canonicalName": "Comissão de Coordenação e Desenvolvimento Regional do Algarve, IP",
+      "nif": "501067191",
+      "displayName": "Município de Tavira",
+      "canonicalName": "Municipio de Tavira",
       "links": [
         {
           "kind": "activity",
           "declarationId": 13709,
-          "ongoing": true,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2026-03-02T00:00:00Z",
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2013-10-13T23:00:00Z",
+          "declaredEndDate": "2019-10-23T23:00:00Z",
           "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7047,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2013-10-13T23:00:00Z",
+          "declaredEndDate": "2019-10-23T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2747,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2013-10-13T23:00:00Z",
+          "declaredEndDate": "2019-10-23T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 548,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2013-10-13T23:00:00Z",
+          "declaredEndDate": "2019-10-23T23:00:00Z",
+          "declarationYear": 2024
         }
       ],
       "tier": "B",
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2025,
+            1
+          ]
+        ]
+      }
     },
     {
       "nif": "600054128",
@@ -304,6 +272,23 @@
       "exposure": null
     },
     {
+      "nif": "517638827",
+      "displayName": "Comissão de Coordenação e Desenvolvimento do Algarve",
+      "canonicalName": "Comissão de Coordenação e Desenvolvimento Regional do Algarve, IP",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13709,
+          "ongoing": true,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2026-03-02T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "600066428",
       "displayName": "XXII Governo Constitucional",
       "canonicalName": "Gabinete do Secretário de Estado das Autarquias Locais",
@@ -349,10 +334,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 203137.28
+    "companiesWithContracts": 2
   }
 }

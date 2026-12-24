@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "515355674",
   "name": "Associação para o Desenvolvimento e Formação do Mar dos Açores - ADFMA",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 43831.27
       },
@@ -39,14 +33,28 @@
         "nif": "505253739",
         "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 10800
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505253739",
+        "holders": [
           {
             "holderId": 6113,
             "name": "Márcia Isabel Duarte Passos Resende"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10800
+        ]
       }
     ]
   }

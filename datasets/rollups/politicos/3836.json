@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3836,
   "name": "Telmo Manuel Machado Pinto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3836/declaracoes",
@@ -19,24 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501181768",
-      "displayName": "Junta de freguesia de Quarteira",
-      "canonicalName": "Freguesia de Quarteira",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12779,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2021-10-01T14:40:00Z",
-          "declaredEndDate": "2025-10-27T15:40:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "503723029",
       "displayName": "Fundação Antonio Aleixo",
       "canonicalName": "Fundação António Aleixo",
@@ -53,12 +35,28 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "501181768",
+      "displayName": "Junta de freguesia de Quarteira",
+      "canonicalName": "Freguesia de Quarteira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12779,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-10-01T14:40:00Z",
+          "declaredEndDate": "2025-10-27T15:40:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

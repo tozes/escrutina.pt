@@ -23,6 +23,7 @@
     "finding": "bun run src/analysis/findings.ts",
     "rank:leads": "bun run src/analysis/rank-leads.ts",
     "rollups": "bun run src/analysis/build-rollups.ts",
+    "rollups:project": "bun run src/analysis/project-rollups.ts",
     "ingest:parlamento": "bun run src/scrapers/parlamento-atividade.ts",
     "join:parlamento-politicos": "bun run src/analysis/join-parlamento-politicos.ts"
   },

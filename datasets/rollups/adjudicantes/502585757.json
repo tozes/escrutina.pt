@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502585757",
   "name": "Associação Universidade - Empresa para o Desenvolvimento - TecMinho",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "502503661",
         "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 24150
       },
@@ -64,7 +58,76 @@
         "nif": "503190985",
         "name": "A Oficina Centro de Artes e Mesteres Tradicionais de Guimarães, CIPRL",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 21550
+      },
+      {
+        "nif": "500635609",
+        "name": "CARDAN - Com. de Automóveis Representações, S.A",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 20000
+      },
+      {
+        "nif": "502723157",
+        "name": "Associação para o Museu dos Transportes e Comunicações",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 13270
+      },
+      {
+        "nif": "508541832",
+        "name": "Associação Porto Business School",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10500
+      },
+      {
+        "nif": "506971244",
+        "name": "Universidade de Leiria e Oeste",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10300
+      },
+      {
+        "nif": "504807706",
+        "name": "IB - Agência para a Dinamização Económica, EM",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5675
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500635609",
+        "holders": [
+          {
+            "holderId": 12092,
+            "name": "Sandra Joana Aires Conraria Aguiar"
+          }
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
+      },
+      {
+        "nif": "502723157",
+        "holders": [
+          {
+            "holderId": 5776,
+            "name": "Ana Catarina da Rocha Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "503190985",
+        "holders": [
           {
             "holderId": 8079,
             "name": "Paulo Rui Lopes Pereira da Silva"
@@ -73,41 +136,65 @@
             "holderId": 8108,
             "name": "João Miguel Castro de Oliveira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21550
+        ]
       },
       {
-        "nif": "500635609",
-        "name": "CARDAN - Com. de Automóveis Representações, S.A",
-        "tier": "B",
-        "politicians": [
+        "nif": "504807706",
+        "holders": [
           {
-            "holderId": 12092,
-            "name": "Sandra Joana Aires Conraria Aguiar"
+            "holderId": 986,
+            "name": "Ricardo Bruno Antunes Machado Rio"
+          },
+          {
+            "holderId": 7705,
+            "name": "João Vasconcelos Barros Rodrigues"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20000
+        ]
       },
       {
-        "nif": "502723157",
-        "name": "Associação para o Museu dos Transportes e Comunicações",
-        "tier": "B",
-        "politicians": [
+        "nif": "506971244",
+        "holders": [
           {
-            "holderId": 5776,
-            "name": "Ana Catarina da Rocha Araújo"
+            "holderId": 3336,
+            "name": "Jorge Alexandre Barroca de Sousa Varela"
+          },
+          {
+            "holderId": 3724,
+            "name": "Licínio Oliveira de Carvalho"
+          },
+          {
+            "holderId": 5257,
+            "name": "Catarina Maria Gonçalves Faria"
+          },
+          {
+            "holderId": 5649,
+            "name": "Fernando Manuel de Almeida Alexandre"
+          },
+          {
+            "holderId": 6166,
+            "name": "Pedro Rebelo Botelho Alfaro Velez"
+          },
+          {
+            "holderId": 6524,
+            "name": "Diogo Miguel Alcaçarenho Rosa"
+          },
+          {
+            "holderId": 7585,
+            "name": "Luís Ricardo Castilho Reinales"
+          },
+          {
+            "holderId": 8850,
+            "name": "Luís Filipe Jesus Correia"
+          },
+          {
+            "holderId": 11756,
+            "name": "Ricardo de Jesus Gomes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13270
+        ]
       },
       {
         "nif": "508541832",
-        "name": "Associação Porto Business School",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1344,
             "name": "César Augusto Gundersen Rodrigues Pestana"
@@ -164,71 +251,7 @@
             "holderId": 12216,
             "name": "Maria das Dores Barroso Moura Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10500
-      },
-      {
-        "nif": "506971244",
-        "name": "Universidade de Leiria e Oeste",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3336,
-            "name": "Jorge Alexandre Barroca de Sousa Varela"
-          },
-          {
-            "holderId": 3724,
-            "name": "Licínio Oliveira de Carvalho"
-          },
-          {
-            "holderId": 5257,
-            "name": "Catarina Maria Gonçalves Faria"
-          },
-          {
-            "holderId": 5649,
-            "name": "Fernando Manuel de Almeida Alexandre"
-          },
-          {
-            "holderId": 6166,
-            "name": "Pedro Rebelo Botelho Alfaro Velez"
-          },
-          {
-            "holderId": 6524,
-            "name": "Diogo Miguel Alcaçarenho Rosa"
-          },
-          {
-            "holderId": 7585,
-            "name": "Luís Ricardo Castilho Reinales"
-          },
-          {
-            "holderId": 8850,
-            "name": "Luís Filipe Jesus Correia"
-          },
-          {
-            "holderId": 11756,
-            "name": "Ricardo de Jesus Gomes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10300
-      },
-      {
-        "nif": "504807706",
-        "name": "IB - Agência para a Dinamização Económica, EM",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 986,
-            "name": "Ricardo Bruno Antunes Machado Rio"
-          },
-          {
-            "holderId": 7705,
-            "name": "João Vasconcelos Barros Rodrigues"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5675
+        ]
       }
     ]
   }

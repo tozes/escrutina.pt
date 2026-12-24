@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087689",
   "name": "Serviços Municipalizados de Águas e Saneamento do Município de Paredes",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "500007365",
         "name": "ACACIO DA CARIDADE FERREIRA & IRMÃO, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9450,
-            "name": "Joaquim da Silva Rodrigues"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 1010683.24
       },
@@ -49,7 +43,44 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 327607.72
+      },
+      {
+        "nif": "504822047",
+        "name": "Ensigaia - Educação e Formação, Soc. Unip., Lda.  ISLA Vila Nova de Gaia",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 55750
+      },
+      {
+        "nif": "502976357",
+        "name": "Anjos & Associados - SROC, Lda.",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 37855
+      },
+      {
+        "nif": "502883308",
+        "name": "Cesab - Centro de Serviços do Ambiente",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12257
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500007365",
+        "holders": [
+          {
+            "holderId": 9450,
+            "name": "Joaquim da Silva Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -82,41 +113,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 327607.72
-      },
-      {
-        "nif": "504822047",
-        "name": "Ensigaia - Educação e Formação, Soc. Unip., Lda.  ISLA Vila Nova de Gaia",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9003,
-            "name": "António Fernando da Silva Rodrigues Machado"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 55750
-      },
-      {
-        "nif": "502976357",
-        "name": "Anjos & Associados - SROC, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5640,
-            "name": "Jorge Manuel de Almeida Campino"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 37855
+        ]
       },
       {
         "nif": "502883308",
-        "name": "Cesab - Centro de Serviços do Ambiente",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -133,9 +134,25 @@
             "holderId": 4122,
             "name": "Marco Filipe Pessoa de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12257
+        ]
+      },
+      {
+        "nif": "502976357",
+        "holders": [
+          {
+            "holderId": 5640,
+            "name": "Jorge Manuel de Almeida Campino"
+          }
+        ]
+      },
+      {
+        "nif": "504822047",
+        "holders": [
+          {
+            "holderId": 9003,
+            "name": "António Fernando da Silva Rodrigues Machado"
+          }
+        ]
       }
     ]
   }

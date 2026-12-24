@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600078965",
   "name": "Agrupamento de Escolas do Cerco do Porto, Porto",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 2399035.59
       },
@@ -54,16 +48,6 @@
         "nif": "501810285",
         "name": "El Corte Inglés Grandes Armazéns S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 8340,
-            "name": "Tânia Alexandra Martins Liberato"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 13139.54
       },
@@ -71,7 +55,37 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 4050.19
+      },
+      {
+        "nif": "500012032",
+        "name": "Águas de Carvalhelhos S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2444.72
+      },
+      {
+        "nif": "507857542",
+        "name": "Goldenergy - Comercializadora de Energia SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1950.59
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500012032",
+        "holders": [
+          {
+            "holderId": 2029,
+            "name": "Camilo Anes Pires"
+          }
+        ]
+      },
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -80,35 +94,38 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 4050.19
+        ]
       },
       {
-        "nif": "500012032",
-        "name": "Águas de Carvalhelhos S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "501810285",
+        "holders": [
           {
-            "holderId": 2029,
-            "name": "Camilo Anes Pires"
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 8340,
+            "name": "Tânia Alexandra Martins Liberato"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2444.72
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "507857542",
-        "name": "Goldenergy - Comercializadora de Energia SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11644,
             "name": "Pedro Eduardo Carrola Farinha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1950.59
+        ]
       }
     ]
   }

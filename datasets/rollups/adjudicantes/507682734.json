@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507682734",
   "name": "CENTITVC - Centro de Nanotecnologia e Materiais Técnicos, Funcionais e Inteligentes",
   "lifetime": {
@@ -31,7 +31,35 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 113729.88
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 43271
+      },
+      {
+        "nif": "508527864",
+        "name": "Health Cluster Portugal - Associação do Pólo de Competitividade da Saúde",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 40731.6
+      },
+      {
+        "nif": "504689878",
+        "name": "CEIIA - Centro para Excelência e Inovação para a Indústria Automóvel",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 31700
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -44,15 +72,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 113729.88
+        ]
       },
       {
         "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -65,28 +89,11 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 43271
-      },
-      {
-        "nif": "508527864",
-        "name": "Health Cluster Portugal - Associação do Pólo de Competitividade da Saúde",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1026,
-            "name": "Júlio Manuel Ramos Maia de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 40731.6
+        ]
       },
       {
         "nif": "504689878",
-        "name": "CEIIA - Centro para Excelência e Inovação para a Indústria Automóvel",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4418,
             "name": "Rui Ribeiro Rei"
@@ -99,9 +106,16 @@
             "holderId": 6821,
             "name": "José Pedro e Silva Rodrigues"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 31700
+        ]
+      },
+      {
+        "nif": "508527864",
+        "holders": [
+          {
+            "holderId": 1026,
+            "name": "Júlio Manuel Ramos Maia de Oliveira"
+          }
+        ]
       }
     ]
   }

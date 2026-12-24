@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5156,
   "name": "André Guimarães Coelho Lima",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5156/declaracoes",
@@ -27,6 +27,49 @@
   "mostRecentDeclarationId": 3097,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "500151539",
+      "displayName": "LAMEIRINHO - INDÚSTRIA TÊXTIL, SA",
+      "canonicalName": "LAMEIRINHO-INDÚSTRIA TEXTIL S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 3097,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2018-03-21T00:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 3077,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2018-03-21T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2012,
+        "lastYear": 2020,
+        "byYear": [
+          [
+            2012,
+            1
+          ],
+          [
+            2015,
+            1
+          ],
+          [
+            2020,
+            1
+          ]
+        ]
+      }
+    },
     {
       "nif": "505948605",
       "displayName": "CÂMARA MUNICIPAL DE GUIMARÃES",
@@ -86,74 +129,103 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 1499803.58,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 1499803.58,
         "byYear": [
           [
             2026,
-            1,
-            1499803.58
+            1
           ]
         ]
       }
     },
     {
-      "nif": "500151539",
-      "displayName": "LAMEIRINHO - INDÚSTRIA TÊXTIL, SA",
-      "canonicalName": "LAMEIRINHO-INDÚSTRIA TEXTIL S.A.",
+      "nif": "517881764",
+      "displayName": "CAEN - PICO, LDA",
       "links": [
         {
-          "kind": "activity",
+          "kind": "shareholding",
           "declarationId": 3097,
           "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2018-03-21T00:00:00Z",
+          "declaredSharePercent": 0.025,
           "declarationYear": 2024
         },
         {
-          "kind": "activity",
+          "kind": "shareholding",
           "declarationId": 3077,
           "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2018-03-21T00:00:00Z",
+          "declaredSharePercent": 0.025,
           "declarationYear": 2024
         }
       ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 29603.79,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 29603.79,
-        "distinctBuyers": 2,
-        "firstYear": 2012,
-        "lastYear": 2020,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 7696.9,
-        "byYear": [
-          [
-            2012,
-            1,
-            12203.3
-          ],
-          [
-            2015,
-            1,
-            9703.59
-          ],
-          [
-            2020,
-            1,
-            7696.9
-          ]
-        ]
-      }
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "509963838",
+      "displayName": "CAEN, LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 3097,
+          "ongoing": true,
+          "declaredSharePercent": 0.085,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 3077,
+          "ongoing": true,
+          "declaredSharePercent": 0.085,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "517487713",
+      "displayName": "CLINV, LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 3097,
+          "ongoing": true,
+          "declaredSharePercent": 0.96,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 3077,
+          "ongoing": true,
+          "declaredSharePercent": 0.96,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "509180230",
+      "displayName": "CLT - SOCIEDADE DE ADVOGADOS, RL",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 3097,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 3077,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "501101268",
@@ -177,6 +249,30 @@
         }
       ],
       "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "503232874",
+      "displayName": "LAMEIRINHO - RECURSOS ENERGÉTICOS, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 3097,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2018-03-21T00:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 3077,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2018-03-21T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
       "exposure": null
     },
     {
@@ -205,78 +301,6 @@
       "exposure": null
     },
     {
-      "nif": "503232874",
-      "displayName": "LAMEIRINHO - RECURSOS ENERGÉTICOS, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 3097,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2018-03-21T00:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 3077,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2018-03-21T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "509180230",
-      "displayName": "CLT - SOCIEDADE DE ADVOGADOS, RL",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 3097,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 625000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 3077,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 625000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "509963838",
-      "displayName": "CAEN, LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 3097,
-          "ongoing": true,
-          "declaredSharePercent": 0.085,
-          "declaredSocialValueEUR": 4250000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 3077,
-          "ongoing": true,
-          "declaredSharePercent": 0.085,
-          "declaredSocialValueEUR": 4250000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "513316191",
       "displayName": "WORLD WIDE SOURCE, LDA",
       "links": [
@@ -285,7 +309,6 @@
           "declarationId": 3097,
           "ongoing": true,
           "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 1000000,
           "declarationYear": 2024
         },
         {
@@ -293,55 +316,6 @@
           "declarationId": 3077,
           "ongoing": true,
           "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 1000000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "517487713",
-      "displayName": "CLINV, LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 3097,
-          "ongoing": true,
-          "declaredSharePercent": 0.96,
-          "declaredSocialValueEUR": 96000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 3077,
-          "ongoing": true,
-          "declaredSharePercent": 0.96,
-          "declaredSocialValueEUR": 96000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "517881764",
-      "displayName": "CAEN - PICO, LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 3097,
-          "ongoing": true,
-          "declaredSharePercent": 0.025,
-          "declaredSocialValueEUR": 125000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 3077,
-          "ongoing": true,
-          "declaredSharePercent": 0.025,
-          "declaredSocialValueEUR": 125000,
           "declarationYear": 2024
         }
       ],
@@ -349,10 +323,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 10,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1529407.37
+    "companiesWithContracts": 2
   }
 }

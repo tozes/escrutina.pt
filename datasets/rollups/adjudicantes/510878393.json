@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510878393",
   "name": "Freguesia de Parque das Nações",
   "lifetime": {
@@ -66,7 +66,65 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 8,
+        "totalValueEUR": 290027.83
+      },
+      {
+        "nif": "500512884",
+        "name": "Egeo Tecnologia e Ambiente, SA",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 172722
+      },
+      {
+        "nif": "502877472",
+        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 126576.91
+      },
+      {
+        "nif": "510767753",
+        "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
+        "tier": "A",
+        "contractCount": 7,
+        "totalValueEUR": 77700
+      },
+      {
+        "nif": "509295967",
+        "name": "Edubox, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 33747.56
+      },
+      {
+        "nif": "980226511",
+        "name": "Uría Menéndez Abogados, S.L.P. – Sucursal em Portugal",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 26500
+      },
+      {
+        "nif": "512106088",
+        "name": "Blue Ocean Medical, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 23760
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500512884",
+        "holders": [
+          {
+            "holderId": 11014,
+            "name": "Vasco Miguel Cordeiro Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -99,87 +157,52 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 290027.83
-      },
-      {
-        "nif": "500512884",
-        "name": "Egeo Tecnologia e Ambiente, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11014,
-            "name": "Vasco Miguel Cordeiro Lopes"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 172722
+        ]
       },
       {
         "nif": "502877472",
-        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8252,
             "name": "João Pedro Cortez de Morais Rodrigues"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 126576.91
-      },
-      {
-        "nif": "510767753",
-        "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 1999,
-            "name": "António Joaquim da Silva Danado"
-          }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 77700
+        ]
       },
       {
         "nif": "509295967",
-        "name": "Edubox, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11823,
             "name": "Sérgio Bruno da Graça Quintaneiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 33747.56
+        ]
       },
       {
-        "nif": "980226511",
-        "name": "Uría Menéndez Abogados, S.L.P. – Sucursal em Portugal",
-        "tier": "C",
-        "politicians": [
+        "nif": "510767753",
+        "holders": [
           {
-            "holderId": 5659,
-            "name": "Cláudia Maria dos Reis Duarte Melo de Carvalho"
+            "holderId": 1999,
+            "name": "António Joaquim da Silva Danado"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 26500
+        ]
       },
       {
         "nif": "512106088",
-        "name": "Blue Ocean Medical, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8878,
             "name": "Luís Mendes Cabral"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 23760
+        ]
+      },
+      {
+        "nif": "980226511",
+        "holders": [
+          {
+            "holderId": 5659,
+            "name": "Cláudia Maria dos Reis Duarte Melo de Carvalho"
+          }
+        ]
       }
     ]
   }

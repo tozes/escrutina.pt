@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506696464",
   "name": "Município de Vila Flor",
   "lifetime": {
@@ -91,12 +91,6 @@
         "nif": "500635781",
         "name": "Capsfil - Carlos Augusto Pinto dos Santos & Filhos SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5868,
-            "name": "Gilberto Milton Fonseca Vieira"
-          }
-        ],
         "contractCount": 75,
         "totalValueEUR": 12312327.65
       },
@@ -104,12 +98,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 156057.15
       },
@@ -117,20 +105,6 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 125844.74
       },
@@ -138,20 +112,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 102651.55
       },
@@ -159,12 +119,6 @@
         "nif": "500952981",
         "name": "IRMAOS MOTA - CONSTRUCAO DE CARROCARIAS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9278,
-            "name": "Álvaro Fernando Monteiro Pereira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 101500
       },
@@ -172,12 +126,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 89569.35
       },
@@ -185,12 +133,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 80010.64
       },
@@ -198,12 +140,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 67042.46
       },
@@ -211,7 +147,90 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 39684.91
+      },
+      {
+        "nif": "504394029",
+        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 36503.5
+      },
+      {
+        "nif": "500912645",
+        "name": "Ernst & Young, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 28700
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19603.32
+      },
+      {
+        "nif": "503662615",
+        "name": "Mobimiranda - Comércio de Mobiliário e Equipamentos Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 16848.6
+      },
+      {
+        "nif": "504756117",
+        "name": "ADSI - Agência para o Desenvolvimento da Sociedade de Informação e do Conhecimento",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10800
+      },
+      {
+        "nif": "501345361",
+        "name": "Universidade de Trás-os-Montes e Alto Douro",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8280
+      },
+      {
+        "nif": "503022934",
+        "name": "DESTEQUE - Associação para o Desenvolvimento da Terra Quente",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6910.57
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500635781",
+        "holders": [
+          {
+            "holderId": 5868,
+            "name": "Gilberto Milton Fonseca Vieira"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -240,36 +259,11 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 39684.91
-      },
-      {
-        "nif": "504394029",
-        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3478,
-            "name": "Marco André Fernandes Martins"
-          },
-          {
-            "holderId": 5635,
-            "name": "Paulo José Martins Raposo Lopes Marcelo"
-          },
-          {
-            "holderId": 12305,
-            "name": "Eugénio Baptista da Cruz"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 36503.5
+        ]
       },
       {
         "nif": "500912645",
-        "name": "Ernst & Young, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -282,58 +276,37 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 28700
+        ]
       },
       {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500940231",
+        "holders": [
           {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19603.32
-      },
-      {
-        "nif": "503662615",
-        "name": "Mobimiranda - Comércio de Mobiliário e Equipamentos Lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 69,
-            "name": "Silvino Francisco Preto da Silva"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16848.6
-      },
-      {
-        "nif": "504756117",
-        "name": "ADSI - Agência para o Desenvolvimento da Sociedade de Informação e do Conhecimento",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6394,
-            "name": "Eduardo António Rebelo Pinto"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
           },
           {
-            "holderId": 11093,
-            "name": "Ana Carolina Cunha Videira"
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10800
+        ]
+      },
+      {
+        "nif": "500952981",
+        "holders": [
+          {
+            "holderId": 9278,
+            "name": "Álvaro Fernando Monteiro Pereira"
+          }
+        ]
       },
       {
         "nif": "501345361",
-        "name": "Universidade de Trás-os-Montes e Alto Douro",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3707,
             "name": "Emídio Ferreira dos Santos Gomes"
@@ -370,22 +343,99 @@
             "holderId": 12517,
             "name": "João Manuel Pereira Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8280
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
       },
       {
         "nif": "503022934",
-        "name": "DESTEQUE - Associação para o Desenvolvimento da Terra Quente",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3665,
             "name": "Vítor Manuel Correia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6910.57
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "503662615",
+        "holders": [
+          {
+            "holderId": 69,
+            "name": "Silvino Francisco Preto da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "504394029",
+        "holders": [
+          {
+            "holderId": 3478,
+            "name": "Marco André Fernandes Martins"
+          },
+          {
+            "holderId": 5635,
+            "name": "Paulo José Martins Raposo Lopes Marcelo"
+          },
+          {
+            "holderId": 12305,
+            "name": "Eugénio Baptista da Cruz"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504756117",
+        "holders": [
+          {
+            "holderId": 6394,
+            "name": "Eduardo António Rebelo Pinto"
+          },
+          {
+            "holderId": 11093,
+            "name": "Ana Carolina Cunha Videira"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
       }
     ]
   }

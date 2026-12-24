@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087018",
   "name": "Secretaria Regional do Ambiente e Ação Climática",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "512097585",
         "name": "Resiaçores - Gestão de Resíduos dos Açores, Lda.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12297,
-            "name": "Sara Maria Grácio Cerdeira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 1442400
       },
@@ -64,12 +58,6 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 313942.38
       },
@@ -77,12 +65,6 @@
         "nif": "505988283",
         "name": "Ernst & Young Audit & Associados - SROC, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5249,
-            "name": "Susana Isabel Quintal Barroso"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 75520
       },
@@ -90,12 +72,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 60050.35
       },
@@ -103,12 +79,6 @@
         "nif": "502503661",
         "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 49850
       },
@@ -116,16 +86,6 @@
         "nif": "512005095",
         "name": "SATA AIR AÇORES, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6139,
-            "name": "Teresa Mafalda Pais de Moura Gonçalves"
-          },
-          {
-            "holderId": 6750,
-            "name": "Sandro Manuel Botelho Raposo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 48000
       },
@@ -133,12 +93,6 @@
         "nif": "512013632",
         "name": "Nova Gráfica - Artes Gráficas",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2226,
-            "name": "Pedro Miguel da Silva Melo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 42620
       },
@@ -146,12 +100,6 @@
         "nif": "513643710",
         "name": "TERRACONSULTORES – CONSULTORIA AGRO-ALIMENTAR, FLORESTAL E AMBIENTAL, LDA.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 10032,
-            "name": "Sónia Cristina Franco Nicolau"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 37500
       },
@@ -159,7 +107,35 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 33352.64
+      },
+      {
+        "nif": "509767605",
+        "name": "MOBI.E, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 24990
+      },
+      {
+        "nif": "505002892",
+        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6720
+      },
+      {
+        "nif": "512073821",
+        "name": "Município da Horta",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -172,15 +148,47 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 33352.64
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505002892",
+        "holders": [
+          {
+            "holderId": 5684,
+            "name": "Alberto Manuel Rodrigues da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "505988283",
+        "holders": [
+          {
+            "holderId": 5249,
+            "name": "Susana Isabel Quintal Barroso"
+          }
+        ]
       },
       {
         "nif": "509767605",
-        "name": "MOBI.E, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3434,
             "name": "Luís Carlos Antunes Barroso"
@@ -189,28 +197,42 @@
             "holderId": 7078,
             "name": "Alexandra Cristina Nabais Ribeiro Toscano"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 24990
+        ]
       },
       {
-        "nif": "505002892",
-        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
-        "tier": "C",
-        "politicians": [
+        "nif": "512005095",
+        "holders": [
           {
-            "holderId": 5684,
-            "name": "Alberto Manuel Rodrigues da Silva"
+            "holderId": 6139,
+            "name": "Teresa Mafalda Pais de Moura Gonçalves"
+          },
+          {
+            "holderId": 6750,
+            "name": "Sandro Manuel Botelho Raposo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6720
+        ]
+      },
+      {
+        "nif": "512013632",
+        "holders": [
+          {
+            "holderId": 2226,
+            "name": "Pedro Miguel da Silva Melo"
+          }
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
       },
       {
         "nif": "512073821",
-        "name": "Município da Horta",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 631,
             "name": "Maria Teresa Fortuna de Faria Ribeiro Cândido"
@@ -219,9 +241,25 @@
             "holderId": 8074,
             "name": "Maria Nuna Monteiro Vila Lobos Menezes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
+      },
+      {
+        "nif": "512097585",
+        "holders": [
+          {
+            "holderId": 12297,
+            "name": "Sara Maria Grácio Cerdeira"
+          }
+        ]
+      },
+      {
+        "nif": "513643710",
+        "holders": [
+          {
+            "holderId": 10032,
+            "name": "Sónia Cristina Franco Nicolau"
+          }
+        ]
       }
     ]
   }

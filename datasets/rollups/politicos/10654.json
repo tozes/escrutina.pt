@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10654,
   "name": "Ana Micaela Bento do Couto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10654/declaracoes",
@@ -19,51 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "515545180",
-      "displayName": "Unidade Local de Saúde de Braga, EPE",
-      "canonicalName": "Unidade Local Saúde de Braga, E.P.E.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12219,
-          "ongoing": false,
-          "declaredRole": "Diretora do Serviço de Auditoria Interna",
-          "declaredStartDate": "2021-07-05T18:32:00Z",
-          "declaredEndDate": "2025-10-12T18:32:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 154763.95,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 147843.95,
-        "distinctBuyers": 3,
-        "firstYear": 2020,
-        "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2020,
-            2,
-            147843.95
-          ],
-          [
-            2022,
-            1,
-            420
-          ],
-          [
-            2026,
-            1,
-            6500
-          ]
-        ]
-      }
-    },
-    {
       "nif": "508318262",
       "displayName": "Unidade Local de Saúde do Tâmega e Sousa, EPE",
       "canonicalName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
@@ -81,28 +36,55 @@
       "tier": "B",
       "exposure": {
         "contractCount": 37,
-        "totalValueEUR": 1170,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": null,
         "lastYear": null,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2022,
-            37,
-            1170
+            37
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "515545180",
+      "displayName": "Unidade Local de Saúde de Braga, EPE",
+      "canonicalName": "Unidade Local Saúde de Braga, E.P.E.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12219,
+          "ongoing": false,
+          "declaredRole": "Diretora do Serviço de Auditoria Interna",
+          "declaredStartDate": "2021-07-05T18:32:00Z",
+          "declaredEndDate": "2025-10-12T18:32:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 4,
+        "firstYear": 2020,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2020,
+            2
+          ],
+          [
+            2022,
+            1
+          ],
+          [
+            2026,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 155933.95
+    "companiesWithContracts": 2
   }
 }

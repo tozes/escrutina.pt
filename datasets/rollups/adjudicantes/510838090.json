@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510838090",
   "name": "União das Freguesias de Monte Real e Carvide",
   "lifetime": {
@@ -26,14 +26,19 @@
         "nif": "500870578",
         "name": "Matos & Neves",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 191600.31
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500870578",
+        "holders": [
           {
             "holderId": 8470,
             "name": "Jorge Marcelo Bernardino Ferreira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 191600.31
+        ]
       }
     ]
   }

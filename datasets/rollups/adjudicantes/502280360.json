@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502280360",
   "name": "AEBB - Associação Empresarial da Beira Baixa",
   "lifetime": {
@@ -66,7 +66,35 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 52934.18
+      },
+      {
+        "nif": "504052241",
+        "name": "CH BUSINESS CONSULTING",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 38832
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 30053.03
+      },
+      {
+        "nif": "507857542",
+        "name": "Goldenergy - Comercializadora de Energia SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 21224.29
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503454109",
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -79,48 +107,34 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 52934.18
+        ]
       },
       {
         "nif": "504052241",
-        "name": "CH BUSINESS CONSULTING",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5802,
             "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 38832
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 30053.03
+        ]
       },
       {
         "nif": "507857542",
-        "name": "Goldenergy - Comercializadora de Energia SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11644,
             "name": "Pedro Eduardo Carrola Farinha"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21224.29
+        ]
       }
     ]
   }

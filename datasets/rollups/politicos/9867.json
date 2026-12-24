@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9867,
   "name": "Cláudia Isabel Silva de Sá Guedes Ribeiro Reis",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9867/declaracoes",
@@ -50,24 +50,16 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 59500,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 59500,
-        "distinctBuyers": 2,
         "firstYear": 2017,
         "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2017,
-            1,
-            40000
+            1
           ],
           [
             2018,
-            1,
-            19500
+            1
           ]
         ]
       }
@@ -90,19 +82,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 10000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 10000,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2025,
-            1,
-            10000
+            1
           ]
         ]
       }
@@ -126,6 +111,22 @@
       "exposure": null
     },
     {
+      "nif": "505876550",
+      "displayName": "Centro Estudos Ibéricos",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11552,
+          "ongoing": true,
+          "declaredRole": "Presidente Assembleia Geral",
+          "declaredStartDate": "2025-11-24T12:13:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "503309281",
       "displayName": "Centro Inovação empresarial da Beira Interior",
       "canonicalName": "CIEBI - Centro de Inovação Empresarial da Beira Interior",
@@ -140,22 +141,6 @@
         }
       ],
       "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "505876550",
-      "displayName": "Centro Estudos Ibéricos",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11552,
-          "ongoing": true,
-          "declaredRole": "Presidente Assembleia Geral",
-          "declaredStartDate": "2025-11-24T12:13:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
       "exposure": null
     },
     {
@@ -175,10 +160,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 69500
+    "companiesWithContracts": 2
   }
 }

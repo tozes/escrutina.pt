@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510770533",
   "name": "Estádio Universitário de Lisboa",
   "lifetime": {
@@ -21,12 +21,6 @@
         "nif": "505323184",
         "name": "Espalha Ideias - Actividades de Tempos Livres, L.da",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11055,
-            "name": "Regina Marisa Farinha Fernandes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 131113.42
       },
@@ -34,7 +28,21 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 17338
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 585
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500960046",
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -63,22 +71,25 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 17338
+        ]
       },
       {
         "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 585
+        ]
+      },
+      {
+        "nif": "505323184",
+        "holders": [
+          {
+            "holderId": 11055,
+            "name": "Regina Marisa Farinha Fernandes"
+          }
+        ]
       }
     ]
   }

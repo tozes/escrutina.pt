@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9290,
   "name": "Hernâni Vítor Ferreira Loureiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9290/declaracoes",
@@ -43,48 +43,6 @@
   },
   "companies": [
     {
-      "nif": "518973174",
-      "displayName": "Nexaris, Lda",
-      "canonicalName": "Nexaris, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14090,
-          "ongoing": true,
-          "declaredSharePercent": 0.04,
-          "declaredSocialValueEUR": 20000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 13262,
-          "ongoing": true,
-          "declaredSharePercent": 0.04,
-          "declaredSocialValueEUR": 20000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 27230,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19730,
-        "distinctBuyers": 2,
-        "firstYear": 2026,
-        "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 27230,
-        "byYear": [
-          [
-            2026,
-            2,
-            27230
-          ]
-        ]
-      }
-    },
-    {
       "nif": "505584760",
       "displayName": "Assembleia Municipal de Barcelos",
       "canonicalName": "Município de Barcelos",
@@ -120,77 +78,52 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 81.69,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 81.69,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            4,
-            46.68
+            4
           ],
           [
             2019,
-            3,
-            35.01
+            3
           ]
         ]
       }
     },
     {
-      "nif": "501312188",
-      "displayName": "Partido Socialista",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14090,
-          "ongoing": false,
-          "declaredRole": "Chefe do Gabinete do Secretário-geral",
-          "declaredStartDate": "2024-01-08T14:45:00Z",
-          "declaredEndDate": "2025-06-27T13:45:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13262,
-          "ongoing": false,
-          "declaredRole": "Chefe do Gabinete do Secretário-geral",
-          "declaredStartDate": "2024-01-08T14:45:00Z",
-          "declaredEndDate": "2025-06-27T13:45:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "518974073",
-      "displayName": "Oopen Agency, Lda",
+      "nif": "518973174",
+      "displayName": "Nexaris, Lda",
+      "canonicalName": "Nexaris, Lda",
       "links": [
         {
           "kind": "shareholding",
           "declarationId": 14090,
           "ongoing": true,
-          "declaredSharePercent": 0.06,
-          "declaredSocialValueEUR": 36000,
+          "declaredSharePercent": 0.04,
           "declarationYear": 2026
         },
         {
           "kind": "shareholding",
           "declarationId": 13262,
           "ongoing": true,
-          "declaredSharePercent": 0.06,
-          "declaredSocialValueEUR": 36000,
+          "declaredSharePercent": 0.04,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
-      "exposure": null
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2026,
+            2
+          ]
+        ]
+      }
     },
     {
       "nif": "600087883",
@@ -218,12 +151,58 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "518974073",
+      "displayName": "Oopen Agency, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14090,
+          "ongoing": true,
+          "declaredSharePercent": 0.06,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 13262,
+          "ongoing": true,
+          "declaredSharePercent": 0.06,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "501312188",
+      "displayName": "Partido Socialista",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14090,
+          "ongoing": false,
+          "declaredRole": "Chefe do Gabinete do Secretário-geral",
+          "declaredStartDate": "2024-01-08T14:45:00Z",
+          "declaredEndDate": "2025-06-27T13:45:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13262,
+          "ongoing": false,
+          "declaredRole": "Chefe do Gabinete do Secretário-geral",
+          "declaredStartDate": "2024-01-08T14:45:00Z",
+          "declaredEndDate": "2025-06-27T13:45:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 27311.69
+    "companiesWithContracts": 2
   }
 }

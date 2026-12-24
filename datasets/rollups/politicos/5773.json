@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5773,
   "name": "Alexandra Maria Gomes da Costa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5773/declaracoes",
@@ -46,46 +46,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "508356660",
-      "displayName": "Peso do Assunto, LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13345,
-          "ongoing": true,
-          "declaredSharePercent": 0.005,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2592,
-          "ongoing": true,
-          "declaredSharePercent": 0.005,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 1008,
-          "ongoing": true,
-          "declaredSharePercent": 0.005,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 117,
-          "ongoing": true,
-          "declaredSharePercent": 0.005,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "511000901",
       "displayName": "Baptista Fernandes & Sucessores, Lda",
       "canonicalName": "Baptista Fernandes SUCR. & CA. Lda",
@@ -95,7 +55,6 @@
           "declarationId": 13345,
           "ongoing": true,
           "declaredSharePercent": 0.002,
-          "declaredSocialValueEUR": 498798,
           "declarationYear": 2026
         },
         {
@@ -103,7 +62,6 @@
           "declarationId": 2592,
           "ongoing": true,
           "declaredSharePercent": 0.002,
-          "declaredSocialValueEUR": 498798,
           "declarationYear": 2024
         },
         {
@@ -111,7 +69,6 @@
           "declarationId": 1008,
           "ongoing": true,
           "declaredSharePercent": 0.002,
-          "declaredSocialValueEUR": 498798,
           "declarationYear": 2024
         },
         {
@@ -119,7 +76,42 @@
           "declarationId": 117,
           "ongoing": true,
           "declaredSharePercent": 0.002,
-          "declaredSocialValueEUR": 498798,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "508356660",
+      "displayName": "Peso do Assunto, LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13345,
+          "ongoing": true,
+          "declaredSharePercent": 0.005,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2592,
+          "ongoing": true,
+          "declaredSharePercent": 0.005,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 1008,
+          "ongoing": true,
+          "declaredSharePercent": 0.005,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 117,
+          "ongoing": true,
+          "declaredSharePercent": 0.005,
           "declarationYear": 2024
         }
       ],
@@ -127,10 +119,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

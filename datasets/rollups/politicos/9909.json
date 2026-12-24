@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9909,
   "name": "Teresa Catarina Fins Tavares de Ataíde Pavão",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9909/declaracoes",
@@ -19,6 +19,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "508283868",
+      "displayName": "APPACDM de Valpaços",
+      "canonicalName": "Associação Portuguesa de Pais e Amigos do Cidadão Deficiente Mental de Valpaços",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10750,
+          "ongoing": true,
+          "declaredRole": "Presidente da APPACDM",
+          "declaredStartDate": "2020-01-27T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "506874320",
       "displayName": "CPCJ Valpaços",
       "canonicalName": "Município de Valpaços",
@@ -35,29 +52,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "508283868",
-      "displayName": "APPACDM de Valpaços",
-      "canonicalName": "Associação Portuguesa de Pais e Amigos do Cidadão Deficiente Mental de Valpaços",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10750,
-          "ongoing": true,
-          "declaredRole": "Presidente da APPACDM",
-          "declaredStartDate": "2020-01-27T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

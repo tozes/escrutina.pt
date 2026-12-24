@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2574,
   "name": "Filipe Manuel Lourenço Pereira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2574/declaracoes",
@@ -46,7 +46,6 @@
           "declarationId": 4627,
           "ongoing": true,
           "declaredSharePercent": 0.3,
-          "declaredSocialValueEUR": 150000,
           "declarationYear": 2025
         },
         {
@@ -54,7 +53,6 @@
           "declarationId": 4626,
           "ongoing": true,
           "declaredSharePercent": 0.3,
-          "declaredSocialValueEUR": 150000,
           "declarationYear": 2025
         },
         {
@@ -62,45 +60,33 @@
           "declarationId": 1119,
           "ongoing": true,
           "declaredSharePercent": 0.3,
-          "declaredSocialValueEUR": 150000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 97500,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 97500,
-        "distinctBuyers": 2,
         "firstYear": 2015,
         "lastYear": 2021,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 97500,
         "byYear": [
           [
             2015,
-            1,
-            7000
+            1
           ],
           [
             2017,
-            1,
-            73500
+            1
           ],
           [
             2021,
-            1,
-            17000
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 1,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 97500
+    "companiesWithContracts": 1
   }
 }

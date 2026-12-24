@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3422,
   "name": "João Pedro Barreto de Sousa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3422/declaracoes",
@@ -35,49 +35,36 @@
       "tier": "B",
       "exposure": {
         "contractCount": 11,
-        "totalValueEUR": 4631047.94,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 212035.94,
-        "distinctBuyers": 5,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 9,
-        "duringLinkValueEUR": 268955.94,
         "byYear": [
           [
             2014,
-            2,
-            4362092
+            2
           ],
           [
             2020,
-            1,
-            41688
+            1
           ],
           [
             2021,
-            1,
-            12100
+            1
           ],
           [
             2023,
-            1,
-            26000
+            1
           ],
           [
             2024,
-            1,
-            26000
+            1
           ],
           [
             2025,
-            3,
-            98215.94
+            3
           ],
           [
             2026,
-            2,
-            64952
+            2
           ]
         ]
       }
@@ -100,39 +87,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 11950,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 11950,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2013,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            11950
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "509189326",
-      "displayName": "EEM Biotecnologia S.A.",
-      "canonicalName": "EEM - Biotecnologia, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7592,
-          "ongoing": true,
-          "declaredRole": "Administrador",
-          "declaredStartDate": "2016-07-10T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "509624634",
@@ -168,15 +131,16 @@
       "exposure": null
     },
     {
-      "nif": "511030320",
-      "displayName": "SCS Sporting clube santa-cruzense",
+      "nif": "509189326",
+      "displayName": "EEM Biotecnologia S.A.",
+      "canonicalName": "EEM - Biotecnologia, SA",
       "links": [
         {
           "kind": "activity",
           "declarationId": 7592,
           "ongoing": true,
-          "declaredRole": "Presidente do Conselho Fiscal",
-          "declaredStartDate": "2017-03-31T23:00:00Z",
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2016-07-10T23:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -201,6 +165,22 @@
       "exposure": null
     },
     {
+      "nif": "511030320",
+      "displayName": "SCS Sporting clube santa-cruzense",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7592,
+          "ongoing": true,
+          "declaredRole": "Presidente do Conselho Fiscal",
+          "declaredStartDate": "2017-03-31T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "511121091",
       "displayName": "Telefericos da Madeira S.A.",
       "canonicalName": "Teleféricos da Madeira, S.A.",
@@ -218,10 +198,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 8,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 4642997.94
+    "companiesWithContracts": 2
   }
 }

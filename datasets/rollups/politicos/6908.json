@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6908,
   "name": "Helder Manuel Guerra Henriques",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6908/declaracoes",
@@ -18,76 +18,6 @@
   "mostRecentDeclarationId": 8336,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "505715449",
-      "displayName": "Albigec, EM",
-      "canonicalName": "Albigec - Gestão de Equipamentos Culturais, Desportivos e de Lazer, E.M.S.A",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8336,
-          "ongoing": false,
-          "declaredRole": "Vogal",
-          "declaredStartDate": "2021-10-14T23:00:00Z",
-          "declaredEndDate": "2023-10-22T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 15100,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 15100,
-        "distinctBuyers": 1,
-        "firstYear": 2026,
-        "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2026,
-            1,
-            15100
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "680017640",
-      "displayName": "Serviços Municipalizados de Castelo Branco",
-      "canonicalName": "Serviços Municipalizados de Castelo Branco",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8336,
-          "ongoing": false,
-          "declaredRole": "Vogal Conselho Administração Serviços Municipalizados",
-          "declaredStartDate": "2021-10-14T23:00:00Z",
-          "declaredEndDate": "2025-11-03T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 1947.98,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 1947.98,
-        "distinctBuyers": 1,
-        "firstYear": 2017,
-        "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2017,
-            1,
-            1947.98
-          ]
-        ]
-      }
-    },
     {
       "nif": "501143530",
       "displayName": "Municipio de Castelo Branco",
@@ -115,43 +45,87 @@
       "tier": "C",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 292.2,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 292.2,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2016,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            69.3
+            1
           ],
           [
             2014,
-            1,
-            69.3
+            1
           ],
           [
             2015,
-            1,
-            69.3
+            1
           ],
           [
             2016,
-            2,
-            84.3
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "505715449",
+      "displayName": "Albigec, EM",
+      "canonicalName": "Albigec - Gestão de Equipamentos Culturais, Desportivos e de Lazer, E.M.S.A",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8336,
+          "ongoing": false,
+          "declaredRole": "Vogal",
+          "declaredStartDate": "2021-10-14T23:00:00Z",
+          "declaredEndDate": "2023-10-22T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2026,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "680017640",
+      "displayName": "Serviços Municipalizados de Castelo Branco",
+      "canonicalName": "Serviços Municipalizados de Castelo Branco",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8336,
+          "ongoing": false,
+          "declaredRole": "Vogal Conselho Administração Serviços Municipalizados",
+          "declaredStartDate": "2021-10-14T23:00:00Z",
+          "declaredEndDate": "2025-11-03T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2017,
+        "lastYear": 2017,
+        "byYear": [
+          [
+            2017,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 17340.18
+    "companiesWithContracts": 3
   }
 }

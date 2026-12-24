@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "518639584",
   "name": "Agência para o Clima, IP",
   "lifetime": {
@@ -26,76 +26,6 @@
         "nif": "501617582",
         "name": "Universidade de Coimbra (OE)",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 352,
-            "name": "Alexandre Manuel de Oliveira Soares Tavares"
-          },
-          {
-            "holderId": 998,
-            "name": "António Alberto Vieira Cura"
-          },
-          {
-            "holderId": 2070,
-            "name": "Eduardo Jorge Gonçalves Barata"
-          },
-          {
-            "holderId": 4971,
-            "name": "Catarina Teresa Rola Sarmento e Castro"
-          },
-          {
-            "holderId": 5123,
-            "name": "José Pedro Leitão Ferreira"
-          },
-          {
-            "holderId": 5196,
-            "name": "Paulo Cardoso Correia da Mota Pinto"
-          },
-          {
-            "holderId": 5253,
-            "name": "Tiago Estevão Martins"
-          },
-          {
-            "holderId": 5307,
-            "name": "Cláudia Maria Cruz Santos"
-          },
-          {
-            "holderId": 5358,
-            "name": "João Paulo Lima Barbosa de Melo"
-          },
-          {
-            "holderId": 5525,
-            "name": "Ana Raquel Gonçalves Moniz"
-          },
-          {
-            "holderId": 5656,
-            "name": "Maria Dalila Aguiar Rodrigues"
-          },
-          {
-            "holderId": 6877,
-            "name": "Susana Maria Aires de Sousa"
-          },
-          {
-            "holderId": 7461,
-            "name": "Ana Teresa Vaz Ferreira"
-          },
-          {
-            "holderId": 9056,
-            "name": "Afonso Nunes Figueiredo Patrão"
-          },
-          {
-            "holderId": 10475,
-            "name": "Ana Maria César Bastos Silva"
-          },
-          {
-            "holderId": 10674,
-            "name": "Filipa Maria de Sampaio Melo de Vasconcelos e Brazão Montes"
-          },
-          {
-            "holderId": 11683,
-            "name": "António José Barata Figueiredo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 720000
       },
@@ -103,12 +33,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 165936
       },
@@ -116,12 +40,6 @@
         "nif": "503095303",
         "name": "Morais Leitão, Galvão Teles, Soares da Silva",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 146609.99
       },
@@ -129,12 +47,6 @@
         "nif": "510342191",
         "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 118850
       },
@@ -142,7 +54,85 @@
         "nif": "501559094",
         "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 108000
+      },
+      {
+        "nif": "503904040",
+        "name": "Fundação para a Ciência e a Tecnologia I.P.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 27000
+      },
+      {
+        "nif": "500906840",
+        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 21650.03
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12000
+      },
+      {
+        "nif": "505132320",
+        "name": "Incurso - Consultoria e Formação Profissional, lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5600
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500792887",
+        "holders": [
+          {
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
+          },
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          },
+          {
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
+          }
+        ]
+      },
+      {
+        "nif": "500906840",
+        "holders": [
+          {
+            "holderId": 628,
+            "name": "Pedro Pinto de Jesus"
+          },
+          {
+            "holderId": 5443,
+            "name": "Marcos Sá Rodrigues"
+          },
+          {
+            "holderId": 7951,
+            "name": "Luísa Maria Branco dos Santos Mota Delgado"
+          }
+        ]
+      },
+      {
+        "nif": "501559094",
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -263,15 +253,93 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 108000
+        ]
+      },
+      {
+        "nif": "501617582",
+        "holders": [
+          {
+            "holderId": 352,
+            "name": "Alexandre Manuel de Oliveira Soares Tavares"
+          },
+          {
+            "holderId": 998,
+            "name": "António Alberto Vieira Cura"
+          },
+          {
+            "holderId": 2070,
+            "name": "Eduardo Jorge Gonçalves Barata"
+          },
+          {
+            "holderId": 4971,
+            "name": "Catarina Teresa Rola Sarmento e Castro"
+          },
+          {
+            "holderId": 5123,
+            "name": "José Pedro Leitão Ferreira"
+          },
+          {
+            "holderId": 5196,
+            "name": "Paulo Cardoso Correia da Mota Pinto"
+          },
+          {
+            "holderId": 5253,
+            "name": "Tiago Estevão Martins"
+          },
+          {
+            "holderId": 5307,
+            "name": "Cláudia Maria Cruz Santos"
+          },
+          {
+            "holderId": 5358,
+            "name": "João Paulo Lima Barbosa de Melo"
+          },
+          {
+            "holderId": 5525,
+            "name": "Ana Raquel Gonçalves Moniz"
+          },
+          {
+            "holderId": 5656,
+            "name": "Maria Dalila Aguiar Rodrigues"
+          },
+          {
+            "holderId": 6877,
+            "name": "Susana Maria Aires de Sousa"
+          },
+          {
+            "holderId": 7461,
+            "name": "Ana Teresa Vaz Ferreira"
+          },
+          {
+            "holderId": 9056,
+            "name": "Afonso Nunes Figueiredo Patrão"
+          },
+          {
+            "holderId": 10475,
+            "name": "Ana Maria César Bastos Silva"
+          },
+          {
+            "holderId": 10674,
+            "name": "Filipa Maria de Sampaio Melo de Vasconcelos e Brazão Montes"
+          },
+          {
+            "holderId": 11683,
+            "name": "António José Barata Figueiredo"
+          }
+        ]
+      },
+      {
+        "nif": "503095303",
+        "holders": [
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          }
+        ]
       },
       {
         "nif": "503904040",
-        "name": "Fundação para a Ciência e a Tecnologia I.P.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1328,
             "name": "Aida Maria Oliveira Carvalho"
@@ -320,57 +388,11 @@
             "holderId": 12508,
             "name": "João Carlos Simões Gonçalves Loureiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 27000
-      },
-      {
-        "nif": "500906840",
-        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 628,
-            "name": "Pedro Pinto de Jesus"
-          },
-          {
-            "holderId": 5443,
-            "name": "Marcos Sá Rodrigues"
-          },
-          {
-            "holderId": 7951,
-            "name": "Luísa Maria Branco dos Santos Mota Delgado"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21650.03
-      },
-      {
-        "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          },
-          {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000
+        ]
       },
       {
         "nif": "505132320",
-        "name": "Incurso - Consultoria e Formação Profissional, lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4973,
             "name": "Pedro Luís Ferrão Tavares"
@@ -379,9 +401,16 @@
             "holderId": 6109,
             "name": "António Edmundo Freire Ribeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5600
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
       }
     ]
   }

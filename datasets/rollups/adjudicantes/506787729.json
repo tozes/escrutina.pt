@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506787729",
   "name": "iParque - Parque para a Inovação em Ciência, Tecnologia e Saúde, EM, SA",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 151510.41
       },
@@ -44,14 +38,28 @@
         "nif": "517289580",
         "name": "Dower CMNS - Sociedade de Advogados, SP, RL",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7140
+      }
+    ],
+    "holders": [
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "517289580",
+        "holders": [
           {
             "holderId": 5984,
             "name": "Pedro Miguel Neves de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7140
+        ]
       }
     ]
   }

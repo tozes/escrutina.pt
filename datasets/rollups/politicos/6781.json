@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6781,
   "name": "Ricardo Manuel Soares Batista",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6781/declaracoes",
@@ -46,7 +46,6 @@
           "declarationId": 4230,
           "ongoing": true,
           "declaredSharePercent": 0.3,
-          "declaredSocialValueEUR": 150000,
           "declarationYear": 2025
         },
         {
@@ -62,19 +61,12 @@
       "tier": "A",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 9480,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 9480,
         "byYear": [
           [
             2026,
-            1,
-            9480
+            1
           ]
         ]
       }
@@ -88,7 +80,6 @@
           "declarationId": 4230,
           "ongoing": true,
           "declaredSharePercent": 0.3,
-          "declaredSocialValueEUR": 150000,
           "declarationYear": 2025
         },
         {
@@ -96,7 +87,6 @@
           "declarationId": 4230,
           "ongoing": true,
           "declaredSharePercent": 0.7,
-          "declaredSocialValueEUR": 350000,
           "declarationYear": 2025
         }
       ],
@@ -104,10 +94,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 9480
+    "companiesWithContracts": 1
   }
 }

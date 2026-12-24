@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2092,
   "name": "Sílvia Maria Pires Garcia",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2092/declaracoes",
@@ -19,6 +19,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "720014468",
+      "displayName": "Fundo de Inovação, Tecnologia e Economia Circular (FITEC)",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14304,
+          "ongoing": false,
+          "declaredRole": "Membro da Comissão Executiva",
+          "declaredStartDate": "2023-03-07T00:00:00Z",
+          "declaredEndDate": "2026-05-05T11:58:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "506078906",
       "displayName": "PROMONET-Associação Promotora de Novas Empresas e Tecnologia",
       "canonicalName": "PROMONET- ASSOCIAÇÃO PROMOTORA DE NOVAS EMPRESAS E TECNOLOGIAS",
@@ -35,29 +52,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "720014468",
-      "displayName": "Fundo de Inovação, Tecnologia e Economia Circular (FITEC)",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14304,
-          "ongoing": false,
-          "declaredRole": "Membro da Comissão Executiva",
-          "declaredStartDate": "2023-03-07T00:00:00Z",
-          "declaredEndDate": "2026-05-05T11:58:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

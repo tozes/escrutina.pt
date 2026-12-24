@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503484652",
   "name": "Associação para a Promoção Rural da Charneca Ribatejana",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "503153982",
         "name": "APFC - Associação de Produtores Florestais do Concelho de Coruche e Limítrofes",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6346,
-            "name": "Maria da Conceição Matos dos Santos Silva"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 72885
       },
@@ -44,14 +38,28 @@
         "nif": "500032408",
         "name": "Associação de Regantes e Beneficiários do Vale do Sorraia",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 13000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500032408",
+        "holders": [
           {
             "holderId": 5437,
             "name": "Pedro Filipe Tadeia Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13000
+        ]
+      },
+      {
+        "nif": "503153982",
+        "holders": [
+          {
+            "holderId": 6346,
+            "name": "Maria da Conceição Matos dos Santos Silva"
+          }
+        ]
       }
     ]
   }

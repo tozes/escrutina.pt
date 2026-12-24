@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503244295",
   "name": "Despertar - Formação e Psicologia, Unipessoal, Lda",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "500843902",
         "name": "Lar de Santa Teresa",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7360,
-            "name": "Artur Guilherme Lima de Sousa Emílio"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 27572.86
       },
@@ -49,14 +43,28 @@
         "nif": "502245816",
         "name": "Companhia de Seguros Mapfre",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 2462.16
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500843902",
+        "holders": [
+          {
+            "holderId": 7360,
+            "name": "Artur Guilherme Lima de Sousa Emílio"
+          }
+        ]
+      },
+      {
+        "nif": "502245816",
+        "holders": [
           {
             "holderId": 9350,
             "name": "Pedro Miguel Segura Gonçalves de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2462.16
+        ]
       }
     ]
   }

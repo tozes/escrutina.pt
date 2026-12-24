@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510055710",
   "name": "PACT - Parque do Alentejo de Ciência e Tecnologia, SA",
   "lifetime": {
@@ -31,14 +31,19 @@
         "nif": "501489126",
         "name": "Domingos da Silva teixeira, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 4452649.73
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501489126",
+        "holders": [
           {
             "holderId": 5371,
             "name": "João Diogo da Silva Semedo"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 4452649.73
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5469,
   "name": "Andreia Almeida Duarte Baptista Galvão",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5469/declaracoes",
@@ -52,6 +52,38 @@
   },
   "companies": [
     {
+      "nif": "518606732",
+      "displayName": "A Rafeira- Estrutura da Criação",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14787,
+          "ongoing": true,
+          "declaredRole": "Vice- Presidente",
+          "declaredStartDate": "2025-02-09T16:54:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "518549046",
+      "displayName": "Alecrim- Arte e Ativismo Climático",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14787,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2025-02-07T16:56:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "234539283",
       "displayName": "Assembleia da República",
       "links": [
@@ -85,44 +117,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "518549046",
-      "displayName": "Alecrim- Arte e Ativismo Climático",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14787,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2025-02-07T16:56:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "518606732",
-      "displayName": "A Rafeira- Estrutura da Criação",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14787,
-          "ongoing": true,
-          "declaredRole": "Vice- Presidente",
-          "declaredStartDate": "2025-02-09T16:54:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

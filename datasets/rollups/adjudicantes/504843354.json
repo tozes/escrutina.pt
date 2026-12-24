@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504843354",
   "name": "Associação Beira Atlântico Parque",
   "lifetime": {
@@ -41,7 +41,85 @@
         "nif": "515943703",
         "name": "Deloitte Business Consulting, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 55000
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 17472.24
+      },
+      {
+        "nif": "500900469",
+        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5678.64
+      },
+      {
+        "nif": "509720382",
+        "name": "Media 360, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3996.92
+      },
+      {
+        "nif": "506199150",
+        "name": "Turitubuci - Agência de Viagens e Turismo, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1362.86
+      },
+      {
+        "nif": "980420636",
+        "name": "ZURICH",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 750
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500900469",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506199150",
+        "holders": [
+          {
+            "holderId": 10757,
+            "name": "João António Pinelas Rijo Marques Morgado"
+          }
+        ]
+      },
+      {
+        "nif": "509720382",
+        "holders": [
+          {
+            "holderId": 1277,
+            "name": "Sofia Bernardo das Neves"
+          }
+        ]
+      },
+      {
+        "nif": "515943703",
+        "holders": [
           {
             "holderId": 5654,
             "name": "Ana Margarida Balseiro de Sousa Lopes"
@@ -54,74 +132,16 @@
             "holderId": 12293,
             "name": "Maria Margarida Soares Pisco"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 55000
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17472.24
-      },
-      {
-        "nif": "500900469",
-        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5678.64
-      },
-      {
-        "nif": "509720382",
-        "name": "Media 360, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1277,
-            "name": "Sofia Bernardo das Neves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3996.92
-      },
-      {
-        "nif": "506199150",
-        "name": "Turitubuci - Agência de Viagens e Turismo, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10757,
-            "name": "João António Pinelas Rijo Marques Morgado"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1362.86
+        ]
       },
       {
         "nif": "980420636",
-        "name": "ZURICH",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2355,
             "name": "Luís Filipe dos Santos Alberto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 750
+        ]
       }
     ]
   }

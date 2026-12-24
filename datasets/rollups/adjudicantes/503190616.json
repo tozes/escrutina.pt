@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503190616",
   "name": "Associação Comercial e Industrial da Bairrada",
   "lifetime": {
@@ -36,14 +36,19 @@
         "nif": "501632174",
         "name": "Centro Tecnológico da Cerãmica e do Vidro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 731566.45
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501632174",
+        "holders": [
           {
             "holderId": 3325,
             "name": "Maria Lídia Martins Francisco de Paula Jacob"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 731566.45
+        ]
       }
     ]
   }

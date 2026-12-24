@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8803,
   "name": "Paulo Sérgio Fernandes da Rocha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8803/declaracoes",
@@ -43,48 +43,23 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 50258.5,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 50258.5,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2022,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 19998.5,
         "byYear": [
           [
             2013,
-            1,
-            15130
+            1
           ],
           [
             2015,
-            1,
-            15130
+            1
           ],
           [
             2022,
-            1,
-            19998.5
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "196637040",
-      "displayName": "PAULO ROCHA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8903,
-          "ongoing": true,
-          "declaredRole": "EMPRESÁRIO EM NOME INDIVIDUAL",
-          "declaredStartDate": "2000-08-01T15:04:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "503814059",
@@ -95,7 +70,6 @@
           "declarationId": 8903,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2025
         }
       ],
@@ -119,7 +93,6 @@
           "declarationId": 8903,
           "ongoing": true,
           "declaredSharePercent": 0.2,
-          "declaredSocialValueEUR": 20000,
           "declarationYear": 2025
         },
         {
@@ -127,18 +100,31 @@
           "declarationId": 8903,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 50000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "196637040",
+      "displayName": "PAULO ROCHA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8903,
+          "ongoing": true,
+          "declaredRole": "EMPRESÁRIO EM NOME INDIVIDUAL",
+          "declaredStartDate": "2000-08-01T15:04:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 50258.5
+    "companiesWithContracts": 1
   }
 }

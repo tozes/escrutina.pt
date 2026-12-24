@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502151595",
   "name": "Faculdade Ciências Sosiais e Humanas",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "500131210",
         "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 32465
       },
@@ -44,16 +38,6 @@
         "nif": "507346947",
         "name": "EDIÇÕES TINTA DA CHINA LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5169,
-            "name": "Mariana Rodrigues Mortágua"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19864
       },
@@ -61,7 +45,23 @@
         "nif": "502657456",
         "name": "FACULDADE DE LETRAS DA UNIVERSIDADE DE LISBOA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6566.15
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "502657456",
+        "holders": [
           {
             "holderId": 6128,
             "name": "Luís Urbano de Oliveira Afonso"
@@ -70,9 +70,20 @@
             "holderId": 10069,
             "name": "Bruno Miguel Góis Carreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6566.15
+        ]
+      },
+      {
+        "nif": "507346947",
+        "holders": [
+          {
+            "holderId": 5169,
+            "name": "Mariana Rodrigues Mortágua"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          }
+        ]
       }
     ]
   }

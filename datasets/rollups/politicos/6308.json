@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6308,
   "name": "Filipa Nunes Rúben Amaral e Almeida",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6308/declaracoes",
@@ -54,84 +54,64 @@
       "tier": "B",
       "exposure": {
         "contractCount": 92,
-        "totalValueEUR": 1859018.57,
-        "ajusteDiretoCount": 81,
-        "ajusteDiretoValueEUR": 696981.24,
-        "distinctBuyers": 39,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 48,
-        "duringLinkValueEUR": 1075488.33,
         "byYear": [
           [
             2012,
-            1,
-            18750
+            1
           ],
           [
             2014,
-            3,
-            4426
+            3
           ],
           [
             2015,
-            4,
-            30083.93
+            4
           ],
           [
             2016,
-            10,
-            59836.1
+            10
           ],
           [
             2017,
-            11,
-            157978.05
+            11
           ],
           [
             2018,
-            11,
-            91765.4
+            11
           ],
           [
             2019,
-            7,
-            81694.93
+            7
           ],
           [
             2020,
-            1,
-            16500
+            1
           ],
           [
             2021,
-            3,
-            5440.64
+            3
           ],
           [
             2022,
-            8,
-            104008.56
+            8
           ],
           [
             2023,
-            12,
-            112882.83
+            12
           ],
           [
             2024,
-            8,
-            476157.16
+            8
           ],
           [
             2025,
-            9,
-            278804.21
+            9
           ],
           [
             2026,
-            4,
-            420690.76
+            4
           ]
         ]
       }
@@ -147,6 +127,24 @@
           "declaredRole": "Advogada",
           "declaredStartDate": "2021-05-01T09:32:00Z",
           "declaredEndDate": "2026-03-31T09:32:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "600087751",
+      "displayName": "Gabinete da Secretária de Estado Adjunta e da Igualdade",
+      "canonicalName": "Gabinete da Secretária de Estado Adjunta e da Juventude e da Igualdade",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13988,
+          "ongoing": false,
+          "declaredRole": "Chefe do Gabinete da Secretária de Estado Adjunta e da Igual",
+          "declaredStartDate": "2024-04-09T09:35:00Z",
+          "declaredEndDate": "2025-02-03T10:35:00Z",
           "declarationYear": 2026
         }
       ],
@@ -171,36 +169,15 @@
           "declarationId": 13988,
           "ongoing": true,
           "declaredSharePercent": 0.0001,
-          "declaredSocialValueEUR": 500,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "600087751",
-      "displayName": "Gabinete da Secretária de Estado Adjunta e da Igualdade",
-      "canonicalName": "Gabinete da Secretária de Estado Adjunta e da Juventude e da Igualdade",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13988,
-          "ongoing": false,
-          "declaredRole": "Chefe do Gabinete da Secretária de Estado Adjunta e da Igual",
-          "declaredStartDate": "2024-04-09T09:35:00Z",
-          "declaredEndDate": "2025-02-03T10:35:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 1859018.57
+    "companiesWithContracts": 1
   }
 }

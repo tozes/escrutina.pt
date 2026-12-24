@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506852318",
   "name": "Freguesia de Nogueira do Cravo",
   "lifetime": {
@@ -36,7 +36,14 @@
         "nif": "500876851",
         "name": "Santa Casa da Misericórdia de Galizes",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 203346.76
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500876851",
+        "holders": [
           {
             "holderId": 3457,
             "name": "José Alexandre Rodrigues da Costa"
@@ -45,9 +52,7 @@
             "holderId": 8421,
             "name": "Bruno Miguel Domingos Miranda"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 203346.76
+        ]
       }
     ]
   }

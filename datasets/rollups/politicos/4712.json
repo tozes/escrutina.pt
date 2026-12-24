@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4712,
   "name": "Fernando Pereira Rodrigues",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4712/declaracoes",
@@ -19,6 +19,21 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "516545949",
+      "displayName": "BIKAPE",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 9855,
+          "ongoing": true,
+          "declaredSharePercent": 0.0454,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "507212290",
       "displayName": "Freguesia de Pessegueiro do Vouga",
       "canonicalName": "Freguesia de Pessegueiro do Vouga",
@@ -35,28 +50,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "516545949",
-      "displayName": "BIKAPE",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 9855,
-          "ongoing": true,
-          "declaredSharePercent": 0.0454,
-          "declaredSocialValueEUR": 227272,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5187,
   "name": "Paula Inês Alves de Sousa Real",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5187/declaracoes",
@@ -61,6 +61,28 @@
   },
   "companies": [
     {
+      "nif": "510473830",
+      "displayName": "Berry Dream, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 7079,
+          "ongoing": true,
+          "declaredSharePercent": 0.99,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 800,
+          "ongoing": true,
+          "declaredSharePercent": 0.99,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "509779662",
       "displayName": "PESSOAS-ANIMAIS-NATUREZA",
       "links": [
@@ -101,23 +123,21 @@
       "exposure": null
     },
     {
-      "nif": "510473830",
-      "displayName": "Berry Dream, Lda.",
+      "nif": "516049224",
+      "displayName": "Pontes e Perfis, Unipessoal Lda.",
       "links": [
         {
           "kind": "shareholding",
           "declarationId": 7079,
           "ongoing": true,
-          "declaredSharePercent": 0.99,
-          "declaredSocialValueEUR": 891000,
+          "declaredSharePercent": 1,
           "declarationYear": 2025
         },
         {
           "kind": "shareholding",
           "declarationId": 800,
           "ongoing": true,
-          "declaredSharePercent": 0.99,
-          "declaredSocialValueEUR": 891000,
+          "declaredSharePercent": 1,
           "declarationYear": 2024
         }
       ],
@@ -133,7 +153,6 @@
           "declarationId": 7079,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 1500000,
           "declarationYear": 2025
         },
         {
@@ -141,31 +160,6 @@
           "declarationId": 800,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 1500000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "516049224",
-      "displayName": "Pontes e Perfis, Unipessoal Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 7079,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 800,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 50000,
           "declarationYear": 2024
         }
       ],
@@ -173,10 +167,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

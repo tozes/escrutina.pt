@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10671,
   "name": "Inês Soares de Oliveira e Sá",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10671/declaracoes",
@@ -19,6 +19,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "672000830",
+      "displayName": "Assembleia legislativa da Regiao Autonoma dos Açores",
+      "canonicalName": "Assembleia Legislativa da Região Autónoma dos Açores",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12969,
+          "ongoing": true,
+          "declaredRole": "Deputada Regional",
+          "declaredStartDate": "2024-05-03T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "514171707",
       "displayName": "Ávila Matos & Sá Lda",
       "links": [
@@ -35,35 +52,15 @@
           "declarationId": 12969,
           "ongoing": true,
           "declaredSharePercent": 0.49,
-          "declaredSocialValueEUR": 245000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "672000830",
-      "displayName": "Assembleia legislativa da Regiao Autonoma dos Açores",
-      "canonicalName": "Assembleia Legislativa da Região Autónoma dos Açores",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12969,
-          "ongoing": true,
-          "declaredRole": "Deputada Regional",
-          "declaredStartDate": "2024-05-03T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

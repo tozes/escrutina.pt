@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600072231",
   "name": "Agrupamento de Escolas n.º 1 de Abrantes",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 1477169.27
       },
@@ -49,12 +43,6 @@
         "nif": "502661038",
         "name": "Município de Abrantes",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9154,
-            "name": "Helena Raquel Olhicas Frade de Jesus"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 19366.65
       },
@@ -62,12 +50,6 @@
         "nif": "502046511",
         "name": "António Ezequiel Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11370,
-            "name": "Alexandra Gonçalves Morais"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 16138.92
       },
@@ -75,12 +57,6 @@
         "nif": "506199150",
         "name": "Turitubuci - Agência de Viagens e Turismo, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10757,
-            "name": "João António Pinelas Rijo Marques Morgado"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 2164
       },
@@ -88,7 +64,35 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1222.14
+      },
+      {
+        "nif": "500498601",
+        "name": "CP - Comboios de Portugal, E.P.E.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 437.17
+      },
+      {
+        "nif": "503584215",
+        "name": "EGEAC, EM",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 246
+      },
+      {
+        "nif": "506997286",
+        "name": "Fundação EDP",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 54
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -97,15 +101,11 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1222.14
+        ]
       },
       {
         "nif": "500498601",
-        "name": "CP - Comboios de Portugal, E.P.E.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1304,
             "name": "Ana Maria dos Santos Malho"
@@ -118,35 +118,61 @@
             "holderId": 5614,
             "name": "Carlos António Cristino Alves"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 437.17
+        ]
+      },
+      {
+        "nif": "502046511",
+        "holders": [
+          {
+            "holderId": 11370,
+            "name": "Alexandra Gonçalves Morais"
+          }
+        ]
+      },
+      {
+        "nif": "502661038",
+        "holders": [
+          {
+            "holderId": 9154,
+            "name": "Helena Raquel Olhicas Frade de Jesus"
+          }
+        ]
       },
       {
         "nif": "503584215",
-        "name": "EGEAC, EM",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11516,
             "name": "Filipa Isabel da Luz Veiga"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 246
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506199150",
+        "holders": [
+          {
+            "holderId": 10757,
+            "name": "João António Pinelas Rijo Marques Morgado"
+          }
+        ]
       },
       {
         "nif": "506997286",
-        "name": "Fundação EDP",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2600,
             "name": "Rui André Catarino Fernandes Rodrigues Gonçalves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 54
+        ]
       }
     ]
   }

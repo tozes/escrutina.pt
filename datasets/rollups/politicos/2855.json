@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2855,
   "name": "Alberto Manuel Nunes de Olim",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2855/declaracoes",
@@ -19,24 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "511269706",
-      "displayName": "JUNTA DE FREGUESIA DE MACHICO",
-      "canonicalName": "Freguesia de Machico",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9804,
-          "ongoing": false,
-          "declaredRole": "presidente",
-          "declaredStartDate": "2021-10-17T23:00:00Z",
-          "declaredEndDate": "2025-10-21T15:52:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "671000624",
       "displayName": "ALRAM",
       "canonicalName": "Assembleia Legislativa da Região Autónoma da Madeira",
@@ -53,12 +35,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "511269706",
+      "displayName": "JUNTA DE FREGUESIA DE MACHICO",
+      "canonicalName": "Freguesia de Machico",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9804,
+          "ongoing": false,
+          "declaredRole": "presidente",
+          "declaredStartDate": "2021-10-17T23:00:00Z",
+          "declaredEndDate": "2025-10-21T15:52:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

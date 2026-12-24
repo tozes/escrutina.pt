@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506927512",
   "name": "Freguesia de Fátima",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "500870578",
         "name": "Matos & Neves",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8470,
-            "name": "Jorge Marcelo Bernardino Ferreira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 55197.25
       },
@@ -44,7 +38,39 @@
         "nif": "502529750",
         "name": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 16008.13
+      },
+      {
+        "nif": "502010401",
+        "name": "Jorlis, Edições e Publicações, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13930
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500870578",
+        "holders": [
+          {
+            "holderId": 8470,
+            "name": "Jorge Marcelo Bernardino Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "502010401",
+        "holders": [
+          {
+            "holderId": 6043,
+            "name": "Rui Alípio Fernandes Brites Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "502529750",
+        "holders": [
           {
             "holderId": 1769,
             "name": "Rui de Carvalho de Araújo Moreira"
@@ -105,22 +131,7 @@
             "holderId": 7525,
             "name": "Bernardino José Torrão Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16008.13
-      },
-      {
-        "nif": "502010401",
-        "name": "Jorlis, Edições e Publicações, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6043,
-            "name": "Rui Alípio Fernandes Brites Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13930
+        ]
       }
     ]
   }

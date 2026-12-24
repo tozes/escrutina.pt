@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7869,
   "name": "Manuel Avelar Cunha Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7869/declaracoes",
@@ -19,6 +19,22 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "512051348",
+      "displayName": "Coro de São Mateus",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4980,
+          "ongoing": true,
+          "declaredRole": "Membro da Direção",
+          "declaredStartDate": "1979-01-01T22:28:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "512009198",
       "displayName": "Santa Casa da Misericórdia da Vila da Praia da Graciosa",
       "canonicalName": "Santa Casa da Misericórdia da Vila da Praia da Graciosa",
@@ -35,28 +51,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "512051348",
-      "displayName": "Coro de São Mateus",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4980,
-          "ongoing": true,
-          "declaredRole": "Membro da Direção",
-          "declaredStartDate": "1979-01-01T22:28:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

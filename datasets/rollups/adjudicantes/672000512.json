@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672000512",
   "name": "Direcção Regional dos Recursos Florestais",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "512022798",
         "name": "José de Simas Moniz & Filhos, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2235,
-            "name": "António José Pacheco Dutra"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 93022
       },
@@ -39,7 +33,14 @@
         "nif": "512005095",
         "name": "SATA AIR AÇORES, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 26163.06
+      }
+    ],
+    "holders": [
+      {
+        "nif": "512005095",
+        "holders": [
           {
             "holderId": 6139,
             "name": "Teresa Mafalda Pais de Moura Gonçalves"
@@ -48,9 +49,16 @@
             "holderId": 6750,
             "name": "Sandro Manuel Botelho Raposo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 26163.06
+        ]
+      },
+      {
+        "nif": "512022798",
+        "holders": [
+          {
+            "holderId": 2235,
+            "name": "António José Pacheco Dutra"
+          }
+        ]
       }
     ]
   }

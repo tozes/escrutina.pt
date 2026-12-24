@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510156215",
   "name": "Conselho das Finanças Públicas",
   "lifetime": {
@@ -56,7 +56,53 @@
         "nif": "505065630",
         "name": "IP Telecom - Serviços de Telecomunicações, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 848957.4
+      },
+      {
+        "nif": "510342191",
+        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 38400
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 10286.69
+      },
+      {
+        "nif": "505002892",
+        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505002892",
+        "holders": [
+          {
+            "holderId": 5684,
+            "name": "Alberto Manuel Rodrigues da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "505065630",
+        "holders": [
           {
             "holderId": 2182,
             "name": "Gina Maria dos Santos Pimentel"
@@ -65,48 +111,16 @@
             "holderId": 12290,
             "name": "Rui Miguel Alves de Oliveira Coutinho"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 848957.4
+        ]
       },
       {
         "nif": "510342191",
-        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7558,
             "name": "Eugénio Manuel de Lima Antunes"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 38400
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 10286.69
-      },
-      {
-        "nif": "505002892",
-        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5684,
-            "name": "Alberto Manuel Rodrigues da Silva"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5000
+        ]
       }
     ]
   }

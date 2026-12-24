@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504041193",
   "name": "Infralobo - Empresa de Infra-Estruturas de Vale do Lobo, EM",
   "lifetime": {
@@ -66,20 +66,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 576103.85
       },
@@ -87,12 +73,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 187510.7
       },
@@ -100,7 +80,49 @@
         "nif": "500792615",
         "name": "Caixa Econômica Montepio Geral",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 128551.03
+      },
+      {
+        "nif": "501136827",
+        "name": "Movex S.A.",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 50718.8
+      },
+      {
+        "nif": "501469460",
+        "name": "MDS - Corretor de Seguros, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 44682.59
+      },
+      {
+        "nif": "503195758",
+        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 38000
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 33444
+      },
+      {
+        "nif": "508643759",
+        "name": "F. Iniciativas - Consultadoria e Gestão, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19900
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500792615",
+        "holders": [
           {
             "holderId": 1619,
             "name": "Guilherme Manuel Ramalho de Abreu"
@@ -113,54 +135,55 @@
             "holderId": 10536,
             "name": "Francisco Roque Lourenço"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 128551.03
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
       },
       {
         "nif": "501136827",
-        "name": "Movex S.A.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8924,
             "name": "António Manuel Pereira Caldas de Castro Henriques"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 50718.8
+        ]
       },
       {
         "nif": "501469460",
-        "name": "MDS - Corretor de Seguros, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8787,
             "name": "Liliana Matias Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 44682.59
+        ]
       },
       {
         "nif": "503195758",
-        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4669,
             "name": "André Miguel Ferreira Ribeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 38000
+        ]
       },
       {
         "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 111,
             "name": "Maria Madalena Pereira da Silva Castro"
@@ -169,22 +192,25 @@
             "holderId": 498,
             "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 33444
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "508643759",
-        "name": "F. Iniciativas - Consultadoria e Gestão, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8340,
             "name": "Tânia Alexandra Martins Liberato"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19900
+        ]
       }
     ]
   }

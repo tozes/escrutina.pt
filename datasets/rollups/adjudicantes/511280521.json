@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511280521",
   "name": "Instituto de Desenvolvimento Regional",
   "lifetime": {
@@ -86,12 +86,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 14,
         "totalValueEUR": 350599.36
       },
@@ -99,12 +93,6 @@
         "nif": "505988283",
         "name": "Ernst & Young Audit & Associados - SROC, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5249,
-            "name": "Susana Isabel Quintal Barroso"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 132233.5
       },
@@ -112,20 +100,6 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8784,
-            "name": "Mariana Campos Carvalho Coelho"
-          },
-          {
-            "holderId": 9270,
-            "name": "Bruno Manuel Curto Marques"
-          },
-          {
-            "holderId": 12184,
-            "name": "Carla Cristina Martins de Sá Pereira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 109340
       },
@@ -133,12 +107,6 @@
         "nif": "511000235",
         "name": "Diário de Noticias",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5862,
-            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
-          }
-        ],
         "contractCount": 12,
         "totalValueEUR": 88000.58
       },
@@ -146,12 +114,6 @@
         "nif": "503095303",
         "name": "Morais Leitão, Galvão Teles, Soares da Silva",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 75200
       },
@@ -159,16 +121,6 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 67386.75
       },
@@ -176,16 +128,6 @@
         "nif": "504193279",
         "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 55000
       },
@@ -193,12 +135,6 @@
         "nif": "502523760",
         "name": "ADNOVAIMS",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9071,
-            "name": "Manuel Inácio Veladas Dias"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 40500
       },
@@ -206,16 +142,6 @@
         "nif": "503794619",
         "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4361,
-            "name": "Arlindo Manuel Limede de Oliveira"
-          },
-          {
-            "holderId": 12333,
-            "name": "José Maria de Eça de Queiroz Couceiro da Costa"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 35000
       },
@@ -223,7 +149,35 @@
         "nif": "500225680",
         "name": "Rádio e Televisão de Portugal, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 20803.15
+      },
+      {
+        "nif": "511026340",
+        "name": "Horários do Funchal - Transportes Públicos, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      },
+      {
+        "nif": "501984046",
+        "name": "IMPRESA PUBLISHING, S.A",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 6600
+      },
+      {
+        "nif": "511008740",
+        "name": "ITI - Sociedade de Investimento Turístico na Ilha da Madeira, S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 6198.44
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500225680",
+        "holders": [
           {
             "holderId": 5233,
             "name": "Rui Miguel Marcelino Tavares Pereira"
@@ -256,36 +210,28 @@
             "holderId": 11465,
             "name": "Rita Sofia Vieira da Mota"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20803.15
+        ]
       },
       {
-        "nif": "511026340",
-        "name": "Horários do Funchal - Transportes Públicos, SA",
-        "tier": "B",
-        "politicians": [
+        "nif": "500912645",
+        "holders": [
           {
-            "holderId": 599,
-            "name": "Ricardo Nuno Pestana Abreu"
+            "holderId": 8784,
+            "name": "Mariana Campos Carvalho Coelho"
           },
           {
-            "holderId": 1259,
-            "name": "Alejandro Marcelino Gonçalves Gonçalves"
+            "holderId": 9270,
+            "name": "Bruno Manuel Curto Marques"
           },
           {
-            "holderId": 1263,
-            "name": "Susana Maria Florença Pinto Correia"
+            "holderId": 12184,
+            "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
+        ]
       },
       {
         "nif": "501984046",
-        "name": "IMPRESA PUBLISHING, S.A",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5115,
             "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
@@ -298,15 +244,95 @@
             "holderId": 5334,
             "name": "Isabel de Lima Mayer Alves Moreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 6600
+        ]
+      },
+      {
+        "nif": "502523760",
+        "holders": [
+          {
+            "holderId": 9071,
+            "name": "Manuel Inácio Veladas Dias"
+          }
+        ]
+      },
+      {
+        "nif": "503095303",
+        "holders": [
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          }
+        ]
+      },
+      {
+        "nif": "503794619",
+        "holders": [
+          {
+            "holderId": 4361,
+            "name": "Arlindo Manuel Limede de Oliveira"
+          },
+          {
+            "holderId": 12333,
+            "name": "José Maria de Eça de Queiroz Couceiro da Costa"
+          }
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505988283",
+        "holders": [
+          {
+            "holderId": 5249,
+            "name": "Susana Isabel Quintal Barroso"
+          }
+        ]
+      },
+      {
+        "nif": "511000235",
+        "holders": [
+          {
+            "holderId": 5862,
+            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
+          }
+        ]
       },
       {
         "nif": "511008740",
-        "name": "ITI - Sociedade de Investimento Turístico na Ilha da Madeira, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5724,
             "name": "Micaela Gomes Camacho"
@@ -315,9 +341,24 @@
             "holderId": 7321,
             "name": "Luís Alberto Castanheira Lopes"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 6198.44
+        ]
+      },
+      {
+        "nif": "511026340",
+        "holders": [
+          {
+            "holderId": 599,
+            "name": "Ricardo Nuno Pestana Abreu"
+          },
+          {
+            "holderId": 1259,
+            "name": "Alejandro Marcelino Gonçalves Gonçalves"
+          },
+          {
+            "holderId": 1263,
+            "name": "Susana Maria Florença Pinto Correia"
+          }
+        ]
       }
     ]
   }

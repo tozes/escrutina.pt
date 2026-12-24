@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512099405",
   "name": "IROA, S. A.",
   "lifetime": {
@@ -66,7 +66,30 @@
         "nif": "512047707",
         "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 20,
+        "totalValueEUR": 376245.02
+      },
+      {
+        "nif": "512022798",
+        "name": "José de Simas Moniz & Filhos, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 49414.1
+      }
+    ],
+    "holders": [
+      {
+        "nif": "512022798",
+        "holders": [
+          {
+            "holderId": 2235,
+            "name": "António José Pacheco Dutra"
+          }
+        ]
+      },
+      {
+        "nif": "512047707",
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -79,22 +102,7 @@
             "holderId": 6965,
             "name": "João Carlos Santos Correia"
           }
-        ],
-        "contractCount": 20,
-        "totalValueEUR": 376245.02
-      },
-      {
-        "nif": "512022798",
-        "name": "José de Simas Moniz & Filhos, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2235,
-            "name": "António José Pacheco Dutra"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 49414.1
+        ]
       }
     ]
   }

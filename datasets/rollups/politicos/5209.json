@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5209,
   "name": "Pedro Miguel Soares Pinto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5209/declaracoes",
@@ -43,30 +43,6 @@
   },
   "companies": [
     {
-      "nif": "515540420",
-      "displayName": "Partido CHEGA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7045,
-          "ongoing": true,
-          "declaredRole": "Secretário Geral e membro da direção nacional",
-          "declaredStartDate": "2023-01-29T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 966,
-          "ongoing": true,
-          "declaredRole": "Secretário Geral e membro da direção nacional",
-          "declaredStartDate": "2023-01-29T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600054128",
       "displayName": "Assembleia da República",
       "canonicalName": "Assembleia da República",
@@ -92,12 +68,34 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "515540420",
+      "displayName": "Partido CHEGA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7045,
+          "ongoing": true,
+          "declaredRole": "Secretário Geral e membro da direção nacional",
+          "declaredStartDate": "2023-01-29T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 966,
+          "ongoing": true,
+          "declaredRole": "Secretário Geral e membro da direção nacional",
+          "declaredStartDate": "2023-01-29T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

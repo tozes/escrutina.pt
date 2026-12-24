@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8074,
   "name": "Maria Nuna Monteiro Vila Lobos Menezes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8074/declaracoes",
@@ -95,37 +95,111 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 191.55,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 3,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 191.55,
         "byYear": [
           [
             2015,
-            1,
-            0
+            1
           ],
           [
             2017,
-            1,
-            0
+            1
           ],
           [
             2025,
-            1,
-            94.83
+            1
           ],
           [
             2026,
-            1,
-            96.72
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "512001499",
+      "displayName": "José Pedro da Silva e Filhos, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 12586,
+          "ongoing": true,
+          "declaredSharePercent": 0.005,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 9159,
+          "ongoing": true,
+          "declaredSharePercent": 0.005,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6731,
+          "ongoing": true,
+          "declaredSharePercent": 0.005,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "516251805",
+      "displayName": "Monteiro & Menezes, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12586,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2021-04-30T23:00:00Z",
+          "declaredEndDate": "2025-06-03T16:34:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 12586,
+          "ongoing": true,
+          "declaredSharePercent": 0.0001,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 9159,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2021-04-30T23:00:00Z",
+          "declaredEndDate": "2025-06-03T16:34:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 9159,
+          "ongoing": true,
+          "declaredSharePercent": 0.0001,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6731,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2021-04-30T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6731,
+          "ongoing": true,
+          "declaredSharePercent": 0.0001,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "124859003",
@@ -160,102 +234,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "512001499",
-      "displayName": "José Pedro da Silva e Filhos, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 12586,
-          "ongoing": true,
-          "declaredSharePercent": 0.005,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 9159,
-          "ongoing": true,
-          "declaredSharePercent": 0.005,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6731,
-          "ongoing": true,
-          "declaredSharePercent": 0.005,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "516251805",
-      "displayName": "Monteiro & Menezes, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12586,
-          "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2021-04-30T23:00:00Z",
-          "declaredEndDate": "2025-06-03T16:34:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 12586,
-          "ongoing": true,
-          "declaredSharePercent": 0.0001,
-          "declaredSocialValueEUR": 100000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 9159,
-          "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2021-04-30T23:00:00Z",
-          "declaredEndDate": "2025-06-03T16:34:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 9159,
-          "ongoing": true,
-          "declaredSharePercent": 0.0001,
-          "declaredSocialValueEUR": 100000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6731,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2021-04-30T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6731,
-          "ongoing": true,
-          "declaredSharePercent": 0.0001,
-          "declaredSocialValueEUR": 100000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 191.55
+    "companiesWithContracts": 1
   }
 }

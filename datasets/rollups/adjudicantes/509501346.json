@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509501346",
   "name": "Valoriza - Associação de Desenvolvimento Local",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "500635609",
         "name": "CARDAN - Com. de Automóveis Representações, S.A",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12092,
-            "name": "Sandra Joana Aires Conraria Aguiar"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 28388.41
       },
@@ -44,12 +38,6 @@
         "nif": "501227083",
         "name": "Associação Para a Recuperação de Cidadãos Inadaptados da Lousã - ARCIL",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11173,
-            "name": "Alcindo José Gonçalves Quaresma"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 12373.14
       },
@@ -57,14 +45,37 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 3184.3
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500635609",
+        "holders": [
+          {
+            "holderId": 12092,
+            "name": "Sandra Joana Aires Conraria Aguiar"
+          }
+        ]
+      },
+      {
+        "nif": "501227083",
+        "holders": [
+          {
+            "holderId": 11173,
+            "name": "Alcindo José Gonçalves Quaresma"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3184.3
+        ]
       }
     ]
   }

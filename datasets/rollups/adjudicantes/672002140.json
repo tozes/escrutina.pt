@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672002140",
   "name": "Escola Básica e Secundária de São Roque do Pico",
   "lifetime": {
@@ -56,7 +56,28 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 314641.99
+      },
+      {
+        "nif": "512072612",
+        "name": "Freguesia da Prainha",
+        "tier": "B",
+        "contractCount": 5,
+        "totalValueEUR": 38284.55
+      },
+      {
+        "nif": "512047707",
+        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1124.83
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -65,28 +86,11 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 314641.99
-      },
-      {
-        "nif": "512072612",
-        "name": "Freguesia da Prainha",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5786,
-            "name": "João Herberto Quaresma Bettencourt"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 38284.55
+        ]
       },
       {
         "nif": "512047707",
-        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -99,9 +103,16 @@
             "holderId": 6965,
             "name": "João Carlos Santos Correia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1124.83
+        ]
+      },
+      {
+        "nif": "512072612",
+        "holders": [
+          {
+            "holderId": 5786,
+            "name": "João Herberto Quaresma Bettencourt"
+          }
+        ]
       }
     ]
   }

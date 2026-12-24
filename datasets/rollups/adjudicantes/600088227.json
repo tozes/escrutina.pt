@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600088227",
   "name": "Direção-Geral de Estudos, Planeamento e Avaliação",
   "lifetime": {
@@ -21,88 +21,6 @@
         "nif": "502011378",
         "name": "Universidade do Minho",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4431,
-            "name": "Luís Miguel dos Santos Ferreira"
-          },
-          {
-            "holderId": 5282,
-            "name": "Bruno Armando Aragão Henriques"
-          },
-          {
-            "holderId": 5526,
-            "name": "Mónica Maria Bessa Correia"
-          },
-          {
-            "holderId": 5649,
-            "name": "Fernando Manuel de Almeida Alexandre"
-          },
-          {
-            "holderId": 5663,
-            "name": "Carlos Eduardo Almeida de Abreu Amorim"
-          },
-          {
-            "holderId": 6341,
-            "name": "Vítor Patrício Rodrigues Ribeiro"
-          },
-          {
-            "holderId": 6477,
-            "name": "Ricardo Nuno Moreira Coutinho de Almeida Arroja"
-          },
-          {
-            "holderId": 6680,
-            "name": "Nuno César Viana Azevedo"
-          },
-          {
-            "holderId": 6721,
-            "name": "Pedro Manuel Tavares Lopes de Andrade Saraiva"
-          },
-          {
-            "holderId": 7138,
-            "name": "Joana Rita de Sousa Covelo de Abreu"
-          },
-          {
-            "holderId": 7874,
-            "name": "Sandra Cristina Almeida Paiva"
-          },
-          {
-            "holderId": 7923,
-            "name": "Hernâni Varanda Gerós"
-          },
-          {
-            "holderId": 8098,
-            "name": "Cláudia Sofia Sarrico Ferreira da Silva"
-          },
-          {
-            "holderId": 8215,
-            "name": "Maria da Conceição Albuquerque Cardoso Reis Ventura"
-          },
-          {
-            "holderId": 9585,
-            "name": "Carlos Alberto da Fonte Videira"
-          },
-          {
-            "holderId": 10372,
-            "name": "João Filipe Lourenço Monteiro"
-          },
-          {
-            "holderId": 10596,
-            "name": "Nuno Filipe da Silva Fernandes de Castro"
-          },
-          {
-            "holderId": 10597,
-            "name": "João Manuel Cardoso Rosas"
-          },
-          {
-            "holderId": 12092,
-            "name": "Sandra Joana Aires Conraria Aguiar"
-          },
-          {
-            "holderId": 12394,
-            "name": "Alberto de Sousa Martins"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 6250
       },
@@ -110,12 +28,6 @@
         "nif": "600083853",
         "name": "Instituto de Educação",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6475,
-            "name": "António Manuel Seixas Sampaio da Nóvoa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 6250
       },
@@ -123,7 +35,14 @@
         "nif": "501082522",
         "name": "Universidade Católica Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501082522",
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -308,9 +227,101 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6000
+        ]
+      },
+      {
+        "nif": "502011378",
+        "holders": [
+          {
+            "holderId": 4431,
+            "name": "Luís Miguel dos Santos Ferreira"
+          },
+          {
+            "holderId": 5282,
+            "name": "Bruno Armando Aragão Henriques"
+          },
+          {
+            "holderId": 5526,
+            "name": "Mónica Maria Bessa Correia"
+          },
+          {
+            "holderId": 5649,
+            "name": "Fernando Manuel de Almeida Alexandre"
+          },
+          {
+            "holderId": 5663,
+            "name": "Carlos Eduardo Almeida de Abreu Amorim"
+          },
+          {
+            "holderId": 6341,
+            "name": "Vítor Patrício Rodrigues Ribeiro"
+          },
+          {
+            "holderId": 6477,
+            "name": "Ricardo Nuno Moreira Coutinho de Almeida Arroja"
+          },
+          {
+            "holderId": 6680,
+            "name": "Nuno César Viana Azevedo"
+          },
+          {
+            "holderId": 6721,
+            "name": "Pedro Manuel Tavares Lopes de Andrade Saraiva"
+          },
+          {
+            "holderId": 7138,
+            "name": "Joana Rita de Sousa Covelo de Abreu"
+          },
+          {
+            "holderId": 7874,
+            "name": "Sandra Cristina Almeida Paiva"
+          },
+          {
+            "holderId": 7923,
+            "name": "Hernâni Varanda Gerós"
+          },
+          {
+            "holderId": 8098,
+            "name": "Cláudia Sofia Sarrico Ferreira da Silva"
+          },
+          {
+            "holderId": 8215,
+            "name": "Maria da Conceição Albuquerque Cardoso Reis Ventura"
+          },
+          {
+            "holderId": 9585,
+            "name": "Carlos Alberto da Fonte Videira"
+          },
+          {
+            "holderId": 10372,
+            "name": "João Filipe Lourenço Monteiro"
+          },
+          {
+            "holderId": 10596,
+            "name": "Nuno Filipe da Silva Fernandes de Castro"
+          },
+          {
+            "holderId": 10597,
+            "name": "João Manuel Cardoso Rosas"
+          },
+          {
+            "holderId": 12092,
+            "name": "Sandra Joana Aires Conraria Aguiar"
+          },
+          {
+            "holderId": 12394,
+            "name": "Alberto de Sousa Martins"
+          }
+        ]
+      },
+      {
+        "nif": "600083853",
+        "holders": [
+          {
+            "holderId": 6475,
+            "name": "António Manuel Seixas Sampaio da Nóvoa"
+          }
+        ]
       }
     ]
   }

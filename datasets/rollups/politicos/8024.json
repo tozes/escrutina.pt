@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8024,
   "name": "Nuno André Araújo dos Santos Reis e Sá",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8024/declaracoes",
@@ -28,6 +28,24 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5366,
+          "ongoing": false,
+          "declaredRole": "Deputado à Assembleia da República",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declaredEndDate": "2022-03-28T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "513637257",
       "displayName": "Autoridade da Mobilidade e dos Transportes - AMT",
       "canonicalName": "Autoridade da Mobilidade e dos Transportes",
@@ -51,30 +69,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 5366,
-          "ongoing": false,
-          "declaredRole": "Deputado à Assembleia da República",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declaredEndDate": "2022-03-28T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

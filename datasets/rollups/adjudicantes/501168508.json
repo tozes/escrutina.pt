@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501168508",
   "name": "Freguesia de Setúbal (São Sebastião)",
   "lifetime": {
@@ -66,7 +66,66 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 359756.65
+      },
+      {
+        "nif": "500122237",
+        "name": "Fundação INATEL",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 60912
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 57160
+      },
+      {
+        "nif": "510130984",
+        "name": "Índice Numérico, Lda.",
+        "tier": "A",
+        "contractCount": 3,
+        "totalValueEUR": 25400
+      },
+      {
+        "nif": "510767753",
+        "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
+        "tier": "A",
+        "contractCount": 3,
+        "totalValueEUR": 17100
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 15660
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500122237",
+        "holders": [
+          {
+            "holderId": 866,
+            "name": "Armindo Manuel Costa Vilas Boas"
+          },
+          {
+            "holderId": 1867,
+            "name": "Vasco Miguel Gomes Marques de Sousa Casimiro"
+          },
+          {
+            "holderId": 9859,
+            "name": "Paulo Alexandre Ribeiro Sabino"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -99,75 +158,20 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 359756.65
-      },
-      {
-        "nif": "500122237",
-        "name": "Fundação INATEL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 866,
-            "name": "Armindo Manuel Costa Vilas Boas"
-          },
-          {
-            "holderId": 1867,
-            "name": "Vasco Miguel Gomes Marques de Sousa Casimiro"
-          },
-          {
-            "holderId": 9859,
-            "name": "Paulo Alexandre Ribeiro Sabino"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 60912
+        ]
       },
       {
         "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 57160
-      },
-      {
-        "nif": "510130984",
-        "name": "Índice Numérico, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 7194,
-            "name": "Afonso Augusto da Silva Luz"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 25400
-      },
-      {
-        "nif": "510767753",
-        "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 1999,
-            "name": "António Joaquim da Silva Danado"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 17100
+        ]
       },
       {
         "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 111,
             "name": "Maria Madalena Pereira da Silva Castro"
@@ -176,9 +180,25 @@
             "holderId": 498,
             "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 15660
+        ]
+      },
+      {
+        "nif": "510130984",
+        "holders": [
+          {
+            "holderId": 7194,
+            "name": "Afonso Augusto da Silva Luz"
+          }
+        ]
+      },
+      {
+        "nif": "510767753",
+        "holders": [
+          {
+            "holderId": 1999,
+            "name": "António Joaquim da Silva Danado"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502280280",
   "name": "Nersant - Associação Empresarial da Região de Santarém",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "505154919",
         "name": "Parque Almourol - Promoção e Desenvolvimento Turístico, Lda.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1755,
-            "name": "Fernando Manuel dos Santos Freire"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 105500
       },
@@ -44,12 +38,6 @@
         "nif": "508296129",
         "name": "First Five Consulting Sa",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5605,
-            "name": "Vítor Manuel Alvares Escária"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 94250
       },
@@ -57,12 +45,6 @@
         "nif": "508602289",
         "name": "Wonderlevel Partners, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6216,
-            "name": "João Manuel Varandas Fernandes"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 76800
       },
@@ -70,12 +52,6 @@
         "nif": "504052241",
         "name": "CH BUSINESS CONSULTING",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5802,
-            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 67500
       },
@@ -83,12 +59,6 @@
         "nif": "502183772",
         "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6766,
-            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 28000
       },
@@ -96,7 +66,14 @@
         "nif": "501984046",
         "name": "IMPRESA PUBLISHING, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 8110
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501984046",
+        "holders": [
           {
             "holderId": 5115,
             "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
@@ -109,9 +86,52 @@
             "holderId": 5334,
             "name": "Isabel de Lima Mayer Alves Moreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8110
+        ]
+      },
+      {
+        "nif": "502183772",
+        "holders": [
+          {
+            "holderId": 6766,
+            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
+          }
+        ]
+      },
+      {
+        "nif": "504052241",
+        "holders": [
+          {
+            "holderId": 5802,
+            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
+          }
+        ]
+      },
+      {
+        "nif": "505154919",
+        "holders": [
+          {
+            "holderId": 1755,
+            "name": "Fernando Manuel dos Santos Freire"
+          }
+        ]
+      },
+      {
+        "nif": "508296129",
+        "holders": [
+          {
+            "holderId": 5605,
+            "name": "Vítor Manuel Alvares Escária"
+          }
+        ]
+      },
+      {
+        "nif": "508602289",
+        "holders": [
+          {
+            "holderId": 6216,
+            "name": "João Manuel Varandas Fernandes"
+          }
+        ]
       }
     ]
   }

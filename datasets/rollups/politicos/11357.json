@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11357,
   "name": "Manuel Luís Mões Capela",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11357/declaracoes",
@@ -28,83 +28,67 @@
           "declarationId": 11118,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 16,
-        "totalValueEUR": 130531,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 97042.5,
-        "distinctBuyers": 1,
         "firstYear": 2017,
         "lastYear": 2026,
-        "duringLinkCount": 16,
-        "duringLinkValueEUR": 130531,
         "byYear": [
           [
             2017,
-            1,
-            9405
+            1
           ],
           [
             2018,
-            2,
-            20542.5
+            2
           ],
           [
             2019,
-            2,
-            10682.5
+            2
           ],
           [
             2021,
-            1,
-            7535
+            1
           ],
           [
             2022,
-            3,
-            26317.5
+            3
           ],
           [
             2024,
-            3,
-            25376
+            3
           ],
           [
             2025,
-            3,
-            23352.5
+            3
           ],
           [
             2026,
-            1,
-            7320
+            1
           ]
         ]
       }
     },
     {
-      "nif": "508720583",
-      "displayName": "Viscontroi Sociedade de Construções, Lda",
+      "nif": "518184692",
+      "displayName": "Espetáculo de Sabores, Lda",
       "links": [
         {
           "kind": "activity",
           "declarationId": 11118,
           "ongoing": true,
           "declaredRole": "Gerente",
-          "declaredStartDate": "2014-08-07T23:00:00Z",
+          "declaredStartDate": "2024-05-21T23:00:00Z",
           "declarationYear": 2025
         },
         {
           "kind": "shareholding",
           "declarationId": 11118,
           "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 1250000,
+          "declaredSharePercent": 0.4,
           "declarationYear": 2025
         }
       ],
@@ -128,7 +112,6 @@
           "declarationId": 11118,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         }
       ],
@@ -136,23 +119,22 @@
       "exposure": null
     },
     {
-      "nif": "518184692",
-      "displayName": "Espetáculo de Sabores, Lda",
+      "nif": "508720583",
+      "displayName": "Viscontroi Sociedade de Construções, Lda",
       "links": [
         {
           "kind": "activity",
           "declarationId": 11118,
           "ongoing": true,
           "declaredRole": "Gerente",
-          "declaredStartDate": "2024-05-21T23:00:00Z",
+          "declaredStartDate": "2014-08-07T23:00:00Z",
           "declarationYear": 2025
         },
         {
           "kind": "shareholding",
           "declarationId": 11118,
           "ongoing": true,
-          "declaredSharePercent": 0.4,
-          "declaredSocialValueEUR": 200000,
+          "declaredSharePercent": 0.5,
           "declarationYear": 2025
         }
       ],
@@ -160,10 +142,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 130531
+    "companiesWithContracts": 1
   }
 }

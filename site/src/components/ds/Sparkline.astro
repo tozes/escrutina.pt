@@ -1,0 +1,35 @@
+---
+/** Contracts per year inside a table cell: no axis, no tip. The series is said in words. */
+import type { YearCounts } from "../../../../src/analysis/lib/person-guard";
+import { formatCount } from "../../lib/ui";
+
+type Props = YearCounts;
+
+const { from, to, counts } = Astro.props;
+const HEIGHT = 22;
+const max = Math.max(...counts);
+const total = counts.reduce((sum, n) => sum + n, 0);
+const step = 100 / counts.length;
+const label =
+  `${from}–${to}: ${formatCount(total)} ${total === 1 ? "contrato" : "contratos"}` +
+  (max > 0 ? `, máximo de ${formatCount(max)} em ${from + counts.indexOf(max)}` : "");
+---
+
+<span class="g-mini">
+  <svg width="100%" height={HEIGHT} role="img" aria-label={label}>
+    <line class="g-eixo" x1="0" x2="100%" y1={HEIGHT - 0.5} y2={HEIGHT - 0.5} />
+    {
+      counts.map((n, i) => n > 0 && (
+        <rect
+          class="g-serie"
+          x={`${(i + 0.12) * step}%`}
+          y={(1 - n / max) * (HEIGHT - 2)}
+          width={`${0.76 * step}%`}
+          height={(n / max) * (HEIGHT - 2)}
+          data-ano-contado={from + i}
+        />
+      ))
+    }
+  </svg>
+  <span class="g-mini-anos">{from}–{to}</span>
+</span>

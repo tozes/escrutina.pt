@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503092584",
   "name": "Associação CCG / ZGDV - Centro de Computação Gráfica",
   "lifetime": {
@@ -31,7 +31,37 @@
         "nif": "502011378",
         "name": "Universidade do Minho",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 21050
+      },
+      {
+        "nif": "502585757",
+        "name": "Associação Universidade - Empresa para o Desenvolvimento - TecMinho",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 20000
+      },
+      {
+        "nif": "501469460",
+        "name": "MDS - Corretor de Seguros, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19546.5
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
+      },
+      {
+        "nif": "502011378",
+        "holders": [
           {
             "holderId": 4431,
             "name": "Luís Miguel dos Santos Ferreira"
@@ -112,35 +142,16 @@
             "holderId": 12394,
             "name": "Alberto de Sousa Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21050
+        ]
       },
       {
         "nif": "502585757",
-        "name": "Associação Universidade - Empresa para o Desenvolvimento - TecMinho",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2527,
             "name": "Domingos Bragança Salgado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20000
-      },
-      {
-        "nif": "501469460",
-        "name": "MDS - Corretor de Seguros, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19546.5
+        ]
       }
     ]
   }

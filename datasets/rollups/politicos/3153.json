@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3153,
   "name": "Augusto Manuel dos Reis Marinho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3153/declaracoes",
@@ -19,50 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "508754496",
-      "displayName": "CIM Alto Minho",
-      "canonicalName": "Comunidade Intermunicipal do Alto Minho",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9999,
-          "ongoing": true,
-          "declaredRole": "Membros Conselho de Administração",
-          "declaredStartDate": "2021-10-25T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 160020,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 124992,
-        "distinctBuyers": 1,
-        "firstYear": 2013,
-        "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2013,
-            1,
-            54936
-          ],
-          [
-            2015,
-            1,
-            70056
-          ],
-          [
-            2017,
-            1,
-            35028
-          ]
-        ]
-      }
-    },
-    {
       "nif": "600082490",
       "displayName": "Proteção Civil",
       "canonicalName": "Autoridade Nacional de Emergência e Proteção Civil",
@@ -79,34 +35,59 @@
       "tier": "C",
       "exposure": {
         "contractCount": 8,
-        "totalValueEUR": 54502.74,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 23048.22,
-        "distinctBuyers": 6,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 47809.41,
         "byYear": [
           [
             2016,
-            4,
-            6693.33
+            4
           ],
           [
             2024,
-            1,
-            5420.47
+            1
           ],
           [
             2025,
-            1,
-            15000
+            1
           ],
           [
             2026,
-            2,
-            27388.94
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "508754496",
+      "displayName": "CIM Alto Minho",
+      "canonicalName": "Comunidade Intermunicipal do Alto Minho",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9999,
+          "ongoing": true,
+          "declaredRole": "Membros Conselho de Administração",
+          "declaredStartDate": "2021-10-25T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2013,
+        "lastYear": 2017,
+        "byYear": [
+          [
+            2013,
+            1
+          ],
+          [
+            2015,
+            1
+          ],
+          [
+            2017,
+            1
           ]
         ]
       }
@@ -129,10 +110,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 214522.74
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9674,
   "name": "Ana Catarina Martins da Cunha Monteiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9674/declaracoes",
@@ -36,119 +36,64 @@
       "tier": "C",
       "exposure": {
         "contractCount": 458,
-        "totalValueEUR": 39969418.85,
-        "ajusteDiretoCount": 232,
-        "ajusteDiretoValueEUR": 3164320.62,
-        "distinctBuyers": 186,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 53,
-        "duringLinkValueEUR": 2828201.68,
         "byYear": [
           [
             2013,
-            1,
-            6600
+            1
           ],
           [
             2014,
-            1,
-            0
+            1
           ],
           [
             2015,
-            2,
-            1950.9
+            2
           ],
           [
             2016,
-            9,
-            796292.51
+            9
           ],
           [
             2017,
-            21,
-            471826.14
+            21
           ],
           [
             2018,
-            35,
-            7774068.11
+            35
           ],
           [
             2019,
-            38,
-            1579850.83
+            38
           ],
           [
             2020,
-            24,
-            1555348.8
+            24
           ],
           [
             2021,
-            44,
-            9235968.08
+            44
           ],
           [
             2022,
-            53,
-            2605249.89
+            53
           ],
           [
             2023,
-            54,
-            2828506.56
+            54
           ],
           [
             2024,
-            41,
-            876603.16
+            41
           ],
           [
             2025,
-            82,
-            11176232.87
+            82
           ],
           [
             2026,
-            53,
-            1060921
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "501498958",
-      "displayName": "Comité Olimpico de Portugal",
-      "canonicalName": "COMITÉ OLÍMPICO DE PORTUGAL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10449,
-          "ongoing": false,
-          "declaredRole": "Atleta de Alto Rendimento - Projeto Olimpico",
-          "declaredStartDate": "2018-05-01T23:00:00Z",
-          "declaredEndDate": "2023-08-31T16:22:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 1285000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2026,
-        "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2026,
-            2,
-            1285000
+            53
           ]
         ]
       }
@@ -180,34 +125,52 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 43992,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 43992,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2022,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 43992,
         "byYear": [
           [
             2018,
-            1,
-            9000
+            1
           ],
           [
             2019,
-            1,
-            14994
+            1
           ],
           [
             2021,
-            1,
-            9999
+            1
           ],
           [
             2022,
-            1,
-            9999
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501498958",
+      "displayName": "Comité Olimpico de Portugal",
+      "canonicalName": "COMITÉ OLÍMPICO DE PORTUGAL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10449,
+          "ongoing": false,
+          "declaredRole": "Atleta de Alto Rendimento - Projeto Olimpico",
+          "declaredStartDate": "2018-05-01T23:00:00Z",
+          "declaredEndDate": "2023-08-31T16:22:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2026,
+            2
           ]
         ]
       }
@@ -238,39 +201,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 24647,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 24647,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            24647
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "500606552",
-      "displayName": "Fricon",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10449,
-          "ongoing": false,
-          "declaredRole": "Patrocinio - Divulgação da Entidade",
-          "declaredStartDate": "2022-04-01T16:41:00Z",
-          "declaredEndDate": "2023-12-31T17:41:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "503750166",
@@ -288,12 +227,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "500606552",
+      "displayName": "Fricon",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10449,
+          "ongoing": false,
+          "declaredRole": "Patrocinio - Divulgação da Entidade",
+          "declaredStartDate": "2022-04-01T16:41:00Z",
+          "declaredEndDate": "2023-12-31T17:41:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 4,
-    "totalExposureEUR": 41323057.85
+    "companiesWithContracts": 4
   }
 }

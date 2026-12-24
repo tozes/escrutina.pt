@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7624,
   "name": "Pedro António Vaz Cardoso",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7624/declaracoes",
@@ -28,65 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506091481",
-      "displayName": "INOVA EM SA",
-      "canonicalName": "Inova - Empresa de Desenvolvimento Económico e Social de Cantanhede, EM - SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12250,
-          "ongoing": true,
-          "declaredRole": "Presidente Conselho Administração",
-          "declaredStartDate": "2025-11-20T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 306130.53,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 306130.53,
-        "distinctBuyers": 2,
-        "firstYear": 2012,
-        "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2012,
-            3,
-            55560.35
-          ],
-          [
-            2013,
-            1,
-            48780.49
-          ],
-          [
-            2014,
-            1,
-            50440.61
-          ],
-          [
-            2017,
-            1,
-            73000.08
-          ],
-          [
-            2018,
-            1,
-            59349
-          ],
-          [
-            2024,
-            1,
-            19000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "513118357",
       "displayName": "AREAC",
       "canonicalName": "AREAC",
@@ -111,34 +52,71 @@
       "tier": "B",
       "exposure": {
         "contractCount": 11,
-        "totalValueEUR": 130746.99,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 78543.99,
-        "distinctBuyers": 7,
         "firstYear": 2016,
         "lastYear": 2025,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 86788,
         "byYear": [
           [
             2016,
-            2,
-            14900
+            2
           ],
           [
             2017,
-            6,
-            34458.99
+            6
           ],
           [
             2019,
-            1,
-            52203
+            1
           ],
           [
             2025,
-            2,
-            29185
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "506091481",
+      "displayName": "INOVA EM SA",
+      "canonicalName": "Inova - Empresa de Desenvolvimento Económico e Social de Cantanhede, EM - SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12250,
+          "ongoing": true,
+          "declaredRole": "Presidente Conselho Administração",
+          "declaredStartDate": "2025-11-20T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 8,
+        "firstYear": 2012,
+        "lastYear": 2024,
+        "byYear": [
+          [
+            2012,
+            3
+          ],
+          [
+            2013,
+            1
+          ],
+          [
+            2014,
+            1
+          ],
+          [
+            2017,
+            1
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2024,
+            1
           ]
         ]
       }
@@ -168,19 +146,12 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 10800,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 10800,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 10800,
         "byYear": [
           [
             2026,
-            1,
-            10800
+            1
           ]
         ]
       }
@@ -203,10 +174,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 447677.52
+    "companiesWithContracts": 3
   }
 }

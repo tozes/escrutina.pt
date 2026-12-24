@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600077594",
   "name": "Agrupamento de Escolas Alberto Sampaio - Braga",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 967533.65
       },
@@ -44,14 +38,28 @@
         "nif": "501957855",
         "name": "Frijobel Indústria e Comércio Alimentar, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 8444.29
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501957855",
+        "holders": [
           {
             "holderId": 9320,
             "name": "Paulo Alexandre dos Santos Matias"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8444.29
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

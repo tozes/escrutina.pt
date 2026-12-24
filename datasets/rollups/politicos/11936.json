@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11936,
   "name": "Renato José Semedo Venâncio",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11936/declaracoes",
@@ -28,22 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "516717308",
-      "displayName": "WONDERGLASS, LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14967,
-          "ongoing": true,
-          "declaredSharePercent": 0.33,
-          "declaredSocialValueEUR": 3300,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "516848232",
       "displayName": "QUINTA DO LÁTEGO - SOCIEDADE AGRÍCOLA, LDA",
       "links": [
@@ -52,7 +36,21 @@
           "declarationId": 14967,
           "ongoing": true,
           "declaredSharePercent": 0.3,
-          "declaredSocialValueEUR": 300,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "516717308",
+      "displayName": "WONDERGLASS, LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14967,
+          "ongoing": true,
+          "declaredSharePercent": 0.33,
           "declarationYear": 2026
         }
       ],
@@ -60,10 +58,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

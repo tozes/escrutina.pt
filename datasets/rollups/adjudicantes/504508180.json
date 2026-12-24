@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504508180",
   "name": "BICS - Associação dos Centros de Empresa e Inovação Portugueses",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "511101570",
         "name": "Madeira Tecnopolo",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8113,
-            "name": "José Sílvio Moreira Fernandes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 18750
       },
@@ -39,7 +33,14 @@
         "nif": "503265276",
         "name": "TAGUS - Associação para o Desenvolvimento Integrado do Ribatejo Interior",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 17900
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503265276",
+        "holders": [
           {
             "holderId": 2500,
             "name": "António Miguel Cabedal Borges"
@@ -48,9 +49,16 @@
             "holderId": 2516,
             "name": "Vasco António Mendonça Sequeira Estrela"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 17900
+        ]
+      },
+      {
+        "nif": "511101570",
+        "holders": [
+          {
+            "holderId": 8113,
+            "name": "José Sílvio Moreira Fernandes"
+          }
+        ]
       }
     ]
   }

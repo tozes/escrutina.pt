@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502532009",
   "name": "Assoc. Beneficiários Lezíria Grande Vila Franca Xira",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 75540.64
       },
@@ -59,7 +53,21 @@
         "nif": "504475606",
         "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 20610
+      },
+      {
+        "nif": "508881048",
+        "name": "Arsenal do Alfeite, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6602.52
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504475606",
+        "holders": [
           {
             "holderId": 111,
             "name": "Maria Madalena Pereira da Silva Castro"
@@ -68,22 +76,25 @@
             "holderId": 498,
             "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20610
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "508881048",
-        "name": "Arsenal do Alfeite, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1302,
             "name": "Maria José Gomes Monteiro Jesus de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6602.52
+        ]
       }
     ]
   }

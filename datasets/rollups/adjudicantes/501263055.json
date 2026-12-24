@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501263055",
   "name": "ADVID - Associação para o Desenvolvimento da Viticultura Duriense",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 72000
       },
@@ -44,12 +38,6 @@
         "nif": "500906181",
         "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 24613.67
       },
@@ -57,12 +45,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 16245
       },
@@ -70,12 +52,6 @@
         "nif": "510345271",
         "name": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3711,
-            "name": "Patrícia Mónica Guilherme Tavares Inácio"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 13822
       },
@@ -83,7 +59,32 @@
         "nif": "501155350",
         "name": "Confederação dos Agricultores de Portugal",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 5760
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "501155350",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -96,9 +97,25 @@
             "holderId": 7314,
             "name": "Vítor Miguel do Amaral Figueiredo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5760
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "510345271",
+        "holders": [
+          {
+            "holderId": 3711,
+            "name": "Patrícia Mónica Guilherme Tavares Inácio"
+          }
+        ]
       }
     ]
   }

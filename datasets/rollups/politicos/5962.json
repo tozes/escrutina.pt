@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5962,
   "name": "Olga Cristina Rodrigues da Veiga Freire",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5962/declaracoes",
@@ -142,29 +142,20 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 50258.5,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 50258.5,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2022,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 35128.5,
         "byYear": [
           [
             2013,
-            1,
-            15130
+            1
           ],
           [
             2015,
-            1,
-            15130
+            1
           ],
           [
             2022,
-            1,
-            19998.5
+            1
           ]
         ]
       }
@@ -295,27 +286,37 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 10203.6,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 10203.6,
-        "distinctBuyers": 2,
         "firstYear": 2014,
         "lastYear": 2020,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 10000,
         "byYear": [
           [
             2014,
-            1,
-            203.6
+            1
           ],
           [
             2020,
-            1,
-            10000
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da Républica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8476,
+          "ongoing": false,
+          "declaredRole": "Deputado na XVI Legislatura",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-03-20T10:33:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "500835012",
@@ -632,7 +633,6 @@
           "declarationId": 8476,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         },
         {
@@ -640,7 +640,6 @@
           "declarationId": 6534,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         },
         {
@@ -648,7 +647,6 @@
           "declarationId": 4993,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         },
         {
@@ -656,7 +654,6 @@
           "declarationId": 1046,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2024
         },
         {
@@ -664,36 +661,15 @@
           "declarationId": 496,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da Républica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8476,
-          "ongoing": false,
-          "declaredRole": "Deputado na XVI Legislatura",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declaredEndDate": "2025-03-20T10:33:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 60462.1
+    "companiesWithContracts": 2
   }
 }

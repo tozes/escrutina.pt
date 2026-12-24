@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10054,
   "name": "Maria Cristina Costa Escórcio",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10054/declaracoes",
@@ -35,6 +35,21 @@
       "exposure": null
     },
     {
+      "nif": "518471268",
+      "displayName": "Instantaolado, unipessoal Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13320,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "514402407",
       "displayName": "Organeasy Unipessoal Lda",
       "links": [
@@ -50,28 +65,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "518471268",
-      "displayName": "Instantaolado, unipessoal Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13320,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

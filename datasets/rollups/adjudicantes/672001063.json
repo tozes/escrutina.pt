@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672001063",
   "name": "Escola Básica do 2.º e 3.º Ciclos e Secundário Padre Manuel Azevedo da Cunha",
   "lifetime": {
@@ -36,7 +36,14 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 214807.31
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -45,9 +52,7 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 214807.31
+        ]
       }
     ]
   }

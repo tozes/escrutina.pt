@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503797766",
   "name": "EcoBeirão, Sociedade de Tratamento de Resíduos Sólidos do Planalto Beirão, EIM, SA",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "503009482",
         "name": "Abreu & Associados – Sociedade de Advogados, SP, RL",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5645,
-            "name": "Manuel Castro de Almeida"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 215000
       },
@@ -39,12 +33,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 91157.4
       },
@@ -52,12 +40,6 @@
         "nif": "514836644",
         "name": "Pais do Amaral, Pereira de Sousa, Botelho & Camilo Lourenço, Soc. Advogados, S. P., R. L.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12169,
-            "name": "Nuno Ricardo Gonçalves Martins"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 72000
       },
@@ -65,7 +47,21 @@
         "nif": "502883308",
         "name": "Cesab - Centro de Serviços do Ambiente",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19980
+      },
+      {
+        "nif": "515607339",
+        "name": "Guardiões da Vida - Associação para o Fórum da Energia e Clima",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502883308",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -82,15 +78,38 @@
             "holderId": 4122,
             "name": "Marco Filipe Pessoa de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19980
+        ]
+      },
+      {
+        "nif": "503009482",
+        "holders": [
+          {
+            "holderId": 5645,
+            "name": "Manuel Castro de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "514836644",
+        "holders": [
+          {
+            "holderId": 12169,
+            "name": "Nuno Ricardo Gonçalves Martins"
+          }
+        ]
       },
       {
         "nif": "515607339",
-        "name": "Guardiões da Vida - Associação para o Fórum da Energia e Clima",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2493,
             "name": "Rui Manuel Serrano Raposo"
@@ -103,9 +122,7 @@
             "holderId": 11596,
             "name": "Maria Mercês Duarte Ramos Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19000
+        ]
       }
     ]
   }

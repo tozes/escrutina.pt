@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "513351353",
   "name": "A2S - Associação para o Desenvolvimento Sustentável da Região Saloia",
   "lifetime": {
@@ -31,32 +31,6 @@
         "nif": "502662875",
         "name": "Faculdade de Medicina Universidade de Lisboa",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2065,
-            "name": "Paulo José de Ribeiro Moita de Macedo"
-          },
-          {
-            "holderId": 4912,
-            "name": "Raquel Palhotas Pacheco"
-          },
-          {
-            "holderId": 7772,
-            "name": "Bárbara Silveira Dias Flor de Lima"
-          },
-          {
-            "holderId": 8116,
-            "name": "Marco António Franco Lopes Ferreira"
-          },
-          {
-            "holderId": 8744,
-            "name": "Gabriela Susana Ricardo Bispo Fernandes"
-          },
-          {
-            "holderId": 10893,
-            "name": "Raquel Maria Sousa e Silva Ascenção"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 43998
       },
@@ -64,7 +38,35 @@
         "nif": "501559094",
         "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 10070
+      },
+      {
+        "nif": "507488954",
+        "name": "Carlos Raleiras PGM - Projectos Globais de Média, Lda",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 8097.53
+      },
+      {
+        "nif": "510345271",
+        "name": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 3999.8
+      },
+      {
+        "nif": "508626285",
+        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 2031.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501559094",
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -185,48 +187,63 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10070
+        ]
+      },
+      {
+        "nif": "502662875",
+        "holders": [
+          {
+            "holderId": 2065,
+            "name": "Paulo José de Ribeiro Moita de Macedo"
+          },
+          {
+            "holderId": 4912,
+            "name": "Raquel Palhotas Pacheco"
+          },
+          {
+            "holderId": 7772,
+            "name": "Bárbara Silveira Dias Flor de Lima"
+          },
+          {
+            "holderId": 8116,
+            "name": "Marco António Franco Lopes Ferreira"
+          },
+          {
+            "holderId": 8744,
+            "name": "Gabriela Susana Ricardo Bispo Fernandes"
+          },
+          {
+            "holderId": 10893,
+            "name": "Raquel Maria Sousa e Silva Ascenção"
+          }
+        ]
       },
       {
         "nif": "507488954",
-        "name": "Carlos Raleiras PGM - Projectos Globais de Média, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11934,
             "name": "José Luís da Costa Mendes Ribeiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 8097.53
-      },
-      {
-        "nif": "510345271",
-        "name": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3711,
-            "name": "Patrícia Mónica Guilherme Tavares Inácio"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3999.8
+        ]
       },
       {
         "nif": "508626285",
-        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9124,
             "name": "Paulo Jorge Leitão Marcelo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2031.25
+        ]
+      },
+      {
+        "nif": "510345271",
+        "holders": [
+          {
+            "holderId": 3711,
+            "name": "Patrícia Mónica Guilherme Tavares Inácio"
+          }
+        ]
       }
     ]
   }

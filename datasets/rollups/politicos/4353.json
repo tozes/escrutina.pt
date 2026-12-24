@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4353,
   "name": "Francisco Caneira Madelino",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4353/declaracoes",
@@ -28,16 +28,27 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "500122236",
-      "displayName": "Fundação Inatel",
+      "nif": "506755150",
+      "displayName": "Assembleia Municipal de Salvaterra de Magos",
+      "canonicalName": "Município de Salvaterra de Magos",
       "links": [
         {
           "kind": "activity",
           "declarationId": 7966,
-          "ongoing": true,
+          "ongoing": false,
           "declaredRole": "Presidente",
-          "declaredStartDate": "2016-01-25T18:55:00Z",
+          "declaredStartDate": "2013-09-29T17:15:00Z",
+          "declaredEndDate": "2025-09-29T17:17:00Z",
           "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2734,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2013-09-29T17:15:00Z",
+          "declaredEndDate": "2025-09-29T17:17:00Z",
+          "declarationYear": 2024
         }
       ],
       "tier": "B",
@@ -70,37 +81,24 @@
       "exposure": null
     },
     {
-      "nif": "506755150",
-      "displayName": "Assembleia Municipal de Salvaterra de Magos",
-      "canonicalName": "Município de Salvaterra de Magos",
+      "nif": "500122236",
+      "displayName": "Fundação Inatel",
       "links": [
         {
           "kind": "activity",
           "declarationId": 7966,
-          "ongoing": false,
+          "ongoing": true,
           "declaredRole": "Presidente",
-          "declaredStartDate": "2013-09-29T17:15:00Z",
-          "declaredEndDate": "2025-09-29T17:17:00Z",
+          "declaredStartDate": "2016-01-25T18:55:00Z",
           "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2734,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2013-09-29T17:15:00Z",
-          "declaredEndDate": "2025-09-29T17:17:00Z",
-          "declarationYear": 2024
         }
       ],
       "tier": "B",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

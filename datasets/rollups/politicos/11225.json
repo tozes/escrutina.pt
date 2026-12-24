@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11225,
   "name": "Fernando Manuel Ferreira Miranda",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11225/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "509014186",
-      "displayName": "Junta de freguesia de Gestaçô",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 10559,
-          "ongoing": true,
-          "declaredRole": "Presidente meio tempo",
-          "declaredStartDate": "2025-10-25T18:15:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600078507",
       "displayName": "AE Vale de Ovil",
       "canonicalName": "Agrupamento de Escolas de Vale de Ovil, Baião",
@@ -50,12 +34,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "509014186",
+      "displayName": "Junta de freguesia de Gestaçô",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 10559,
+          "ongoing": true,
+          "declaredRole": "Presidente meio tempo",
+          "declaredStartDate": "2025-10-25T18:15:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

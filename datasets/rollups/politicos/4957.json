@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4957,
   "name": "Mariana Guimarães Vieira da Silva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4957/declaracoes",
@@ -128,84 +128,64 @@
       "tier": "C",
       "exposure": {
         "contractCount": 463,
-        "totalValueEUR": 15017752.13,
-        "ajusteDiretoCount": 402,
-        "ajusteDiretoValueEUR": 8351166.82,
-        "distinctBuyers": 155,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 127,
-        "duringLinkValueEUR": 6897659.51,
         "byYear": [
           [
             2013,
-            1,
-            137.7
+            1
           ],
           [
             2014,
-            1,
-            1235
+            1
           ],
           [
             2015,
-            11,
-            129635.35
+            11
           ],
           [
             2016,
-            31,
-            466585.91
+            31
           ],
           [
             2017,
-            32,
-            451027.5
+            32
           ],
           [
             2018,
-            48,
-            917284.67
+            48
           ],
           [
             2019,
-            41,
-            801456.33
+            41
           ],
           [
             2020,
-            24,
-            714342.22
+            24
           ],
           [
             2021,
-            31,
-            596191.82
+            31
           ],
           [
             2022,
-            42,
-            799784.25
+            42
           ],
           [
             2023,
-            49,
-            1225718.58
+            49
           ],
           [
             2024,
-            53,
-            2971602.85
+            53
           ],
           [
             2025,
-            49,
-            3167095.37
+            49
           ],
           [
             2026,
-            50,
-            2775654.58
+            50
           ]
         ]
       }
@@ -275,62 +255,96 @@
       "tier": "C",
       "exposure": {
         "contractCount": 28,
-        "totalValueEUR": 795023.83,
-        "ajusteDiretoCount": 26,
-        "ajusteDiretoValueEUR": 749863.06,
-        "distinctBuyers": 19,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 78658.46,
         "byYear": [
           [
             2015,
-            2,
-            108805.74
+            2
           ],
           [
             2018,
-            1,
-            12941.01
+            1
           ],
           [
             2019,
-            4,
-            74793.67
+            4
           ],
           [
             2020,
-            12,
-            432578.55
+            12
           ],
           [
             2022,
-            1,
-            19990
+            1
           ],
           [
             2023,
-            4,
-            67256.4
+            4
           ],
           [
             2024,
-            2,
-            28659.46
+            2
           ],
           [
             2025,
-            1,
-            25000
+            1
           ],
           [
             2026,
-            1,
-            24999
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assmbleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14570,
+          "ongoing": true,
+          "declaredRole": "Deputada à XVI Legislatura",
+          "declaredStartDate": "2024-04-01T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "501665056",
+      "displayName": "Federação Portuguesa de Natação",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6826,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2024-11-30T14:58:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5317,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2024-11-30T14:58:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4269,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2024-11-30T14:58:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "501312188",
@@ -392,55 +406,6 @@
           "declaredRole": "Membro do Secretariado",
           "declaredStartDate": "2018-06-03T23:00:00Z",
           "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "501665056",
-      "displayName": "Federação Portuguesa de Natação",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6826,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2024-11-30T14:58:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5317,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2024-11-30T14:58:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4269,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2024-11-30T14:58:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assmbleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14570,
-          "ongoing": true,
-          "declaredRole": "Deputada à XVI Legislatura",
-          "declaredStartDate": "2024-04-01T23:00:00Z",
-          "declarationYear": 2026
         }
       ],
       "tier": "C",
@@ -582,10 +547,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 15812775.96
+    "companiesWithContracts": 2
   }
 }

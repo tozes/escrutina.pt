@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9689,
   "name": "Joaquim António Marques Cabral",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9689/declaracoes",
@@ -37,6 +37,23 @@
       "exposure": null
     },
     {
+      "nif": "600083578",
+      "displayName": "Agrupamento de Escolas Artur Gonçalves (Torres Novas)",
+      "canonicalName": "Agrupamento de Escolas Artur Gonçalves, Torres Novas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10624,
+          "ongoing": true,
+          "declaredRole": "Professor",
+          "declaredStartDate": "2025-11-03T11:10:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "504662040",
       "displayName": "ATEP- Associação Torrejana de Ensino Profissional",
       "canonicalName": "Associação Torrejana de Ensino Profissional",
@@ -53,29 +70,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600083578",
-      "displayName": "Agrupamento de Escolas Artur Gonçalves (Torres Novas)",
-      "canonicalName": "Agrupamento de Escolas Artur Gonçalves, Torres Novas",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10624,
-          "ongoing": true,
-          "declaredRole": "Professor",
-          "declaredStartDate": "2025-11-03T11:10:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

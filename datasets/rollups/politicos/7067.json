@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7067,
   "name": "Andreia Parente Coelho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7067/declaracoes",
@@ -19,19 +19,26 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "205131921",
-      "displayName": "Profissional Liberal",
+      "nif": "517896583",
+      "displayName": "AL advogados",
       "links": [
         {
           "kind": "activity",
           "declarationId": 8522,
           "ongoing": true,
-          "declaredRole": "Advogada",
-          "declaredStartDate": "2006-11-08T19:04:00Z",
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2024-03-22T19:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 8522,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
           "declarationYear": 2025
         }
       ],
-      "tier": "C",
+      "tier": "A",
       "exposure": null
     },
     {
@@ -51,7 +58,6 @@
           "declarationId": 8522,
           "ongoing": true,
           "declaredSharePercent": 0.33,
-          "declaredSocialValueEUR": 200000,
           "declarationYear": 2025
         }
       ],
@@ -59,34 +65,24 @@
       "exposure": null
     },
     {
-      "nif": "517896583",
-      "displayName": "AL advogados",
+      "nif": "205131921",
+      "displayName": "Profissional Liberal",
       "links": [
         {
           "kind": "activity",
           "declarationId": 8522,
           "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2024-03-22T19:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 8522,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 100000,
+          "declaredRole": "Advogada",
+          "declaredStartDate": "2006-11-08T19:04:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "A",
+      "tier": "C",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

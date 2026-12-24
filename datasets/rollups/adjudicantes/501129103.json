@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501129103",
   "name": "Municipio de Mora",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "509723560",
         "name": "WIKIBUILD SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10564,
-            "name": "João Pedro Diniz Flor de Oliveira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 1032342.65
       },
@@ -79,12 +73,6 @@
         "nif": "502496878",
         "name": "CONSTRUÇÕES PRAGOSA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9694,
-            "name": "Paulo César da Costa Lourenço"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 581308.35
       },
@@ -92,12 +80,6 @@
         "nif": "509393284",
         "name": "Astel Comércio de Equipamentos Industriais, Lda",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8066,
-            "name": "José Frederico Abecassis Dotti"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 86950
       },
@@ -105,12 +87,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 51307.74
       },
@@ -118,7 +94,35 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 37071.07
+      },
+      {
+        "nif": "508643759",
+        "name": "F. Iniciativas - Consultadoria e Gestão, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19000
+      },
+      {
+        "nif": "504236091",
+        "name": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 14800
+      },
+      {
+        "nif": "502503661",
+        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 10750
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500960046",
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -147,28 +151,29 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 37071.07
+        ]
       },
       {
-        "nif": "508643759",
-        "name": "F. Iniciativas - Consultadoria e Gestão, Lda",
-        "tier": "C",
-        "politicians": [
+        "nif": "502496878",
+        "holders": [
           {
-            "holderId": 8340,
-            "name": "Tânia Alexandra Martins Liberato"
+            "holderId": 9694,
+            "name": "Paulo César da Costa Lourenço"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19000
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
       },
       {
         "nif": "504236091",
-        "name": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2095,
             "name": "Augusta Manuel Pereira de Jesus Cachoupo"
@@ -181,22 +186,43 @@
             "holderId": 6679,
             "name": "Isabel Luísa Caldeira Gonçalves Ferreira Cardoso Manso Preto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 14800
+        ]
       },
       {
-        "nif": "502503661",
-        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
-        "tier": "A",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10750
+        ]
+      },
+      {
+        "nif": "508643759",
+        "holders": [
+          {
+            "holderId": 8340,
+            "name": "Tânia Alexandra Martins Liberato"
+          }
+        ]
+      },
+      {
+        "nif": "509393284",
+        "holders": [
+          {
+            "holderId": 8066,
+            "name": "José Frederico Abecassis Dotti"
+          }
+        ]
+      },
+      {
+        "nif": "509723560",
+        "holders": [
+          {
+            "holderId": 10564,
+            "name": "João Pedro Diniz Flor de Oliveira"
+          }
+        ]
       }
     ]
   }

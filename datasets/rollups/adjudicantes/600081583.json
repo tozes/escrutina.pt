@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600081583",
   "name": "Escola Superior de Enfermagem de Coimbra",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "508663580",
         "name": "Biopower, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 9799,
-            "name": "Filipe Nuno de Carvalho Rosa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 446442.3
       },
@@ -79,12 +73,6 @@
         "nif": "500131210",
         "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 245308.04
       },
@@ -92,7 +80,169 @@
         "nif": "501617582",
         "name": "Universidade de Coimbra (OE)",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 167500
+      },
+      {
+        "nif": "500900469",
+        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 59850
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 33423.62
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 30000
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 7,
+        "totalValueEUR": 25761.61
+      },
+      {
+        "nif": "502310685",
+        "name": "Adecco",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 23611.68
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 23112
+      },
+      {
+        "nif": "500844321",
+        "name": "BANCO SANTANDER TOTTA, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10962.5
+      },
+      {
+        "nif": "502117524",
+        "name": "Instituto de Gestão e Administração Pública",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9330
+      },
+      {
+        "nif": "504813480",
+        "name": "Wavecom - Soluções Rádio, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2495.85
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 270
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
+          {
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500844321",
+        "holders": [
+          {
+            "holderId": 4140,
+            "name": "Bruno Alexandre Ornelas de Freitas"
+          },
+          {
+            "holderId": 9495,
+            "name": "Paulo Jorge Araújo do Vale"
+          },
+          {
+            "holderId": 9639,
+            "name": "Ricardo José Fernandes de Andrade"
+          },
+          {
+            "holderId": 9983,
+            "name": "Nuno Miguel Branco Guerreiro"
+          },
+          {
+            "holderId": 11105,
+            "name": "Amândio José Couteiro da Silva"
+          },
+          {
+            "holderId": 11462,
+            "name": "Gregória Fátima de Sousa Pereira Pita"
+          }
+        ]
+      },
+      {
+        "nif": "500900469",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501617582",
+        "holders": [
           {
             "holderId": 352,
             "name": "Alexandre Manuel de Oliveira Soares Tavares"
@@ -161,100 +311,11 @@
             "holderId": 11683,
             "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 167500
-      },
-      {
-        "nif": "500900469",
-        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 59850
-      },
-      {
-        "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
-          },
-          {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
-          },
-          {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
-          },
-          {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 33423.62
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 30000
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 25761.61
-      },
-      {
-        "nif": "502310685",
-        "name": "Adecco",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9963,
-            "name": "Stephen Paul da Rocha"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 23611.68
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -267,48 +328,11 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 23112
-      },
-      {
-        "nif": "500844321",
-        "name": "BANCO SANTANDER TOTTA, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4140,
-            "name": "Bruno Alexandre Ornelas de Freitas"
-          },
-          {
-            "holderId": 9495,
-            "name": "Paulo Jorge Araújo do Vale"
-          },
-          {
-            "holderId": 9639,
-            "name": "Ricardo José Fernandes de Andrade"
-          },
-          {
-            "holderId": 9983,
-            "name": "Nuno Miguel Branco Guerreiro"
-          },
-          {
-            "holderId": 11105,
-            "name": "Amândio José Couteiro da Silva"
-          },
-          {
-            "holderId": 11462,
-            "name": "Gregória Fátima de Sousa Pereira Pita"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10962.5
+        ]
       },
       {
         "nif": "502117524",
-        "name": "Instituto de Gestão e Administração Pública",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5461,
             "name": "José Pedro Fernandes Barroso Dias Neto"
@@ -325,35 +349,52 @@
             "holderId": 8276,
             "name": "Alexandre Nuno dos Santos Antunes Capucha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9330
+        ]
       },
       {
-        "nif": "504813480",
-        "name": "Wavecom - Soluções Rádio, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "502310685",
+        "holders": [
           {
-            "holderId": 5973,
-            "name": "Paulo César Lima Cavaleiro"
+            "holderId": 9963,
+            "name": "Stephen Paul da Rocha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2495.85
+        ]
       },
       {
         "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 270
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504813480",
+        "holders": [
+          {
+            "holderId": 5973,
+            "name": "Paulo César Lima Cavaleiro"
+          }
+        ]
+      },
+      {
+        "nif": "508663580",
+        "holders": [
+          {
+            "holderId": 9799,
+            "name": "Filipe Nuno de Carvalho Rosa"
+          }
+        ]
       }
     ]
   }

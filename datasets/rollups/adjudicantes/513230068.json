@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "513230068",
   "name": "IFD - Instituição Financeira de Desenvolvimento, S. A.",
   "lifetime": {
@@ -31,16 +31,6 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 60000
       },
@@ -48,12 +38,6 @@
         "nif": "514107405",
         "name": "Startup Portugal - Associação Portuguesa para a Promoção do Empreendedorismo - SPAPPE",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11084,
-            "name": "Luís Miguel Ferreira da Silva Rodrigues"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 60000
       },
@@ -61,12 +45,6 @@
         "nif": "502976357",
         "name": "Anjos & Associados - SROC, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5640,
-            "name": "Jorge Manuel de Almeida Campino"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 54942.5
       },
@@ -74,7 +52,35 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 34474.36
+      },
+      {
+        "nif": "509221351",
+        "name": "CS' Associados - Sociedade de Advogados, SP,RL",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 19800
+      },
+      {
+        "nif": "502265094",
+        "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      },
+      {
+        "nif": "501549110",
+        "name": "Associação Portuguesa de Bancos/Instituto de Formação Bancária",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5400
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -107,41 +113,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 34474.36
-      },
-      {
-        "nif": "509221351",
-        "name": "CS' Associados - Sociedade de Advogados, SP,RL",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5631,
-            "name": "Rita Fragoso de Rhodes Alarcão Júdice de Abreu e Mota"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19800
-      },
-      {
-        "nif": "502265094",
-        "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
       },
       {
         "nif": "501549110",
-        "name": "Associação Portuguesa de Bancos/Instituto de Formação Bancária",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2065,
             "name": "Paulo José de Ribeiro Moita de Macedo"
@@ -154,9 +130,56 @@
             "holderId": 10484,
             "name": "Alberto Miguel Rosales Ledo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5400
+        ]
+      },
+      {
+        "nif": "502265094",
+        "holders": [
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "502976357",
+        "holders": [
+          {
+            "holderId": 5640,
+            "name": "Jorge Manuel de Almeida Campino"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "509221351",
+        "holders": [
+          {
+            "holderId": 5631,
+            "name": "Rita Fragoso de Rhodes Alarcão Júdice de Abreu e Mota"
+          }
+        ]
+      },
+      {
+        "nif": "514107405",
+        "holders": [
+          {
+            "holderId": 11084,
+            "name": "Luís Miguel Ferreira da Silva Rodrigues"
+          }
+        ]
       }
     ]
   }

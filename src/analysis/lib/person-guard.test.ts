@@ -89,6 +89,7 @@ describe("design system: closed vocabulary", () => {
   const values: Record<string, unknown> = {
     count: 0, date: "2026", identifier: "501082522", name: "Ana", office: "Vogal",
     link: "Gestão", source: "Portal BASE", note: "Contagem",
+    lane: "Ligação declarada", series: { from: 2024, to: 2026, counts: [3, 0, 1] },
   };
 
   test("every known field is accepted as published, and no label carries a marker", () => {
@@ -117,6 +118,24 @@ describe("design system: closed vocabulary", () => {
     for (const value of [-1, 1.5, NaN, Infinity, "3", null, undefined, 2 ** 60]) {
       expect(factProblem({ ...field("contracts"), value })).toBe("contagem inválida");
     }
+  });
+
+  test("a series has one count for each of its years", () => {
+    const check = (value: unknown) => factProblem({ ...field("yearly"), value });
+    expect(check({ from: 2025, to: 2026, counts: [1, 2] })).toBeNull();
+    for (const counts of [[1], [1, 2, 3]]) expect(check({ from: 2025, to: 2026, counts })).toBe("período inválido");
+    for (const counts of [[1, -2], [1, 2.5], [1, "2"], "12"]) expect(check({ from: 2025, to: 2026, counts })).toBe("contagem inválida");
+    expect(check({ from: 2025, to: 2026, counts: [1, 2], valueEUR: 5 })).toBe("campo desconhecido");
+    expect(factProblem({ ...field("lane"), value: "Suspeita" })).toBe("faixa desconhecida");
+  });
+
+  test("a published name may have a code or the word beside a number, not an amount", () => {
+    for (const key of ["entity", "holder", "body"] as const) {
+      const check = (value: string) => factProblem({ ...field(key), value });
+      for (const name of ["ASSOCIAÇÃO ALL 4 INTEGRITY", "Euro360"]) expect(check(name)).toBeNull();
+      for (const amount of ["SIC, 5 €", "SIC 100 EUR", "5 euros", "EUR-5", "SIC EUR100"]) expect(check(amount)).toBe("marca de moeda");
+    }
+    expect(factProblem({ ...field("detail"), value: "ALL 4" })).toBe("marca de moeda");
   });
 
   test("dates exist and identifiers have their shape", () => {

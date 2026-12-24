@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3613,
   "name": "António Gaspar Ferreira Dias",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3613/declaracoes",
@@ -28,40 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "507700651",
-      "displayName": "Penafiel Verde E.M.",
-      "canonicalName": "Penafiel Verde, EM",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9742,
-          "ongoing": true,
-          "declaredRole": "Presidente do Conselho de Administração",
-          "declaredStartDate": "2025-11-17T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 278301.89,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2026,
-        "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 278301.89,
-        "byYear": [
-          [
-            2026,
-            1,
-            278301.89
-          ]
-        ]
-      }
-    },
-    {
       "nif": "501073663",
       "displayName": "Câmara Municipal de Penafiel",
       "canonicalName": "Município de Penafiel",
@@ -78,22 +44,64 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 14015,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 14015,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2013,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            14015
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "507700651",
+      "displayName": "Penafiel Verde E.M.",
+      "canonicalName": "Penafiel Verde, EM",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9742,
+          "ongoing": true,
+          "declaredRole": "Presidente do Conselho de Administração",
+          "declaredStartDate": "2025-11-17T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2026,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "515256501",
+      "displayName": "Frontgest Unipessoal Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 9766,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 9742,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "510681778",
@@ -121,7 +129,6 @@
           "declarationId": 9766,
           "ongoing": true,
           "declaredSharePercent": 0.01,
-          "declaredSocialValueEUR": 500,
           "declarationYear": 2025
         },
         {
@@ -129,61 +136,10 @@
           "declarationId": 9742,
           "ongoing": true,
           "declaredSharePercent": 0.01,
-          "declaredSocialValueEUR": 500,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "515256501",
-      "displayName": "Frontgest Unipessoal Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 9766,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 9742,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "515294470",
-      "displayName": "Sentinelmountain Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9766,
-          "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2019-02-15T00:00:00Z",
-          "declaredEndDate": "2025-10-20T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 9742,
-          "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2019-02-15T00:00:00Z",
-          "declaredEndDate": "2025-10-20T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
       "exposure": null
     },
     {
@@ -221,12 +177,36 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "515294470",
+      "displayName": "Sentinelmountain Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9766,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2019-02-15T00:00:00Z",
+          "declaredEndDate": "2025-10-20T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 9742,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2019-02-15T00:00:00Z",
+          "declaredEndDate": "2025-10-20T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 8,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 292316.89
+    "companiesWithContracts": 2
   }
 }

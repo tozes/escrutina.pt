@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5742,
   "name": "Miguel Maria Barros de Carvalho Guimarães",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5742/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "507944232",
-      "displayName": "FJR SGPS S.A",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7766,
-          "ongoing": true,
-          "declaredRole": "Diretor Geral",
-          "declaredStartDate": "2024-11-04T09:32:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "509477178",
       "displayName": "Clever Advertising",
       "links": [
@@ -50,12 +34,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "507944232",
+      "displayName": "FJR SGPS S.A",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7766,
+          "ongoing": true,
+          "declaredRole": "Diretor Geral",
+          "declaredStartDate": "2024-11-04T09:32:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

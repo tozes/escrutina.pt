@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672002515",
   "name": "Secretaria Regional da Educação, Cultura e Desporto",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 15500000
       },
@@ -69,12 +63,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 17,
         "totalValueEUR": 2628166.51
       },
@@ -82,12 +70,6 @@
         "nif": "509295967",
         "name": "Edubox, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11823,
-            "name": "Sérgio Bruno da Graça Quintaneiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 449740
       },
@@ -95,20 +77,6 @@
         "nif": "512047707",
         "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          },
-          {
-            "holderId": 4343,
-            "name": "Francisco Manuel Sousa Botelho"
-          },
-          {
-            "holderId": 6965,
-            "name": "João Carlos Santos Correia"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 129015
       },
@@ -116,12 +84,6 @@
         "nif": "512036845",
         "name": "ACCIONAL AÇÕES PROMOÇÕES REPRESENTAÇÕES Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 26955
       },
@@ -129,12 +91,6 @@
         "nif": "510455018",
         "name": "ASSOCIAÇÃO PARA CIÊNCIA E DESENV.DOS AÇORES",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4347,
-            "name": "António Félix Flores Rodrigues"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 21661.02
       },
@@ -142,16 +98,6 @@
         "nif": "507827414",
         "name": "EPIS",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2065,
-            "name": "Paulo José de Ribeiro Moita de Macedo"
-          },
-          {
-            "holderId": 7292,
-            "name": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 20445
       },
@@ -159,7 +105,23 @@
         "nif": "501136517",
         "name": "FEDERAÇÃO PORTUGUESA DE ATLETISMO",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 16020
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "501136517",
+        "holders": [
           {
             "holderId": 7081,
             "name": "Reinaldo Soares de Arruda"
@@ -172,9 +134,73 @@
             "holderId": 12488,
             "name": "Rui Manuel Duarte Vieira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16020
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507827414",
+        "holders": [
+          {
+            "holderId": 2065,
+            "name": "Paulo José de Ribeiro Moita de Macedo"
+          },
+          {
+            "holderId": 7292,
+            "name": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
+          }
+        ]
+      },
+      {
+        "nif": "509295967",
+        "holders": [
+          {
+            "holderId": 11823,
+            "name": "Sérgio Bruno da Graça Quintaneiro"
+          }
+        ]
+      },
+      {
+        "nif": "510455018",
+        "holders": [
+          {
+            "holderId": 4347,
+            "name": "António Félix Flores Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "512036845",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
+      },
+      {
+        "nif": "512047707",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          },
+          {
+            "holderId": 4343,
+            "name": "Francisco Manuel Sousa Botelho"
+          },
+          {
+            "holderId": 6965,
+            "name": "João Carlos Santos Correia"
+          }
+        ]
       }
     ]
   }

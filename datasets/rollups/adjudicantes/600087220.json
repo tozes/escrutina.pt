@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087220",
   "name": "Autoridade para a Prevenção e o Combate à Violência no Desporto",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 36900.48
       },
@@ -59,14 +53,28 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 25157.4
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
           {
             "holderId": 9839,
             "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 25157.4
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

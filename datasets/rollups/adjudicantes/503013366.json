@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503013366",
   "name": "Faculdade de Medicina Dentária (FMULisboa)",
   "lifetime": {
@@ -66,20 +66,6 @@
         "nif": "500906840",
         "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 628,
-            "name": "Pedro Pinto de Jesus"
-          },
-          {
-            "holderId": 5443,
-            "name": "Marcos Sá Rodrigues"
-          },
-          {
-            "holderId": 7951,
-            "name": "Luísa Maria Branco dos Santos Mota Delgado"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 187988.7
       },
@@ -87,12 +73,6 @@
         "nif": "500900469",
         "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 32788.87
       },
@@ -100,12 +80,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 22164.47
       },
@@ -113,7 +87,35 @@
         "nif": "500051070",
         "name": "Município de Lisboa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 21632.04
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 20791.56
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6191.74
+      },
+      {
+        "nif": "503888460",
+        "name": "Tabique - Engenharia, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 4500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500051070",
+        "holders": [
           {
             "holderId": 174,
             "name": "Pedro Miguel Tadeu Costa"
@@ -330,48 +332,69 @@
             "holderId": 12476,
             "name": "Gabriela Maria Chico de Cardoso Seara"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21632.04
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 20791.56
+        ]
       },
       {
         "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9839,
             "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6191.74
+        ]
+      },
+      {
+        "nif": "500900469",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500906840",
+        "holders": [
+          {
+            "holderId": 628,
+            "name": "Pedro Pinto de Jesus"
+          },
+          {
+            "holderId": 5443,
+            "name": "Marcos Sá Rodrigues"
+          },
+          {
+            "holderId": 7951,
+            "name": "Luísa Maria Branco dos Santos Mota Delgado"
+          }
+        ]
       },
       {
         "nif": "503888460",
-        "name": "Tabique - Engenharia, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12072,
             "name": "Fernando Manuel de Almeida Santos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4500
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600079244",
   "name": "Agrupamento de Escolas de Muralhas do Minho, Valença",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 726353.43
       },
@@ -44,7 +38,23 @@
         "nif": "504853198",
         "name": "ademinho",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 43993.1
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504853198",
+        "holders": [
           {
             "holderId": 9780,
             "name": "Liliana Maria Pereira Lourenço"
@@ -53,9 +63,7 @@
             "holderId": 9781,
             "name": "Tiago Manuel Pereira da Cunha"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 43993.1
+        ]
       }
     ]
   }

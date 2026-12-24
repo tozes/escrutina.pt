@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505255391",
   "name": "AMBILITAL - Investimentos Ambientais no Alentejo, EIM",
   "lifetime": {
@@ -91,7 +91,88 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 9,
+        "totalValueEUR": 962050
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 7,
+        "totalValueEUR": 517641.81
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 465657.91
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 423897.63
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 7,
+        "totalValueEUR": 243000.46
+      },
+      {
+        "nif": "502095857",
+        "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
+        "tier": "C",
+        "contractCount": 9,
+        "totalValueEUR": 182317.5
+      },
+      {
+        "nif": "500197814",
+        "name": "MOTA-ENGIL - ENGENHARIA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 28562.5
+      },
+      {
+        "nif": "503806730",
+        "name": "ATSE - Serviços de Engenharia, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7500
+      },
+      {
+        "nif": "510265600",
+        "name": "Instituto Português do Mar e da Atmosfera, IP",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2774.52
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -124,15 +205,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 962050
+        ]
       },
       {
         "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -145,100 +222,52 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 517641.81
-      },
-      {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 465657.91
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 423897.63
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 243000.46
+        ]
       },
       {
         "nif": "502095857",
-        "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11565,
             "name": "Ricardo Filipe Carvalho de Figueiredo"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 182317.5
+        ]
       },
       {
-        "nif": "500197814",
-        "name": "MOTA-ENGIL - ENGENHARIA",
-        "tier": "B",
-        "politicians": [
+        "nif": "503640549",
+        "holders": [
           {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 28562.5
+        ]
       },
       {
         "nif": "503806730",
-        "name": "ATSE - Serviços de Engenharia, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5952,
             "name": "Marta Sofia Martins da Silva Trindade"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7500
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "510265600",
-        "name": "Instituto Português do Mar e da Atmosfera, IP",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6334,
             "name": "Domitília da Conceição Coutinha Matias"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2774.52
+        ]
       }
     ]
   }

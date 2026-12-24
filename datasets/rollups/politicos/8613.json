@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8613,
   "name": "Maria de Fátima Mendes Ferreira Vinagre",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8613/declaracoes",
@@ -19,24 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506780902",
-      "displayName": "Município do Cartaxo",
-      "canonicalName": "Município do Cartaxo",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8690,
-          "ongoing": false,
-          "declaredRole": "Vereadora",
-          "declaredStartDate": "2021-10-16T17:30:00Z",
-          "declaredEndDate": "2025-11-02T18:30:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600079791",
       "displayName": "Agrupamento de Escolas Marcelino Mesquita do Cartaxo",
       "canonicalName": "Agrupamento de Escolas Marcelino Mesquita do Cartaxo",
@@ -53,12 +35,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "506780902",
+      "displayName": "Município do Cartaxo",
+      "canonicalName": "Município do Cartaxo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8690,
+          "ongoing": false,
+          "declaredRole": "Vereadora",
+          "declaredStartDate": "2021-10-16T17:30:00Z",
+          "declaredEndDate": "2025-11-02T18:30:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

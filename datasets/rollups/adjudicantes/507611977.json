@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507611977",
   "name": "ADC - Águas da Covilhã, EM",
   "lifetime": {
@@ -81,20 +81,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 1053236.98
       },
@@ -102,36 +88,6 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2744,
-            "name": "José Fernando Mendes Martins"
-          },
-          {
-            "holderId": 4362,
-            "name": "Francisco Ravara Cary"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          },
-          {
-            "holderId": 7060,
-            "name": "Martinho Manuel Casaca Azinheira"
-          },
-          {
-            "holderId": 8224,
-            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
-          },
-          {
-            "holderId": 9141,
-            "name": "Paulo Manuel Maia da Silva"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 565733.51
       },
@@ -139,12 +95,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 20,
         "totalValueEUR": 547428.71
       },
@@ -152,7 +102,135 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 9,
+        "totalValueEUR": 262733.16
+      },
+      {
+        "nif": "513204016",
+        "name": "Novo Banco SA",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 175567.77
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 138360.19
+      },
+      {
+        "nif": "502883308",
+        "name": "Cesab - Centro de Serviços do Ambiente",
+        "tier": "B",
+        "contractCount": 8,
+        "totalValueEUR": 125808.8
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 92681.11
+      },
+      {
+        "nif": "500844321",
+        "name": "BANCO SANTANDER TOTTA, S.A.",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 76523.59
+      },
+      {
+        "nif": "501214534",
+        "name": "BPI",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 66213.97
+      },
+      {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 19440
+      },
+      {
+        "nif": "502877472",
+        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 18084.52
+      },
+      {
+        "nif": "500987076",
+        "name": "STAP, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2495.4
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
+          {
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500844321",
+        "holders": [
+          {
+            "holderId": 4140,
+            "name": "Bruno Alexandre Ornelas de Freitas"
+          },
+          {
+            "holderId": 9495,
+            "name": "Paulo Jorge Araújo do Vale"
+          },
+          {
+            "holderId": 9639,
+            "name": "Ricardo José Fernandes de Andrade"
+          },
+          {
+            "holderId": 9983,
+            "name": "Nuno Miguel Branco Guerreiro"
+          },
+          {
+            "holderId": 11105,
+            "name": "Amândio José Couteiro da Silva"
+          },
+          {
+            "holderId": 11462,
+            "name": "Gregória Fátima de Sousa Pereira Pita"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -185,152 +263,70 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 262733.16
+        ]
       },
       {
-        "nif": "513204016",
-        "name": "Novo Banco SA",
-        "tier": "B",
-        "politicians": [
+        "nif": "500940231",
+        "holders": [
           {
-            "holderId": 5362,
-            "name": "Marco Paulo Salvado Neves"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
           },
           {
-            "holderId": 8224,
-            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
           },
           {
-            "holderId": 9617,
-            "name": "Gina Maria Estrela Domingues"
-          },
-          {
-            "holderId": 10852,
-            "name": "Marco António Domingos Batista"
-          },
-          {
-            "holderId": 11052,
-            "name": "Joaquim António Pinto Neves Cardoso"
-          },
-          {
-            "holderId": 11837,
-            "name": "Jorge Celestino Martins de Jesus"
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 175567.77
+        ]
       },
       {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "500960046",
+        "holders": [
           {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 138360.19
-      },
-      {
-        "nif": "502883308",
-        "name": "Cesab - Centro de Serviços do Ambiente",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
+            "holderId": 2744,
+            "name": "José Fernando Mendes Martins"
           },
           {
-            "holderId": 2509,
-            "name": "João Manuel Ventura Grilo de Melo Lobo"
-          },
-          {
-            "holderId": 2554,
-            "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
-          },
-          {
-            "holderId": 4122,
-            "name": "Marco Filipe Pessoa de Almeida"
-          }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 125808.8
-      },
-      {
-        "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
-          },
-          {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
+            "holderId": 4362,
+            "name": "Francisco Ravara Cary"
           },
           {
             "holderId": 4369,
             "name": "Maria del Carmen Gil Marín"
           },
           {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
           },
           {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
+            "holderId": 7060,
+            "name": "Martinho Manuel Casaca Azinheira"
           },
           {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
+            "holderId": 8224,
+            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
+          },
+          {
+            "holderId": 9141,
+            "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 92681.11
+        ]
       },
       {
-        "nif": "500844321",
-        "name": "BANCO SANTANDER TOTTA, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "500987076",
+        "holders": [
           {
-            "holderId": 4140,
-            "name": "Bruno Alexandre Ornelas de Freitas"
-          },
-          {
-            "holderId": 9495,
-            "name": "Paulo Jorge Araújo do Vale"
-          },
-          {
-            "holderId": 9639,
-            "name": "Ricardo José Fernandes de Andrade"
-          },
-          {
-            "holderId": 9983,
-            "name": "Nuno Miguel Branco Guerreiro"
-          },
-          {
-            "holderId": 11105,
-            "name": "Amândio José Couteiro da Silva"
-          },
-          {
-            "holderId": 11462,
-            "name": "Gregória Fátima de Sousa Pereira Pita"
+            "holderId": 1604,
+            "name": "Cláudio André Serrano Horta Salema"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 76523.59
+        ]
       },
       {
         "nif": "501214534",
-        "name": "BPI",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5206,
             "name": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
@@ -355,15 +351,50 @@
             "holderId": 12334,
             "name": "Francisco Maria Rosa Fialho Camacho"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 66213.97
+        ]
+      },
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "502883308",
+        "holders": [
+          {
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 2509,
+            "name": "João Manuel Ventura Grilo de Melo Lobo"
+          },
+          {
+            "holderId": 2554,
+            "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
+          },
+          {
+            "holderId": 4122,
+            "name": "Marco Filipe Pessoa de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
       },
       {
         "nif": "504193279",
-        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5120,
             "name": "Alexandre Damasceno da Silva Poço"
@@ -372,35 +403,45 @@
             "holderId": 11630,
             "name": "Joana Cristina Veiga Carvalho Barbosa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19440
+        ]
       },
       {
-        "nif": "502877472",
-        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18084.52
+        ]
       },
       {
-        "nif": "500987076",
-        "name": "STAP, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "513204016",
+        "holders": [
           {
-            "holderId": 1604,
-            "name": "Cláudio André Serrano Horta Salema"
+            "holderId": 5362,
+            "name": "Marco Paulo Salvado Neves"
+          },
+          {
+            "holderId": 8224,
+            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
+          },
+          {
+            "holderId": 9617,
+            "name": "Gina Maria Estrela Domingues"
+          },
+          {
+            "holderId": 10852,
+            "name": "Marco António Domingos Batista"
+          },
+          {
+            "holderId": 11052,
+            "name": "Joaquim António Pinto Neves Cardoso"
+          },
+          {
+            "holderId": 11837,
+            "name": "Jorge Celestino Martins de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2495.4
+        ]
       }
     ]
   }

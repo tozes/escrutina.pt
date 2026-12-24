@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10531,
   "name": "João Luís Fernandes Scarpa Simões",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10531/declaracoes",
@@ -35,87 +35,99 @@
       "tier": "C",
       "exposure": {
         "contractCount": 80,
-        "totalValueEUR": 3511694.56,
-        "ajusteDiretoCount": 39,
-        "ajusteDiretoValueEUR": 770521.32,
-        "distinctBuyers": 40,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 22,
-        "duringLinkValueEUR": 2188470.9,
         "byYear": [
           [
             2012,
-            4,
-            21509.31
+            4
           ],
           [
             2013,
-            3,
-            28589.1
+            3
           ],
           [
             2014,
-            2,
-            35219.52
+            2
           ],
           [
             2015,
-            3,
-            47659.23
+            3
           ],
           [
             2016,
-            5,
-            160859.75
+            5
           ],
           [
             2017,
-            2,
-            60984.19
+            2
           ],
           [
             2018,
-            1,
-            6056.49
+            1
           ],
           [
             2019,
-            8,
-            303996.14
+            8
           ],
           [
             2020,
-            3,
-            7656.1
+            3
           ],
           [
             2021,
-            1,
-            7423.05
+            1
           ],
           [
             2023,
-            1,
-            12574.8
+            1
           ],
           [
             2024,
-            14,
-            409554.82
+            14
           ],
           [
             2025,
-            16,
-            292545.71
+            16
           ],
           [
             2026,
-            17,
-            2117066.35
+            17
           ]
         ]
       }
+    },
+    {
+      "nif": "517066033",
+      "displayName": "Infraventus Business Applications, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11816,
+          "ongoing": false,
+          "declaredRole": "Power Platform Developer",
+          "declaredStartDate": "2023-09-01T07:59:00Z",
+          "declaredEndDate": "2024-10-01T07:59:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "519041160",
+      "displayName": "NESTUP, LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 11816,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "510854230",
@@ -150,45 +162,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "517066033",
-      "displayName": "Infraventus Business Applications, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11816,
-          "ongoing": false,
-          "declaredRole": "Power Platform Developer",
-          "declaredStartDate": "2023-09-01T07:59:00Z",
-          "declaredEndDate": "2024-10-01T07:59:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "519041160",
-      "displayName": "NESTUP, LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 11816,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 5000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 3511694.56
+    "companiesWithContracts": 1
   }
 }

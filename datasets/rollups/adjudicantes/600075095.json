@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600075095",
   "name": "Agrupamento de Escolas D.Dinis,Santo Tirso",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 1415545.14
       },
@@ -54,12 +48,6 @@
         "nif": "501957855",
         "name": "Frijobel Indústria e Comércio Alimentar, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9320,
-            "name": "Paulo Alexandre dos Santos Matias"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 38035.45
       },
@@ -67,14 +55,37 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
           {
             "holderId": 9839,
             "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9000
+        ]
+      },
+      {
+        "nif": "501957855",
+        "holders": [
+          {
+            "holderId": 9320,
+            "name": "Paulo Alexandre dos Santos Matias"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

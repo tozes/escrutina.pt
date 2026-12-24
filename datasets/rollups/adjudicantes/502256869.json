@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502256869",
   "name": "APSS - Administração dos Portos de Setúbal e Sesimbra, SA",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 15988000
       },
@@ -89,12 +83,6 @@
         "nif": "502496878",
         "name": "CONSTRUÇÕES PRAGOSA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9694,
-            "name": "Paulo César da Costa Lourenço"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 4089742.2
       },
@@ -102,12 +90,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 151119.88
       },
@@ -115,12 +97,6 @@
         "nif": "505128985",
         "name": "NOESIS PORTUGAL - CONSULTADORIA EM SISTEMAS INFORMÁTICOS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8921,
-            "name": "Miguel Filipe Nunes da Silva"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 130920
       },
@@ -128,12 +104,6 @@
         "nif": "503882887",
         "name": "Inetum Holding Business Solutions Portugal, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11407,
-            "name": "Rui Vítor Pires Bragança"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 118967
       },
@@ -141,12 +111,6 @@
         "nif": "504874128",
         "name": "Sendys-Tecnologias de informação Lda",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 10191,
-            "name": "Fernando Manuel Farinha Amaral"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 56998.4
       },
@@ -154,12 +118,6 @@
         "nif": "501313672",
         "name": "ISPA, Crl.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5674,
-            "name": "Pedro Tiago Dantas Machado da Cunha"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 35068.75
       },
@@ -167,12 +125,6 @@
         "nif": "510911382",
         "name": "Sofia Galvão, Luís Moitinho de Almeida e Associados, Sociedade de Advogados, R.L",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 6909,
-            "name": "Sofia de Sequeira Galvão"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19900
       },
@@ -180,14 +132,91 @@
         "nif": "500512884",
         "name": "Egeo Tecnologia e Ambiente, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 5880
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500512884",
+        "holders": [
           {
             "holderId": 11014,
             "name": "Vasco Miguel Cordeiro Lopes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5880
+        ]
+      },
+      {
+        "nif": "501313672",
+        "holders": [
+          {
+            "holderId": 5674,
+            "name": "Pedro Tiago Dantas Machado da Cunha"
+          }
+        ]
+      },
+      {
+        "nif": "502496878",
+        "holders": [
+          {
+            "holderId": 9694,
+            "name": "Paulo César da Costa Lourenço"
+          }
+        ]
+      },
+      {
+        "nif": "503882887",
+        "holders": [
+          {
+            "holderId": 11407,
+            "name": "Rui Vítor Pires Bragança"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504874128",
+        "holders": [
+          {
+            "holderId": 10191,
+            "name": "Fernando Manuel Farinha Amaral"
+          }
+        ]
+      },
+      {
+        "nif": "505128985",
+        "holders": [
+          {
+            "holderId": 8921,
+            "name": "Miguel Filipe Nunes da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "510911382",
+        "holders": [
+          {
+            "holderId": 6909,
+            "name": "Sofia de Sequeira Galvão"
+          }
+        ]
       }
     ]
   }

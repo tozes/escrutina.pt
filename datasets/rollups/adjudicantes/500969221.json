@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500969221",
   "name": "Associação Portuguesa dos Comerciantes de Materiais de Construção",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "508449367",
         "name": "Rui Pena & Associados - Gabinete de Consultoria, Estudos e Formação, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10355,
-            "name": "Maria Gabriela Escobar Rodrigues Marques"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 262394.37
       },
@@ -44,7 +38,21 @@
         "nif": "501679260",
         "name": "Fundação Minerva - Cultura - Ensino e Investigação Cientifíca",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 31250
+      },
+      {
+        "nif": "509037321",
+        "name": "Cluster Habitat - Plataforma para a Constr. Sustent",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 16589
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501679260",
+        "holders": [
           {
             "holderId": 4151,
             "name": "Francisco José Pereira de Assis Miranda"
@@ -101,22 +109,25 @@
             "holderId": 12492,
             "name": "Flora Maria de Moura Teixeira da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 31250
+        ]
+      },
+      {
+        "nif": "508449367",
+        "holders": [
+          {
+            "holderId": 10355,
+            "name": "Maria Gabriela Escobar Rodrigues Marques"
+          }
+        ]
       },
       {
         "nif": "509037321",
-        "name": "Cluster Habitat - Plataforma para a Constr. Sustent",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6933,
             "name": "Jorge Eduardo Ferreira Sampaio "
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16589
+        ]
       }
     ]
   }

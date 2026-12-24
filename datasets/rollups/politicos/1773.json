@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1773,
   "name": "Pedro Alexandre Antunes Faustino Pimpão dos Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1773/declaracoes",
@@ -35,93 +35,44 @@
       "tier": "C",
       "exposure": {
         "contractCount": 31,
-        "totalValueEUR": 5771271.27,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 151054.95,
-        "distinctBuyers": 6,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 24,
-        "duringLinkValueEUR": 4796949.1,
         "byYear": [
           [
             2015,
-            1,
-            63504
+            1
           ],
           [
             2018,
-            1,
-            71095.5
+            1
           ],
           [
             2020,
-            2,
-            85499.5
+            2
           ],
           [
             2021,
-            3,
-            754223.17
+            3
           ],
           [
             2022,
-            5,
-            1121887.8
+            5
           ],
           [
             2023,
-            8,
-            1395187.9
+            8
           ],
           [
             2024,
-            2,
-            162825
+            2
           ],
           [
             2025,
-            5,
-            1095193.75
+            5
           ],
           [
             2026,
-            4,
-            1021854.65
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "504609696",
-      "displayName": "Pombalprof",
-      "canonicalName": "Pombal Prof - Sociedade de Educação e Ensino Profissional, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9936,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2021-11-12T16:37:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 32075,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 32075,
-        "distinctBuyers": 1,
-        "firstYear": 2017,
-        "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2017,
-            1,
-            32075
+            4
           ]
         ]
       }
@@ -143,24 +94,43 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 18991.78,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6159.17,
-        "distinctBuyers": 2,
         "firstYear": 2018,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            1,
-            6159.17
+            1
           ],
           [
             2025,
-            2,
-            12832.61
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "504609696",
+      "displayName": "Pombalprof",
+      "canonicalName": "Pombal Prof - Sociedade de Educação e Ensino Profissional, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9936,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-11-12T16:37:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2017,
+        "lastYear": 2017,
+        "byYear": [
+          [
+            2017,
+            1
           ]
         ]
       }
@@ -182,17 +152,16 @@
       "exposure": null
     },
     {
-      "nif": "503497720",
-      "displayName": "Terras Sico",
-      "canonicalName": "Terras de Sicó - Associação de Desenvolvimento",
+      "nif": "516758322",
+      "displayName": "Autarcas Social Democratas",
       "links": [
         {
           "kind": "activity",
           "declarationId": 9936,
           "ongoing": false,
           "declaredRole": "Presidente",
-          "declaredStartDate": "2022-05-15T15:35:00Z",
-          "declaredEndDate": "2024-05-12T15:35:00Z",
+          "declaredStartDate": "2024-09-05T15:32:00Z",
+          "declaredEndDate": "2025-12-07T16:40:00Z",
           "declarationYear": 2025
         }
       ],
@@ -217,16 +186,17 @@
       "exposure": null
     },
     {
-      "nif": "516758322",
-      "displayName": "Autarcas Social Democratas",
+      "nif": "503497720",
+      "displayName": "Terras Sico",
+      "canonicalName": "Terras de Sicó - Associação de Desenvolvimento",
       "links": [
         {
           "kind": "activity",
           "declarationId": 9936,
           "ongoing": false,
           "declaredRole": "Presidente",
-          "declaredStartDate": "2024-09-05T15:32:00Z",
-          "declaredEndDate": "2025-12-07T16:40:00Z",
+          "declaredStartDate": "2022-05-15T15:35:00Z",
+          "declaredEndDate": "2024-05-12T15:35:00Z",
           "declarationYear": 2025
         }
       ],
@@ -234,10 +204,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 7,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 5822338.05
+    "companiesWithContracts": 3
   }
 }

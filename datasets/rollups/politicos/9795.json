@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9795,
   "name": "Ricardo Alexandre da Silva Pinteus",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9795/declaracoes",
@@ -19,6 +19,22 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "508038430",
+      "displayName": "AMPV",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10975,
+          "ongoing": true,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2025-12-03T11:09:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "502266694",
       "displayName": "Comunidade Intermunicipal Oeste",
       "canonicalName": "Comunidade Intermunicipal do Oeste",
@@ -34,28 +50,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "508038430",
-      "displayName": "AMPV",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10975,
-          "ongoing": true,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2025-12-03T11:09:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

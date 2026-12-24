@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509536786",
   "name": "Fundação AEP",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504052241",
         "name": "CH BUSINESS CONSULTING",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5802,
-            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 191399.88
       },
@@ -44,14 +38,28 @@
         "nif": "600023265",
         "name": "Universidade Politécnica da Guarda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 73900
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504052241",
+        "holders": [
+          {
+            "holderId": 5802,
+            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
+          }
+        ]
+      },
+      {
+        "nif": "600023265",
+        "holders": [
           {
             "holderId": 11356,
             "name": "Carlos Eduardo dos Santos Fonseca"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 73900
+        ]
       }
     ]
   }

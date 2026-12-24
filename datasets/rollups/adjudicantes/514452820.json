@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "514452820",
   "name": "Fundação FEFAL-Fundação Estudos e Form. Aut. Locais",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19999
       },
@@ -39,12 +33,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 6420
       },
@@ -52,7 +40,23 @@
         "nif": "501394192",
         "name": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 6000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501394192",
+        "holders": [
           {
             "holderId": 970,
             "name": "Luísa Maria Neves Salgueiro"
@@ -97,9 +101,16 @@
             "holderId": 9198,
             "name": "Orlando Gaspar Rodrigues"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6000
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

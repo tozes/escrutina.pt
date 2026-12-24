@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3980,
   "name": "João Manuel Cidra de Oliveira Duarte",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3980/declaracoes",
@@ -35,38 +35,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 20396.23,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 20396.23,
         "byYear": [
           [
             2026,
-            1,
-            20396.23
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "197540740",
-      "displayName": "PROFISSISONAL LIBERAL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12946,
-          "ongoing": true,
-          "declaredRole": "ENGENHEIRO TÉCNICO CIVIL",
-          "declaredStartDate": "2002-07-16T11:22:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "515849774",
@@ -83,12 +60,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "197540740",
+      "displayName": "PROFISSISONAL LIBERAL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12946,
+          "ongoing": true,
+          "declaredRole": "ENGENHEIRO TÉCNICO CIVIL",
+          "declaredStartDate": "2002-07-16T11:22:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 20396.23
+    "companiesWithContracts": 1
   }
 }

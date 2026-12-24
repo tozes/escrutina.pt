@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5130,
   "name": "Luís Miguel da Graça Nunes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5130/declaracoes",
@@ -51,64 +51,6 @@
     "committeeCount": 12
   },
   "companies": [
-    {
-      "nif": "000000000",
-      "displayName": "ASSEMBLEIA MUNICIPAL DE FARO",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2763,
-          "ongoing": false,
-          "declaredRole": "PRESIDENTE",
-          "declaredStartDate": "2017-10-03T16:16:00Z",
-          "declaredEndDate": "2021-10-19T16:16:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 531,
-          "ongoing": false,
-          "declaredRole": "PRESIDENTE",
-          "declaredStartDate": "2017-10-03T16:16:00Z",
-          "declaredEndDate": "2021-10-19T16:16:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "501312188",
-      "displayName": "FEDERAÇÃO REGIONAL DO PARTIDO SOCIALITS",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6571,
-          "ongoing": true,
-          "declaredRole": "PRESIDENTE",
-          "declaredStartDate": "2018-03-14T17:18:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2763,
-          "ongoing": true,
-          "declaredRole": "PRESIDENTE",
-          "declaredStartDate": "2018-03-14T17:18:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 531,
-          "ongoing": true,
-          "declaredRole": "PRESIDENTE",
-          "declaredStartDate": "2018-03-14T17:18:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "600054128",
       "displayName": "ASSEMBLEIA DA REPUBLICA",
@@ -186,12 +128,68 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "000000000",
+      "displayName": "ASSEMBLEIA MUNICIPAL DE FARO",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2763,
+          "ongoing": false,
+          "declaredRole": "PRESIDENTE",
+          "declaredStartDate": "2017-10-03T16:16:00Z",
+          "declaredEndDate": "2021-10-19T16:16:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 531,
+          "ongoing": false,
+          "declaredRole": "PRESIDENTE",
+          "declaredStartDate": "2017-10-03T16:16:00Z",
+          "declaredEndDate": "2021-10-19T16:16:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "501312188",
+      "displayName": "FEDERAÇÃO REGIONAL DO PARTIDO SOCIALITS",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6571,
+          "ongoing": true,
+          "declaredRole": "PRESIDENTE",
+          "declaredStartDate": "2018-03-14T17:18:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2763,
+          "ongoing": true,
+          "declaredRole": "PRESIDENTE",
+          "declaredStartDate": "2018-03-14T17:18:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 531,
+          "ongoing": true,
+          "declaredRole": "PRESIDENTE",
+          "declaredStartDate": "2018-03-14T17:18:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

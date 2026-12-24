@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8058,
   "name": "Idalina Maria Moreira Durães",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8058/declaracoes",
@@ -60,6 +60,39 @@
     "committeeCount": 2
   },
   "companies": [
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14855,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2025-06-03T09:31:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14854,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2025-06-03T09:20:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14778,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2025-06-03T09:35:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "179029207",
       "displayName": "Conta Própria",
@@ -125,51 +158,15 @@
           "declarationId": 14854,
           "ongoing": true,
           "declaredSharePercent": 0.75,
-          "declaredSocialValueEUR": 175000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14855,
-          "ongoing": true,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2025-06-03T09:31:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14854,
-          "ongoing": true,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2025-06-03T09:20:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14778,
-          "ongoing": true,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2025-06-03T09:35:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11431,
   "name": "Manuel de Oliveira Leite",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11431/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "500754462",
-      "displayName": "Leite R & Filhos Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11545,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "1998-03-19T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "503035793",
       "displayName": "Imobiliária Leite & Reis, Lda",
       "links": [
@@ -44,6 +28,22 @@
           "ongoing": true,
           "declaredRole": "Gerente",
           "declaredStartDate": "1993-07-11T22:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "500754462",
+      "displayName": "Leite R & Filhos Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11545,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "1998-03-19T00:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -68,10 +68,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

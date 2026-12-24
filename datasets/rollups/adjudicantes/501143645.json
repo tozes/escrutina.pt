@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501143645",
   "name": "Circulo de Arte e Recreio",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "501536515",
         "name": "Cineclube de Guimarães",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8079,
-            "name": "Paulo Rui Lopes Pereira da Silva"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 40640
       },
@@ -44,14 +38,28 @@
         "nif": "503149241",
         "name": "Associação para o Desenvolvimento das Comunidades Locais",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 39990
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501536515",
+        "holders": [
+          {
+            "holderId": 8079,
+            "name": "Paulo Rui Lopes Pereira da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "503149241",
+        "holders": [
           {
             "holderId": 8354,
             "name": "Susana Gabriela Meireles Campos Nunes"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 39990
+        ]
       }
     ]
   }

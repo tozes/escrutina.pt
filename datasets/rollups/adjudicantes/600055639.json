@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600055639",
   "name": "Centro de Gestão da Rede Informática do Governo - CEGER",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "502586745",
         "name": "MSFT, Software para Microcomputadores, Lda.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5646,
-            "name": "Pedro Miguel de Azeredo Duarte"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 256950
       },
@@ -89,12 +83,6 @@
         "nif": "503935107",
         "name": "LUSA - Agência de Notícias de Portugal S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 220221.67
       },
@@ -102,7 +90,82 @@
         "nif": "501507930",
         "name": "Instituto Superior Técnico",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 109902.44
+      },
+      {
+        "nif": "505065630",
+        "name": "IP Telecom - Serviços de Telecomunicações, SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 89880
+      },
+      {
+        "nif": "505128985",
+        "name": "NOESIS PORTUGAL - CONSULTADORIA EM SISTEMAS INFORMÁTICOS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 68374.8
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 55371.13
+      },
+      {
+        "nif": "500912645",
+        "name": "Ernst & Young, S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 39900
+      },
+      {
+        "nif": "505002892",
+        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 33270
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 19349.06
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
+          {
+            "holderId": 8784,
+            "name": "Mariana Campos Carvalho Coelho"
+          },
+          {
+            "holderId": 9270,
+            "name": "Bruno Manuel Curto Marques"
+          },
+          {
+            "holderId": 12184,
+            "name": "Carla Cristina Martins de Sá Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "501507930",
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -147,15 +210,47 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 109902.44
+        ]
+      },
+      {
+        "nif": "502586745",
+        "holders": [
+          {
+            "holderId": 5646,
+            "name": "Pedro Miguel de Azeredo Duarte"
+          }
+        ]
+      },
+      {
+        "nif": "503935107",
+        "holders": [
+          {
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505002892",
+        "holders": [
+          {
+            "holderId": 5684,
+            "name": "Alberto Manuel Rodrigues da Silva"
+          }
+        ]
       },
       {
         "nif": "505065630",
-        "name": "IP Telecom - Serviços de Telecomunicações, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2182,
             "name": "Gina Maria dos Santos Pimentel"
@@ -164,82 +259,16 @@
             "holderId": 12290,
             "name": "Rui Miguel Alves de Oliveira Coutinho"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 89880
+        ]
       },
       {
         "nif": "505128985",
-        "name": "NOESIS PORTUGAL - CONSULTADORIA EM SISTEMAS INFORMÁTICOS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8921,
             "name": "Miguel Filipe Nunes da Silva"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 68374.8
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 55371.13
-      },
-      {
-        "nif": "500912645",
-        "name": "Ernst & Young, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8784,
-            "name": "Mariana Campos Carvalho Coelho"
-          },
-          {
-            "holderId": 9270,
-            "name": "Bruno Manuel Curto Marques"
-          },
-          {
-            "holderId": 12184,
-            "name": "Carla Cristina Martins de Sá Pereira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 39900
-      },
-      {
-        "nif": "505002892",
-        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5684,
-            "name": "Alberto Manuel Rodrigues da Silva"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 33270
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 19349.06
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5114,
   "name": "Agostinho Gonçalves Alves da Santa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5114/declaracoes",
@@ -60,49 +60,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 9268.29,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 9268.29,
-        "distinctBuyers": 1,
         "firstYear": 2016,
         "lastYear": 2016,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 9268.29,
         "byYear": [
           [
             2016,
-            1,
-            9268.29
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "506829260",
-      "displayName": "Câmara Municipal do Peso da Régua",
-      "canonicalName": "Município de Peso da Régua",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 1125,
-          "ongoing": false,
-          "declaredRole": "Vereador",
-          "declaredStartDate": "2017-10-26T14:36:00Z",
-          "declaredEndDate": "2021-10-18T14:37:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "support",
-          "declarationId": 1125,
-          "ongoing": false,
-          "declaredRole": "Material",
-          "declaredStartDate": "2017-10-26T15:15:00Z",
-          "declaredEndDate": "2021-10-18T15:16:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -132,6 +98,33 @@
       "exposure": null
     },
     {
+      "nif": "506829260",
+      "displayName": "Câmara Municipal do Peso da Régua",
+      "canonicalName": "Município de Peso da Régua",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 1125,
+          "ongoing": false,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2017-10-26T14:36:00Z",
+          "declaredEndDate": "2021-10-18T14:37:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "support",
+          "declarationId": 1125,
+          "ongoing": false,
+          "declaredRole": "Material",
+          "declaredStartDate": "2017-10-26T15:15:00Z",
+          "declaredEndDate": "2021-10-18T15:16:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "600084787",
       "displayName": "Inspeção-Geral da Educação e Ciência",
       "canonicalName": "INSPEÇÃO-GERAL DA EDUCAÇÃO E CIÊNCIA",
@@ -149,10 +142,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 9268.29
+    "companiesWithContracts": 1
   }
 }

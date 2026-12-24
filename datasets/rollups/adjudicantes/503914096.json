@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503914096",
   "name": "Resitejo - Assoc.Gestão Tratamento Lixos Médio Tejo",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "506554791",
         "name": "ECODEAL - Gestão Integral de Resíduos Industriais, S.A",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2549,
-            "name": "Paulo Jorge Mira Lucas Cegonho Queimado"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 72500
       },
@@ -54,12 +48,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 23100
       },
@@ -67,12 +55,6 @@
         "nif": "500512884",
         "name": "Egeo Tecnologia e Ambiente, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11014,
-            "name": "Vasco Miguel Cordeiro Lopes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19250
       },
@@ -80,12 +62,6 @@
         "nif": "506159540",
         "name": "Viver Santarém - Desporto e Lazer, EM, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12278,
-            "name": "Carlos Augusto Pinhão Coutinho"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 12000
       },
@@ -93,14 +69,55 @@
         "nif": "500117152",
         "name": "Florencio Augusto Chagas S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9110
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500117152",
+        "holders": [
           {
             "holderId": 8954,
             "name": "Francisco José Teodoro Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9110
+        ]
+      },
+      {
+        "nif": "500512884",
+        "holders": [
+          {
+            "holderId": 11014,
+            "name": "Vasco Miguel Cordeiro Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506159540",
+        "holders": [
+          {
+            "holderId": 12278,
+            "name": "Carlos Augusto Pinhão Coutinho"
+          }
+        ]
+      },
+      {
+        "nif": "506554791",
+        "holders": [
+          {
+            "holderId": 2549,
+            "name": "Paulo Jorge Mira Lucas Cegonho Queimado"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087514",
   "name": "Direção Regional do Ordenamento do Território e dos Recursos Hidricos",
   "lifetime": {
@@ -31,16 +31,6 @@
         "nif": "504475606",
         "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 111,
-            "name": "Maria Madalena Pereira da Silva Castro"
-          },
-          {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 624306
       },
@@ -48,12 +38,6 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 323801
       },
@@ -61,7 +45,21 @@
         "nif": "502011378",
         "name": "Universidade do Minho",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 38071.49
+      },
+      {
+        "nif": "512013632",
+        "name": "Nova Gráfica - Artes Gráficas",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 18800
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502011378",
+        "holders": [
           {
             "holderId": 4431,
             "name": "Luís Miguel dos Santos Ferreira"
@@ -142,22 +140,38 @@
             "holderId": 12394,
             "name": "Alberto de Sousa Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 38071.49
+        ]
+      },
+      {
+        "nif": "504475606",
+        "holders": [
+          {
+            "holderId": 111,
+            "name": "Maria Madalena Pereira da Silva Castro"
+          },
+          {
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
+          }
+        ]
       },
       {
         "nif": "512013632",
-        "name": "Nova Gráfica - Artes Gráficas",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2226,
             "name": "Pedro Miguel da Silva Melo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18800
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
       }
     ]
   }

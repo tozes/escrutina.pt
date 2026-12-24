@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1044,
   "name": "Elisabete de Oliveira Raposo Silva Melo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1044/declaracoes",
@@ -28,6 +28,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "512027811",
+      "displayName": "Freguesia de Relva",
+      "canonicalName": "Freguesia de Relva",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12835,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2025-11-03T17:10:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "512012814",
       "displayName": "Município de Ponta Delgada",
       "canonicalName": "Município de Ponta Delgada",
@@ -51,29 +68,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "512027811",
-      "displayName": "Freguesia de Relva",
-      "canonicalName": "Freguesia de Relva",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12835,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2025-11-03T17:10:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

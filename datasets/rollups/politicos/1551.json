@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1551,
   "name": "Mário Brito de Sá",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1551/declaracoes",
@@ -35,24 +35,16 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 26859,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 26859,
-        "distinctBuyers": 2,
         "firstYear": 2019,
         "lastYear": 2022,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 26859,
         "byYear": [
           [
             2019,
-            1,
-            7317
+            1
           ],
           [
             2022,
-            1,
-            19542
+            1
           ]
         ]
       }
@@ -74,22 +66,31 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 278.19,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 278.19,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            1,
-            278.19
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "901659479",
+      "displayName": "Baldios de Amonde",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9293,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia de Compartes",
+          "declaredStartDate": "2019-06-16T12:36:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "500999686",
@@ -107,28 +108,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "901659479",
-      "displayName": "Baldios de Amonde",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9293,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia de Compartes",
-          "declaredStartDate": "2019-06-16T12:36:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 27137.19
+    "companiesWithContracts": 2
   }
 }

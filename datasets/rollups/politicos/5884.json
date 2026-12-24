@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5884,
   "name": "Gonçalo Oliveira Lage",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5884/declaracoes",
@@ -96,24 +96,16 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 573739,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 67665,
-        "distinctBuyers": 4,
         "firstYear": 2020,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 97665,
         "byYear": [
           [
             2020,
-            3,
-            543739
+            3
           ],
           [
             2025,
-            1,
-            30000
+            1
           ]
         ]
       }
@@ -136,29 +128,20 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 108811,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 108811,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 89938,
         "byYear": [
           [
             2013,
-            1,
-            72538
+            1
           ],
           [
             2022,
-            1,
-            17400
+            1
           ],
           [
             2026,
-            1,
-            18873
+            1
           ]
         ]
       }
@@ -198,48 +181,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 8130.08,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 8130.08,
-        "distinctBuyers": 1,
         "firstYear": 2015,
         "lastYear": 2015,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 8130.08,
         "byYear": [
           [
             2015,
-            1,
-            8130.08
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "500032297",
-      "displayName": "Associação Futebol de Lisboa",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2900,
-          "ongoing": false,
-          "declaredRole": "Membro Conselho Fiscal",
-          "declaredStartDate": "2018-02-01T17:56:00Z",
-          "declaredEndDate": "2025-02-03T17:56:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 614,
-          "ongoing": false,
-          "declaredRole": "Membro Conselho Fiscal",
-          "declaredStartDate": "2018-02-01T17:56:00Z",
-          "declaredEndDate": "2025-02-03T17:56:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "501187391",
@@ -275,12 +225,36 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "500032297",
+      "displayName": "Associação Futebol de Lisboa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2900,
+          "ongoing": false,
+          "declaredRole": "Membro Conselho Fiscal",
+          "declaredStartDate": "2018-02-01T17:56:00Z",
+          "declaredEndDate": "2025-02-03T17:56:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 614,
+          "ongoing": false,
+          "declaredRole": "Membro Conselho Fiscal",
+          "declaredStartDate": "2018-02-01T17:56:00Z",
+          "declaredEndDate": "2025-02-03T17:56:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 690680.08
+    "companiesWithContracts": 3
   }
 }

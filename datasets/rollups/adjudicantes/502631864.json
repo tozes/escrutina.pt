@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502631864",
   "name": "Instituto Educativo de Souselas, Lda.",
   "lifetime": {
@@ -36,14 +36,19 @@
         "nif": "501957855",
         "name": "Frijobel Indústria e Comércio Alimentar, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 82432.54
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501957855",
+        "holders": [
           {
             "holderId": 9320,
             "name": "Paulo Alexandre dos Santos Matias"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 82432.54
+        ]
       }
     ]
   }

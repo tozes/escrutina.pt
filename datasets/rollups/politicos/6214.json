@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6214,
   "name": "Pedro Duarte Silva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6214/declaracoes",
@@ -54,69 +54,27 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 86919.15,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 63827.25,
-        "distinctBuyers": 3,
         "firstYear": 2021,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 24637.25,
         "byYear": [
           [
             2021,
-            1,
-            39190
+            1
           ],
           [
             2023,
-            1,
-            24637.25
+            1
           ],
           [
             2025,
-            1,
-            11200
+            1
           ],
           [
             2026,
-            1,
-            11891.9
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "501947299",
-      "displayName": "Conselho Português do Movimento Europeu",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6868,
-          "ongoing": true,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2015-03-09T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6867,
-          "ongoing": true,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2015-03-09T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 867,
-          "ongoing": true,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2015-03-09T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "503793248",
@@ -150,12 +108,42 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "501947299",
+      "displayName": "Conselho Português do Movimento Europeu",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6868,
+          "ongoing": true,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2015-03-09T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6867,
+          "ongoing": true,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2015-03-09T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 867,
+          "ongoing": true,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2015-03-09T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 86919.15
+    "companiesWithContracts": 1
   }
 }

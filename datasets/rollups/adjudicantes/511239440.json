@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511239440",
   "name": "Município de Machico",
   "lifetime": {
@@ -61,20 +61,6 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 594648.95
       },
@@ -82,12 +68,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 215980
       },
@@ -95,12 +75,6 @@
         "nif": "511000235",
         "name": "Diário de Noticias",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5862,
-            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 113700
       },
@@ -108,7 +82,51 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 94618.11
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 8,
+        "totalValueEUR": 93672.15
+      },
+      {
+        "nif": "511282656",
+        "name": "5 CORES - SOLUÇÕES GLOBAIS LDA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 26800
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 9500
+      },
+      {
+        "nif": "511275226",
+        "name": "ASSOCIAÇÃO DOS AMIGOS DA ARTE",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -141,41 +159,28 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 94618.11
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "501689168",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 93672.15
-      },
-      {
-        "nif": "511282656",
-        "name": "5 CORES - SOLUÇÕES GLOBAIS LDA",
-        "tier": "B",
-        "politicians": [
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
           {
-            "holderId": 6635,
-            "name": "Bruno Miguel Velosa de Freitas Pimenta Macedo"
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 26800
+        ]
       },
       {
         "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 111,
             "name": "Maria Madalena Pereira da Silva Castro"
@@ -184,22 +189,43 @@
             "holderId": 498,
             "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9500
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "511000235",
+        "holders": [
+          {
+            "holderId": 5862,
+            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
+          }
+        ]
       },
       {
         "nif": "511275226",
-        "name": "ASSOCIAÇÃO DOS AMIGOS DA ARTE",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2600,
             "name": "Rui André Catarino Fernandes Rodrigues Gonçalves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8000
+        ]
+      },
+      {
+        "nif": "511282656",
+        "holders": [
+          {
+            "holderId": 6635,
+            "name": "Bruno Miguel Velosa de Freitas Pimenta Macedo"
+          }
+        ]
       }
     ]
   }

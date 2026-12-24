@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600083756",
   "name": "Secretaria Regional da Saúde e Segurança Social",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 14418966.9
       },
@@ -44,7 +38,28 @@
         "nif": "500134960",
         "name": "SANOFI- PRODUTOS FARMACÊUTICOS,LDA.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 255819.7
+      },
+      {
+        "nif": "500139962",
+        "name": "GLAXOSMITHKLINE-PROD. FARMACÊUTICOS, LDA.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 122460.05
+      },
+      {
+        "nif": "500191360",
+        "name": "MERCK SHARP DOHME",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 98689.57
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500134960",
+        "holders": [
           {
             "holderId": 8099,
             "name": "Francisco Nuno Rocha Gonçalves"
@@ -53,35 +68,34 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 255819.7
+        ]
       },
       {
         "nif": "500139962",
-        "name": "GLAXOSMITHKLINE-PROD. FARMACÊUTICOS, LDA.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5047,
             "name": "Luís Andrés Amorim Alves"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 122460.05
+        ]
       },
       {
         "nif": "500191360",
-        "name": "MERCK SHARP DOHME",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5047,
             "name": "Luís Andrés Amorim Alves"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 98689.57
+        ]
+      },
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
       }
     ]
   }

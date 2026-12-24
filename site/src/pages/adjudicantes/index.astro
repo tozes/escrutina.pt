@@ -4,7 +4,7 @@ import AdjudicantesTable from "../../components/AdjudicantesTable.astro";
 import { getSearchIndex } from "../../lib/data";
 
 const PAGE_SIZE = 100;
-const all = (getSearchIndex()?.b ?? [])
+const all = getSearchIndex().b
   .slice()
   .sort((a, b) => (b[2] || 0) - (a[2] || 0) || a[1].localeCompare(b[1], "pt"));
 const rows = all.slice(0, PAGE_SIZE);

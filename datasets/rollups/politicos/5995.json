@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5995,
   "name": "Manuel António Ramos Pereira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5995/declaracoes",
@@ -19,65 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "509519440",
-      "displayName": "BASTO VIDA",
-      "canonicalName": "Basto Vida - Serviços de Ação Social e Cuidados de Saúde, CIPRL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8441,
-          "ongoing": true,
-          "declaredRole": "SECRETARIO DA DIREÇÃO",
-          "declaredStartDate": "2020-02-05T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 13,
-        "totalValueEUR": 870747.64,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 230000,
-        "distinctBuyers": 1,
-        "firstYear": 2013,
-        "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2013,
-            8,
-            648547.64
-          ],
-          [
-            2014,
-            1,
-            169700
-          ],
-          [
-            2015,
-            1,
-            11250
-          ],
-          [
-            2016,
-            1,
-            13750
-          ],
-          [
-            2017,
-            1,
-            13750
-          ],
-          [
-            2018,
-            1,
-            13750
-          ]
-        ]
-      }
-    },
-    {
       "nif": "502032871",
       "displayName": "MUTUA DE BASTO/NORTE",
       "canonicalName": "Associação de Desenvolvimento Rural, Mútua de Seguros e Multi-Serviços - Mútua de Basto/Norte",
@@ -94,74 +35,103 @@
       "tier": "C",
       "exposure": {
         "contractCount": 17,
-        "totalValueEUR": 287991.75,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 97224.75,
-        "distinctBuyers": 3,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 11,
-        "duringLinkValueEUR": 214138.75,
         "byYear": [
           [
             2013,
-            1,
-            12665
+            1
           ],
           [
             2014,
-            1,
-            12665
+            1
           ],
           [
             2015,
-            1,
-            13461
+            1
           ],
           [
             2016,
-            3,
-            35062
+            3
           ],
           [
             2017,
-            2,
-            23371.75
+            2
           ],
           [
             2018,
-            2,
-            18147
+            2
           ],
           [
             2019,
-            2,
-            26260
+            2
           ],
           [
             2020,
-            1,
-            16260
+            1
           ],
           [
             2022,
-            1,
-            18500
+            1
           ],
           [
             2023,
-            1,
-            37200
+            1
           ],
           [
             2024,
-            1,
-            37200
+            1
           ],
           [
             2026,
-            1,
-            37200
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "509519440",
+      "displayName": "BASTO VIDA",
+      "canonicalName": "Basto Vida - Serviços de Ação Social e Cuidados de Saúde, CIPRL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8441,
+          "ongoing": true,
+          "declaredRole": "SECRETARIO DA DIREÇÃO",
+          "declaredStartDate": "2020-02-05T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 13,
+        "firstYear": 2013,
+        "lastYear": 2018,
+        "byYear": [
+          [
+            2013,
+            8
+          ],
+          [
+            2014,
+            1
+          ],
+          [
+            2015,
+            1
+          ],
+          [
+            2016,
+            1
+          ],
+          [
+            2017,
+            1
+          ],
+          [
+            2018,
+            1
           ]
         ]
       }
@@ -201,10 +171,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1158739.39
+    "companiesWithContracts": 2
   }
 }

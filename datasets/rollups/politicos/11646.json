@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11646,
   "name": "Joaquim Maria Amaro Ramalho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11646/declaracoes",
@@ -19,6 +19,21 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "510114563",
+      "displayName": "AMARO RAMALHO UNIPESSOAL LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 12812,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "506873374",
       "displayName": "JUNTA DE FREGUESIA DE SANTO AMARO",
       "canonicalName": "Freguesia de Santo Amaro",
@@ -34,28 +49,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "510114563",
-      "displayName": "AMARO RAMALHO UNIPESSOAL LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 12812,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 100000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087077",
   "name": "Direção Regional das Obras Públicas",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 15,
         "totalValueEUR": 10986501.93
       },
@@ -74,12 +68,6 @@
         "nif": "512022798",
         "name": "José de Simas Moniz & Filhos, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2235,
-            "name": "António José Pacheco Dutra"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 1273809.2
       },
@@ -87,12 +75,6 @@
         "nif": "501884955",
         "name": "NRV - Consultores de Engenharia S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5810,
-            "name": "Luís Manuel Madureira de Almeida"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 627300.02
       },
@@ -100,12 +82,6 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 594762.41
       },
@@ -113,20 +89,6 @@
         "nif": "512047707",
         "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          },
-          {
-            "holderId": 4343,
-            "name": "Francisco Manuel Sousa Botelho"
-          },
-          {
-            "holderId": 6965,
-            "name": "João Carlos Santos Correia"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 527950.55
       },
@@ -134,16 +96,6 @@
         "nif": "503794619",
         "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4361,
-            "name": "Arlindo Manuel Limede de Oliveira"
-          },
-          {
-            "holderId": 12333,
-            "name": "José Maria de Eça de Queiroz Couceiro da Costa"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 219400
       },
@@ -151,12 +103,6 @@
         "nif": "517252627",
         "name": "SFgo, Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 69900
       },
@@ -164,7 +110,21 @@
         "nif": "501214534",
         "name": "BPI",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 35000
+      },
+      {
+        "nif": "512103380",
+        "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501214534",
+        "holders": [
           {
             "holderId": 5206,
             "name": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
@@ -189,22 +149,91 @@
             "holderId": 12334,
             "name": "Francisco Maria Rosa Fialho Camacho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 35000
+        ]
+      },
+      {
+        "nif": "501884955",
+        "holders": [
+          {
+            "holderId": 5810,
+            "name": "Luís Manuel Madureira de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "503794619",
+        "holders": [
+          {
+            "holderId": 4361,
+            "name": "Arlindo Manuel Limede de Oliveira"
+          },
+          {
+            "holderId": 12333,
+            "name": "José Maria de Eça de Queiroz Couceiro da Costa"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "512022798",
+        "holders": [
+          {
+            "holderId": 2235,
+            "name": "António José Pacheco Dutra"
+          }
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
+      },
+      {
+        "nif": "512047707",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          },
+          {
+            "holderId": 4343,
+            "name": "Francisco Manuel Sousa Botelho"
+          },
+          {
+            "holderId": 6965,
+            "name": "João Carlos Santos Correia"
+          }
+        ]
       },
       {
         "nif": "512103380",
-        "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3629,
             "name": "Miguel Ângelo Couto Bernardo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13000
+        ]
+      },
+      {
+        "nif": "517252627",
+        "holders": [
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
       }
     ]
   }

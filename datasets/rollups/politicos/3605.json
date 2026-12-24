@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3605,
   "name": "Francisco José Mateus Albuquerque Guimarães",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3605/declaracoes",
@@ -54,79 +54,32 @@
       "tier": "B",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 237276.88,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 163655.44,
-        "distinctBuyers": 3,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2015,
-            1,
-            45000
+            1
           ],
           [
             2022,
-            1,
-            31597.44
+            1
           ],
           [
             2023,
-            1,
-            32000
+            1
           ],
           [
             2024,
-            1,
-            35632
+            1
           ],
           [
             2025,
-            2,
-            55839.76
+            2
           ],
           [
             2026,
-            1,
-            37207.68
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "503518689",
-      "displayName": "ASSOCIAÇÃO DE MUNICÍPIOS DO DOURO SUPERIOR DE FINS ESPECÍFIC",
-      "canonicalName": "Associação de Municípios do Douro Superior de Fins Específicos",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 3090,
-          "ongoing": false,
-          "declaredRole": "Vogal do Conselho Diretivo",
-          "declaredStartDate": "2017-11-09T00:00:00Z",
-          "declaredEndDate": "2021-10-28T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 19500,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19500,
-        "distinctBuyers": 1,
-        "firstYear": 2021,
-        "lastYear": 2021,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2021,
-            1,
-            19500
+            1
           ]
         ]
       }
@@ -149,19 +102,40 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 8400,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 8400,
-        "distinctBuyers": 1,
         "firstYear": 2015,
         "lastYear": 2015,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 8400,
         "byYear": [
           [
             2015,
-            1,
-            8400
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "503518689",
+      "displayName": "ASSOCIAÇÃO DE MUNICÍPIOS DO DOURO SUPERIOR DE FINS ESPECÍFIC",
+      "canonicalName": "Associação de Municípios do Douro Superior de Fins Específicos",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 3090,
+          "ongoing": false,
+          "declaredRole": "Vogal do Conselho Diretivo",
+          "declaredStartDate": "2017-11-09T00:00:00Z",
+          "declaredEndDate": "2021-10-28T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2021,
+        "lastYear": 2021,
+        "byYear": [
+          [
+            2021,
+            1
           ]
         ]
       }
@@ -201,24 +175,6 @@
       "exposure": null
     },
     {
-      "nif": "504004522",
-      "displayName": "ASSOCIAÇÃO MUNICÍPIOS TERRA FRIA TRANSMONTANA",
-      "canonicalName": "Associação de Municípios da Terra Fria do Nordeste Transmontano",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 3090,
-          "ongoing": false,
-          "declaredRole": "Presidente do Conselho Diretivo",
-          "declaredStartDate": "2017-11-16T00:00:00Z",
-          "declaredEndDate": "2021-10-27T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "507784529",
       "displayName": "ASSOCIAÇÃO MUNICÍPIOS BAIXO SABOR FINS ESPECÍFICOS",
       "canonicalName": "Associação de Municípios do Baixo Sabor",
@@ -234,6 +190,24 @@
         }
       ],
       "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "504004522",
+      "displayName": "ASSOCIAÇÃO MUNICÍPIOS TERRA FRIA TRANSMONTANA",
+      "canonicalName": "Associação de Municípios da Terra Fria do Nordeste Transmontano",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 3090,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho Diretivo",
+          "declaredStartDate": "2017-11-16T00:00:00Z",
+          "declaredEndDate": "2021-10-27T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
       "exposure": null
     },
     {
@@ -261,10 +235,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 7,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 265176.88
+    "companiesWithContracts": 3
   }
 }

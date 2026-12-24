@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501834117",
   "name": "Município de Redondo",
   "lifetime": {
@@ -91,12 +91,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 659407.05
       },
@@ -104,28 +98,6 @@
         "nif": "501525882",
         "name": "Banco Comercial Português S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4592,
-            "name": "Francisco Alves Laranjeira"
-          },
-          {
-            "holderId": 5652,
-            "name": "Pedro Trigo de Morais de Albuquerque Reis"
-          },
-          {
-            "holderId": 5658,
-            "name": "José Maria Gonçalves Pereira Brandão de Brito"
-          },
-          {
-            "holderId": 5818,
-            "name": "Alberto Jorge Torres da Silva Fonseca"
-          },
-          {
-            "holderId": 8672,
-            "name": "Rui Manuel Estrela da Silva"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 449768.62
       },
@@ -133,12 +105,6 @@
         "nif": "502496878",
         "name": "CONSTRUÇÕES PRAGOSA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9694,
-            "name": "Paulo César da Costa Lourenço"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 270898.2
       },
@@ -146,12 +112,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 157707.99
       },
@@ -159,20 +119,6 @@
         "nif": "504236091",
         "name": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2095,
-            "name": "Augusta Manuel Pereira de Jesus Cachoupo"
-          },
-          {
-            "holderId": 4127,
-            "name": "João Maria Aranha Grilo"
-          },
-          {
-            "holderId": 6679,
-            "name": "Isabel Luísa Caldeira Gonçalves Ferreira Cardoso Manso Preto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 137900
       },
@@ -180,12 +126,6 @@
         "nif": "504474170",
         "name": "FNWAY CONSULTING, LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7801,
-            "name": "João Jorge Arêde Correia Neves"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 37200
       },
@@ -193,12 +133,6 @@
         "nif": "509393284",
         "name": "Astel Comércio de Equipamentos Industriais, Lda",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8066,
-            "name": "José Frederico Abecassis Dotti"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 30300
       },
@@ -206,12 +140,6 @@
         "nif": "502503661",
         "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 24600
       },
@@ -219,20 +147,6 @@
         "nif": "500906840",
         "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 628,
-            "name": "Pedro Pinto de Jesus"
-          },
-          {
-            "holderId": 5443,
-            "name": "Marcos Sá Rodrigues"
-          },
-          {
-            "holderId": 7951,
-            "name": "Luísa Maria Branco dos Santos Mota Delgado"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 24300
       },
@@ -240,7 +154,35 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 15713.82
+      },
+      {
+        "nif": "500745749",
+        "name": "Cruz Vermelha Portuguesa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 13600
+      },
+      {
+        "nif": "512106088",
+        "name": "Blue Ocean Medical, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8933.56
+      },
+      {
+        "nif": "506346773",
+        "name": "GESAMB - Gestão Ambiental e de Resíduos, EIM",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6580
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -265,15 +207,20 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15713.82
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
       },
       {
         "nif": "500745749",
-        "name": "Cruz Vermelha Portuguesa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -302,35 +249,129 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13600
+        ]
       },
       {
-        "nif": "512106088",
-        "name": "Blue Ocean Medical, Lda.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500906840",
+        "holders": [
           {
-            "holderId": 8878,
-            "name": "Luís Mendes Cabral"
+            "holderId": 628,
+            "name": "Pedro Pinto de Jesus"
+          },
+          {
+            "holderId": 5443,
+            "name": "Marcos Sá Rodrigues"
+          },
+          {
+            "holderId": 7951,
+            "name": "Luísa Maria Branco dos Santos Mota Delgado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8933.56
+        ]
+      },
+      {
+        "nif": "501525882",
+        "holders": [
+          {
+            "holderId": 4592,
+            "name": "Francisco Alves Laranjeira"
+          },
+          {
+            "holderId": 5652,
+            "name": "Pedro Trigo de Morais de Albuquerque Reis"
+          },
+          {
+            "holderId": 5658,
+            "name": "José Maria Gonçalves Pereira Brandão de Brito"
+          },
+          {
+            "holderId": 5818,
+            "name": "Alberto Jorge Torres da Silva Fonseca"
+          },
+          {
+            "holderId": 8672,
+            "name": "Rui Manuel Estrela da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "502496878",
+        "holders": [
+          {
+            "holderId": 9694,
+            "name": "Paulo César da Costa Lourenço"
+          }
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
+      },
+      {
+        "nif": "504236091",
+        "holders": [
+          {
+            "holderId": 2095,
+            "name": "Augusta Manuel Pereira de Jesus Cachoupo"
+          },
+          {
+            "holderId": 4127,
+            "name": "João Maria Aranha Grilo"
+          },
+          {
+            "holderId": 6679,
+            "name": "Isabel Luísa Caldeira Gonçalves Ferreira Cardoso Manso Preto"
+          }
+        ]
+      },
+      {
+        "nif": "504474170",
+        "holders": [
+          {
+            "holderId": 7801,
+            "name": "João Jorge Arêde Correia Neves"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "506346773",
-        "name": "GESAMB - Gestão Ambiental e de Resíduos, EIM",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4802,
             "name": "Sílvia Cristina Tirapicos Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6580
+        ]
+      },
+      {
+        "nif": "509393284",
+        "holders": [
+          {
+            "holderId": 8066,
+            "name": "José Frederico Abecassis Dotti"
+          }
+        ]
+      },
+      {
+        "nif": "512106088",
+        "holders": [
+          {
+            "holderId": 8878,
+            "name": "Luís Mendes Cabral"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507310209",
   "name": "Freguesia de Coimbrão",
   "lifetime": {
@@ -15,12 +15,6 @@
         "nif": "502010401",
         "name": "Jorlis, Edições e Publicações, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6043,
-            "name": "Rui Alípio Fernandes Brites Pereira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 150
       },
@@ -28,14 +22,28 @@
         "nif": "508195446",
         "name": "Instituto da Mobilidade e dos Transportes",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 54
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502010401",
+        "holders": [
+          {
+            "holderId": 6043,
+            "name": "Rui Alípio Fernandes Brites Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "508195446",
+        "holders": [
           {
             "holderId": 8245,
             "name": "Ana Maria de Lemos Nunes"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 54
+        ]
       }
     ]
   }

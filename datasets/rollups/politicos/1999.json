@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1999,
   "name": "António Joaquim da Silva Danado",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1999/declaracoes",
@@ -28,6 +28,75 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "510767753",
+      "displayName": "António Danado, Rita Henriques  Associados - Sociedade de Ad",
+      "canonicalName": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10282,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 4218,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 62,
+        "firstYear": 2017,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2017,
+            1
+          ],
+          [
+            2018,
+            3
+          ],
+          [
+            2019,
+            4
+          ],
+          [
+            2020,
+            3
+          ],
+          [
+            2021,
+            2
+          ],
+          [
+            2022,
+            7
+          ],
+          [
+            2023,
+            5
+          ],
+          [
+            2024,
+            9
+          ],
+          [
+            2025,
+            11
+          ],
+          [
+            2026,
+            17
+          ]
+        ]
+      }
+    },
+    {
       "nif": "510361242",
       "displayName": "Instituto de Gestão Financeira do Ministério da Justiça",
       "canonicalName": "Instituto de Gestão Financeira e Equipamentos da Justiça, IP",
@@ -52,131 +121,32 @@
       "tier": "C",
       "exposure": {
         "contractCount": 10,
-        "totalValueEUR": 535343.3,
-        "ajusteDiretoCount": 9,
-        "ajusteDiretoValueEUR": 401449.5,
-        "distinctBuyers": 5,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 10,
-        "duringLinkValueEUR": 535343.3,
         "byYear": [
           [
             2013,
-            3,
-            390816
+            3
           ],
           [
             2016,
-            1,
-            612
+            1
           ],
           [
             2019,
-            1,
-            7267.5
+            1
           ],
           [
             2023,
-            1,
-            1632
+            1
           ],
           [
             2024,
-            3,
-            1122
+            3
           ],
           [
             2026,
-            1,
-            133893.8
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "510767753",
-      "displayName": "António Danado, Rita Henriques  Associados - Sociedade de Ad",
-      "canonicalName": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 10282,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 4218,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": {
-        "contractCount": 62,
-        "totalValueEUR": 499477.98,
-        "ajusteDiretoCount": 58,
-        "ajusteDiretoValueEUR": 392977.98,
-        "distinctBuyers": 20,
-        "firstYear": 2017,
-        "lastYear": 2026,
-        "duringLinkCount": 62,
-        "duringLinkValueEUR": 499477.98,
-        "byYear": [
-          [
-            2017,
-            1,
-            5100
-          ],
-          [
-            2018,
-            3,
-            26533.02
-          ],
-          [
-            2019,
-            4,
-            26250
-          ],
-          [
-            2020,
-            3,
-            15000
-          ],
-          [
-            2021,
-            2,
-            12000
-          ],
-          [
-            2022,
-            7,
-            87744
-          ],
-          [
-            2023,
-            5,
-            28600
-          ],
-          [
-            2024,
-            9,
-            63300
-          ],
-          [
-            2025,
-            11,
-            79787.78
-          ],
-          [
-            2026,
-            17,
-            155163.18
+            1
           ]
         ]
       }
@@ -222,19 +192,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 5700,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 5700,
         "byYear": [
           [
             2026,
-            1,
-            5700
+            1
           ]
         ]
       }
@@ -266,10 +229,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 1040521.28
+    "companiesWithContracts": 3
   }
 }

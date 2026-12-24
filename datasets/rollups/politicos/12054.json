@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12054,
   "name": "Ângela Maria Gomes Teles de Matos Cremon de Lemos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12054/declaracoes",
@@ -35,58 +35,31 @@
       "tier": "B",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 216878.39,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 117378.4,
-        "distinctBuyers": 3,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 12478.4,
         "byYear": [
           [
             2016,
-            1,
-            74900
+            1
           ],
           [
             2018,
-            1,
-            30000
+            1
           ],
           [
             2020,
-            1,
-            24500
+            1
           ],
           [
             2023,
-            1,
-            74999.99
+            1
           ],
           [
             2026,
-            1,
-            12478.4
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "500810060",
-      "displayName": "ASSOCIAÇÃO BAÍA DE SETÚBAL (ABS)",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13862,
-          "ongoing": true,
-          "declaredRole": "PRESIDENTE DO CONSELHO FICAL",
-          "declaredStartDate": "2025-04-22T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "513270760",
@@ -103,12 +76,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "500810060",
+      "displayName": "ASSOCIAÇÃO BAÍA DE SETÚBAL (ABS)",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13862,
+          "ongoing": true,
+          "declaredRole": "PRESIDENTE DO CONSELHO FICAL",
+          "declaredStartDate": "2025-04-22T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 216878.39
+    "companiesWithContracts": 1
   }
 }

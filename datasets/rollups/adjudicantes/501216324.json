@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501216324",
   "name": "Maternidade Dr. Alfredo da Costa",
   "lifetime": {
@@ -21,12 +21,6 @@
         "nif": "500900469",
         "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 278523.42
       },
@@ -34,7 +28,63 @@
         "nif": "500134960",
         "name": "SANOFI- PRODUTOS FARMACÊUTICOS,LDA.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 129781.64
+      },
+      {
+        "nif": "503604704",
+        "name": "GILEAD SCIENCES LDA.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 100077.96
+      },
+      {
+        "nif": "500293023",
+        "name": "BOERINGER INGLHEIM PORTUGAL",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 97329.39
+      },
+      {
+        "nif": "502942240",
+        "name": "ASTRAZENECA-PRODUTOS FARMACÊUTICOS,LDA.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 97329.39
+      },
+      {
+        "nif": "500233810",
+        "name": "ROCHE FARMACÊUTICA QUIMICA, LDA.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 90240.03
+      },
+      {
+        "nif": "500583650",
+        "name": "ANGELINI PHARMA PORTUGAL, UNIPESSOAL, LDA.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 87726.94
+      },
+      {
+        "nif": "500139962",
+        "name": "GLAXOSMITHKLINE-PROD. FARMACÊUTICOS, LDA.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 67694.61
+      },
+      {
+        "nif": "507925173",
+        "name": "Siemens Healthcare, Unipessoal Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5444.38
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500134960",
+        "holders": [
           {
             "holderId": 8099,
             "name": "Francisco Nuno Rocha Gonçalves"
@@ -43,15 +93,65 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 129781.64
+        ]
+      },
+      {
+        "nif": "500139962",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
+      },
+      {
+        "nif": "500233810",
+        "holders": [
+          {
+            "holderId": 5676,
+            "name": "Ana Margarida Pinheiro Povo"
+          }
+        ]
+      },
+      {
+        "nif": "500293023",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
+      },
+      {
+        "nif": "500583650",
+        "holders": [
+          {
+            "holderId": 1391,
+            "name": "Alexandre José Lourenço Carvalho"
+          }
+        ]
+      },
+      {
+        "nif": "500900469",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "502942240",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
       },
       {
         "nif": "503604704",
-        "name": "GILEAD SCIENCES LDA.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4829,
             "name": "Ana Paula Mecheiro de Almeida Martins Silvestre Correia"
@@ -64,87 +164,16 @@
             "holderId": 10804,
             "name": "Cristiana Margarida Fernandes Batouxas"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 100077.96
-      },
-      {
-        "nif": "500293023",
-        "name": "BOERINGER INGLHEIM PORTUGAL",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 97329.39
-      },
-      {
-        "nif": "502942240",
-        "name": "ASTRAZENECA-PRODUTOS FARMACÊUTICOS,LDA.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 97329.39
-      },
-      {
-        "nif": "500233810",
-        "name": "ROCHE FARMACÊUTICA QUIMICA, LDA.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5676,
-            "name": "Ana Margarida Pinheiro Povo"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 90240.03
-      },
-      {
-        "nif": "500583650",
-        "name": "ANGELINI PHARMA PORTUGAL, UNIPESSOAL, LDA.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1391,
-            "name": "Alexandre José Lourenço Carvalho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 87726.94
-      },
-      {
-        "nif": "500139962",
-        "name": "GLAXOSMITHKLINE-PROD. FARMACÊUTICOS, LDA.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 67694.61
+        ]
       },
       {
         "nif": "507925173",
-        "name": "Siemens Healthcare, Unipessoal Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5857,
             "name": "Daniel Madeira Caetano Batista Teixeira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5444.38
+        ]
       }
     ]
   }

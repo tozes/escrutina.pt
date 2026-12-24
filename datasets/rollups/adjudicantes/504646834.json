@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504646834",
   "name": "APPACDM  - Associação Portuguesa de Pais e Amigos Cidadão Deficiente Mental",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "503899550",
         "name": "Senpapor - Construções e Obras Públicas, Lda.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1113,
-            "name": "Bruno José Marchão Calha"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 1029270.13
       },
@@ -44,14 +38,28 @@
         "nif": "515362948",
         "name": "ADB - PROJETOS DE ENGENHARIA, UNIPESSOAL LDA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 14930
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503899550",
+        "holders": [
           {
             "holderId": 1113,
             "name": "Bruno José Marchão Calha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14930
+        ]
+      },
+      {
+        "nif": "515362948",
+        "holders": [
+          {
+            "holderId": 1113,
+            "name": "Bruno José Marchão Calha"
+          }
+        ]
       }
     ]
   }

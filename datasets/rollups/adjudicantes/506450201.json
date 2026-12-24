@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506450201",
   "name": "Freguesia de São Martinho do Porto",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 353913.6
       },
@@ -59,7 +53,28 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 56292.34
+      },
+      {
+        "nif": "513505512",
+        "name": "Prosegur, Logistica e Tratamento de Valores Portugal, SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 19020
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10109
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -72,35 +87,34 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 56292.34
-      },
-      {
-        "nif": "513505512",
-        "name": "Prosegur, Logistica e Tratamento de Valores Portugal, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3857,
-            "name": "Vítor Lourenço Alves"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 19020
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10109
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "513505512",
+        "holders": [
+          {
+            "holderId": 3857,
+            "name": "Vítor Lourenço Alves"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12072,
   "name": "Fernando Manuel de Almeida Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12072/declaracoes",
@@ -28,131 +28,77 @@
           "declarationId": 13922,
           "ongoing": true,
           "declaredSharePercent": 0.802,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 302,
-        "totalValueEUR": 28909410.78,
-        "ajusteDiretoCount": 64,
-        "ajusteDiretoValueEUR": 1657806.39,
-        "distinctBuyers": 88,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 302,
-        "duringLinkValueEUR": 28909410.78,
         "byYear": [
           [
             2012,
-            6,
-            49300
+            6
           ],
           [
             2013,
-            2,
-            4150
+            2
           ],
           [
             2014,
-            8,
-            505348.75
+            8
           ],
           [
             2015,
-            6,
-            181132.01
+            6
           ],
           [
             2016,
-            12,
-            336236.21
+            12
           ],
           [
             2017,
-            12,
-            395185.09
+            12
           ],
           [
             2018,
-            7,
-            717584.01
+            7
           ],
           [
             2019,
-            11,
-            1547828.52
+            11
           ],
           [
             2020,
-            4,
-            41556
+            4
           ],
           [
             2021,
-            19,
-            966873.41
+            19
           ],
           [
             2022,
-            23,
-            2215580.73
+            23
           ],
           [
             2023,
-            38,
-            4973809.9
+            38
           ],
           [
             2024,
-            62,
-            8803338.8
+            62
           ],
           [
             2025,
-            58,
-            6280181.8
+            58
           ],
           [
             2026,
-            34,
-            1891305.55
+            34
           ]
         ]
       }
-    },
-    {
-      "nif": "506655865",
-      "displayName": "Quinta do Enxameio - Sociedade Agrícola, Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13922,
-          "ongoing": true,
-          "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "508227003",
-      "displayName": "Tabique Investments, Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13922,
-          "ongoing": true,
-          "declaredSharePercent": 0.8,
-          "declaredSocialValueEUR": 16000000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "516247778",
@@ -163,7 +109,6 @@
           "declarationId": 13922,
           "ongoing": true,
           "declaredSharePercent": 0.5544,
-          "declaredSocialValueEUR": 277200,
           "declarationYear": 2026
         }
       ],
@@ -179,7 +124,36 @@
           "declarationId": 13922,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "506655865",
+      "displayName": "Quinta do Enxameio - Sociedade Agrícola, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13922,
+          "ongoing": true,
+          "declaredSharePercent": 0.1,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "508227003",
+      "displayName": "Tabique Investments, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13922,
+          "ongoing": true,
+          "declaredSharePercent": 0.8,
           "declarationYear": 2026
         }
       ],
@@ -187,10 +161,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 28909410.78
+    "companiesWithContracts": 1
   }
 }

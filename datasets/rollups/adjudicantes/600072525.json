@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600072525",
   "name": "Direção-Geral da Administração da Justiça",
   "lifetime": {
@@ -86,12 +86,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 7153088.21
       },
@@ -99,12 +93,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 16,
         "totalValueEUR": 5200377.32
       },
@@ -112,7 +100,105 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 30,
+        "totalValueEUR": 2220741.13
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 17,
+        "totalValueEUR": 399033.62
+      },
+      {
+        "nif": "500131210",
+        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
+        "tier": "C",
+        "contractCount": 11,
+        "totalValueEUR": 336797.28
+      },
+      {
+        "nif": "500825840",
+        "name": "Centro de Estudos Sociais",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 67000
+      },
+      {
+        "nif": "507857542",
+        "name": "Goldenergy - Comercializadora de Energia SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 59392.7
+      },
+      {
+        "nif": "503195758",
+        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 40520
+      },
+      {
+        "nif": "510722920",
+        "name": "Ask Blue, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 27840
+      },
+      {
+        "nif": "506694615",
+        "name": "Devscope, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 24600
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 18750
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 13283.31
+      },
+      {
+        "nif": "503222364",
+        "name": "INDRA III SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO PORTUGAL, UNIPESSOAL LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9712.8
+      },
+      {
+        "nif": "501469460",
+        "name": "MDS - Corretor de Seguros, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5242.44
+      },
+      {
+        "nif": "503145890",
+        "name": "Cejur-Centro de  Estudos Juridicos do Minho",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 2565.98
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 338.48
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -137,41 +223,29 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 30,
-        "totalValueEUR": 2220741.13
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 17,
-        "totalValueEUR": 399033.62
+        ]
       },
       {
         "nif": "500131210",
-        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11161,
             "name": "Gustavo Henrique Ramos de Oliveira Lemos"
           }
-        ],
-        "contractCount": 11,
-        "totalValueEUR": 336797.28
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
       },
       {
         "nif": "500825840",
-        "name": "Centro de Estudos Sociais",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6448,
             "name": "Paulo Jorge Nogueira da Costa"
@@ -184,140 +258,20 @@
             "holderId": 11913,
             "name": "Blandina Maria da Silva Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 67000
-      },
-      {
-        "nif": "507857542",
-        "name": "Goldenergy - Comercializadora de Energia SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 59392.7
-      },
-      {
-        "nif": "503195758",
-        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4669,
-            "name": "André Miguel Ferreira Ribeiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 40520
-      },
-      {
-        "nif": "510722920",
-        "name": "Ask Blue, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 27840
-      },
-      {
-        "nif": "506694615",
-        "name": "Devscope, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9886,
-            "name": "Carlos Nuno Alves de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 24600
-      },
-      {
-        "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18750
-      },
-      {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 13283.31
-      },
-      {
-        "nif": "503222364",
-        "name": "INDRA III SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO PORTUGAL, UNIPESSOAL LDA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1238,
-            "name": "Francisca Leal da Silva Ramalhosa"
-          },
-          {
-            "holderId": 6081,
-            "name": "Rui André Alves Castilho Dias"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9712.8
+        ]
       },
       {
         "nif": "501469460",
-        "name": "MDS - Corretor de Seguros, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8787,
             "name": "Liliana Matias Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5242.44
-      },
-      {
-        "nif": "503145890",
-        "name": "Cejur-Centro de  Estudos Juridicos do Minho",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6085,
-            "name": "Joaquim Manuel Freitas da Rocha"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2565.98
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -330,9 +284,105 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 338.48
+        ]
+      },
+      {
+        "nif": "503145890",
+        "holders": [
+          {
+            "holderId": 6085,
+            "name": "Joaquim Manuel Freitas da Rocha"
+          }
+        ]
+      },
+      {
+        "nif": "503195758",
+        "holders": [
+          {
+            "holderId": 4669,
+            "name": "André Miguel Ferreira Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "503222364",
+        "holders": [
+          {
+            "holderId": 1238,
+            "name": "Francisca Leal da Silva Ramalhosa"
+          },
+          {
+            "holderId": 6081,
+            "name": "Rui André Alves Castilho Dias"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506694615",
+        "holders": [
+          {
+            "holderId": 9886,
+            "name": "Carlos Nuno Alves de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "510722920",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
       }
     ]
   }

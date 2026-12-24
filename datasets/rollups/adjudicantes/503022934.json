@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503022934",
   "name": "DESTEQUE - Associação para o Desenvolvimento da Terra Quente",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 10518.72
       },
@@ -54,12 +48,6 @@
         "nif": "508626285",
         "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 9124,
-            "name": "Paulo Jorge Leitão Marcelo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 6031.25
       },
@@ -67,7 +55,32 @@
         "nif": "600013758",
         "name": "Universidade Politécnica de Bragança",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1666.66
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508626285",
+        "holders": [
+          {
+            "holderId": 9124,
+            "name": "Paulo Jorge Leitão Marcelo"
+          }
+        ]
+      },
+      {
+        "nif": "600013758",
+        "holders": [
           {
             "holderId": 1328,
             "name": "Aida Maria Oliveira Carvalho"
@@ -84,9 +97,7 @@
             "holderId": 8832,
             "name": "Márcio Manuel Rebelo Félix"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1666.66
+        ]
       }
     ]
   }

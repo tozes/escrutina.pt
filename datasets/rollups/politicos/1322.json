@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1322,
   "name": "Rui Manuel do Vale Jordão Gonçalves Soares",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1322/declaracoes",
@@ -18,6 +18,22 @@
   "mostRecentDeclarationId": 13575,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "517980576",
+      "displayName": "ABOUTDEALS",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13575,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2024-01-29T19:24:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
     {
       "nif": "501898115",
       "displayName": "Lago da Atalaia",
@@ -49,28 +65,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "517980576",
-      "displayName": "ABOUTDEALS",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13575,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2024-01-29T19:24:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

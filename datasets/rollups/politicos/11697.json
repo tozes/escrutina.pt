@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11697,
   "name": "Abel Artur Cruz Torres Mascarenhas",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11697/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "514114215",
-      "displayName": "Vanguard asset managemnt",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13531,
-          "ongoing": false,
-          "declaredRole": "Chief investment ofiicer",
-          "declaredStartDate": "2024-04-30T23:00:00Z",
-          "declaredEndDate": "2026-09-30T13:48:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600086739",
       "displayName": "EStrutura de gestão do IFRRU 2020",
       "canonicalName": "Estrutura de Gestão do IFRRU 2020",
@@ -52,12 +35,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "514114215",
+      "displayName": "Vanguard asset managemnt",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13531,
+          "ongoing": false,
+          "declaredRole": "Chief investment ofiicer",
+          "declaredStartDate": "2024-04-30T23:00:00Z",
+          "declaredEndDate": "2026-09-30T13:48:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

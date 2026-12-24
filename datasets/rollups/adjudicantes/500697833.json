@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500697833",
   "name": "CERCIAG - COOPERATIVA DE ÁGUEDA",
   "lifetime": {
@@ -36,14 +36,19 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 149626.32
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
           {
             "holderId": 9839,
             "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 149626.32
+        ]
       }
     ]
   }

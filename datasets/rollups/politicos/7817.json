@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7817,
   "name": "Rita Baptista Marques",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7817/declaracoes",
@@ -28,30 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "214744400",
-      "displayName": "Trabalhadora Independente",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8655,
-          "ongoing": true,
-          "declaredRole": "Trabalhadora Independente",
-          "declaredStartDate": "2023-05-15T08:31:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4929,
-          "ongoing": true,
-          "declaredRole": "Trabalhadora Independente",
-          "declaredStartDate": "2023-05-15T08:31:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600081109",
       "displayName": "Governo da República",
       "canonicalName": "Gabinete do Secretário de Estado do Turismo, Comércio e Serviços",
@@ -77,12 +53,34 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "214744400",
+      "displayName": "Trabalhadora Independente",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8655,
+          "ongoing": true,
+          "declaredRole": "Trabalhadora Independente",
+          "declaredStartDate": "2023-05-15T08:31:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4929,
+          "ongoing": true,
+          "declaredRole": "Trabalhadora Independente",
+          "declaredStartDate": "2023-05-15T08:31:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

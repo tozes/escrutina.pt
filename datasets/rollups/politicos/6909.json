@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6909,
   "name": "Sofia de Sequeira Galvão",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6909/declaracoes",
@@ -37,7 +37,6 @@
           "declarationId": 14351,
           "ongoing": true,
           "declaredSharePercent": 0.8,
-          "declaredSocialValueEUR": 400000,
           "declarationYear": 2026
         },
         {
@@ -45,59 +44,83 @@
           "declarationId": 2962,
           "ongoing": true,
           "declaredSharePercent": 0.8,
-          "declaredSocialValueEUR": 400000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 17,
-        "totalValueEUR": 418023,
-        "ajusteDiretoCount": 15,
-        "ajusteDiretoValueEUR": 341523,
-        "distinctBuyers": 12,
         "firstYear": 2014,
         "lastYear": 2024,
-        "duringLinkCount": 17,
-        "duringLinkValueEUR": 418023,
         "byYear": [
           [
             2014,
-            1,
-            12500
+            1
           ],
           [
             2015,
-            5,
-            79458
+            5
           ],
           [
             2016,
-            3,
-            128640
+            3
           ],
           [
             2018,
-            2,
-            54950
+            2
           ],
           [
             2021,
-            3,
-            55800
+            3
           ],
           [
             2023,
-            2,
-            77675
+            2
           ],
           [
             2024,
-            1,
-            9000
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "515831050",
+      "displayName": "Alter Focus",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14351,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2021-03-31T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14351,
+          "ongoing": true,
+          "declaredSharePercent": 0.6,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2962,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2021-03-31T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2962,
+          "ongoing": true,
+          "declaredSharePercent": 0.6,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "501142444",
@@ -122,52 +145,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "515831050",
-      "displayName": "Alter Focus",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14351,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2021-03-31T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 14351,
-          "ongoing": true,
-          "declaredSharePercent": 0.6,
-          "declaredSocialValueEUR": 60000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2962,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2021-03-31T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2962,
-          "ongoing": true,
-          "declaredSharePercent": 0.6,
-          "declaredSocialValueEUR": 60000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 418023
+    "companiesWithContracts": 1
   }
 }

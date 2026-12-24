@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502772271",
   "name": "APCTP - Associação do Parque de Ciência e Tecnologia do Porto",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "501775501",
         "name": "ANJE",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11701,
-            "name": "Hélio Jorge Ferreira dos Anjos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 38815
       },
@@ -54,12 +48,6 @@
         "nif": "502263342",
         "name": "Fundação da Juventude",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5683,
-            "name": "Carla da Cruz Mouro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 36854.66
       },
@@ -67,12 +55,6 @@
         "nif": "509535950",
         "name": "IET - Instituto Empresarial do Tâmega",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12502,
-            "name": "Luís Manuel Morais Leite Ramos"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 22100
       },
@@ -80,7 +62,35 @@
         "nif": "501413197",
         "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19950
+      },
+      {
+        "nif": "506838730",
+        "name": "Associação Porto Digital",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 18440
+      },
+      {
+        "nif": "507019415",
+        "name": "STARTUPLEIRIA - Associação para a Promoção do Empreendedorismo, Inovação e Novas Tecnologias",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 18100
+      },
+      {
+        "nif": "502083514",
+        "name": "Universidade da Beira Interior",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 9600
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501413197",
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -237,49 +247,20 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19950
+        ]
       },
       {
-        "nif": "506838730",
-        "name": "Associação Porto Digital",
-        "tier": "B",
-        "politicians": [
+        "nif": "501775501",
+        "holders": [
           {
-            "holderId": 5462,
-            "name": "Ricardo António Beato de Carvalho"
-          },
-          {
-            "holderId": 7840,
-            "name": "Filipe Manuel Ventura Camões de Almeida Araújo"
-          },
-          {
-            "holderId": 9077,
-            "name": "Rodrigo Teodoro Passos"
+            "holderId": 11701,
+            "name": "Hélio Jorge Ferreira dos Anjos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18440
-      },
-      {
-        "nif": "507019415",
-        "name": "STARTUPLEIRIA - Associação para a Promoção do Empreendedorismo, Inovação e Novas Tecnologias",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2523,
-            "name": "Gonçalo Nuno Bertolo Gordalina Lopes"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 18100
+        ]
       },
       {
         "nif": "502083514",
-        "name": "Universidade da Beira Interior",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1250,
             "name": "Pedro Manuel Figueiredo Neto"
@@ -300,9 +281,51 @@
             "holderId": 7471,
             "name": "Ana Isabel de Jesus Martinho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9600
+        ]
+      },
+      {
+        "nif": "502263342",
+        "holders": [
+          {
+            "holderId": 5683,
+            "name": "Carla da Cruz Mouro"
+          }
+        ]
+      },
+      {
+        "nif": "506838730",
+        "holders": [
+          {
+            "holderId": 5462,
+            "name": "Ricardo António Beato de Carvalho"
+          },
+          {
+            "holderId": 7840,
+            "name": "Filipe Manuel Ventura Camões de Almeida Araújo"
+          },
+          {
+            "holderId": 9077,
+            "name": "Rodrigo Teodoro Passos"
+          }
+        ]
+      },
+      {
+        "nif": "507019415",
+        "holders": [
+          {
+            "holderId": 2523,
+            "name": "Gonçalo Nuno Bertolo Gordalina Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "509535950",
+        "holders": [
+          {
+            "holderId": 12502,
+            "name": "Luís Manuel Morais Leite Ramos"
+          }
+        ]
       }
     ]
   }

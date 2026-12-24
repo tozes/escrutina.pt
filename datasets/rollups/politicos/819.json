@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 819,
   "name": "Ricardo Miguel da Costa Almeida",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-819/declaracoes",
@@ -27,22 +27,6 @@
   "mostRecentDeclarationId": 7934,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "504795236",
-      "displayName": "Lekip Distribuição Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7934,
-          "ongoing": true,
-          "declaredRole": "Gestor",
-          "declaredStartDate": "1999-01-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
     {
       "nif": "508717124",
       "displayName": "Associação de Karaté de Gaia",
@@ -76,6 +60,22 @@
       "exposure": null
     },
     {
+      "nif": "504795236",
+      "displayName": "Lekip Distribuição Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7934,
+          "ongoing": true,
+          "declaredRole": "Gestor",
+          "declaredStartDate": "1999-01-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "516164805",
       "displayName": "Lekip Retalho Lda",
       "links": [
@@ -92,10 +92,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

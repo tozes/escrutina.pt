@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8049,
   "name": "Catarina Rita Ferreira Girão Salgueiro da Costa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8049/declaracoes",
@@ -67,53 +67,27 @@
       "tier": "C",
       "exposure": {
         "contractCount": 25,
-        "totalValueEUR": 2506272.3,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 18765.18,
-        "distinctBuyers": 3,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 25,
-        "duringLinkValueEUR": 2506272.3,
         "byYear": [
           [
             2013,
-            13,
-            1391033.17
+            13
           ],
           [
             2014,
-            9,
-            926167.45
+            9
           ],
           [
             2015,
-            1,
-            48856.5
+            1
           ],
           [
             2026,
-            2,
-            140215.18
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "179647180",
-      "displayName": "Câmara Municipal de Almeirim",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 14143,
-          "ongoing": true,
-          "declaredRole": "76,96€",
-          "declaredStartDate": "2025-11-04T14:21:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "501273433",
@@ -135,6 +109,21 @@
           "declaredRole": "VEREADORA",
           "declaredStartDate": "2025-11-03T00:00:00Z",
           "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "179647180",
+      "displayName": "Câmara Municipal de Almeirim",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 14143,
+          "ongoing": true,
+          "declaredStartDate": "2025-11-04T14:21:00Z",
+          "declarationYear": 2026
         }
       ],
       "tier": "C",
@@ -190,10 +179,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 2506272.3
+    "companiesWithContracts": 1
   }
 }

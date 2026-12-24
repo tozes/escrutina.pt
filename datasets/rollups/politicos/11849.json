@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11849,
   "name": "José Maria Jorge Vilhena",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11849/declaracoes",
@@ -27,6 +27,24 @@
   "mostRecentDeclarationId": 14401,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "600087891",
+      "displayName": "Estrutura de Missão para a Gestão do Plano Estratégico da Po",
+      "canonicalName": "Estrutura de Missão para a Gestão do Plano Estratégico da Política Agrícola Comum no Continente",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14401,
+          "ongoing": false,
+          "declaredRole": "Vogal",
+          "declaredStartDate": "2026-02-02T00:00:00Z",
+          "declaredEndDate": "2026-07-19T17:38:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
     {
       "nif": "600053679",
       "displayName": "Gabinete do Ministro da Agricultura e Mar",
@@ -71,30 +89,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600087891",
-      "displayName": "Estrutura de Missão para a Gestão do Plano Estratégico da Po",
-      "canonicalName": "Estrutura de Missão para a Gestão do Plano Estratégico da Política Agrícola Comum no Continente",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14401,
-          "ongoing": false,
-          "declaredRole": "Vogal",
-          "declaredStartDate": "2026-02-02T00:00:00Z",
-          "declaredEndDate": "2026-07-19T17:38:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

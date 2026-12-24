@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510833071",
   "name": "Freguesia de Encosta do Sol",
   "lifetime": {
@@ -41,7 +41,51 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 114636.58
+      },
+      {
+        "nif": "500952981",
+        "name": "IRMAOS MOTA - CONSTRUCAO DE CARROCARIAS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 87500
+      },
+      {
+        "nif": "501201920",
+        "name": "Universidade de Évora",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 39980
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19999
+      },
+      {
+        "nif": "501559094",
+        "name": "Universidade Nova de Lisboa - Reitoria",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19990
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -54,28 +98,20 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 114636.58
+        ]
       },
       {
         "nif": "500952981",
-        "name": "IRMAOS MOTA - CONSTRUCAO DE CARROCARIAS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9278,
             "name": "Álvaro Fernando Monteiro Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 87500
+        ]
       },
       {
         "nif": "501201920",
-        "name": "Universidade de Évora",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2115,
             "name": "António João Coelho de Sousa"
@@ -104,28 +140,11 @@
             "holderId": 12416,
             "name": "Tiago Fernandes Teotónio Pereira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 39980
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19999
+        ]
       },
       {
         "nif": "501559094",
-        "name": "Universidade Nova de Lisboa - Reitoria",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -246,9 +265,7 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19990
+        ]
       }
     ]
   }

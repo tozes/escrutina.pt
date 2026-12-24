@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9835,
   "name": "Joana Marcos Barroso Ramos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9835/declaracoes",
@@ -36,42 +36,49 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 14336.65,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 14336.65,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2016,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            1547.17
+            1
           ],
           [
             2013,
-            2,
-            1784.31
+            2
           ],
           [
             2014,
-            1,
-            3668.39
+            1
           ],
           [
             2015,
-            1,
-            3668.39
+            1
           ],
           [
             2016,
-            1,
-            3668.39
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600072967",
+      "displayName": "Agrupamento de Escolas Samora Correia",
+      "canonicalName": "Agrupamento de Escolas de Samora Correia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10722,
+          "ongoing": false,
+          "declaredRole": "Docente do Ensino Básico",
+          "declaredStartDate": "2023-08-31T23:00:00Z",
+          "declaredEndDate": "2024-08-30T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "502106506",
@@ -108,30 +115,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600072967",
-      "displayName": "Agrupamento de Escolas Samora Correia",
-      "canonicalName": "Agrupamento de Escolas de Samora Correia",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10722,
-          "ongoing": false,
-          "declaredRole": "Docente do Ensino Básico",
-          "declaredStartDate": "2023-08-31T23:00:00Z",
-          "declaredEndDate": "2024-08-30T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 14336.65
+    "companiesWithContracts": 1
   }
 }

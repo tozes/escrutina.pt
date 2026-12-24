@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502299525",
   "name": "Associação para a Valorização Agrária - AVA",
   "lifetime": {
@@ -41,14 +41,19 @@
         "nif": "501957855",
         "name": "Frijobel Indústria e Comércio Alimentar, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 87604.57
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501957855",
+        "holders": [
           {
             "holderId": 9320,
             "name": "Paulo Alexandre dos Santos Matias"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 87604.57
+        ]
       }
     ]
   }

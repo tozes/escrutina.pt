@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9379,
   "name": "Júlio Manuel Espadinha Churro Catarino",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9379/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "206623461",
-      "displayName": "Empresário em nome individual",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9207,
-          "ongoing": true,
-          "declaredRole": "Agricultura",
-          "declaredStartDate": "2009-01-02T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "506865517",
       "displayName": "Câmara Municipal de Gavião",
       "canonicalName": "Município de Gavião",
@@ -50,12 +34,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "206623461",
+      "displayName": "Empresário em nome individual",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9207,
+          "ongoing": true,
+          "declaredRole": "Agricultura",
+          "declaredStartDate": "2009-01-02T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

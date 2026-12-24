@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506882810",
   "name": "Autoridade Metropolitana de Transportes de Lisboa",
   "lifetime": {
@@ -31,16 +31,6 @@
         "nif": "502151595",
         "name": "Faculdade Ciências Sosiais e Humanas",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5221,
-            "name": "Rita Maria Cid Matias"
-          },
-          {
-            "holderId": 5866,
-            "name": "Elza Maria Henriques Deus Pais"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 68455
       },
@@ -48,12 +38,6 @@
         "nif": "504527380",
         "name": "TIS PT - CONSULTORES EM TRANSPORTES, INOVAÇÃO E SISTEMAS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4956,
-            "name": "Frederico André Branco dos Reis Francisco"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 58000
       },
@@ -61,7 +45,21 @@
         "nif": "501510184",
         "name": "ISCTE - Instituto Universitário de Lisboa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 32000
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 20000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501510184",
+        "holders": [
           {
             "holderId": 2154,
             "name": "Rui Pedro Soares Ferreira"
@@ -146,15 +144,24 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 32000
+        ]
+      },
+      {
+        "nif": "502151595",
+        "holders": [
+          {
+            "holderId": 5221,
+            "name": "Rita Maria Cid Matias"
+          },
+          {
+            "holderId": 5866,
+            "name": "Elza Maria Henriques Deus Pais"
+          }
+        ]
       },
       {
         "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -163,9 +170,16 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20000
+        ]
+      },
+      {
+        "nif": "504527380",
+        "holders": [
+          {
+            "holderId": 4956,
+            "name": "Frederico André Branco dos Reis Francisco"
+          }
+        ]
       }
     ]
   }

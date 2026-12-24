@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5205,
   "name": "Pedro Manuel de Andrade Pessanha Fernandes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5205/declaracoes",
@@ -52,27 +52,28 @@
   },
   "companies": [
     {
-      "nif": "503496880",
-      "displayName": "PP GESTE",
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
       "links": [
         {
-          "kind": "shareholding",
-          "declarationId": 2928,
+          "kind": "activity",
+          "declarationId": 6548,
           "ongoing": true,
-          "declaredSharePercent": 0.0874,
-          "declaredSocialValueEUR": 43728,
-          "declarationYear": 2024
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-22T00:00:00Z",
+          "declarationYear": 2025
         },
         {
-          "kind": "shareholding",
-          "declarationId": 731,
+          "kind": "activity",
+          "declarationId": 2928,
           "ongoing": true,
-          "declaredSharePercent": 0.0874,
-          "declaredSocialValueEUR": 43728,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-22T00:00:00Z",
           "declarationYear": 2024
         }
       ],
-      "tier": "A",
+      "tier": "C",
       "exposure": null
     },
     {
@@ -108,35 +109,30 @@
       "exposure": null
     },
     {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
+      "nif": "503496880",
+      "displayName": "PP GESTE",
       "links": [
         {
-          "kind": "activity",
-          "declarationId": 6548,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-22T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
+          "kind": "shareholding",
           "declarationId": 2928,
           "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-22T00:00:00Z",
+          "declaredSharePercent": 0.0874,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 731,
+          "ongoing": true,
+          "declaredSharePercent": 0.0874,
           "declarationYear": 2024
         }
       ],
-      "tier": "C",
+      "tier": "A",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

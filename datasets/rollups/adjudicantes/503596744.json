@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503596744",
   "name": "Fundação do Desporto",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 32735
       },
@@ -59,12 +53,6 @@
         "nif": "513447660",
         "name": "APCP - Associação Portuguesa dos Contratos Públicos",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8041,
-            "name": "Fernando Alberto Pedroso e Silva"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 17430
       },
@@ -72,7 +60,23 @@
         "nif": "504748114",
         "name": "Desmor, E.M., S.A",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 8235
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "504748114",
+        "holders": [
           {
             "holderId": 1761,
             "name": "Luís Filipe Santana Dias"
@@ -81,9 +85,16 @@
             "holderId": 6530,
             "name": "João António Lopes Candoso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8235
+        ]
+      },
+      {
+        "nif": "513447660",
+        "holders": [
+          {
+            "holderId": 8041,
+            "name": "Fernando Alberto Pedroso e Silva"
+          }
+        ]
       }
     ]
   }

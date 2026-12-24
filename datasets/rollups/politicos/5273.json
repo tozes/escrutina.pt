@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5273,
   "name": "António Pedro Roque da Visitação Oliveira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5273/declaracoes",
@@ -51,6 +51,39 @@
     "committeeCount": 12
   },
   "companies": [
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6478,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2011-06-19T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2670,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2011-06-19T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 608,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T16:18:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "500835012",
       "displayName": "TSD - Trabalhadores Social Democratas",
@@ -122,45 +155,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6478,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2011-06-19T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2670,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2011-06-19T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 608,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T16:18:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

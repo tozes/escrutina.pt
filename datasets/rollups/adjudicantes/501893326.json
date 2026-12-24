@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501893326",
   "name": "ASSOCIAÇÃO DE LUDOTECAS DO PORTO",
   "lifetime": {
@@ -21,7 +21,46 @@
         "nif": "503606251",
         "name": "Universidade Técnica do Porto",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 37800
+      },
+      {
+        "nif": "502514531",
+        "name": "MAIÊUTICA - Cooperativa de Ensino Superior, CRL",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 34700
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502514531",
+        "holders": [
+          {
+            "holderId": 6113,
+            "name": "Márcia Isabel Duarte Passos Resende"
+          },
+          {
+            "holderId": 6667,
+            "name": "Adelina Fernanda Magalhães Rodrigues"
+          },
+          {
+            "holderId": 6705,
+            "name": "António Manuel Leitão da Silva"
+          },
+          {
+            "holderId": 8347,
+            "name": "Vânia Carvalho Dias da Silva de Antas de Barros"
+          },
+          {
+            "holderId": 11913,
+            "name": "Blandina Maria da Silva Soares"
+          }
+        ]
+      },
+      {
+        "nif": "503606251",
+        "holders": [
           {
             "holderId": 4151,
             "name": "Francisco José Pereira de Assis Miranda"
@@ -50,38 +89,7 @@
             "holderId": 6560,
             "name": "Gabriela Maria Azevedo Pinheiro"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 37800
-      },
-      {
-        "nif": "502514531",
-        "name": "MAIÊUTICA - Cooperativa de Ensino Superior, CRL",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6113,
-            "name": "Márcia Isabel Duarte Passos Resende"
-          },
-          {
-            "holderId": 6667,
-            "name": "Adelina Fernanda Magalhães Rodrigues"
-          },
-          {
-            "holderId": 6705,
-            "name": "António Manuel Leitão da Silva"
-          },
-          {
-            "holderId": 8347,
-            "name": "Vânia Carvalho Dias da Silva de Antas de Barros"
-          },
-          {
-            "holderId": 11913,
-            "name": "Blandina Maria da Silva Soares"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 34700
+        ]
       }
     ]
   }

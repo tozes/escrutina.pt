@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1795,
   "name": "Mário José Santos Tomé",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1795/declaracoes",
@@ -19,50 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "504895788",
-      "displayName": "Resialentejo",
-      "canonicalName": "Resialentejo-tratamento e Valorização de Residuos, Eim",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10451,
-          "ongoing": true,
-          "declaredRole": "Presidente do Concelho de Administração",
-          "declaredStartDate": "2025-11-27T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 769090.5,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 769090.5,
-        "distinctBuyers": 1,
-        "firstYear": 2013,
-        "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 8950.5,
-        "byYear": [
-          [
-            2013,
-            1,
-            10140
-          ],
-          [
-            2014,
-            1,
-            750000
-          ],
-          [
-            2026,
-            1,
-            8950.5
-          ]
-        ]
-      }
-    },
-    {
       "nif": "516505270",
       "displayName": "Estação Biológica de Mértola",
       "canonicalName": "Estação Biológica de Mértola",
@@ -79,33 +35,58 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 23495,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 23495,
-        "distinctBuyers": 1,
         "firstYear": 2023,
         "lastYear": 2024,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 23495,
         "byYear": [
           [
             2023,
-            1,
-            8495
+            1
           ],
           [
             2024,
-            2,
-            15000
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "504895788",
+      "displayName": "Resialentejo",
+      "canonicalName": "Resialentejo-tratamento e Valorização de Residuos, Eim",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10451,
+          "ongoing": true,
+          "declaredRole": "Presidente do Concelho de Administração",
+          "declaredStartDate": "2025-11-27T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2013,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2013,
+            1
+          ],
+          [
+            2014,
+            1
+          ],
+          [
+            2026,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 792585.5
+    "companiesWithContracts": 2
   }
 }

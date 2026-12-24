@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5953,
   "name": "Martim Arnaut Syder",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5953/declaracoes",
@@ -70,82 +70,6 @@
   },
   "companies": [
     {
-      "nif": "508354617",
-      "displayName": "CIM Centro",
-      "canonicalName": "Comunidade Intermunicipal da Região de Coimbra",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 7717,
-          "ongoing": true,
-          "declaredRole": "Senha de Presença",
-          "declaredStartDate": "2021-09-26T16:08:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "support",
-          "declarationId": 6434,
-          "ongoing": true,
-          "declaredRole": "Senha de Presença",
-          "declaredStartDate": "2021-09-26T16:08:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "support",
-          "declarationId": 4752,
-          "ongoing": true,
-          "declaredRole": "Senha de Presença",
-          "declaredStartDate": "2021-09-26T16:08:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "support",
-          "declarationId": 2685,
-          "ongoing": true,
-          "declaredRole": "Senha de Presença",
-          "declaredStartDate": "2021-09-26T16:08:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "support",
-          "declarationId": 1036,
-          "ongoing": true,
-          "declaredRole": "Senha de Presença",
-          "declaredStartDate": "2021-09-26T16:08:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 7,
-        "totalValueEUR": 1568656.04,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 37409.53,
-        "distinctBuyers": 4,
-        "firstYear": 2019,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 1494818.08,
-        "byYear": [
-          [
-            2019,
-            1,
-            5474
-          ],
-          [
-            2020,
-            5,
-            68363.96
-          ],
-          [
-            2025,
-            1,
-            1494818.08
-          ]
-        ]
-      }
-    },
-    {
       "nif": "506415082",
       "displayName": "Camara de Coimbra",
       "canonicalName": "Município de Coimbra",
@@ -194,34 +118,91 @@
       "tier": "C",
       "exposure": {
         "contractCount": 8,
-        "totalValueEUR": 210226.21,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 195204.71,
-        "distinctBuyers": 5,
         "firstYear": 2015,
         "lastYear": 2024,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 21870.81,
         "byYear": [
           [
             2015,
-            3,
-            97032
+            3
           ],
           [
             2016,
-            3,
-            91323.4
+            3
           ],
           [
             2021,
-            1,
-            6849.31
+            1
           ],
           [
             2024,
-            1,
-            15021.5
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "508354617",
+      "displayName": "CIM Centro",
+      "canonicalName": "Comunidade Intermunicipal da Região de Coimbra",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 7717,
+          "ongoing": true,
+          "declaredRole": "Senha de Presença",
+          "declaredStartDate": "2021-09-26T16:08:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "support",
+          "declarationId": 6434,
+          "ongoing": true,
+          "declaredRole": "Senha de Presença",
+          "declaredStartDate": "2021-09-26T16:08:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "support",
+          "declarationId": 4752,
+          "ongoing": true,
+          "declaredRole": "Senha de Presença",
+          "declaredStartDate": "2021-09-26T16:08:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "support",
+          "declarationId": 2685,
+          "ongoing": true,
+          "declaredRole": "Senha de Presença",
+          "declaredStartDate": "2021-09-26T16:08:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "support",
+          "declarationId": 1036,
+          "ongoing": true,
+          "declaredRole": "Senha de Presença",
+          "declaredStartDate": "2021-09-26T16:08:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 7,
+        "firstYear": 2019,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2019,
+            1
+          ],
+          [
+            2020,
+            5
+          ],
+          [
+            2025,
+            1
           ]
         ]
       }
@@ -268,10 +249,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1778882.25
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6045,
   "name": "Jorge Humberto Martins Corvo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6045/declaracoes",
@@ -19,41 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501067191",
-      "displayName": "Camara Municipal de Tavira",
-      "canonicalName": "Municipio de Tavira",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11678,
-          "ongoing": false,
-          "declaredRole": "Membro da Assembleia Municipal",
-          "declaredStartDate": "2021-10-14T11:39:00Z",
-          "declaredEndDate": "2025-10-26T12:40:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 125000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 125000,
-        "byYear": [
-          [
-            2025,
-            1,
-            125000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "502971096",
       "displayName": "CI - AMAL - Comunidade Intermunicipal do Algarve",
       "canonicalName": "CI-AMAL-Comunidade Intermunicipal do Algarve",
@@ -71,33 +36,51 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 78137.28,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 61308,
         "byYear": [
           [
             2025,
-            1,
-            61308
+            1
           ],
           [
             2026,
-            1,
-            16829.28
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501067191",
+      "displayName": "Camara Municipal de Tavira",
+      "canonicalName": "Municipio de Tavira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11678,
+          "ongoing": false,
+          "declaredRole": "Membro da Assembleia Municipal",
+          "declaredStartDate": "2021-10-14T11:39:00Z",
+          "declaredEndDate": "2025-10-26T12:40:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2025,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 203137.28
+    "companiesWithContracts": 2
   }
 }

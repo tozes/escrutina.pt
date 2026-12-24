@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501393196",
   "name": "Centro para o Desenvolvimento e Inovação Tecnológicos",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "501632085",
         "name": "Profiforma - Gabinete de Consultadoria e Formação Profissional, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2559,
-            "name": "Fernando Eirão Queiroga"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 149170
       },
@@ -44,7 +38,30 @@
         "nif": "501984046",
         "name": "IMPRESA PUBLISHING, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 79000
+      },
+      {
+        "nif": "504807706",
+        "name": "IB - Agência para a Dinamização Económica, EM",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7187.5
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501632085",
+        "holders": [
+          {
+            "holderId": 2559,
+            "name": "Fernando Eirão Queiroga"
+          }
+        ]
+      },
+      {
+        "nif": "501984046",
+        "holders": [
           {
             "holderId": 5115,
             "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
@@ -57,15 +74,11 @@
             "holderId": 5334,
             "name": "Isabel de Lima Mayer Alves Moreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 79000
+        ]
       },
       {
         "nif": "504807706",
-        "name": "IB - Agência para a Dinamização Económica, EM",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 986,
             "name": "Ricardo Bruno Antunes Machado Rio"
@@ -74,9 +87,7 @@
             "holderId": 7705,
             "name": "João Vasconcelos Barros Rodrigues"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7187.5
+        ]
       }
     ]
   }

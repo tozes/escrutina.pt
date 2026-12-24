@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502280301",
   "name": "NERBE/AEBAL - Associação Empresarial do Baixo Alentejo e Litoral",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504052241",
         "name": "CH BUSINESS CONSULTING",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5802,
-            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74000
       },
@@ -44,12 +38,6 @@
         "nif": "508977495",
         "name": "InovCluster - Associação do Cluster Agro-Industrial do Centro",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8234,
-            "name": "João Carlos Correia Leitão"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 19697.3
       },
@@ -57,14 +45,37 @@
         "nif": "502183772",
         "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 12500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502183772",
+        "holders": [
           {
             "holderId": 6766,
             "name": "Ricardo Gonçalves Ribeiro Gonçalves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12500
+        ]
+      },
+      {
+        "nif": "504052241",
+        "holders": [
+          {
+            "holderId": 5802,
+            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
+          }
+        ]
+      },
+      {
+        "nif": "508977495",
+        "holders": [
+          {
+            "holderId": 8234,
+            "name": "João Carlos Correia Leitão"
+          }
+        ]
       }
     ]
   }

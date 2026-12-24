@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7259,
   "name": "José Luís Teixeira Ferreira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7259/declaracoes",
@@ -52,52 +52,66 @@
       "tier": "C",
       "exposure": {
         "contractCount": 15,
-        "totalValueEUR": 185849.11,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 182868.18,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 2980.93,
         "byYear": [
           [
             2013,
-            6,
-            42462.62
+            6
           ],
           [
             2014,
-            1,
-            46684.69
+            1
           ],
           [
             2015,
-            1,
-            46684.69
+            1
           ],
           [
             2016,
-            1,
-            46684.69
+            1
           ],
           [
             2021,
-            4,
-            351.49
+            4
           ],
           [
             2025,
-            1,
-            1447.16
+            1
           ],
           [
             2026,
-            1,
-            1533.77
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da Republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5014,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2019-10-25T09:46:00Z",
+          "declaredEndDate": "2022-03-28T09:47:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4263,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2019-10-25T09:46:00Z",
+          "declaredEndDate": "2022-03-28T09:47:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "502138734",
@@ -142,39 +156,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da Republica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 5014,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2019-10-25T09:46:00Z",
-          "declaredEndDate": "2022-03-28T09:47:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4263,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2019-10-25T09:46:00Z",
-          "declaredEndDate": "2022-03-28T09:47:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 185849.11
+    "companiesWithContracts": 1
   }
 }

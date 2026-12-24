@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1351,
   "name": "Rui Manuel Felizardo Pombo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1351/declaracoes",
@@ -19,56 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "502360984",
-      "displayName": "Centro da Biomassa para a Energia",
-      "canonicalName": "Centro Biomassa para a Energia",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4882,
-          "ongoing": false,
-          "declaredRole": "Vogal",
-          "declaredStartDate": "2024-10-30T13:21:00Z",
-          "declaredEndDate": "2025-02-16T10:39:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 90524.49,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 35311.27,
-        "distinctBuyers": 3,
-        "firstYear": 2014,
-        "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2014,
-            1,
-            27488
-          ],
-          [
-            2018,
-            1,
-            39950
-          ],
-          [
-            2020,
-            1,
-            7823.27
-          ],
-          [
-            2026,
-            1,
-            15263.22
-          ]
-        ]
-      }
-    },
-    {
       "nif": "504295071",
       "displayName": "Tapada Nacional de Mafra",
       "canonicalName": "Tapada Nacional de Mafra",
@@ -86,44 +36,72 @@
       "tier": "B",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 85122.8,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 85122.8,
-        "distinctBuyers": 3,
         "firstYear": 2018,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 58057.8,
         "byYear": [
           [
             2018,
-            1,
-            8000
+            1
           ],
           [
             2020,
-            1,
-            36200
+            1
           ],
           [
             2021,
-            2,
-            7535.3
+            2
           ],
           [
             2022,
-            1,
-            14322.5
+            1
           ],
           [
             2025,
-            1,
-            8140
+            1
           ],
           [
             2026,
-            1,
-            10925
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "502360984",
+      "displayName": "Centro da Biomassa para a Energia",
+      "canonicalName": "Centro Biomassa para a Energia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4882,
+          "ongoing": false,
+          "declaredRole": "Vogal",
+          "declaredStartDate": "2024-10-30T13:21:00Z",
+          "declaredEndDate": "2025-02-16T10:39:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 4,
+        "firstYear": 2014,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2014,
+            1
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2020,
+            1
+          ],
+          [
+            2026,
+            1
           ]
         ]
       }
@@ -146,10 +124,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 175647.29
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508100666",
   "name": "Luso-Formatar, S. A.",
   "lifetime": {
@@ -31,7 +31,21 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 69120
+      },
+      {
+        "nif": "501278699",
+        "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 26000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -64,22 +78,16 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 69120
+        ]
       },
       {
         "nif": "501278699",
-        "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7788,
             "name": "Luís Manuel Gonçalves Marques Mendes"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 26000
+        ]
       }
     ]
   }

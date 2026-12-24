@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600059081",
   "name": "Escola Secundária de São Pedro da Cova, Gondomar",
   "lifetime": {
@@ -15,12 +15,6 @@
         "nif": "503994138",
         "name": "Companhia Própria",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10355,
-            "name": "Maria Gabriela Escobar Rodrigues Marques"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 630
       },
@@ -28,7 +22,46 @@
         "nif": "507718666",
         "name": "Águas e Energia do Porto E.M",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 176
+      },
+      {
+        "nif": "506240266",
+        "name": "TIP - Transportes Intermodais do Porto ACE",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 95.1
+      },
+      {
+        "nif": "514038942",
+        "name": "Irmadona Supermercados, Unipessoal, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 28.58
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503994138",
+        "holders": [
+          {
+            "holderId": 10355,
+            "name": "Maria Gabriela Escobar Rodrigues Marques"
+          }
+        ]
+      },
+      {
+        "nif": "506240266",
+        "holders": [
+          {
+            "holderId": 4916,
+            "name": "Maria João Ferreira da Silva Santos"
+          }
+        ]
+      },
+      {
+        "nif": "507718666",
+        "holders": [
           {
             "holderId": 5776,
             "name": "Ana Catarina da Rocha Araújo"
@@ -41,35 +74,16 @@
             "holderId": 7841,
             "name": "Ruben Gabriel Teixeira Fernandes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 176
-      },
-      {
-        "nif": "506240266",
-        "name": "TIP - Transportes Intermodais do Porto ACE",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4916,
-            "name": "Maria João Ferreira da Silva Santos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 95.1
+        ]
       },
       {
         "nif": "514038942",
-        "name": "Irmadona Supermercados, Unipessoal, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9701,
             "name": "Marta Raquel Gonçalves Faria"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 28.58
+        ]
       }
     ]
   }

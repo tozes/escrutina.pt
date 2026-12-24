@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11476,
   "name": "João Filipe Antunes Paiva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11476/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "212085719",
-      "displayName": "João Filipe Antunes Paiva",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11755,
-          "ongoing": true,
-          "declaredRole": "Empresário em nome individual",
-          "declaredStartDate": "2002-06-02T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "510884377",
       "displayName": "Ensino em Movimento, Esc. Cond. Unip. Lda",
       "links": [
@@ -49,12 +33,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "212085719",
+      "displayName": "João Filipe Antunes Paiva",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11755,
+          "ongoing": true,
+          "declaredRole": "Empresário em nome individual",
+          "declaredStartDate": "2002-06-02T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

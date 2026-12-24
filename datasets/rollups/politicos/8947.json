@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8947,
   "name": "Rui Pedro da Silva Oliveira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8947/declaracoes",
@@ -19,24 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "507156307",
-      "displayName": "Junta De Freguesia de Fragoso",
-      "canonicalName": "Freguesia de Fragoso (Barcelos)",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10619,
-          "ongoing": false,
-          "declaredRole": "Tesoureiro",
-          "declaredStartDate": "2021-09-26T10:04:00Z",
-          "declaredEndDate": "2025-10-12T10:04:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "509229573",
       "displayName": "CAFE RESTAURANTE DA IGREJA UNIPESSOAL LDA",
       "links": [
@@ -53,7 +35,6 @@
           "declarationId": 10619,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         }
       ],
@@ -77,18 +58,33 @@
           "declarationId": 10619,
           "ongoing": true,
           "declaredSharePercent": 0.6,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "507156307",
+      "displayName": "Junta De Freguesia de Fragoso",
+      "canonicalName": "Freguesia de Fragoso (Barcelos)",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10619,
+          "ongoing": false,
+          "declaredRole": "Tesoureiro",
+          "declaredStartDate": "2021-09-26T10:04:00Z",
+          "declaredEndDate": "2025-10-12T10:04:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

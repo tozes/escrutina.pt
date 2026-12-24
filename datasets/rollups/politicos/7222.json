@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7222,
   "name": "Valentim do Socôrro Teixeira Campos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7222/declaracoes",
@@ -36,22 +36,6 @@
       "exposure": null
     },
     {
-      "nif": "509533680",
-      "displayName": "VALENTIM CAMPOS-SEGUROS LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 3045,
-          "ongoing": true,
-          "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 50000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "510839843",
       "displayName": "JUNTA DE FREGUESIA",
       "canonicalName": "FREGUESIA DE SÃO MAMEDE INFESTA E SENHORA DA HORA",
@@ -75,12 +59,25 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "509533680",
+      "displayName": "VALENTIM CAMPOS-SEGUROS LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 3045,
+          "ongoing": true,
+          "declaredSharePercent": 0.1,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

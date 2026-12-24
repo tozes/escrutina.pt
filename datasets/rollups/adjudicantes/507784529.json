@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507784529",
   "name": "Associação de Municípios do Baixo Sabor",
   "lifetime": {
@@ -46,7 +46,28 @@
         "nif": "501345361",
         "name": "Universidade de Trás-os-Montes e Alto Douro",
         "tier": "C",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 201100
+      },
+      {
+        "nif": "600013758",
+        "name": "Universidade Politécnica de Bragança",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 45780
+      },
+      {
+        "nif": "502006706",
+        "name": "CIRIUS - Centro de Insvetigações Regionais e Urbanas",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501345361",
+        "holders": [
           {
             "holderId": 3707,
             "name": "Emídio Ferreira dos Santos Gomes"
@@ -83,15 +104,24 @@
             "holderId": 12517,
             "name": "João Manuel Pereira Barroso"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 201100
+        ]
+      },
+      {
+        "nif": "502006706",
+        "holders": [
+          {
+            "holderId": 5605,
+            "name": "Vítor Manuel Alvares Escária"
+          },
+          {
+            "holderId": 6557,
+            "name": "João Manuel Varejão de Oliveira Faria"
+          }
+        ]
       },
       {
         "nif": "600013758",
-        "name": "Universidade Politécnica de Bragança",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1328,
             "name": "Aida Maria Oliveira Carvalho"
@@ -108,26 +138,7 @@
             "holderId": 8832,
             "name": "Márcio Manuel Rebelo Félix"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 45780
-      },
-      {
-        "nif": "502006706",
-        "name": "CIRIUS - Centro de Insvetigações Regionais e Urbanas",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5605,
-            "name": "Vítor Manuel Alvares Escária"
-          },
-          {
-            "holderId": 6557,
-            "name": "João Manuel Varejão de Oliveira Faria"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504295071",
   "name": "Tapada Nacional de Mafra",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "502496878",
         "name": "CONSTRUÇÕES PRAGOSA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9694,
-            "name": "Paulo César da Costa Lourenço"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 277402.08
       },
@@ -49,7 +43,65 @@
         "nif": "501617582",
         "name": "Universidade de Coimbra (OE)",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 18375
+      },
+      {
+        "nif": "502877472",
+        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 15211
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 504.42
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
+          {
+            "holderId": 4373,
+            "name": "Nuno Alexandre de Carvalho Martins"
+          },
+          {
+            "holderId": 5218,
+            "name": "Ricardo Manuel Garrido Lino"
+          },
+          {
+            "holderId": 5964,
+            "name": "Patrícia Alexandra da Silva Bento Caixinha"
+          },
+          {
+            "holderId": 6137,
+            "name": "Manuel Domingos Rodrigues Batista"
+          },
+          {
+            "holderId": 7768,
+            "name": "Jean Paulo Gil Barroca"
+          },
+          {
+            "holderId": 8255,
+            "name": "Eduardo José Stock da Cunha"
+          },
+          {
+            "holderId": 10402,
+            "name": "Joaquim Manuel Carvalho e Silva"
+          },
+          {
+            "holderId": 11411,
+            "name": "Sérgio Barbas Afonso"
+          }
+        ]
+      },
+      {
+        "nif": "501617582",
+        "holders": [
           {
             "holderId": 352,
             "name": "Alexandre Manuel de Oliveira Soares Tavares"
@@ -118,63 +170,25 @@
             "holderId": 11683,
             "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18375
+        ]
+      },
+      {
+        "nif": "502496878",
+        "holders": [
+          {
+            "holderId": 9694,
+            "name": "Paulo César da Costa Lourenço"
+          }
+        ]
       },
       {
         "nif": "502877472",
-        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8252,
             "name": "João Pedro Cortez de Morais Rodrigues"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15211
-      },
-      {
-        "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4373,
-            "name": "Nuno Alexandre de Carvalho Martins"
-          },
-          {
-            "holderId": 5218,
-            "name": "Ricardo Manuel Garrido Lino"
-          },
-          {
-            "holderId": 5964,
-            "name": "Patrícia Alexandra da Silva Bento Caixinha"
-          },
-          {
-            "holderId": 6137,
-            "name": "Manuel Domingos Rodrigues Batista"
-          },
-          {
-            "holderId": 7768,
-            "name": "Jean Paulo Gil Barroca"
-          },
-          {
-            "holderId": 8255,
-            "name": "Eduardo José Stock da Cunha"
-          },
-          {
-            "holderId": 10402,
-            "name": "Joaquim Manuel Carvalho e Silva"
-          },
-          {
-            "holderId": 11411,
-            "name": "Sérgio Barbas Afonso"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 504.42
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8085,
   "name": "António Ricardo Correia Moreira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8085/declaracoes",
@@ -68,30 +68,6 @@
       "exposure": null
     },
     {
-      "nif": "500041182",
-      "displayName": "CÂMARA MUNICIPAL DE OLHÃO",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14220,
-          "ongoing": true,
-          "declaredRole": "VEREADOR",
-          "declaredStartDate": "2025-10-25T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 9770,
-          "ongoing": true,
-          "declaredRole": "VEREADOR",
-          "declaredStartDate": "2025-10-25T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "506321894",
       "displayName": "ASSEMBLEIA MUNICIPAL OLHÃO",
       "canonicalName": "Município de Olhão",
@@ -133,12 +109,34 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "500041182",
+      "displayName": "CÂMARA MUNICIPAL DE OLHÃO",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14220,
+          "ongoing": true,
+          "declaredRole": "VEREADOR",
+          "declaredStartDate": "2025-10-25T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 9770,
+          "ongoing": true,
+          "declaredRole": "VEREADOR",
+          "declaredStartDate": "2025-10-25T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503828360",
   "name": "Instituto de Biologia Molecular e Celular - IBMC",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "509093892",
         "name": "Instituto de Saúde Pública da Universidade do Porto",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 109800
       },
@@ -79,12 +73,6 @@
         "nif": "500399670",
         "name": "Quilaban, S.A",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 86070
       },
@@ -92,12 +80,6 @@
         "nif": "508331471",
         "name": "Centro Hospitalar Universitário do Porto, EPE",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 40000
       },
@@ -105,7 +87,134 @@
         "nif": "501413197",
         "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 35000
+      },
+      {
+        "nif": "500247480",
+        "name": "Siemens, S.A.",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 26029.3
+      },
+      {
+        "nif": "501278699",
+        "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19900
+      },
+      {
+        "nif": "500900469",
+        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19004.07
+      },
+      {
+        "nif": "501469460",
+        "name": "MDS - Corretor de Seguros, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 15545.52
+      },
+      {
+        "nif": "500745684",
+        "name": "Fundação Calouste Gulbenkian",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "500399670",
+        "holders": [
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          }
+        ]
+      },
+      {
+        "nif": "500745684",
+        "holders": [
+          {
+            "holderId": 1050,
+            "name": "Mário Manuel Leal Monteiro"
+          },
+          {
+            "holderId": 2664,
+            "name": "António Santos Luiz"
+          },
+          {
+            "holderId": 5607,
+            "name": "Joana Maria Amaro da Costa Luz Carneiro"
+          },
+          {
+            "holderId": 5674,
+            "name": "Pedro Tiago Dantas Machado da Cunha"
+          },
+          {
+            "holderId": 5675,
+            "name": "Ana Maria Severino de Almeida e Paiva"
+          },
+          {
+            "holderId": 7873,
+            "name": "João Manuel Grossinho Gonçalves"
+          },
+          {
+            "holderId": 9072,
+            "name": "Cristina Maria Nunes da Veiga Casalinho"
+          },
+          {
+            "holderId": 11767,
+            "name": "Ana Maria Nunes Maduro Barata Marques"
+          },
+          {
+            "holderId": 12326,
+            "name": "Mara Guadalupe Freire Martins"
+          },
+          {
+            "holderId": 12434,
+            "name": "Miguel Bastos Araújo"
+          },
+          {
+            "holderId": 12508,
+            "name": "João Carlos Simões Gonçalves Loureiro"
+          }
+        ]
+      },
+      {
+        "nif": "500900469",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501278699",
+        "holders": [
+          {
+            "holderId": 7788,
+            "name": "Luís Manuel Gonçalves Marques Mendes"
+          }
+        ]
+      },
+      {
+        "nif": "501413197",
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -262,114 +371,34 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 35000
-      },
-      {
-        "nif": "500247480",
-        "name": "Siemens, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 26029.3
-      },
-      {
-        "nif": "501278699",
-        "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7788,
-            "name": "Luís Manuel Gonçalves Marques Mendes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19900
-      },
-      {
-        "nif": "500900469",
-        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19004.07
+        ]
       },
       {
         "nif": "501469460",
-        "name": "MDS - Corretor de Seguros, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8787,
             "name": "Liliana Matias Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15545.52
+        ]
       },
       {
-        "nif": "500745684",
-        "name": "Fundação Calouste Gulbenkian",
-        "tier": "B",
-        "politicians": [
+        "nif": "508331471",
+        "holders": [
           {
-            "holderId": 1050,
-            "name": "Mário Manuel Leal Monteiro"
-          },
-          {
-            "holderId": 2664,
-            "name": "António Santos Luiz"
-          },
-          {
-            "holderId": 5607,
-            "name": "Joana Maria Amaro da Costa Luz Carneiro"
-          },
-          {
-            "holderId": 5674,
-            "name": "Pedro Tiago Dantas Machado da Cunha"
-          },
-          {
-            "holderId": 5675,
-            "name": "Ana Maria Severino de Almeida e Paiva"
-          },
-          {
-            "holderId": 7873,
-            "name": "João Manuel Grossinho Gonçalves"
-          },
-          {
-            "holderId": 9072,
-            "name": "Cristina Maria Nunes da Veiga Casalinho"
-          },
-          {
-            "holderId": 11767,
-            "name": "Ana Maria Nunes Maduro Barata Marques"
-          },
-          {
-            "holderId": 12326,
-            "name": "Mara Guadalupe Freire Martins"
-          },
-          {
-            "holderId": 12434,
-            "name": "Miguel Bastos Araújo"
-          },
-          {
-            "holderId": 12508,
-            "name": "João Carlos Simões Gonçalves Loureiro"
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
+      },
+      {
+        "nif": "509093892",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
       }
     ]
   }

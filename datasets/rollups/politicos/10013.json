@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10013,
   "name": "Sérgio Paulo Ventura Pacheco",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10013/declaracoes",
@@ -19,6 +19,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "518320154",
+      "displayName": "Fábrica da Igreja da Lomba do Botão",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11170,
+          "ongoing": false,
+          "declaredRole": "Tesoureiro",
+          "declaredStartDate": "2024-10-01T18:27:00Z",
+          "declaredEndDate": "2027-10-01T18:28:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "512046336",
       "displayName": "Obra Social Madre Maria Clara",
       "canonicalName": "Obra Social Madre Maria Clara Açores",
@@ -35,29 +52,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "518320154",
-      "displayName": "Fábrica da Igreja da Lomba do Botão",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11170,
-          "ongoing": false,
-          "declaredRole": "Tesoureiro",
-          "declaredStartDate": "2024-10-01T18:27:00Z",
-          "declaredEndDate": "2027-10-01T18:28:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

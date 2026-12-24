@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9299,
   "name": "António Augusto Cardoso Ribeiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9299/declaracoes",
@@ -19,6 +19,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "600084132",
+      "displayName": "Agrupamento de Escolas João Araújo Correia",
+      "canonicalName": "Agrupamento de Escolas Dr. João Araújo Correia, Peso da Régua",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9169,
+          "ongoing": true,
+          "declaredRole": "Docente",
+          "declaredStartDate": "2025-09-01T19:15:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "510841120",
       "displayName": "Assembleia de Freguesia de Vila Real",
       "canonicalName": "Freguesia de Vila Real",
@@ -35,29 +52,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600084132",
-      "displayName": "Agrupamento de Escolas João Araújo Correia",
-      "canonicalName": "Agrupamento de Escolas Dr. João Araújo Correia, Peso da Régua",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9169,
-          "ongoing": true,
-          "declaredRole": "Docente",
-          "declaredStartDate": "2025-09-01T19:15:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

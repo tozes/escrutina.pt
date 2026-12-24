@@ -5,7 +5,7 @@
  *
  *   CHROME=/path/to/chrome node site/tests/explorer.mjs
  */
-import { createReadStream, existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import { createReadStream, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { createServer } from "node:http";
 import { extname, join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -526,9 +526,9 @@ async function checkKeyboard(size) {
   await s.context.close();
 }
 
-async function checkNetwork() {
-  const s = await session("desktop", "light");
-  const { page } = s;
+async function checkNetwork(size) {
+  const s = await session(size, "light");
+  const { page, label } = s;
   let mode = "fail";
   let requests = 0;
   let release;
@@ -536,32 +536,32 @@ async function checkNetwork() {
   await page.route("**/search-index.json", async (route) => {
     requests++;
     if (mode === "fail") return route.fulfill({ status: 503, body: "" });
-    if (mode === "malformed") return route.fulfill({ json: { v: 1, generatedAt: INDEX.generatedAt, p: "x" } });
+    if (mode === "malformed") return route.fulfill({ json: { v: 2, generatedAt: INDEX.generatedAt, p: "x" } });
     if (mode === "held") await held;
     return route.continue();
   });
   const notice = page.locator(".pesquisa-aviso");
   await s.open("/about/");
   await type(page, "porto");
-  check("índice: falha é avisada", (await notice.innerText()).includes("Não foi possível ler"));
-  check("índice: falha não são zero resultados", !(await notice.innerText()).includes("Sem resultados"));
+  check(`${label} índice: falha é avisada`, (await notice.innerText()).includes("Não foi possível ler"));
+  check(`${label} índice: falha não são zero resultados`, !(await notice.innerText()).includes("Sem resultados"));
   mode = "malformed";
   await page.getByRole("button", { name: "Tentar de novo" }).click();
   await notice.getByText("Não foi possível ler").waitFor();
-  check("índice: conteúdo inválido é avisado", (await searchState(page)).options === 0);
+  check(`${label} índice: conteúdo inválido é avisado`, (await searchState(page)).options === 0);
   mode = "ok";
   await combobox(page).evaluate((e) => (e.value = "Marina Sola"));
   await page.keyboard.press("Tab");
   await page.keyboard.press("Tab");
-  check("índice: tentar de novo pelo teclado", await page.getByRole("button", { name: "Tentar de novo" }).evaluate((e) => e === document.activeElement));
+  check(`${label} índice: tentar de novo pelo teclado`, await page.getByRole("button", { name: "Tentar de novo" }).evaluate((e) => e === document.activeElement));
   await page.keyboard.press("Enter");
   await page.locator("[role=option]").first().waitFor();
   const state = await searchState(page);
-  check("índice: nova tentativa usa a pesquisa atual", state.options === 2 && state.focused, state);
+  check(`${label} índice: nova tentativa usa a pesquisa atual`, state.options === 2 && state.focused, state);
   const before = requests;
   await type(page, "lisboa");
   await type(page, "braga");
-  check("índice: um só pedido com sucesso", requests === before, requests);
+  check(`${label} índice: um só pedido com sucesso`, requests === before, requests);
 
   mode = "held";
   await s.open("/about/");
@@ -571,7 +571,7 @@ async function checkNetwork() {
   release();
   await page.waitForResponse("**/search-index.json").catch(() => {});
   await page.waitForTimeout(400);
-  check("índice: resposta tardia não reabre", !(await page.locator(".pesquisa-painel").isVisible()));
+  check(`${label} índice: resposta tardia não reabre`, !(await page.locator(".pesquisa-painel").isVisible()));
 
   let releaseAgain;
   const heldAgain = new Promise((done) => (releaseAgain = done));
@@ -583,7 +583,7 @@ async function checkNetwork() {
   releaseAgain();
   await page.locator("[role=option]").first().waitFor();
   await page.waitForTimeout(200);
-  check("índice: fica a pesquisa mais recente", (await searchState(page)).options === 2);
+  check(`${label} índice: fica a pesquisa mais recente`, (await searchState(page)).options === 2);
   await s.context.close();
 }
 
@@ -632,18 +632,22 @@ async function checkLateRead(size, theme) {
 }
 
 /** An index with one bad part is refused whole; the real one answers the retry. */
-async function checkPartialIndex() {
+async function checkPartialIndex(size) {
   const holder = (change) => ({ ...INDEX, p: INDEX.p.map((row) => (row[0] === 4968 ? change(row) : row)) });
   const { a: _, ...withoutAliases } = INDEX;
   const cases = {
     "sem a lista a": withoutAliases,
     "titular com três campos": holder((row) => row.slice(0, 3)),
+    "titular sem a última contagem": holder((row) => row.slice(0, 6)),
     "contagem em texto": holder((row) => row.with(4, "bad")),
+    "montante na célula reservada": holder((row) => row.with(3, 17801668)),
+    "da versão anterior": { ...INDEX, v: 1 },
     "titular -4968": holder((row) => row.with(0, -4968)),
   };
-  for (const [name, json] of Object.entries(cases)) {
-    const s = await session("desktop", "dark");
+  for (const [fault, json] of Object.entries(cases)) {
+    const s = await session(size, "dark");
     const { page } = s;
+    const name = `${fault} (${size})`;
     await page.route("**/search-index.json", (route) => route.fulfill({ json }));
     await s.open("/about/");
     await type(page, "José Luís Pereira Carneiro");
@@ -662,36 +666,36 @@ async function checkPartialIndex() {
 }
 
 /** The index must be from the day of the page's data; the browser cache is on. */
-async function checkSnapshotDate() {
+async function checkSnapshotDate(size) {
   const day = INDEX.generatedAt.slice(0, 10);
   for (const [name, time] of [["antigo", "2020-01-01T00:00:00.000Z"], ["futuro", "2099-01-01T00:00:00.000Z"]]) {
-    const s = await session("desktop", "dark");
+    const s = await session(size, "dark");
     const { page } = s;
     const notice = page.locator(".pesquisa-aviso");
     const stamp = page.locator(".pesquisa-painel .ds-fonte");
     indexTime = time;
     await s.open("/about/");
-    check(`índice ${name}: a página diz a sua data`, (await page.locator("[data-pesquisa]").getAttribute("data-snapshot")) === day);
+    check(`${size} índice ${name}: a página diz a sua data`, (await page.locator("[data-pesquisa]").getAttribute("data-snapshot")) === day);
     await combobox(page).fill("porto");
     await page.locator("[role=option], .pesquisa-aviso button").filter({ visible: true }).first().waitFor();
     let state = await searchState(page);
-    check(`índice ${name}: é avisado, sem resultados`, state.options === 0 && (await notice.innerText()).includes("Não foi possível ler"), state);
-    check(`índice ${name}: sem data no painel`, !(await stamp.isVisible()));
+    check(`${size} índice ${name}: é avisado, sem resultados`, state.options === 0 && (await notice.innerText()).includes("Não foi possível ler"), state);
+    check(`${size} índice ${name}: sem data no painel`, !(await stamp.isVisible()));
     indexTime = null;
     await combobox(page).evaluate((e) => (e.value = "Marina Sola"));
     const retry = page.getByRole("button", { name: "Tentar de novo" });
     if (await retry.isVisible()) await retry.click();
     await page.locator("[role=option]").first().waitFor({ timeout: 5000 }).catch(() => {});
     state = await searchState(page);
-    check(`índice ${name}: tentar de novo usa a pesquisa atual`, state.options === 2 && !(await notice.isVisible()), state);
+    check(`${size} índice ${name}: tentar de novo usa a pesquisa atual`, state.options === 2 && !(await notice.isVisible()), state);
     await s.context.close();
   }
 
-  const s = await session("desktop", "dark");
+  const s = await session(size, "dark");
   await s.open("/about/");
   await type(s.page, "Marina Sola");
   const year = INDEX.generatedAt.slice(0, 4);
-  check("índice da mesma data: resultados datados", (await searchState(s.page)).options === 2 &&
+  check(`${size} índice da mesma data: resultados datados`, (await searchState(s.page)).options === 2 &&
     (await s.page.locator(".pesquisa-painel .ds-fonte").innerText()).includes(year));
   await s.context.close();
 }
@@ -1089,7 +1093,7 @@ async function checkEdgeCases(size, theme) {
           [now.shown[i][0], now.shown[i][2], now.shown[i][3]].every((cell) => m.tip.includes(cell))), [now.marks, now.shown]);
         const legend = [
           wanted.some(([k, v]) => k !== "outros" && v > 0) && (measure === "valor" ? "parte do valor" : "parte dos contratos"),
-          others > 0 && "restantes, em conjunto",
+          others > 0 && (others === 1 ? "o restante" : "restantes, em conjunto"),
           wanted.some(([, v]) => v <= 0) && "sem barra: zero ou menos",
         ].filter(Boolean);
         check(`${at}: legenda só do que há`, same(now.legend, legend), now.legend);
@@ -1097,7 +1101,8 @@ async function checkEdgeCases(size, theme) {
         await page.locator(`#${id} [data-exportar]:visible`).click();
         const dialog = page.locator(`#${id} dialog`);
         const words = `${await page.locator(`#${id} figcaption`).innerText()} ${await dialog.innerText()}`;
-        check(`${at}: restantes só quando os há`, words.includes("restantes") === others > 0, words);
+        check(`${at}: restantes só quando os há, e no singular quando é um`,
+          words.includes("restantes") === others > 1 && words.includes("o restante") === (others === 1), words);
         check(`${at}: linhas no singular e no plural`, words.includes(wanted.length === 1 ? "1 linha, é um" : `${wanted.length} linhas, cada uma é um`), words);
         check(`${at}: contratos no singular e no plural`, !/\b1 contratos/.test(words) &&
           (measure !== "valor" || words.includes(contracts === 1 ? "do 1 contrato " : `dos ${contracts} contratos `)), words);
@@ -1320,6 +1325,293 @@ async function checkChartImages(size) {
   await s.context.close();
 }
 
+/* ──────────── Titular ──────────── */
+
+/** Published titulares at the edges of the overlap rules. */
+const TITULARES = {
+  5204: "muitas entidades, e a mesma ligação em várias declarações",
+  1855: "só ligações sem datas",
+  85: "nenhuma entidade com contratos",
+  5262: "cargos sobrepostos e um intervalo entre mandatos",
+  3162: "a mesma ligação duas vezes na mesma declaração",
+};
+const AXIS = STATS.corpus.contractYears;
+const holderFile = (id) => JSON.parse(readFileSync(join(ROOT, `datasets/rollups/politicos/${id}.json`), "utf8"));
+const lisbon = (iso) => (iso ? new Date(iso).toLocaleDateString("sv-SE", { timeZone: "Europe/Lisbon" }) : "");
+const suppliersOf = (holder) => holder.companies.filter((c) => c.exposure)
+  .toSorted((a, b) => b.exposure.contractCount - a.exposure.contractCount || a.displayName.localeCompare(b.displayName, "pt"));
+/** Place of a day on the axis, 0 to 1, worked out in days. */
+const placeOf = (day, after = 0) => {
+  const [year, month, date] = day.split("-").map(Number);
+  const from = Date.UTC(year, 0, 1);
+  const part = (Date.UTC(year, month - 1, date + after) - from) / (Date.UTC(year + 1, 0, 1) - from);
+  return Math.min(Math.max((year + part - AXIS[0]) / (AXIS[1] - AXIS[0] + 1), 0), 1);
+};
+
+const overlapIn = (page) => page.locator("#g-sob").evaluate((figure) => {
+  const seen = (selector) => [...figure.querySelectorAll(selector)].filter((e) => !e.closest("[hidden]"));
+  return {
+    panels: seen("[data-painel] h4").map((h) => h.textContent.trim()),
+    extent: seen(".g-ambito").map((p) => p.textContent).join(),
+    marks: seen("[data-marca]").map((m) => {
+      const plot = m.closest("svg").getBoundingClientRect();
+      const bar = m.querySelector(".g-periodo")?.getBoundingClientRect();
+      return {
+        key: m.dataset.marca, lane: m.dataset.faixa, value: m.dataset.valor, tip: m.dataset.tip, text: [...m.querySelectorAll("text")].map((t) => t.textContent).join(" "),
+        bar: bar && { from: (bar.left - plot.left) / plot.width, to: (bar.right - plot.left) / plot.width },
+        closed: !!m.querySelector("[data-lado=fim]"),
+        height: m.matches("rect") ? m.getBBox().height : null,
+      };
+    }),
+    table: seen("tbody tr").map((row) => Object.fromEntries([...row.cells].map((c) => [c.dataset.coluna, c.dataset.valor ?? ""]))),
+    state: figure.querySelector("[data-estado]").textContent,
+    button: seen("[data-exportar]").map((b) => b.textContent).join(),
+    accent: seen(".g-corpo *, .g-legenda *").some((e) => {
+      const { fill, stroke } = getComputedStyle(e);
+      return [fill, stroke].includes("rgb(255, 224, 102)");
+    }),
+  };
+});
+
+const LANES = { cargo: "Cargo público", ligacao: "Ligação declarada", contratos: "Contratos da entidade" };
+
+/** The drawing, the table and the published file say the same, line by line. */
+function checkOverlap(at, now, holder, shown) {
+  const wanted = suppliersOf(holder).slice(0, shown);
+  check(`${at}: entidades por n.º de contratos`, JSON.stringify(now.panels) === JSON.stringify(wanted.map((c) => c.displayName)), now.panels);
+  check(`${at}: uma marca por linha da tabela`, now.marks.length === now.table.length && now.table.every((row, i) =>
+    row.lane === LANES[now.marks[i].lane] && row.contracts === now.marks[i].value), [now.marks.length, now.table.length]);
+  check(`${at}: chaves próprias`, new Set(now.marks.map((m) => m.key)).size === now.marks.length);
+  check(`${at}: a dica diz o que a tabela diz`, now.table.every((row, i) => {
+    const { tip } = now.marks[i];
+    const parts = [row.detail, row.year, row.declarationId, ...[row.startDate, row.endDate].map((d) => d && inWords(d.split("-")))];
+    return parts.every((part) => !part || tip.includes(part));
+  }), now.marks[0]);
+  const years = now.table.filter((r) => r.year).map((r) => [r.entity, Number(r.year), Number(r.contracts)]);
+  check(`${at}: contagens por ano = ficheiro`, JSON.stringify(years) ===
+    JSON.stringify(wanted.flatMap((c) => c.exposure.byYear.map(([year, count]) => [c.displayName, year, count]))), years.slice(0, 3));
+  const links = now.table.filter((r) => r.lane === LANES.ligacao).map((r) => [r.entity, r.declarationId, r.startDate, r.endDate].join("|"));
+  check(`${at}: ligações = ficheiro, com as datas declaradas`, JSON.stringify(links.toSorted()) === JSON.stringify(wanted.flatMap((c) =>
+    c.links.map((l) => [c.displayName, l.declarationId, lisbon(l.declaredStartDate), lisbon(l.declaredEndDate)].join("|"))).toSorted()), links.slice(0, 3));
+  check(`${at}: barras nas datas declaradas, abertas sem fim`, now.table.every((row, i) => {
+    const { bar, closed, lane, text } = now.marks[i];
+    if (lane === "contratos") return true;
+    if (!row.startDate || (row.endDate && row.endDate < row.startDate)) return !bar && text.length > 0;
+    const [from, to] = [placeOf(row.startDate), row.endDate ? placeOf(row.endDate, 1) : 1];
+    if (to <= 0) return !bar && text.length > 0;
+    return Math.abs(bar.from - from) < 0.003 && Math.abs(bar.to - to) < 0.003 && closed === !!row.endDate;
+  }), now.table.find((row, i) => now.marks[i].lane !== "contratos" && row.startDate));
+  check(`${at}: barras em proporção`, wanted.every((c) => {
+    const own = now.marks.filter((m, i) => m.lane === "contratos" && now.table[i].entity === c.displayName);
+    const most = Math.max(...own.map((m) => Number(m.value)));
+    const tallest = Math.max(...own.map((m) => m.height));
+    return own.every((m) => Math.abs(m.height / tallest - Number(m.value) / most) < 0.01);
+  }));
+  check(`${at}: nada a amarelo`, !now.accent);
+}
+
+async function checkTitular(size, theme, id) {
+  const s = await session(size, theme);
+  const { page } = s;
+  const at = `${s.label} titular ${id} (${TITULARES[id]})`;
+  const holder = holderFile(id);
+  const total = suppliersOf(holder).length;
+  const usual = Math.min(size === "phone" ? 2 : 4, total);
+  const response = await s.open(`/politicos/${id}/`);
+  await page.evaluate(() => document.fonts.ready);
+  check(`${at}: responde 200`, response.status() === 200);
+  check(`${at}: sem erros de tema`, (await themeOf(page)) === theme);
+  const parts = await page.evaluate(() => ["h1", 'a[href*="entidadetransparencia"]', "#g-sob, .ds-nota", ".ds-stats", "[role=tablist]"]
+    .map((selector) => Math.round(document.querySelector(`main ${selector.replaceAll(", ", ", main ")}`).getBoundingClientRect().top)));
+  check(`${at}: identidade, sobreposição, resumo, separadores`, parts.every((y, i) => i === 0 || y >= parts[i - 1]), parts);
+
+  if (total === 0) {
+    check(`${at}: nenhum gráfico inventado`, (await page.locator("#g-sob, .g-svg").count()) === 0 &&
+      (await page.locator("main .ds-nota").first().innerText()).startsWith("Nenhuma das entidades declaradas tem contratos"));
+  } else {
+    await page.locator("#g-sob summary").click();
+    await page.waitForFunction(() => location.search.includes("gt=g-sob"));
+    const now = await overlapIn(page);
+    checkOverlap(at, now, holder, usual);
+    check(`${at}: âmbito com o total`, now.extent === (usual < total ? `${usual} de ${total} entidades com contratos` : `${total} ${total === 1 ? "entidade" : "entidades"} com contratos`), now.extent);
+    check(`${at}: linhas anunciadas`, now.button.endsWith(`${now.table.length} linhas`) && now.state === `${now.table.length} linhas`, [now.button, now.state]);
+    const notes = await page.locator("#g-sob").innerText();
+    check(`${at}: aviso junto do gráfico`, ["não mede influência nem causa", "não constitui, por si, indício de ilegalidade", "nenhum é do titular"].every((t) => notes.includes(t)));
+    const offices = now.table.filter((r) => r.lane === LANES.cargo && r.entity === now.panels[0]).map((r) => [r.startDate, r.endDate].join());
+    if (id === 1855) {
+      const links = now.marks.filter((m) => m.lane === "ligacao");
+      check(`${at}: três declarações em texto, nenhuma barra`, links.length === 3 && links.every((m) => !m.bar && m.text.includes("sem datas declaradas")), links);
+    }
+    if (id === 5262) check(`${at}: junta o sobreposto e guarda o intervalo`, offices.join(";") === "2023-09-15,2024-03-26;2024-05-01,", offices);
+    if (id === 3162) {
+      const repeated = now.marks.filter((m) => /\|\d+$/.test(m.key));
+      check(`${at}: a linha repetida mantém-se`, repeated.length > 0, repeated.length);
+    }
+  }
+
+  const tab = (name) => page.locator(`#tab-${name}`).click();
+  for (const name of ["declaracoes", "empresas", "contratos", "cargos", "fontes"]) {
+    await tab(name);
+    const contrast = await page.evaluate(contrastReport);
+    check(`${at} ${name}: contraste AA`, contrast.count > 20 && contrast.low.length === 0, contrast);
+    const targets = await page.evaluate(targetReport, "a, button, input, summary, select");
+    check(`${at} ${name}: alvos de 44 px`, targets.small.length === 0, targets);
+    const overflow = await page.evaluate(overflowReport);
+    check(`${at} ${name}: nada sai do ecrã`, overflow.page <= 0 && overflow.out.length === 0, overflow);
+    if (name !== "empresas") continue;
+    const rows = await page.locator("#tabela-entidades tbody tr").evaluateAll((all) => all.map((row) => [
+      row.querySelector("[data-coluna=entity]").dataset.valor, Number(row.querySelector("[data-coluna=contracts]").dataset.valor),
+      row.querySelector("svg")?.getAttribute("aria-label") ?? null, row.querySelectorAll("[data-ano-contado]").length,
+    ]));
+    check(`${at}: todas as entidades, também as sem contratos`, rows.length === holder.companies.length && rows.every(([name, count, label, bars]) => {
+      const { exposure } = holder.companies.find((c) => c.displayName === name && (c.exposure?.contractCount ?? 0) === count) ?? {};
+      if (!exposure) return count === 0 && label === null;
+      const most = exposure.byYear.toSorted((a, b) => b[1] - a[1] || a[0] - b[0])[0];
+      return bars === exposure.byYear.length && label.startsWith(`${AXIS.join("–")}: `) && label.endsWith(`máximo de ${most[1]} em ${most[0]}`);
+    }), rows);
+  }
+  await tab("declaracoes");
+  await page.screenshot({ path: join(CAPTURES, `titular-${id}-${size}-${theme}.png`), fullPage: true });
+  await s.context.close();
+}
+
+async function checkTitularControls(size) {
+  const s = await session(size, "dark", { permissions: ["clipboard-read", "clipboard-write"] });
+  const { page } = s;
+  const at = `${s.label} titular 5204`;
+  const holder = holderFile(5204);
+  const total = suppliersOf(holder).length;
+  const usual = size === "phone" ? 2 : 4;
+  const shown = async () => (await overlapIn(page)).panels.length;
+  const query = () => new URL(page.url()).searchParams;
+  await s.open("/politicos/5204/");
+  check(`${at}: ${usual} entidades à chegada`, (await shown()) === usual);
+  const file = async () => {
+    await page.locator("#g-sob [data-exportar]:visible").click();
+    const dialog = page.locator("#g-sob dialog");
+    const scope = await dialog.innerText();
+    const got = await download(page, () => dialog.getByRole("button", { name: "Descarregar CSV" }).click());
+    await dialog.getByRole("button", { name: "Voltar ao gráfico" }).click();
+    return { scope, name: got.name, rows: parseCsv(got.bytes.toString("utf8")) };
+  };
+  const same = (rows, table) => rows.length === table.length && rows.every((row, i) => Object.entries(table[i]).every(([key, value]) => row[key] === value));
+  for (const all of [false, true]) {
+    if (all) {
+      await page.getByRole("button", { name: `Mostrar ${total} entidades com contratos` }).click();
+      check(`${at}: mostra todas, no endereço`, (await shown()) === total && query().get("sob") === "todas", page.url());
+      checkOverlap(`${at} todas`, await overlapIn(page), holder, total);
+    }
+    const now = await overlapIn(page);
+    const { scope, name, rows } = await file();
+    check(`${at} ${all ? "todas" : usual}: ficheiro = tabela`, same(rows, now.table) && name.includes(all ? "sob-todas" : `sob-${usual}`), [name, rows[0], now.table[0]]);
+    check(`${at} ${all ? "todas" : usual}: âmbito no ecrã de exportar`, scope.includes(now.extent) && scope.includes(`${rows.length} linhas`), scope);
+  }
+  await page.reload();
+  check(`${at}: recarregar mantém todas`, (await shown()) === total);
+  await page.getByRole("button", { name: "Mostrar menos" }).click();
+  check(`${at}: volta a ${usual}`, (await shown()) === usual && !query().has("sob"));
+  await page.goBack();
+  check(`${at}: recuar repõe todas`, (await shown()) === total);
+  await page.goForward();
+
+  // Sorting the table does not change which rows belong to the part shown.
+  await page.locator("#g-sob summary").click();
+  await page.locator("#g-sob th[data-coluna=contracts] button").click();
+  await page.getByRole("button", { name: `Mostrar ${total} entidades com contratos` }).click();
+  await page.getByRole("button", { name: "Mostrar menos" }).click();
+  const names = new Set((await overlapIn(page)).table.map((r) => r.entity));
+  check(`${at}: ordenar não troca as linhas`, names.size === usual, [...names]);
+
+  await page.locator("#g-sob [data-copiar-ligacao]").click();
+  await page.locator("#g-sob").getByRole("button", { name: "Ligação copiada" }).waitFor();
+  const link = await page.evaluate(() => navigator.clipboard.readText());
+  const other = await session(size === "phone" ? "desktop" : "phone", null);
+  await other.page.goto(link, { waitUntil: "load" });
+  check(`${at}: a ligação mostra as mesmas entidades noutro ecrã`, (await overlapIn(other.page)).panels.length === usual, link);
+  await other.context.close();
+
+  const plot = page.locator("#g-sob [data-grafico]").first();
+  await plot.focus();
+  await page.keyboard.press("End");
+  const tip = await page.evaluate(() => [document.querySelector("[data-dica]").textContent, document.querySelector(".g-ano-lido")?.textContent]);
+  check(`${at}: End lê o último ano`, tip[0].startsWith(`${AXIS[1]} · `) && tip[0].endsWith("ano incompleto") && tip[1] === LAST_YEAR, tip);
+  await page.keyboard.press("Home");
+  check(`${at}: Home lê o primeiro cargo`, (await page.locator("[data-dica]").textContent()).startsWith("Cargo público: "));
+  await page.keyboard.press("Escape");
+
+  const svg = (await download(page, () => page.locator("#g-sob [data-imagem=svg]").click())).bytes.toString("utf8");
+  const drawn = (await overlapIn(page)).panels;
+  const words = svg.replace(/<\/text><text[^>]*>/g, " ");
+  check(`${at}: SVG com os nomes das entidades à vista e só essas`, drawn.every((name) => words.includes(name.replaceAll("&", "&amp;"))) &&
+    !words.includes(suppliersOf(holder)[usual].displayName) && words.includes(`${usual} de ${total} entidades`) && !/var\(|class=/.test(svg), words.replace(/base64,[^)]+/g, "").slice(-900));
+  const png = await download(page, () => page.locator("#g-sob [data-imagem=png]").click());
+  writeFileSync(join(CAPTURES, `sobreposicao-5204-${size}.png`), png.bytes);
+  check(`${at}: PNG`, png.bytes.subarray(1, 4).toString() === "PNG" && png.bytes.length > 20_000);
+
+  const rows = (table) => page.locator(`#tabela-${table} tbody tr:not([hidden])`).count();
+  const chip = (name) => page.locator(".ds-chip").filter({ hasText: new RegExp(`^${name}`) });
+  const without = holder.companies.filter((c) => !c.exposure);
+  await chip("Sem contratos").click();
+  check(`${at}: filtra pelas sem contratos`, (await rows("entidades")) === without.length &&
+    (await rows("ligacoes")) === without.reduce((n, c) => n + c.links.length, 0) && query().get("com") === "0", page.url());
+  await page.locator("#tab-contratos").click();
+  check(`${at}: sem contratos, nenhum contrato`, (await rows("contratos")) === 0 && (await page.locator("#tabela-contratos [data-vazio]").isVisible()) &&
+    (await page.locator("#tabela-contratos [data-estado]").innerText()).startsWith("0 de "));
+  await chip("Gestão").click();
+  const managed = holder.companies.filter((c) => c.tier === "B");
+  await page.reload();
+  check(`${at}: filtros mantidos ao recarregar`, (await rows("entidades")) === managed.filter((c) => !c.exposure).length && (await chip("Gestão").getAttribute("aria-pressed")) === "true");
+  await chip("Com e sem contratos").click();
+  check(`${at}: filtra por tipo`, (await rows("entidades")) === managed.length && query().get("lig") === "B" && !query().has("com"));
+  await page.goBack();
+  check(`${at}: recuar repõe o filtro`, query().get("com") === "0" && (await chip("Sem contratos").getAttribute("aria-pressed")) === "true");
+  await chip("Todos os tipos").click();
+  await chip("Com e sem contratos").click();
+  check(`${at}: filtros limpos`, (await rows("entidades")) === holder.companies.length && !query().has("lig") && !query().has("com"));
+  await s.open("/politicos/5204/#empresas");
+  check(`${at}: #empresas antigo abre o separador`, await page.locator("#empresas").isVisible());
+  await s.context.close();
+}
+
+/** Nothing about money in what a person's or a case's page sends: text, attributes, files. */
+async function checkNoPersonMoney(size) {
+  const s = await session(size, "light");
+  const { page, label } = s;
+  const cases = readdirSync(join(DIST, "findings"), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => `/findings/${e.name}/`);
+  check(`${label}: dois casos publicados`, cases.length === 2, cases);
+  for (const path of ["/politicos/", "/politicos/pagina/2/", ...Object.keys(TITULARES).map((id) => `/politicos/${id}/`), "/findings/", ...cases]) {
+    await s.open(path);
+    const found = (await page.content()).match(/.{0,40}(?:€|\beuros?\b|valueEUR|\btier\b|Exposição total).{0,20}/i);
+    check(`${label} ${path}: sem dinheiro junto de pessoas`, !found, found?.[0]);
+    check(`${label} ${path}: fonte e data`, (await page.locator("main .ds-fonte").first().innerText()).includes("dados de"));
+    check(`${label} ${path}: sem deslocamento lateral`, (await page.evaluate(overflowReport)).page <= 0);
+  }
+  await s.open("/");
+  const home = await page.locator("main").innerText();
+  check(`${label} início: sem listas de pessoas por valor`, !/Maiores exposições|Movimentos|Todos os pares|\btier\b/i.test(home));
+  for (const path of ["/empresas/501082522/", "/adjudicantes/501442600/"]) {
+    await s.open(path);
+    const table = page.locator("#tabela-titulares");
+    check(`${label} ${path}: titulares sem valores`, (await table.locator("tbody tr").count()) > 0 && !/€/.test(await table.innerHTML()));
+    const priced = await page.locator("main tr").evaluateAll((all) => all.filter((row) => row.textContent.includes("€") && row.querySelector('a[href^="/politicos/"]')).length);
+    check(`${label} ${path}: nenhuma linha com valor nomeia um titular`, priced === 0, priced);
+  }
+  await s.context.close();
+}
+
+/** Every shared card exists, at the size the page says. */
+async function checkPreviews() {
+  const s = await session("desktop", "dark");
+  for (const path of ["/", "/politicos/5204/", "/findings/2026-04-celia-marques-odraude/", "/findings/2026-04-rodrigues-pinheiro-territorio-xxi/"]) {
+    await s.open(path);
+    const meta = await s.page.locator("meta[property^='og:'], meta[name^='twitter:'], meta[name=description]").evaluateAll((all) => all.map((m) => m.content).join(" "));
+    check(`partilha ${path}: texto sem dinheiro`, !/€|\beuros?\b/i.test(meta), meta);
+    const image = readFileSync(join(DIST, new URL(await s.page.locator("meta[property='og:image']").getAttribute("content")).pathname));
+    check(`partilha ${path}: imagem de 1200×630`, image.readUInt32BE(16) === 1200 && image.readUInt32BE(20) === 630 && image.length > 20_000);
+  }
+  await s.context.close();
+}
+
 /** Tabs and tables of the page bodies that keep their own markup for now. */
 async function checkLegacyControls() {
   const s = await session("desktop", "dark");
@@ -1353,6 +1645,7 @@ try {
       await checkLateRead(size, theme);
       await checkChartRows(size, theme);
       await checkEdgeCases(size, theme);
+      for (const id of Object.keys(TITULARES)) await checkTitular(size, theme, Number(id));
     }
     await checkLegacyRoutes(size);
     await checkTheme(size);
@@ -1364,6 +1657,11 @@ try {
     await checkSingleMeasure(size);
     await checkChartAddress(size);
     await checkChartImages(size);
+    await checkNetwork(size);
+    await checkPartialIndex(size);
+    await checkSnapshotDate(size);
+    await checkTitularControls(size);
+    await checkNoPersonMoney(size);
   }
   for (const theme of THEMES) {
     await checkPhoneMenu(theme);
@@ -1373,9 +1671,7 @@ try {
   await checkUnlisted();
   await checkNavigation();
   await checkBackNavigation();
-  await checkNetwork();
-  await checkPartialIndex();
-  await checkSnapshotDate();
+  await checkPreviews();
   await checkLegacyControls();
 } catch (error) {
   check("execução completa", false, String(error?.stack ?? error));

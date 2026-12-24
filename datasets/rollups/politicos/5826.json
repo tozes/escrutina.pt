@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5826,
   "name": "Pedro Manuel da Costa Ventura",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5826/declaracoes",
@@ -36,22 +36,33 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 7500,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 7500,
-        "distinctBuyers": 1,
         "firstYear": 2023,
         "lastYear": 2023,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 7500,
         "byYear": [
           [
             2023,
-            1,
-            7500
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "513351353",
+      "displayName": "A2S",
+      "canonicalName": "A2S - Associação para o Desenvolvimento Sustentável da Região Saloia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7415,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2022-03-30T23:00:00Z",
+          "declaredEndDate": "2025-10-31T14:46:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "502026391",
@@ -86,30 +97,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "513351353",
-      "displayName": "A2S",
-      "canonicalName": "A2S - Associação para o Desenvolvimento Sustentável da Região Saloia",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7415,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2022-03-30T23:00:00Z",
-          "declaredEndDate": "2025-10-31T14:46:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 7500
+    "companiesWithContracts": 1
   }
 }

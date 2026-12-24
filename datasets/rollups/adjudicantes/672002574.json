@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672002574",
   "name": "Direção Regional da Ciência e Tecnologia",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "504272179",
         "name": "Capgemini Portugal, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12505,
-            "name": "Luís Alexandre Botelheiro Moreno Amado da Silva"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 139000
       },
@@ -49,12 +43,6 @@
         "nif": "510585310",
         "name": "BGI S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 6560,
-            "name": "Gabriela Maria Azevedo Pinheiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 70000
       },
@@ -62,12 +50,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 48481.74
       },
@@ -75,12 +57,6 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 37800
       },
@@ -88,7 +64,50 @@
         "nif": "512047707",
         "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 14925
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504272179",
+        "holders": [
+          {
+            "holderId": 12505,
+            "name": "Luís Alexandre Botelheiro Moreno Amado da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "510585310",
+        "holders": [
+          {
+            "holderId": 6560,
+            "name": "Gabriela Maria Azevedo Pinheiro"
+          }
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
+      },
+      {
+        "nif": "512047707",
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -101,9 +120,7 @@
             "holderId": 6965,
             "name": "João Carlos Santos Correia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14925
+        ]
       }
     ]
   }

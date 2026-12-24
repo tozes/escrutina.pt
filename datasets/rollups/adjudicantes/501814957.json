@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501814957",
   "name": "INEGI - Instituto Ciência e Inovação em Engenharia Mecânica e Engenharia Industrial",
   "lifetime": {
@@ -61,7 +61,174 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 1129463.54
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 544845.59
+      },
+      {
+        "nif": "501993339",
+        "name": "SOPSEC - Sociedade de Prestação de Serviços de Engenharia Civil, S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 169750
+      },
+      {
+        "nif": "500960046",
+        "name": "Caixa Geral de Depósitos",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 101990.18
+      },
+      {
+        "nif": "502790652",
+        "name": "TELLES DE ABREU E ASSOCIADOS SOCIEDADE DE ADVOGADOS RL",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 78000
+      },
+      {
+        "nif": "510813488",
+        "name": "Aliartalentos Unipessoal, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 74900
+      },
+      {
+        "nif": "507031059",
+        "name": "IPAC - Instituto Português de Acreditação, IP",
+        "tier": "C",
+        "contractCount": 7,
+        "totalValueEUR": 69423.6
+      },
+      {
+        "nif": "501738916",
+        "name": "NIPPON GASES PORTUGAL - UNIPESSOAL, LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 60000
+      },
+      {
+        "nif": "501525882",
+        "name": "Banco Comercial Português S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 54174.52
+      },
+      {
+        "nif": "508541832",
+        "name": "Associação Porto Business School",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 48000
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 38108.57
+      },
+      {
+        "nif": "505246473",
+        "name": "STCP SERVIÇOS - TRANSPORTES URBANOS, CONSULTORIA E PARTICIPAÇÕES, UNIPESSOAL, LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 34140
+      },
+      {
+        "nif": "515943703",
+        "name": "Deloitte Business Consulting, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 32450
+      },
+      {
+        "nif": "500247480",
+        "name": "Siemens, S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 28400
+      },
+      {
+        "nif": "503095303",
+        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12500
+      },
+      {
+        "nif": "502578874",
+        "name": "RELACRE-ASSOC. LAB. ACREDITADOS",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10100
+      },
+      {
+        "nif": "513105336",
+        "name": "EISP QUALIDADE UNIPESSOAL, LDA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6500
+      },
+      {
+        "nif": "501630473",
+        "name": "CATIM",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 5543
+      },
+      {
+        "nif": "500833982",
+        "name": "F.Fonseca,S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 3205
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "500833982",
+        "holders": [
+          {
+            "holderId": 5989,
+            "name": "Tiago Lopes Maia"
+          }
+        ]
+      },
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -94,15 +261,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 1129463.54
+        ]
       },
       {
         "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -115,28 +278,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 544845.59
-      },
-      {
-        "nif": "501993339",
-        "name": "SOPSEC - Sociedade de Prestação de Serviços de Engenharia Civil, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11771,
-            "name": "Hugo Miguel da Cunha Vieira"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 169750
+        ]
       },
       {
         "nif": "500960046",
-        "name": "Caixa Geral de Depósitos",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -165,67 +311,11 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 101990.18
-      },
-      {
-        "nif": "502790652",
-        "name": "TELLES DE ABREU E ASSOCIADOS SOCIEDADE DE ADVOGADOS RL",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5696,
-            "name": "João Rodrigo Pinho de Almeida"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 78000
-      },
-      {
-        "nif": "510813488",
-        "name": "Aliartalentos Unipessoal, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9496,
-            "name": "Manuel José Cunha Almeida"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74900
-      },
-      {
-        "nif": "507031059",
-        "name": "IPAC - Instituto Português de Acreditação, IP",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5536,
-            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
-          }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 69423.6
-      },
-      {
-        "nif": "501738916",
-        "name": "NIPPON GASES PORTUGAL - UNIPESSOAL, LDA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1391,
-            "name": "Alexandre José Lourenço Carvalho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 60000
+        ]
       },
       {
         "nif": "501525882",
-        "name": "Banco Comercial Português S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4592,
             "name": "Francisco Alves Laranjeira"
@@ -246,15 +336,92 @@
             "holderId": 8672,
             "name": "Rui Manuel Estrela da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 54174.52
+        ]
+      },
+      {
+        "nif": "501630473",
+        "holders": [
+          {
+            "holderId": 5776,
+            "name": "Ana Catarina da Rocha Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "501738916",
+        "holders": [
+          {
+            "holderId": 1391,
+            "name": "Alexandre José Lourenço Carvalho"
+          }
+        ]
+      },
+      {
+        "nif": "501993339",
+        "holders": [
+          {
+            "holderId": 11771,
+            "name": "Hugo Miguel da Cunha Vieira"
+          }
+        ]
+      },
+      {
+        "nif": "502578874",
+        "holders": [
+          {
+            "holderId": 5536,
+            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
+          }
+        ]
+      },
+      {
+        "nif": "502790652",
+        "holders": [
+          {
+            "holderId": 5696,
+            "name": "João Rodrigo Pinho de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "503095303",
+        "holders": [
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505246473",
+        "holders": [
+          {
+            "holderId": 5817,
+            "name": "Alberto Amaro Guedes Machado"
+          }
+        ]
+      },
+      {
+        "nif": "507031059",
+        "holders": [
+          {
+            "holderId": 5536,
+            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
+          }
+        ]
       },
       {
         "nif": "508541832",
-        "name": "Associação Porto Business School",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1344,
             "name": "César Augusto Gundersen Rodrigues Pestana"
@@ -311,41 +478,29 @@
             "holderId": 12216,
             "name": "Maria das Dores Barroso Moura Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 48000
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "510813488",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 9496,
+            "name": "Manuel José Cunha Almeida"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 38108.57
+        ]
       },
       {
-        "nif": "505246473",
-        "name": "STCP SERVIÇOS - TRANSPORTES URBANOS, CONSULTORIA E PARTICIPAÇÕES, UNIPESSOAL, LDA",
-        "tier": "C",
-        "politicians": [
+        "nif": "513105336",
+        "holders": [
           {
-            "holderId": 5817,
-            "name": "Alberto Amaro Guedes Machado"
+            "holderId": 12548,
+            "name": "Rogério Duarte Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 34140
+        ]
       },
       {
         "nif": "515943703",
-        "name": "Deloitte Business Consulting, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5654,
             "name": "Ana Margarida Balseiro de Sousa Lopes"
@@ -358,100 +513,7 @@
             "holderId": 12293,
             "name": "Maria Margarida Soares Pisco"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 32450
-      },
-      {
-        "nif": "500247480",
-        "name": "Siemens, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 28400
-      },
-      {
-        "nif": "503095303",
-        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12500
-      },
-      {
-        "nif": "502578874",
-        "name": "RELACRE-ASSOC. LAB. ACREDITADOS",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5536,
-            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10100
-      },
-      {
-        "nif": "513105336",
-        "name": "EISP QUALIDADE UNIPESSOAL, LDA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12548,
-            "name": "Rogério Duarte Costa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6500
-      },
-      {
-        "nif": "501630473",
-        "name": "CATIM",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5776,
-            "name": "Ana Catarina da Rocha Araújo"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 5543
-      },
-      {
-        "nif": "500833982",
-        "name": "F.Fonseca,S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5989,
-            "name": "Tiago Lopes Maia"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 3205
-      },
-      {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 0
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600006700",
   "name": "Escola Secundária Henrique Medina, Esposende",
   "lifetime": {
@@ -66,7 +66,28 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 302670.85
+      },
+      {
+        "nif": "503994138",
+        "name": "Companhia Própria",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 90000
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 12568.46
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -95,35 +116,25 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 302670.85
+        ]
       },
       {
         "nif": "503994138",
-        "name": "Companhia Própria",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 10355,
             "name": "Maria Gabriela Escobar Rodrigues Marques"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 90000
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 12568.46
+        ]
       }
     ]
   }

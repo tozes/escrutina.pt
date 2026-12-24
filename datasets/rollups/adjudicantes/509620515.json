@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509620515",
   "name": "Teramb-Empresa Municipal de Gestão e Valorização Ambiental da Ilha Terceira, EM",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "512097585",
         "name": "Resiaçores - Gestão de Resíduos dos Açores, Lda.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12297,
-            "name": "Sara Maria Grácio Cerdeira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 5681408.87
       },
@@ -64,7 +58,61 @@
         "nif": "512012032",
         "name": "Empresa de Electricidade dos Açores, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 130941.79
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 119500
+      },
+      {
+        "nif": "510924611",
+        "name": "Segamb - Higiene e Segurança no Trabalho e Ambiente dos Açores Unipessoal, Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 60694.56
+      },
+      {
+        "nif": "512103380",
+        "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 27045
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "510924611",
+        "holders": [
+          {
+            "holderId": 12297,
+            "name": "Sara Maria Grácio Cerdeira"
+          }
+        ]
+      },
+      {
+        "nif": "512012032",
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -89,56 +137,25 @@
             "holderId": 9874,
             "name": "Luís Gabriel Madruga Magalhães"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 130941.79
+        ]
       },
       {
-        "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 119500
-      },
-      {
-        "nif": "510924611",
-        "name": "Segamb - Higiene e Segurança no Trabalho e Ambiente dos Açores Unipessoal, Lda",
-        "tier": "A",
-        "politicians": [
+        "nif": "512097585",
+        "holders": [
           {
             "holderId": 12297,
             "name": "Sara Maria Grácio Cerdeira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 60694.56
+        ]
       },
       {
         "nif": "512103380",
-        "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3629,
             "name": "Miguel Ângelo Couto Bernardo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 27045
+        ]
       }
     ]
   }

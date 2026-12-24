@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "516230140",
   "name": "Corredor do Rio Leça, Associação de Municípios",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504813480",
         "name": "Wavecom - Soluções Rádio, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5973,
-            "name": "Paulo César Lima Cavaleiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 118631.51
       },
@@ -44,14 +38,28 @@
         "nif": "503075736",
         "name": "A2O - Água, Ambiente e Organização, Lda.",
         "tier": "A",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 77208.72
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503075736",
+        "holders": [
           {
             "holderId": 12222,
             "name": "Joana da Costa Baptista Gomes Barrocas"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 77208.72
+        ]
+      },
+      {
+        "nif": "504813480",
+        "holders": [
+          {
+            "holderId": 5973,
+            "name": "Paulo César Lima Cavaleiro"
+          }
+        ]
       }
     ]
   }

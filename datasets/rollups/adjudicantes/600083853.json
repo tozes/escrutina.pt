@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600083853",
   "name": "Instituto de Educação",
   "lifetime": {
@@ -51,7 +51,68 @@
         "nif": "503720364",
         "name": "Universidade Politécnica de Setúbal",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 25813.23
+      },
+      {
+        "nif": "502503661",
+        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 25400
+      },
+      {
+        "nif": "515383970",
+        "name": "Carlos Moura Engenharia Unipessoal Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 13455
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 7730.55
+      },
+      {
+        "nif": "501403906",
+        "name": "Universidade Politécnica de Santarém",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6065.98
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501403906",
+        "holders": [
+          {
+            "holderId": 8552,
+            "name": "Fábio Emanuel Mousinho Pinto"
+          },
+          {
+            "holderId": 9624,
+            "name": "Filipe Vicente Caetano"
+          },
+          {
+            "holderId": 10715,
+            "name": "Carla dos Anjos Ferreira Jorge Galrão"
+          }
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
+      },
+      {
+        "nif": "503720364",
+        "holders": [
           {
             "holderId": 8246,
             "name": "Vítor Manuel dos Ramos Caldeirinha"
@@ -68,69 +129,25 @@
             "holderId": 12112,
             "name": "Pedro Miguel Pereira Salvado Ferreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 25813.23
-      },
-      {
-        "nif": "502503661",
-        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25400
-      },
-      {
-        "nif": "515383970",
-        "name": "Carlos Moura Engenharia Unipessoal Lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5189,
-            "name": "Paula Maria Fernandes Custódio Reis"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13455
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 7730.55
+        ]
       },
       {
-        "nif": "501403906",
-        "name": "Universidade Politécnica de Santarém",
-        "tier": "C",
-        "politicians": [
+        "nif": "515383970",
+        "holders": [
           {
-            "holderId": 8552,
-            "name": "Fábio Emanuel Mousinho Pinto"
-          },
-          {
-            "holderId": 9624,
-            "name": "Filipe Vicente Caetano"
-          },
-          {
-            "holderId": 10715,
-            "name": "Carla dos Anjos Ferreira Jorge Galrão"
+            "holderId": 5189,
+            "name": "Paula Maria Fernandes Custódio Reis"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6065.98
+        ]
       }
     ]
   }

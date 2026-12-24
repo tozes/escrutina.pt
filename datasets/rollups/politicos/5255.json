@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5255,
   "name": "Vera Lúcia Raimundo Braz dos Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5255/declaracoes",
@@ -34,28 +34,21 @@
   },
   "companies": [
     {
-      "nif": "506821480",
-      "displayName": "MUNICÍPIO DE AZAMBUJA",
-      "canonicalName": "Município de Azambuja",
+      "nif": "600054128",
+      "displayName": "ASSEMBLEIA DA REPÚBLICA",
+      "canonicalName": "Assembleia da República",
       "links": [
         {
           "kind": "activity",
           "declarationId": 4806,
-          "ongoing": true,
-          "declaredRole": "PRESIDENTE ASSEMBLEIA MUNICIPAL",
-          "declaredStartDate": "2021-10-15T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "support",
-          "declarationId": 4806,
-          "ongoing": true,
-          "declaredRole": "SENHA DE PRESENÇA",
-          "declaredStartDate": "2021-10-15T23:00:00Z",
+          "ongoing": false,
+          "declaredRole": "DEPUTADA",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "B",
+      "tier": "C",
       "exposure": null
     },
     {
@@ -84,28 +77,33 @@
       "exposure": null
     },
     {
-      "nif": "600054128",
-      "displayName": "ASSEMBLEIA DA REPÚBLICA",
-      "canonicalName": "Assembleia da República",
+      "nif": "506821480",
+      "displayName": "MUNICÍPIO DE AZAMBUJA",
+      "canonicalName": "Município de Azambuja",
       "links": [
         {
           "kind": "activity",
           "declarationId": 4806,
-          "ongoing": false,
-          "declaredRole": "DEPUTADA",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "ongoing": true,
+          "declaredRole": "PRESIDENTE ASSEMBLEIA MUNICIPAL",
+          "declaredStartDate": "2021-10-15T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "support",
+          "declarationId": 4806,
+          "ongoing": true,
+          "declaredRole": "SENHA DE PRESENÇA",
+          "declaredStartDate": "2021-10-15T23:00:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "C",
+      "tier": "B",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

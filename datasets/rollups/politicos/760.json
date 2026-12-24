@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 760,
   "name": "António Manuel Fontes da Costa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-760/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "504815032",
-      "displayName": "Centro Social Paroquial de Famalicão",
-      "canonicalName": "Centro Social Paroquial de Famalicão",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9179,
-          "ongoing": true,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2019-05-09T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "507894138",
       "displayName": "Associação Humanitária de Bombeiros Voluntários de Famalicão",
       "canonicalName": "Associação Humanitária de Bombeiros Voluntários de Famalicão da Serra",
@@ -51,12 +34,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "504815032",
+      "displayName": "Centro Social Paroquial de Famalicão",
+      "canonicalName": "Centro Social Paroquial de Famalicão",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9179,
+          "ongoing": true,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2019-05-09T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

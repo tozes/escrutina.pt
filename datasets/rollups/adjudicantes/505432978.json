@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505432978",
   "name": "INESC - Microsistemas e Nanotecnologias - Instituto de Engenharia de Sistemas e Computadores para os Microsistemas e as Nanotecnologias",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "510539084",
         "name": "Ferreira Pinto & Associados - Sociedade de Advogados, SP, RL",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6977,
-            "name": "Ricardo João da Silva Marcos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 9000
       },
@@ -44,7 +38,21 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 671.85
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -77,15 +85,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 671.85
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -98,9 +102,16 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
+      },
+      {
+        "nif": "510539084",
+        "holders": [
+          {
+            "holderId": 6977,
+            "name": "Ricardo João da Silva Marcos"
+          }
+        ]
       }
     ]
   }

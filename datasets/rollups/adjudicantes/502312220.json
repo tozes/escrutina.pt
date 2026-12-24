@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502312220",
   "name": "INEB - Instituto Nacional de Engenharia Biomédica",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "500247480",
         "name": "Siemens, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 25384.16
       },
@@ -59,12 +53,6 @@
         "nif": "501469460",
         "name": "MDS - Corretor de Seguros, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 18837.29
       },
@@ -72,36 +60,6 @@
         "nif": "501201920",
         "name": "Universidade de Évora",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2115,
-            "name": "António João Coelho de Sousa"
-          },
-          {
-            "holderId": 2592,
-            "name": "António Henriques Martins Guerreiro"
-          },
-          {
-            "holderId": 6335,
-            "name": "Gabriel Cupertino Osório de Barros"
-          },
-          {
-            "holderId": 6696,
-            "name": "José Manuel Godinho Calado"
-          },
-          {
-            "holderId": 10931,
-            "name": "Joaquim José dos Santos Lopes Godinho"
-          },
-          {
-            "holderId": 12215,
-            "name": "Maria Teresa Amado Pinto Correia"
-          },
-          {
-            "holderId": 12416,
-            "name": "Tiago Fernandes Teotónio Pereira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 16407.35
       },
@@ -109,12 +67,6 @@
         "nif": "504441361",
         "name": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6717,
-            "name": "Ana Paula de Sousa Freitas Madureira Serra"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 7900
       },
@@ -122,7 +74,30 @@
         "nif": "501082522",
         "name": "Universidade Católica Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7100
+      },
+      {
+        "nif": "509093892",
+        "name": "Instituto de Saúde Pública da Universidade do Porto",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 2535
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "501082522",
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -307,22 +282,67 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7100
+        ]
+      },
+      {
+        "nif": "501201920",
+        "holders": [
+          {
+            "holderId": 2115,
+            "name": "António João Coelho de Sousa"
+          },
+          {
+            "holderId": 2592,
+            "name": "António Henriques Martins Guerreiro"
+          },
+          {
+            "holderId": 6335,
+            "name": "Gabriel Cupertino Osório de Barros"
+          },
+          {
+            "holderId": 6696,
+            "name": "José Manuel Godinho Calado"
+          },
+          {
+            "holderId": 10931,
+            "name": "Joaquim José dos Santos Lopes Godinho"
+          },
+          {
+            "holderId": 12215,
+            "name": "Maria Teresa Amado Pinto Correia"
+          },
+          {
+            "holderId": 12416,
+            "name": "Tiago Fernandes Teotónio Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
+      },
+      {
+        "nif": "504441361",
+        "holders": [
+          {
+            "holderId": 6717,
+            "name": "Ana Paula de Sousa Freitas Madureira Serra"
+          }
+        ]
       },
       {
         "nif": "509093892",
-        "name": "Instituto de Saúde Pública da Universidade do Porto",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2710,
             "name": "Ponciano Manuel Castanheira de Oliveira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 2535
+        ]
       }
     ]
   }

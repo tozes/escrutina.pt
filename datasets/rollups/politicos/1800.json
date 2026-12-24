@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1800,
   "name": "Francisco Manuel Lopes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1800/declaracoes",
@@ -50,29 +50,20 @@
       "tier": "B",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 361059,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 361059,
-        "distinctBuyers": 3,
         "firstYear": 2012,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            69000
+            1
           ],
           [
             2013,
-            2,
-            111228
+            2
           ],
           [
             2014,
-            3,
-            180831
+            3
           ]
         ]
       }
@@ -94,24 +85,16 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 18991.78,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6159.17,
-        "distinctBuyers": 2,
         "firstYear": 2018,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            1,
-            6159.17
+            1
           ],
           [
             2025,
-            2,
-            12832.61
+            2
           ]
         ]
       }
@@ -126,6 +109,22 @@
           "ongoing": true,
           "declaredRole": "Memdro da Mesa da Assembleia Geral",
           "declaredStartDate": "2025-11-01T12:39:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "508038430",
+      "displayName": "Associação Municípios Portugueses do Vinho",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11935,
+          "ongoing": true,
+          "declaredRole": "Membro da Mesa da Assembleia Geral",
+          "declaredStartDate": "2025-11-01T12:40:00Z",
           "declarationYear": 2026
         }
       ],
@@ -150,22 +149,6 @@
       "exposure": null
     },
     {
-      "nif": "508038430",
-      "displayName": "Associação Municípios Portugueses do Vinho",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11935,
-          "ongoing": true,
-          "declaredRole": "Membro da Mesa da Assembleia Geral",
-          "declaredStartDate": "2025-11-01T12:40:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "508688167",
       "displayName": "RÉGIEFRUTAS",
       "links": [
@@ -182,10 +165,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 380050.78
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501380574",
   "name": "Associação de Municípios da Região de Setúbal",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "510130984",
         "name": "Índice Numérico, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 7194,
-            "name": "Afonso Augusto da Silva Luz"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 105840
       },
@@ -84,7 +78,28 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 73500
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 25066.35
+      },
+      {
+        "nif": "600006662",
+        "name": "Comando Distrital Psp de Beja",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5360
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -97,15 +112,11 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 73500
+        ]
       },
       {
         "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -118,15 +129,20 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 25066.35
+        ]
+      },
+      {
+        "nif": "510130984",
+        "holders": [
+          {
+            "holderId": 7194,
+            "name": "Afonso Augusto da Silva Luz"
+          }
+        ]
       },
       {
         "nif": "600006662",
-        "name": "Comando Distrital Psp de Beja",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3287,
             "name": "Rui Manuel dos Santos Ferreira"
@@ -167,9 +183,7 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5360
+        ]
       }
     ]
   }

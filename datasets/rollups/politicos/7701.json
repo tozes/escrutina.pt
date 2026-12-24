@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7701,
   "name": "André Filipe Gonçalves Pereira Abrantes Amaral",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7701/declaracoes",
@@ -28,32 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "214291944",
-      "displayName": "Conta própria",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 5121,
-          "ongoing": false,
-          "declaredRole": "Advogado",
-          "declaredStartDate": "1999-04-07T23:00:00Z",
-          "declaredEndDate": "2024-07-03T09:05:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4928,
-          "ongoing": false,
-          "declaredRole": "Advogado",
-          "declaredStartDate": "1999-04-07T23:00:00Z",
-          "declaredEndDate": "2024-07-03T09:05:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600054128",
       "displayName": "Assembleia da República",
       "canonicalName": "Assembleia da República",
@@ -79,12 +53,36 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "214291944",
+      "displayName": "Conta própria",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5121,
+          "ongoing": false,
+          "declaredRole": "Advogado",
+          "declaredStartDate": "1999-04-07T23:00:00Z",
+          "declaredEndDate": "2024-07-03T09:05:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4928,
+          "ongoing": false,
+          "declaredRole": "Advogado",
+          "declaredStartDate": "1999-04-07T23:00:00Z",
+          "declaredEndDate": "2024-07-03T09:05:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11344,
   "name": "Susana Isabel Pereira Espada",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11344/declaracoes",
@@ -51,40 +51,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 8832.62,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 8832.62,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2012,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            8832.62
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "502130040",
-      "displayName": "Município de Santiago do Cacém",
-      "canonicalName": "Município de Santiago do Cacém",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13545,
-          "ongoing": false,
-          "declaredRole": "Chefe de Divisão",
-          "declaredStartDate": "2010-09-07T23:00:00Z",
-          "declaredEndDate": "2026-06-30T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "509075541",
@@ -103,12 +78,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "502130040",
+      "displayName": "Município de Santiago do Cacém",
+      "canonicalName": "Município de Santiago do Cacém",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13545,
+          "ongoing": false,
+          "declaredRole": "Chefe de Divisão",
+          "declaredStartDate": "2010-09-07T23:00:00Z",
+          "declaredEndDate": "2026-06-30T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 8832.62
+    "companiesWithContracts": 1
   }
 }

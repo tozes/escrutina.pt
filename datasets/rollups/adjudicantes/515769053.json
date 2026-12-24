@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "515769053",
   "name": "I3S - Instituto de Investigação e Inovação em Saúde da Universidade do Porto - Associação",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "502877472",
         "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 116348.63
       },
@@ -54,12 +48,6 @@
         "nif": "500247480",
         "name": "Siemens, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 92373.32
       },
@@ -67,12 +55,6 @@
         "nif": "501278699",
         "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7788,
-            "name": "Luís Manuel Gonçalves Marques Mendes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 12241.9
       },
@@ -80,14 +62,46 @@
         "nif": "501469460",
         "name": "MDS - Corretor de Seguros, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7205.85
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "501278699",
+        "holders": [
+          {
+            "holderId": 7788,
+            "name": "Luís Manuel Gonçalves Marques Mendes"
+          }
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
           {
             "holderId": 8787,
             "name": "Liliana Matias Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7205.85
+        ]
+      },
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
       }
     ]
   }

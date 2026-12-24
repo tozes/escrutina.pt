@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10382,
   "name": "Jorge Rúben dos Santos Rodrigues",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10382/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "200777181",
-      "displayName": "Trabalhador Independente",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11633,
-          "ongoing": true,
-          "declaredRole": "Arquiteto",
-          "declaredStartDate": "2021-05-12T17:45:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "515852880",
       "displayName": "Ana Filipa Rodrigues, Unip, Lda.",
       "links": [
@@ -45,6 +29,22 @@
           "declaredRole": "Operador registo de Dados",
           "declaredStartDate": "2023-10-01T17:48:00Z",
           "declaredEndDate": "2025-10-30T18:49:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "200777181",
+      "displayName": "Trabalhador Independente",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11633,
+          "ongoing": true,
+          "declaredRole": "Arquiteto",
+          "declaredStartDate": "2021-05-12T17:45:00Z",
           "declarationYear": 2026
         }
       ],
@@ -69,10 +69,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

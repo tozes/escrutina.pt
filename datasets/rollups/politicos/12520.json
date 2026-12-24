@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12520,
   "name": "Sérgio Martins Vieira da Cunha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12520/declaracoes",
@@ -19,51 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501123652",
-      "displayName": "Santa Casa da Misericórdia de Felgueiras",
-      "canonicalName": "Santa Casa da Misericórdia da Vila de Felgueiras",
-      "links": [
-        {
-          "kind": "other_activity",
-          "declarationId": 14952,
-          "ongoing": false,
-          "declaredRole": "Consultoria",
-          "declaredStartDate": "2026-05-01T12:08:00Z",
-          "declaredEndDate": "2026-07-22T12:08:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 17,
-        "totalValueEUR": 3584647.54,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 8591.18,
-        "distinctBuyers": 5,
-        "firstYear": 2024,
-        "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 517127.28,
-        "byYear": [
-          [
-            2024,
-            2,
-            8410.76
-          ],
-          [
-            2025,
-            10,
-            1570059.5
-          ],
-          [
-            2026,
-            5,
-            2006177.28
-          ]
-        ]
-      }
-    },
-    {
       "nif": "507718640",
       "displayName": "Ágora - EM Cultura e Desporto",
       "canonicalName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
@@ -81,44 +36,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 17,
-        "totalValueEUR": 761948.65,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 59643.78,
-        "distinctBuyers": 6,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 9,
-        "duringLinkValueEUR": 637864.55,
         "byYear": [
           [
             2014,
-            1,
-            30435
+            1
           ],
           [
             2015,
-            1,
-            20325.2
+            1
           ],
           [
             2018,
-            4,
-            8883.58
+            4
           ],
           [
             2024,
-            2,
-            360862.08
+            2
           ],
           [
             2025,
-            5,
-            229179.22
+            5
           ],
           [
             2026,
-            4,
-            112263.57
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501123652",
+      "displayName": "Santa Casa da Misericórdia de Felgueiras",
+      "canonicalName": "Santa Casa da Misericórdia da Vila de Felgueiras",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 14952,
+          "ongoing": false,
+          "declaredRole": "Consultoria",
+          "declaredStartDate": "2026-05-01T12:08:00Z",
+          "declaredEndDate": "2026-07-22T12:08:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 17,
+        "firstYear": 2024,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2024,
+            2
+          ],
+          [
+            2025,
+            10
+          ],
+          [
+            2026,
+            5
           ]
         ]
       }
@@ -141,19 +120,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 15000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 15000,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            15000
+            1
           ]
         ]
       }
@@ -193,10 +165,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 4361596.19
+    "companiesWithContracts": 3
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085678",
   "name": "Agrupamento de Escolas de Fafe",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 1014694.3
       },
@@ -64,7 +58,21 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 55673.44
+      },
+      {
+        "nif": "502141999",
+        "name": "Domingos Teixeira & Ca, Lda",
+        "tier": "A",
+        "contractCount": 4,
+        "totalValueEUR": 34540
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -93,15 +101,11 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 55673.44
+        ]
       },
       {
         "nif": "502141999",
-        "name": "Domingos Teixeira & Ca, Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2859,
             "name": "Inácio Manuel da Mota Oliveira"
@@ -114,9 +118,16 @@
             "holderId": 11215,
             "name": "Miguel Fernando Cunha Teixeira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 34540
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

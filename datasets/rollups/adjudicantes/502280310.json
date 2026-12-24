@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502280310",
   "name": "NERGA - NÚCLEO EMPRESARIAL DA REGIÃO DA GUARDA-ASSOCIAÇÃO EMPRESARIAL",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504131680",
         "name": "Associação para a Formação Tecnológica e Profissional da Beira Interior",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 655,
-            "name": "Vítor Manuel Pinheiro Pereira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 277575
       },
@@ -44,14 +38,28 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 7820.16
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504131680",
+        "holders": [
+          {
+            "holderId": 655,
+            "name": "Vítor Manuel Pinheiro Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 7820.16
+        ]
       }
     ]
   }

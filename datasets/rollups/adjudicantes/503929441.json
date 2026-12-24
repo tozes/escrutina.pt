@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503929441",
   "name": "SIMRIA - Saneamento Integrado dos Municípios da Ria, S. A.",
   "lifetime": {
@@ -36,20 +36,6 @@
         "nif": "504763202",
         "name": "Águas de Gaia, EM, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4301,
-            "name": "João Pedro Teixeira Brito da Silva"
-          },
-          {
-            "holderId": 9279,
-            "name": "Fernando Barbosa Alves Pereira"
-          },
-          {
-            "holderId": 12405,
-            "name": "Joana Dourado Assoreira Almendra"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 67400
       },
@@ -57,12 +43,6 @@
         "nif": "500247480",
         "name": "Siemens, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 41062.65
       },
@@ -70,12 +50,6 @@
         "nif": "500512884",
         "name": "Egeo Tecnologia e Ambiente, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11014,
-            "name": "Vasco Miguel Cordeiro Lopes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 26858
       },
@@ -83,7 +57,62 @@
         "nif": "501461108",
         "name": "Universidade de Aveiro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 18700
+      },
+      {
+        "nif": "500833982",
+        "name": "F.Fonseca,S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 11802.75
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9000
+      },
+      {
+        "nif": "501993339",
+        "name": "SOPSEC - Sociedade de Prestação de Serviços de Engenharia Civil, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5900
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "500512884",
+        "holders": [
+          {
+            "holderId": 11014,
+            "name": "Vasco Miguel Cordeiro Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "500833982",
+        "holders": [
+          {
+            "holderId": 5989,
+            "name": "Tiago Lopes Maia"
+          }
+        ]
+      },
+      {
+        "nif": "501461108",
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -120,28 +149,20 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18700
+        ]
       },
       {
-        "nif": "500833982",
-        "name": "F.Fonseca,S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "501993339",
+        "holders": [
           {
-            "holderId": 5989,
-            "name": "Tiago Lopes Maia"
+            "holderId": 11771,
+            "name": "Hugo Miguel da Cunha Vieira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11802.75
+        ]
       },
       {
         "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -150,22 +171,24 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9000
+        ]
       },
       {
-        "nif": "501993339",
-        "name": "SOPSEC - Sociedade de Prestação de Serviços de Engenharia Civil, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "504763202",
+        "holders": [
           {
-            "holderId": 11771,
-            "name": "Hugo Miguel da Cunha Vieira"
+            "holderId": 4301,
+            "name": "João Pedro Teixeira Brito da Silva"
+          },
+          {
+            "holderId": 9279,
+            "name": "Fernando Barbosa Alves Pereira"
+          },
+          {
+            "holderId": 12405,
+            "name": "Joana Dourado Assoreira Almendra"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5900
+        ]
       }
     ]
   }

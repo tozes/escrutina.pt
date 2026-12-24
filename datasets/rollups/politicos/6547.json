@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6547,
   "name": "José Manuel Morbey de Almeida Mesquita",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6547/declaracoes",
@@ -28,30 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "505459825",
-      "displayName": "JMM & Associados",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 2334,
-          "ongoing": true,
-          "declaredSharePercent": 0.99,
-          "declaredSocialValueEUR": 594000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2333,
-          "ongoing": true,
-          "declaredSharePercent": 0.99,
-          "declaredSocialValueEUR": 594000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "507779010",
       "displayName": "Better View SGPS",
       "links": [
@@ -76,6 +52,28 @@
       "exposure": null
     },
     {
+      "nif": "517779010",
+      "displayName": "Better View SGPS",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 2334,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2333,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "514444852",
       "displayName": "Better Viw Unipessoal",
       "links": [
@@ -97,6 +95,28 @@
         }
       ],
       "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "505459825",
+      "displayName": "JMM & Associados",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 2334,
+          "ongoing": true,
+          "declaredSharePercent": 0.99,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2333,
+          "ongoing": true,
+          "declaredSharePercent": 0.99,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
       "exposure": null
     },
     {
@@ -132,7 +152,6 @@
           "declarationId": 2334,
           "ongoing": true,
           "declaredSharePercent": 0.05,
-          "declaredSocialValueEUR": 5000,
           "declarationYear": 2024
         },
         {
@@ -140,31 +159,6 @@
           "declarationId": 2333,
           "ongoing": true,
           "declaredSharePercent": 0.05,
-          "declaredSocialValueEUR": 5000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "517779010",
-      "displayName": "Better View SGPS",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 2334,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2333,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2024
         }
       ],
@@ -172,10 +166,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

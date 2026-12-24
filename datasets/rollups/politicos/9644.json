@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9644,
   "name": "Rosinda Maria Freire Pimenta",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9644/declaracoes",
@@ -35,44 +35,19 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 23495,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 23495,
-        "distinctBuyers": 1,
         "firstYear": 2023,
         "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2023,
-            1,
-            8495
+            1
           ],
           [
             2024,
-            2,
-            15000
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "507080769",
-      "displayName": "Fundação Serrão Martins",
-      "canonicalName": "Fundação Serrão Martins",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10394,
-          "ongoing": true,
-          "declaredRole": "Vogal do Conselho de Administração",
-          "declaredStartDate": "2025-11-19T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "509693342",
@@ -90,12 +65,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "507080769",
+      "displayName": "Fundação Serrão Martins",
+      "canonicalName": "Fundação Serrão Martins",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10394,
+          "ongoing": true,
+          "declaredRole": "Vogal do Conselho de Administração",
+          "declaredStartDate": "2025-11-19T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 23495
+    "companiesWithContracts": 1
   }
 }

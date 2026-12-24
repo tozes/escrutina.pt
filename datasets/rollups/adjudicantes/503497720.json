@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503497720",
   "name": "Terras de Sicó - Associação de Desenvolvimento",
   "lifetime": {
@@ -36,16 +36,6 @@
         "nif": "518022145",
         "name": "NOTÍCIAS ILIMITADAS, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9010,
-            "name": "Delmino Albano Magalhães Pereira"
-          },
-          {
-            "holderId": 10754,
-            "name": "Miguel Pedro Pires Ribeiro Antunes Guimarães"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 115000
       },
@@ -53,12 +43,6 @@
         "nif": "513781978",
         "name": "TERRITÓRIO XXI - GESTÃO INTEGRADA DO TERRITÓRIO E DO AMBIENTE",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 4960,
-            "name": "Eduardo Nuno Rodrigues e Pinheiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 37400
       },
@@ -66,7 +50,93 @@
         "nif": "506971244",
         "name": "Universidade de Leiria e Oeste",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 22200
+      },
+      {
+        "nif": "508574170",
+        "name": "Associacao Qualifica/OriGIn Portugal",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19250
+      },
+      {
+        "nif": "503024554",
+        "name": "Rádio Noticias, Produções e Publicidade, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 14700
+      },
+      {
+        "nif": "500225680",
+        "name": "Rádio e Televisão de Portugal, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12155.31
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500225680",
+        "holders": [
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 5671,
+            "name": "Telmo Augusto Gomes de Noronha Correia"
+          },
+          {
+            "holderId": 5950,
+            "name": "Marisa Isabel dos Santos Matias"
+          },
+          {
+            "holderId": 6714,
+            "name": "Isabel Maria Estrada Carvalhais"
+          },
+          {
+            "holderId": 7292,
+            "name": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
+          },
+          {
+            "holderId": 10086,
+            "name": "André Filipe Serreira Agostinho"
+          },
+          {
+            "holderId": 10348,
+            "name": "Pedro Jorge Ribeiro Teichgräber"
+          },
+          {
+            "holderId": 11465,
+            "name": "Rita Sofia Vieira da Mota"
+          }
+        ]
+      },
+      {
+        "nif": "503024554",
+        "holders": [
+          {
+            "holderId": 4979,
+            "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
+          },
+          {
+            "holderId": 5115,
+            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
+          },
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 5646,
+            "name": "Pedro Miguel de Azeredo Duarte"
+          }
+        ]
+      },
+      {
+        "nif": "506971244",
+        "holders": [
           {
             "holderId": 3336,
             "name": "Jorge Alexandre Barroca de Sousa Varela"
@@ -103,88 +173,38 @@
             "holderId": 11756,
             "name": "Ricardo de Jesus Gomes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22200
+        ]
       },
       {
         "nif": "508574170",
-        "name": "Associacao Qualifica/OriGIn Portugal",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7442,
             "name": "Anabela Fernandes da Graça"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19250
+        ]
       },
       {
-        "nif": "503024554",
-        "name": "Rádio Noticias, Produções e Publicidade, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "513781978",
+        "holders": [
           {
-            "holderId": 4979,
-            "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
-          },
-          {
-            "holderId": 5115,
-            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
-          },
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 5646,
-            "name": "Pedro Miguel de Azeredo Duarte"
+            "holderId": 4960,
+            "name": "Eduardo Nuno Rodrigues e Pinheiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14700
+        ]
       },
       {
-        "nif": "500225680",
-        "name": "Rádio e Televisão de Portugal, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "518022145",
+        "holders": [
           {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
+            "holderId": 9010,
+            "name": "Delmino Albano Magalhães Pereira"
           },
           {
-            "holderId": 5671,
-            "name": "Telmo Augusto Gomes de Noronha Correia"
-          },
-          {
-            "holderId": 5950,
-            "name": "Marisa Isabel dos Santos Matias"
-          },
-          {
-            "holderId": 6714,
-            "name": "Isabel Maria Estrada Carvalhais"
-          },
-          {
-            "holderId": 7292,
-            "name": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
-          },
-          {
-            "holderId": 10086,
-            "name": "André Filipe Serreira Agostinho"
-          },
-          {
-            "holderId": 10348,
-            "name": "Pedro Jorge Ribeiro Teichgräber"
-          },
-          {
-            "holderId": 11465,
-            "name": "Rita Sofia Vieira da Mota"
+            "holderId": 10754,
+            "name": "Miguel Pedro Pires Ribeiro Antunes Guimarães"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12155.31
+        ]
       }
     ]
   }

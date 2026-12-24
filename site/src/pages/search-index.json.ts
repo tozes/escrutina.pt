@@ -8,8 +8,7 @@ import { getSearchIndex } from "../lib/data";
 export const prerender = true;
 
 export const GET: APIRoute = () => {
-  const idx = getSearchIndex() ?? { v: 1, generatedAt: null, p: [], e: [] };
-  return new Response(JSON.stringify(idx), {
+  return new Response(JSON.stringify(getSearchIndex()), {
     headers: { "Content-Type": "application/json; charset=utf-8" },
   });
 };

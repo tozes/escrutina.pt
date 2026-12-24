@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11525,
   "name": "Aníbal Filipe Monteiro Cardoso",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11525/declaracoes",
@@ -18,6 +18,22 @@
   "mostRecentDeclarationId": 12031,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "509575510",
+      "displayName": "CANTO SOLARENGO UNIPESSOAL LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12031,
+          "ongoing": true,
+          "declaredRole": "GERENTE",
+          "declaredStartDate": "2011-01-31T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
     {
       "nif": "509290000",
       "displayName": "JUNTA FREGUESIA SÃO CIPRIANO",
@@ -43,28 +59,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "509575510",
-      "displayName": "CANTO SOLARENGO UNIPESSOAL LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12031,
-          "ongoing": true,
-          "declaredRole": "GERENTE",
-          "declaredStartDate": "2011-01-31T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

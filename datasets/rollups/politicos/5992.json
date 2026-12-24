@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5992,
   "name": "Ricardo Jorge Castro Ribeiro da Costa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5992/declaracoes",
@@ -37,29 +37,38 @@
           "declarationId": 2807,
           "ongoing": true,
           "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 750000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 14150,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2020,
         "lastYear": 2020,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 14150,
         "byYear": [
           [
             2020,
-            1,
-            14150
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia Republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2807,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "501501290",
@@ -89,22 +98,6 @@
       "exposure": null
     },
     {
-      "nif": "514761342",
-      "displayName": "NEURONIO CRISTALINO LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 2807,
-          "ongoing": true,
-          "declaredSharePercent": 0.245,
-          "declaredSocialValueEUR": 2450000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "515695432",
       "displayName": "NEOGREEN INNOVA LDA",
       "links": [
@@ -113,7 +106,21 @@
           "declarationId": 2807,
           "ongoing": true,
           "declaredSharePercent": 0.05,
-          "declaredSocialValueEUR": 5000,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "514761342",
+      "displayName": "NEURONIO CRISTALINO LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 2807,
+          "ongoing": true,
+          "declaredSharePercent": 0.245,
           "declarationYear": 2024
         }
       ],
@@ -137,35 +144,15 @@
           "declarationId": 2807,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 100000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia Republica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2807,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 14150
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9252,
   "name": "Rui Miguel Azevedo Martinho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9252/declaracoes",
@@ -35,54 +35,27 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 5321.98,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 5321.98,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2016,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 4935.32,
         "byYear": [
           [
             2013,
-            1,
-            386.66
+            1
           ],
           [
             2014,
-            1,
-            386.66
+            1
           ],
           [
             2015,
-            1,
-            2274.66
+            1
           ],
           [
             2016,
-            1,
-            2274
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "501305564",
-      "displayName": "Município da Chamusca",
-      "canonicalName": "Município da Chamusca",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11364,
-          "ongoing": true,
-          "declaredRole": "Deputado Municipal",
-          "declaredStartDate": "2013-10-21T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "510833691",
@@ -101,12 +74,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "501305564",
+      "displayName": "Município da Chamusca",
+      "canonicalName": "Município da Chamusca",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11364,
+          "ongoing": true,
+          "declaredRole": "Deputado Municipal",
+          "declaredStartDate": "2013-10-21T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 5321.98
+    "companiesWithContracts": 1
   }
 }

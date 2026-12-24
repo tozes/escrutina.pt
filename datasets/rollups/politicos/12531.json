@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12531,
   "name": "Mário Fernando Maciel Caldeira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12531/declaracoes",
@@ -19,41 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "518627659",
-      "displayName": "Deloitte Cyber & Networks",
-      "canonicalName": "Deloitte Cyber & Networks, S.A.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14833,
-          "ongoing": false,
-          "declaredRole": "Associate Partner",
-          "declaredStartDate": "2025-01-01T00:00:00Z",
-          "declaredEndDate": "2026-12-31T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 3687842,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
-        "firstYear": 2026,
-        "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 3687842,
-        "byYear": [
-          [
-            2026,
-            2,
-            3687842
-          ]
-        ]
-      }
-    },
-    {
       "nif": "503227382",
       "displayName": "IDEFE",
       "canonicalName": "IDEFE - INSTITUTO PARA O DESENVOLVIMENTO E ESTUDOS ECONÓMICOS, FINANCEIROS E EMPRESARIAIS, S.A.",
@@ -71,88 +36,95 @@
       "tier": "C",
       "exposure": {
         "contractCount": 28,
-        "totalValueEUR": 808010.8,
-        "ajusteDiretoCount": 20,
-        "ajusteDiretoValueEUR": 438513.8,
-        "distinctBuyers": 19,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            41580
+            1
           ],
           [
             2013,
-            3,
-            54930
+            3
           ],
           [
             2014,
-            3,
-            140100
+            3
           ],
           [
             2015,
-            1,
-            41307
+            1
           ],
           [
             2016,
-            3,
-            61050
+            3
           ],
           [
             2017,
-            1,
-            9900
+            1
           ],
           [
             2018,
-            2,
-            19511.8
+            2
           ],
           [
             2021,
-            1,
-            11400
+            1
           ],
           [
             2022,
-            1,
-            18500
+            1
           ],
           [
             2023,
-            1,
-            16500
+            1
           ],
           [
             2024,
-            3,
-            50285
+            3
           ],
           [
             2025,
-            6,
-            311227
+            6
           ],
           [
             2026,
-            2,
-            31720
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "518627659",
+      "displayName": "Deloitte Cyber & Networks",
+      "canonicalName": "Deloitte Cyber & Networks, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14833,
+          "ongoing": false,
+          "declaredRole": "Associate Partner",
+          "declaredStartDate": "2025-01-01T00:00:00Z",
+          "declaredEndDate": "2026-12-31T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2026,
+            2
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 4495852.8
+    "companiesWithContracts": 2
   }
 }

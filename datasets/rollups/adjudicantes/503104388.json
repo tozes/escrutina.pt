@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503104388",
   "name": "Associação Comercial e Industrial de Castelo de Paiva",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "505111667",
         "name": "Urbe - Consultores Associados, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3936,
-            "name": "Henrique Manuel Azevedo Martins"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 240600
       },
@@ -49,14 +43,28 @@
         "nif": "506093190",
         "name": "Penasegur - Mediação de Seguros, Lda",
         "tier": "A",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 1929.34
+      }
+    ],
+    "holders": [
+      {
+        "nif": "505111667",
+        "holders": [
+          {
+            "holderId": 3936,
+            "name": "Henrique Manuel Azevedo Martins"
+          }
+        ]
+      },
+      {
+        "nif": "506093190",
+        "holders": [
           {
             "holderId": 12523,
             "name": "Sérgio Fernando Alves Brochado"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 1929.34
+        ]
       }
     ]
   }

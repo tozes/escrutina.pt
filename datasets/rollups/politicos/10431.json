@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10431,
   "name": "Sérgio Manuel Gameiro Fernandes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10431/declaracoes",
@@ -19,55 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "507625358",
-      "displayName": "Gicelca Construções, Lda",
-      "canonicalName": "GICELCA - Construções, Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 11542,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 5000000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 674759.34,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 81463.75,
-        "distinctBuyers": 3,
-        "firstYear": 2018,
-        "lastYear": 2026,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 674759.34,
-        "byYear": [
-          [
-            2018,
-            3,
-            221814.56
-          ],
-          [
-            2024,
-            2,
-            165704.5
-          ],
-          [
-            2025,
-            2,
-            261420.03
-          ],
-          [
-            2026,
-            1,
-            25820.25
-          ]
-        ]
-      }
-    },
-    {
       "nif": "501392629",
       "displayName": "Associação Humanitária dos Bombeiros Voluntários de Caxarias",
       "canonicalName": "Associação Humanitária do Corpo de Bombeiros Voluntários de Caxarias",
@@ -84,53 +35,65 @@
       "tier": "B",
       "exposure": {
         "contractCount": 11,
-        "totalValueEUR": 119750.26,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 95445.7,
-        "distinctBuyers": 2,
         "firstYear": 2023,
         "lastYear": 2026,
-        "duringLinkCount": 11,
-        "duringLinkValueEUR": 119750.26,
         "byYear": [
           [
             2023,
-            3,
-            24609.33
+            3
           ],
           [
             2024,
-            3,
-            35206.23
+            3
           ],
           [
             2025,
-            3,
-            38764.3
+            3
           ],
           [
             2026,
-            2,
-            21170.4
+            2
           ]
         ]
       }
     },
     {
-      "nif": "515700568",
-      "displayName": "Volume Afirmativo, Lda",
+      "nif": "507625358",
+      "displayName": "Gicelca Construções, Lda",
+      "canonicalName": "GICELCA - Construções, Lda.",
       "links": [
         {
           "kind": "shareholding",
           "declarationId": 11542,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
-      "exposure": null
+      "exposure": {
+        "contractCount": 8,
+        "firstYear": 2018,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2018,
+            3
+          ],
+          [
+            2024,
+            2
+          ],
+          [
+            2025,
+            2
+          ],
+          [
+            2026,
+            1
+          ]
+        ]
+      }
     },
     {
       "nif": "516236458",
@@ -141,7 +104,21 @@
           "declarationId": 11542,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "515700568",
+      "displayName": "Volume Afirmativo, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 11542,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
           "declarationYear": 2025
         }
       ],
@@ -149,10 +126,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 794509.6
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3841,
   "name": "João Pedro Ferreira Carvalho Pinto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3841/declaracoes",
@@ -19,6 +19,21 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "515840017",
+      "displayName": "Algoritmo Notável, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10904,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "508037859",
       "displayName": "Junta de freguesia de Pinheiro de Ázere",
       "canonicalName": "Freguesia de Pinheiro de Ázere",
@@ -35,28 +50,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "515840017",
-      "displayName": "Algoritmo Notável, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 10904,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 9500000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9302,
   "name": "José Maria Guedes Correia de Magalhães",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9302/declaracoes",
@@ -35,23 +35,6 @@
       "exposure": null
     },
     {
-      "nif": "506376745",
-      "displayName": "Vila Real Social E.M.S.A",
-      "canonicalName": "Vila Real Social, E. M., S. A.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12074,
-          "ongoing": true,
-          "declaredRole": "Presidente Conselho de Administração",
-          "declaredStartDate": "2021-10-28T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "510841120",
       "displayName": "FREGUESIA DE VILA REAL",
       "canonicalName": "Freguesia de Vila Real",
@@ -67,12 +50,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "506376745",
+      "displayName": "Vila Real Social E.M.S.A",
+      "canonicalName": "Vila Real Social, E. M., S. A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12074,
+          "ongoing": true,
+          "declaredRole": "Presidente Conselho de Administração",
+          "declaredStartDate": "2021-10-28T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

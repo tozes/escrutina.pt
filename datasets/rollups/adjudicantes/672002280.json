@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672002280",
   "name": "Escola Básica Integrada do Nordeste",
   "lifetime": {
@@ -71,7 +71,49 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 408468.17
+      },
+      {
+        "nif": "512022798",
+        "name": "José de Simas Moniz & Filhos, Lda.",
+        "tier": "C",
+        "contractCount": 30,
+        "totalValueEUR": 156437.31
+      },
+      {
+        "nif": "512034788",
+        "name": "ANTÓNIO M. FERNANDES & FILHOS, LDA.",
+        "tier": "A",
+        "contractCount": 31,
+        "totalValueEUR": 125705.56
+      },
+      {
+        "nif": "506402568",
+        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
+        "tier": "B",
+        "contractCount": 11,
+        "totalValueEUR": 97484.43
+      },
+      {
+        "nif": "512081824",
+        "name": "Poupe Stock - Comércio Grossista e Logística, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 9803.91
+      },
+      {
+        "nif": "512005982",
+        "name": "Sodril - Representações Insulares, Lda.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 4253.6
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -80,74 +122,52 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 408468.17
-      },
-      {
-        "nif": "512022798",
-        "name": "José de Simas Moniz & Filhos, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2235,
-            "name": "António José Pacheco Dutra"
-          }
-        ],
-        "contractCount": 30,
-        "totalValueEUR": 156437.31
-      },
-      {
-        "nif": "512034788",
-        "name": "ANTÓNIO M. FERNANDES & FILHOS, LDA.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 6778,
-            "name": "Luís Jorge Borges Fernandes"
-          }
-        ],
-        "contractCount": 31,
-        "totalValueEUR": 125705.56
+        ]
       },
       {
         "nif": "506402568",
-        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7980,
             "name": "António Aguiar"
           }
-        ],
-        "contractCount": 11,
-        "totalValueEUR": 97484.43
-      },
-      {
-        "nif": "512081824",
-        "name": "Poupe Stock - Comércio Grossista e Logística, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2851,
-            "name": "Paulo Ricardo Pereira de Melo"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 9803.91
+        ]
       },
       {
         "nif": "512005982",
-        "name": "Sodril - Representações Insulares, Lda.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3756,
             "name": "Pedro Filipe Goulart Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4253.6
+        ]
+      },
+      {
+        "nif": "512022798",
+        "holders": [
+          {
+            "holderId": 2235,
+            "name": "António José Pacheco Dutra"
+          }
+        ]
+      },
+      {
+        "nif": "512034788",
+        "holders": [
+          {
+            "holderId": 6778,
+            "name": "Luís Jorge Borges Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "512081824",
+        "holders": [
+          {
+            "holderId": 2851,
+            "name": "Paulo Ricardo Pereira de Melo"
+          }
+        ]
       }
     ]
   }

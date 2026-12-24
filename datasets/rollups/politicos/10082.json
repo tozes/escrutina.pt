@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10082,
   "name": "Filipe Alexandre Soares de Oliveira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10082/declaracoes",
@@ -54,69 +54,52 @@
       "tier": "C",
       "exposure": {
         "contractCount": 41,
-        "totalValueEUR": 571120.5,
-        "ajusteDiretoCount": 26,
-        "ajusteDiretoValueEUR": 190502.24,
-        "distinctBuyers": 6,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 20,
-        "duringLinkValueEUR": 203622.33,
         "byYear": [
           [
             2013,
-            2,
-            52920
+            2
           ],
           [
             2014,
-            1,
-            59921.25
+            1
           ],
           [
             2016,
-            2,
-            32955
+            2
           ],
           [
             2017,
-            1,
-            13900
+            1
           ],
           [
             2018,
-            1,
-            25500
+            1
           ],
           [
             2021,
-            3,
-            3641.45
+            3
           ],
           [
             2022,
-            4,
-            7892.39
+            4
           ],
           [
             2023,
-            2,
-            8284.36
+            2
           ],
           [
             2024,
-            1,
-            25916
+            1
           ],
           [
             2025,
-            20,
-            203622.33
+            20
           ],
           [
             2026,
-            4,
-            136567.72
+            4
           ]
         ]
       }
@@ -146,19 +129,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 17000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 10000,
-        "distinctBuyers": 2,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 17000,
         "byYear": [
           [
             2026,
-            2,
-            17000
+            2
           ]
         ]
       }
@@ -198,22 +174,39 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 5985,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 5985,
-        "distinctBuyers": 1,
         "firstYear": 2024,
         "lastYear": 2024,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 5985,
         "byYear": [
           [
             2024,
-            1,
-            5985
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "513093605",
+      "displayName": "Associação clube amigos de vieira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12798,
+          "ongoing": true,
+          "declaredRole": "Membro da direção",
+          "declaredStartDate": "2005-12-04T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 12794,
+          "ongoing": true,
+          "declaredRole": "Membro da direção",
+          "declaredStartDate": "2005-12-04T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "500956383",
@@ -239,36 +232,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "513093605",
-      "displayName": "Associação clube amigos de vieira",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12798,
-          "ongoing": true,
-          "declaredRole": "Membro da direção",
-          "declaredStartDate": "2005-12-04T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 12794,
-          "ongoing": true,
-          "declaredRole": "Membro da direção",
-          "declaredStartDate": "2005-12-04T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 594105.5
+    "companiesWithContracts": 3
   }
 }

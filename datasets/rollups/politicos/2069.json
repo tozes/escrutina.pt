@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2069,
   "name": "João Rui de Sousa Simões Fernandes Marrana",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2069/declaracoes",
@@ -46,6 +46,69 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "501652280",
+      "displayName": "Universidade Portucalense",
+      "canonicalName": "Universidade Portucalense Infante D. Henrique, Cooperativa de Ensino Superior, CRL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13200,
+          "ongoing": true,
+          "declaredRole": "Professor Auxiliar Convidado",
+          "declaredStartDate": "1997-08-31T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4471,
+          "ongoing": true,
+          "declaredRole": "Professor Auxiliar Convidado",
+          "declaredStartDate": "1997-08-31T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 8,
+        "firstYear": 2015,
+        "lastYear": 2024,
+        "byYear": [
+          [
+            2015,
+            1
+          ],
+          [
+            2016,
+            1
+          ],
+          [
+            2017,
+            1
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2019,
+            1
+          ],
+          [
+            2021,
+            1
+          ],
+          [
+            2023,
+            1
+          ],
+          [
+            2024,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "518376419",
       "displayName": "AGIT - Agência para a Gestão do Sistema Intermodal ... SA",
       "canonicalName": "Agit - Agência Para a Gestão do Sistema Intermodal da Região de Coimbra, E.I.M., S.A",
@@ -72,101 +135,16 @@
       "tier": "B",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 291750,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 76410,
-        "distinctBuyers": 2,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2025,
-            2,
-            84310
+            2
           ],
           [
             2026,
-            3,
-            207440
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "501652280",
-      "displayName": "Universidade Portucalense",
-      "canonicalName": "Universidade Portucalense Infante D. Henrique, Cooperativa de Ensino Superior, CRL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13200,
-          "ongoing": true,
-          "declaredRole": "Professor Auxiliar Convidado",
-          "declaredStartDate": "1997-08-31T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4471,
-          "ongoing": true,
-          "declaredRole": "Professor Auxiliar Convidado",
-          "declaredStartDate": "1997-08-31T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 77597.5,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 77597.5,
-        "distinctBuyers": 6,
-        "firstYear": 2015,
-        "lastYear": 2024,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 77597.5,
-        "byYear": [
-          [
-            2015,
-            1,
-            11510
-          ],
-          [
-            2016,
-            1,
-            5700
-          ],
-          [
-            2017,
-            1,
-            1850
-          ],
-          [
-            2018,
-            1,
-            10760
-          ],
-          [
-            2019,
-            1,
-            12677.5
-          ],
-          [
-            2021,
-            1,
-            18000
-          ],
-          [
-            2023,
-            1,
-            9100
-          ],
-          [
-            2024,
-            1,
-            8000
+            3
           ]
         ]
       }
@@ -190,10 +168,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 369347.5
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600082512",
   "name": "Direcção-Geral de Infra-Estruturas e Equipamentos",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 14231243.26
       },
@@ -44,16 +38,6 @@
         "nif": "506804917",
         "name": "SIRESP - Gestão de Redes Digitais de Segurança e Emergência, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2559,
-            "name": "Fernando Eirão Queiroga"
-          },
-          {
-            "holderId": 5149,
-            "name": "Manuel Mateus Costa da Silva Couto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 1222558.76
       },
@@ -61,12 +45,6 @@
         "nif": "502586745",
         "name": "MSFT, Software para Microcomputadores, Lda.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5646,
-            "name": "Pedro Miguel de Azeredo Duarte"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 188019
       },
@@ -74,7 +52,23 @@
         "nif": "503933813",
         "name": "Infraestruturas de Portugal",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 82860
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502586745",
+        "holders": [
+          {
+            "holderId": 5646,
+            "name": "Pedro Miguel de Azeredo Duarte"
+          }
+        ]
+      },
+      {
+        "nif": "503933813",
+        "holders": [
           {
             "holderId": 1285,
             "name": "José Manuel Santinho Faísca"
@@ -103,9 +97,29 @@
             "holderId": 12290,
             "name": "Rui Miguel Alves de Oliveira Coutinho"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 82860
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506804917",
+        "holders": [
+          {
+            "holderId": 2559,
+            "name": "Fernando Eirão Queiroga"
+          },
+          {
+            "holderId": 5149,
+            "name": "Manuel Mateus Costa da Silva Couto"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8107,
   "name": "Miguel Laranjeira Leal de Faria",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8107/declaracoes",
@@ -36,79 +36,35 @@
       "tier": "C",
       "exposure": {
         "contractCount": 25,
-        "totalValueEUR": 1415519,
-        "ajusteDiretoCount": 11,
-        "ajusteDiretoValueEUR": 376769,
-        "distinctBuyers": 21,
         "firstYear": 2021,
         "lastYear": 2026,
-        "duringLinkCount": 14,
-        "duringLinkValueEUR": 558600,
         "byYear": [
           [
             2021,
-            4,
-            107100
+            4
           ],
           [
             2022,
-            3,
-            135650
+            3
           ],
           [
             2023,
-            6,
-            269300
+            6
           ],
           [
             2024,
-            4,
-            124800
+            4
           ],
           [
             2025,
-            6,
-            624690
+            6
           ],
           [
             2026,
-            2,
-            153979
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "509720722",
-      "displayName": "Leal de Faria - Serviços Médicos, Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 6456,
-          "ongoing": true,
-          "declaredSharePercent": 0.15,
-          "declaredSocialValueEUR": 75000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "515321133",
-      "displayName": "Mariana & Miguel Leal de Faria, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 6456,
-          "ongoing": true,
-          "declaredSharePercent": 0.3,
-          "declaredSocialValueEUR": 30000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "515605883",
@@ -124,6 +80,36 @@
         }
       ],
       "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "509720722",
+      "displayName": "Leal de Faria - Serviços Médicos, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 6456,
+          "ongoing": true,
+          "declaredSharePercent": 0.15,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "515321133",
+      "displayName": "Mariana & Miguel Leal de Faria, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 6456,
+          "ongoing": true,
+          "declaredSharePercent": 0.3,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
       "exposure": null
     },
     {
@@ -145,10 +131,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 1415519
+    "companiesWithContracts": 1
   }
 }

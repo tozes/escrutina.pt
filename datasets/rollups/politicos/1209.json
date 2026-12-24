@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1209,
   "name": "Armando Ferreira Feijó",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1209/declaracoes",
@@ -35,29 +35,20 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 23267.39,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6780.24,
-        "distinctBuyers": 2,
         "firstYear": 2019,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 23267.39,
         "byYear": [
           [
             2019,
-            1,
-            6780.24
+            1
           ],
           [
             2025,
-            1,
-            8013.15
+            1
           ],
           [
             2026,
-            1,
-            8474
+            1
           ]
         ]
       }
@@ -96,10 +87,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 23267.39
+    "companiesWithContracts": 1
   }
 }

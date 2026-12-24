@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511233620",
   "name": "Câmara Municipal de Câmara de Lobos",
   "lifetime": {
@@ -81,16 +81,6 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 384130
       },
@@ -98,20 +88,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 152999.18
       },
@@ -119,12 +95,6 @@
         "nif": "511000235",
         "name": "Diário de Noticias",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5862,
-            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 132728.06
       },
@@ -132,7 +102,70 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 102996.39
+      },
+      {
+        "nif": "502354941",
+        "name": "Associação Museu  Imprensa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 70000
+      },
+      {
+        "nif": "501525882",
+        "name": "Banco Comercial Português S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 54358.4
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 47079.68
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 46334.63
+      },
+      {
+        "nif": "504474170",
+        "name": "FNWAY CONSULTING, LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 25800
+      },
+      {
+        "nif": "600006662",
+        "name": "Comando Distrital Psp de Beja",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 22455.52
+      },
+      {
+        "nif": "511008872",
+        "name": "M&J PESTANA-Sociedade de Turismo da Madeira, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 13324.69
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8758.16
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -141,70 +174,11 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 102996.39
-      },
-      {
-        "nif": "502354941",
-        "name": "Associação Museu  Imprensa",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5003,
-            "name": "Manuel Francisco Pizarro de Sampaio e Castro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 70000
-      },
-      {
-        "nif": "501525882",
-        "name": "Banco Comercial Português S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4592,
-            "name": "Francisco Alves Laranjeira"
-          },
-          {
-            "holderId": 5652,
-            "name": "Pedro Trigo de Morais de Albuquerque Reis"
-          },
-          {
-            "holderId": 5658,
-            "name": "José Maria Gonçalves Pereira Brandão de Brito"
-          },
-          {
-            "holderId": 5818,
-            "name": "Alberto Jorge Torres da Silva Fonseca"
-          },
-          {
-            "holderId": 8672,
-            "name": "Rui Manuel Estrela da Silva"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 54358.4
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 47079.68
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -237,28 +211,128 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 46334.63
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "501525882",
+        "holders": [
+          {
+            "holderId": 4592,
+            "name": "Francisco Alves Laranjeira"
+          },
+          {
+            "holderId": 5652,
+            "name": "Pedro Trigo de Morais de Albuquerque Reis"
+          },
+          {
+            "holderId": 5658,
+            "name": "José Maria Gonçalves Pereira Brandão de Brito"
+          },
+          {
+            "holderId": 5818,
+            "name": "Alberto Jorge Torres da Silva Fonseca"
+          },
+          {
+            "holderId": 8672,
+            "name": "Rui Manuel Estrela da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "502354941",
+        "holders": [
+          {
+            "holderId": 5003,
+            "name": "Manuel Francisco Pizarro de Sampaio e Castro"
+          }
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
       },
       {
         "nif": "504474170",
-        "name": "FNWAY CONSULTING, LDA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7801,
             "name": "João Jorge Arêde Correia Neves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25800
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "511000235",
+        "holders": [
+          {
+            "holderId": 5862,
+            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "511008872",
+        "holders": [
+          {
+            "holderId": 7321,
+            "name": "Luís Alberto Castanheira Lopes"
+          }
+        ]
       },
       {
         "nif": "600006662",
-        "name": "Comando Distrital Psp de Beja",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3287,
             "name": "Rui Manuel dos Santos Ferreira"
@@ -299,43 +373,7 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 22455.52
-      },
-      {
-        "nif": "511008872",
-        "name": "M&J PESTANA-Sociedade de Turismo da Madeira, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7321,
-            "name": "Luís Alberto Castanheira Lopes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13324.69
-      },
-      {
-        "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8758.16
+        ]
       }
     ]
   }

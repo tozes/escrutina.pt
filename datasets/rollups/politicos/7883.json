@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7883,
   "name": "Lina Maria da Fonseca Costa ",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7883/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "600053970",
-      "displayName": "Tribunal Central Administrativo Sul",
-      "canonicalName": "Tribunal Central Administrativo Sul",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 5280,
-          "ongoing": true,
-          "declaredRole": "Juiz Desembargador",
-          "declaredStartDate": "2019-12-30T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600081133",
       "displayName": "Conselho Superior dos Tribunais Administrativos e Fiscais",
       "canonicalName": "Conselho Superior dos Tribunais Administrativos e Fiscais",
@@ -51,12 +34,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "600053970",
+      "displayName": "Tribunal Central Administrativo Sul",
+      "canonicalName": "Tribunal Central Administrativo Sul",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5280,
+          "ongoing": true,
+          "declaredRole": "Juiz Desembargador",
+          "declaredStartDate": "2019-12-30T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500032408",
   "name": "Associação de Regantes e Beneficiários do Vale do Sorraia",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 15675
       },
@@ -39,14 +33,28 @@
         "nif": "507299132",
         "name": "Geoárea Consultores de Geotécnica e Ambiente Lda.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 12500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "507299132",
+        "holders": [
           {
             "holderId": 10718,
             "name": "Diogo Miguel Teixeira de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12500
+        ]
       }
     ]
   }

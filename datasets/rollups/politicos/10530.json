@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10530,
   "name": "Ana Luisa Santana de Oliveira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10530/declaracoes",
@@ -19,65 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "510222480",
-      "displayName": "AMCubed, Lda.",
-      "canonicalName": "Amcubed, Lda.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11641,
-          "ongoing": true,
-          "declaredRole": "Contabilista Certificada",
-          "declaredStartDate": "2014-06-01T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 13,
-        "totalValueEUR": 204366.6,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 20517,
-        "distinctBuyers": 3,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 166771.6,
-        "byYear": [
-          [
-            2012,
-            2,
-            7800
-          ],
-          [
-            2013,
-            5,
-            29795
-          ],
-          [
-            2014,
-            2,
-            12717
-          ],
-          [
-            2015,
-            2,
-            45475
-          ],
-          [
-            2025,
-            1,
-            59579.6
-          ],
-          [
-            2026,
-            1,
-            49000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "502311460",
       "displayName": "Farmi - Reparações, Lda.",
       "canonicalName": "Farmi",
@@ -94,39 +35,75 @@
       "tier": "C",
       "exposure": {
         "contractCount": 16,
-        "totalValueEUR": 145014.15,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 80050,
-        "distinctBuyers": 4,
         "firstYear": 2012,
         "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            2,
-            73300
+            2
           ],
           [
             2013,
-            8,
-            35955
+            8
           ],
           [
             2014,
-            1,
-            6750
+            1
           ],
           [
             2015,
-            1,
-            7500
+            1
           ],
           [
             2020,
-            4,
-            21509.15
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "510222480",
+      "displayName": "AMCubed, Lda.",
+      "canonicalName": "Amcubed, Lda.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11641,
+          "ongoing": true,
+          "declaredRole": "Contabilista Certificada",
+          "declaredStartDate": "2014-06-01T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 13,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2012,
+            2
+          ],
+          [
+            2013,
+            5
+          ],
+          [
+            2014,
+            2
+          ],
+          [
+            2015,
+            2
+          ],
+          [
+            2025,
+            1
+          ],
+          [
+            2026,
+            1
           ]
         ]
       }
@@ -141,31 +118,22 @@
           "declarationId": 11641,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 150000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 66398.2,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 66398.2,
         "byYear": [
           [
             2025,
-            2,
-            47273.2
+            2
           ],
           [
             2026,
-            1,
-            19125
+            1
           ]
         ]
       }
@@ -187,22 +155,6 @@
       "exposure": null
     },
     {
-      "nif": "517867893",
-      "displayName": "Parâmetro Interessante, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 11641,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 100000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "518860930",
       "displayName": "Gallegos Atlantis Films, Unipessoal, Lda",
       "links": [
@@ -217,12 +169,25 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "517867893",
+      "displayName": "Parâmetro Interessante, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 11641,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 415778.95
+    "companiesWithContracts": 3
   }
 }

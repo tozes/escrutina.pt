@@ -4,6 +4,12 @@ import Badge from "../../components/Badge.astro";
 import IdPill from "../../components/ds/IdPill.astro";
 import StatPanel from "../../components/StatPanel.astro";
 import Tabs from "../../components/ds/Tabs.astro";
+import CaseCards from "../../components/CaseCards.astro";
+import DataTable from "../../components/ds/DataTable.astro";
+import Disclaimer from "../../components/ds/Disclaimer.astro";
+import { linkKind, SPOUSE } from "../../../../src/analysis/lib/overlap";
+import { field, linkLabel } from "../../../../src/analysis/lib/person-guard";
+import { isPersonalNif, type LinkedHolder } from "../../../../src/analysis/lib/publication";
 import Sparkline from "../../components/viz/Sparkline.astro";
 import ProcMix from "../../components/viz/ProcMix.astro";
 import TopBuyersBars from "../../components/viz/TopBuyersBars.astro";
@@ -12,17 +18,15 @@ import {
   getSearchIndex,
   getEmpresaRollup,
   getFindingsForCompany,
+  dataStamp,
   getSiteStats,
   adjudicantesWithPages,
   formatEUR,
   formatDate,
-  contractPeriod,
 } from "../../lib/data";
 import {
   badgeForProcedure,
   shortProcedure,
-  tierVariant,
-  linkKindLabel,
   formatCompactEUR,
   formatCount,
   formatPct,
@@ -31,9 +35,7 @@ import {
 } from "../../lib/ui";
 
 export async function getStaticPaths() {
-  const idx = getSearchIndex();
-  if (!idx) return [];
-  return idx.e.map(([nif]) => ({ params: { nif: String(nif) } }));
+  return getSearchIndex().e.map(([nif]) => ({ params: { nif: String(nif) } }));
 }
 
 const nif = String(Astro.params.nif);
@@ -46,7 +48,9 @@ const perYear = (activity.perYear ?? []) as any[];
 const supplierTop = (activity.supplierTop ?? []) as any[];
 const buyerTop = (activity.buyerTop ?? []) as any[];
 const competitorTop = (activity.competitorTop ?? []) as any[];
-const politicians = (e.politicians ?? []) as any[];
+/** A sole trader's number is personal and is not shown. */
+const shownNif = isPersonalNif(nif) ? null : nif;
+const holders = (e.politicians as LinkedHolder[]).toSorted((a, b) => a.name.localeCompare(b.name, "pt") || a.holderId - b.holderId);
 
 const supplierCount =
   perYear.reduce((a, y) => a + (y.supplier?.count ?? 0), 0);
@@ -63,7 +67,7 @@ const byProc = Object.entries(activity.byProcedureType ?? {}) as [string, any][]
 const supplierSeries = perYear
   .filter((y) => (y.supplier?.count ?? 0) > 0)
   .map((y) => [y.year, y.supplier.count, y.supplier.valueEUR ?? 0]) as [number, number, number][];
-const vizStats = getSiteStats()?.viz ?? null;
+const vizStats = getSiteStats().viz;
 const discountHistogram = activity.discounts?.histogram ?? null;
 const buyerPages = adjudicantesWithPages();
 const ajusteDireto = byProc
@@ -73,7 +77,7 @@ const ajusteDireto = byProc
     { count: 0, valueEUR: 0 },
   );
 
-const name = e.canonicalName ?? e.declaredNames?.[0] ?? nif;
+const name = e.canonicalName ?? e.declaredNames?.[0] ?? "Entidade sem nome publicado";
 
 const tabs = [
   ...(supplierTop.length || supplierCount
@@ -86,18 +90,17 @@ const tabs = [
     ? [{ id: "concorrente", label: "Concorrente", count: competitorTop.length }]
     : []),
   ...(perYear.length ? [{ id: "por-ano", label: "Por ano" }] : []),
-  { id: "politicos", label: "Políticos ligados", count: politicians.length },
+  { id: "politicos", label: "Titulares", count: holders.length },
   { id: "procedimentos", label: "Procedimentos & modificações" },
   ...(findings.length ? [{ id: "casos", label: "Casos", count: findings.length }] : []),
 ];
 
 const description =
-  `${name} (NIF ${nif}): ${formatCount(supplierCount)} contratos públicos como fornecedor, ` +
-  `${formatEUR(supplierEUR)}, ligada a ${politicians.length} titular${politicians.length === 1 ? "" : "es"} de cargos políticos.`;
+  `${name}${shownNif ? ` (NIF ${nif})` : ""}: ${formatCount(supplierCount)} contratos públicos como fornecedor, ${formatEUR(supplierEUR)}.`;
 ---
 
 <Base title={name} description={description}>
-  <a href="/empresas" class="backlink">empresas / {nif}</a>
+  <a href="/empresas" class="backlink">empresas{shownNif && ` / ${nif}`}</a>
 
   <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap; margin-bottom:0.5rem;">
     <Badge variant="purple" label="empresa" />
@@ -111,7 +114,7 @@ const description =
       também declarada como: {e.declaredNames.slice(1).join(" · ")}
     </p>
   )}
-  <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem;">
+  {shownNif && <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem;">
     <IdPill value={nif} label={`NIF ${nif}`} />
     <IdPill
       value={nif}
@@ -120,7 +123,7 @@ const description =
       external
       copy={false}
     />
-  </div>
+  </div>}
 
   <StatPanel
     items={[
@@ -222,7 +225,7 @@ const description =
                     ) : (
                       <span class="cell-main">{c.otherPartyName ?? "—"}</span>
                     )}
-                    {c.otherPartyNif && <span class="cell-sub mono">{c.otherPartyNif}</span>}
+                    {c.otherPartyNif && !isPersonalNif(c.otherPartyNif) && <span class="cell-sub mono">{c.otherPartyNif}</span>}
                   </td>
                   <td><span class="cell-sub" style="max-width:36ch;">{c.object ?? ""}</span></td>
                   <td class="num">
@@ -294,7 +297,7 @@ const description =
                   </td>
                   <td>
                     <span class="cell-main">{c.otherPartyName ?? "—"}</span>
-                    {c.otherPartyNif && <span class="cell-sub mono">{c.otherPartyNif}</span>}
+                    {c.otherPartyNif && !isPersonalNif(c.otherPartyNif) && <span class="cell-sub mono">{c.otherPartyNif}</span>}
                   </td>
                   <td><span class="cell-sub" style="max-width:36ch;">{c.object ?? ""}</span></td>
                   <td class="num">{formatEUR(c.valueEUR)}</td>
@@ -393,72 +396,32 @@ const description =
     )}
 
     <section role="tabpanel" id="politicos" aria-labelledby="tab-politicos">
-      <h3 class="tabs-title">Políticos ligados</h3>
-      {politicians.length === 0 ? (
-        <p class="muted">Sem titulares com vínculos declarados a esta entidade.</p>
-      ) : (
-        <div class="table-wrap">
-          <table class="data">
-            <thead>
-              <tr>
-                <th>Titular</th>
-                <th>Tier</th>
-                <th>Vínculo declarado</th>
-                <th>Cargo na empresa</th>
-                <th class="num">Contratos no período</th>
-              </tr>
-            </thead>
-            <tbody>
-              {politicians.map((pol) => (
-                <tr>
-                  <td>
-                    <a class="cell-main" href={`/politicos/${pol.holderId}`}>{pol.name}</a>
-                  </td>
-                  <td>
-                    {pol.tier && <Badge variant={tierVariant(pol.tier)} label={`tier ${pol.tier}`} />}
-                    {pol.viaSpouse && (
-                      <Badge
-                        variant="neutral"
-                        label="cônjuge"
-                        title="vínculo declarado como do cônjuge / unido de facto, não do titular"
-                      />
-                    )}
-                  </td>
-                  <td class="mono tiny">
-                    {(pol.kinds ?? []).map(linkKindLabel).join(" · ")}
-                    {pol.ongoing ? " · em curso" : ""}
-                  </td>
-                  <td>
-                    <span class="cell-sub">{(pol.roles ?? []).join(" · ") || "—"}</span>
-                  </td>
-                  <td class="num">
-                    {pol.exposure
-                      ? `${formatCount(pol.exposure.contractCount)} · ${formatCompactEUR(pol.exposure.totalValueEUR)}`
-                      : "—"}
-                    {pol.exposure &&
-                      pol.exposure.duringLinkCount != null &&
-                      pol.exposure.duringLinkCount < pol.exposure.contractCount && (
-                        <span
-                          class="cell-sub"
-                          title="parte do valor assinada dentro do período declarado do vínculo"
-                        >
-                          {formatCompactEUR(pol.exposure.duringLinkValueEUR)} no vínculo
-                        </span>
-                      )}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      )}
-      <p class="tiny muted" style="margin-top:0.75rem;">
-        Vínculos extraídos das declarações EpT. Os contratos contam todo o
-        período {contractPeriod()}; quando parte foi assinada fora do período declarado
-        do vínculo, o valor «no vínculo» aparece em separado. A coexistência
-        de um vínculo declarado com contratos públicos não constitui, por si,
-        uma acusação de ilegalidade.
+      <h3 class="tabs-title">Titulares</h3>
+      <DataTable
+        id="tabela-titulares"
+        scope="person"
+        caption="Titulares que declararam esta entidade"
+        empty="Nenhum titular declarou esta entidade."
+        stamp={{ sources: ["EpT"], date: dataStamp("EpT").date }}
+        columns={[field("holder"), field("holderId"), field("link"), field("detail")]}
+        rows={holders.map((h) => ({
+          cells: {
+            holder: h.name,
+            holderId: String(h.holderId),
+            link: linkLabel(h.tier),
+            detail: [
+              h.kinds.map(linkKind).join(" · ") + (h.viaSpouse ? ` ${SPOUSE}` : ""),
+              ...h.roles.map((role) => `«${role}»`),
+              ...(h.ongoing ? ["sem data de fim"] : []),
+            ].join(" · "),
+          },
+          hrefs: { holder: `/politicos/${h.holderId}/` },
+        }))}
+      />
+      <p class="tiny muted">
+        O tipo de ligação é atribuído automaticamente a partir do texto declarado. Os contratos são da entidade; nenhum é dos titulares.
       </p>
+      <Disclaimer />
     </section>
 
     <section role="tabpanel" id="procedimentos" aria-labelledby="tab-procedimentos">
@@ -505,9 +468,8 @@ const description =
             baseline={vizStats.discountBaseline}
           />
           <p class="tiny muted" style="margin:0.6rem 0 0;">
-            Vitórias sistemáticas com desconto ≈0% em procedimentos
-            competitivos são um padrão que merece escrutínio; a linha
-            tracejada mostra a distribuição de todas as empresas seguidas.
+            A linha tracejada mostra a distribuição de todas as entidades
+            declaradas com anúncio publicado.
           </p>
         </div>
       )}
@@ -537,21 +499,7 @@ const description =
     {findings.length > 0 && (
       <section role="tabpanel" id="casos" aria-labelledby="tab-casos">
         <h3 class="tabs-title">Casos</h3>
-        <div class="feed">
-          {findings.map((f) => (
-            <a class="feed-row" href={`/findings/${f.findingId}`}>
-              <span class="feed-icon" aria-hidden="true">C</span>
-              <span class="feed-main">
-                <span class="feed-title">{f.headline ?? f.title}</span>
-                <span class="feed-meta">
-                  {f.politicoName} ·{" "}
-                  {f.yearRange ? `${f.yearRange[0]}–${f.yearRange[1]}` : "—"}
-                </span>
-              </span>
-              <span class="feed-value">{formatCompactEUR(f.supplierValueEUR)}</span>
-            </a>
-          ))}
-        </div>
+        <CaseCards cases={findings} />
       </section>
     )}
   </Tabs>

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5124,
   "name": "José Rui Alves Duarte da Cruz",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5124/declaracoes",
@@ -45,126 +45,6 @@
   "mostRecentDeclarationId": 7118,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "510525318",
-      "displayName": "NSB Consulting, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 7118,
-          "ongoing": true,
-          "declaredSharePercent": 0.05,
-          "declaredSocialValueEUR": 200000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 4839,
-          "ongoing": true,
-          "declaredSharePercent": 0.05,
-          "declaredSocialValueEUR": 200000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2903,
-          "ongoing": true,
-          "declaredSharePercent": 0.05,
-          "declaredSocialValueEUR": 200000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 574,
-          "ongoing": true,
-          "declaredSharePercent": 0.05,
-          "declaredSocialValueEUR": 200000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "517204444",
-      "displayName": "Madroyal Lda.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7118,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2022-12-13T22:59:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4839,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2022-12-13T22:59:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "517561832",
-      "displayName": "Gestaumant, lda.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7118,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2023-05-20T21:56:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 7118,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4839,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2023-05-20T21:56:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 4839,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2903,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 574,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
     {
       "nif": "600054128",
       "displayName": "Assembleia da República",
@@ -241,12 +121,122 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "517561832",
+      "displayName": "Gestaumant, lda.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7118,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2023-05-20T21:56:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 7118,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4839,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2023-05-20T21:56:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 4839,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2903,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 574,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "517204444",
+      "displayName": "Madroyal Lda.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7118,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2022-12-13T22:59:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4839,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2022-12-13T22:59:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "510525318",
+      "displayName": "NSB Consulting, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 7118,
+          "ongoing": true,
+          "declaredSharePercent": 0.05,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 4839,
+          "ongoing": true,
+          "declaredSharePercent": 0.05,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2903,
+          "ongoing": true,
+          "declaredSharePercent": 0.05,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 574,
+          "ongoing": true,
+          "declaredSharePercent": 0.05,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

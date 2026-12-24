@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1101,
   "name": "Manuel António Marques Madama de Sousa Filipe",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1101/declaracoes",
@@ -28,6 +28,24 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "600086968",
+      "displayName": "Instituto das Florestas e Conservação da Natureza, IP-RAM",
+      "canonicalName": "Instituto das Florestas e Conservação da natureza, IP-RAM",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10504,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho Diretivo",
+          "declaredStartDate": "2022-12-28T00:07:00Z",
+          "declaredEndDate": "2025-12-27T00:08:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "511223285",
       "displayName": "Junta de Freguesia de São Pedro Funchal",
       "canonicalName": "Freguesia de São Pedro (Funchal)",
@@ -51,30 +69,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600086968",
-      "displayName": "Instituto das Florestas e Conservação da Natureza, IP-RAM",
-      "canonicalName": "Instituto das Florestas e Conservação da natureza, IP-RAM",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10504,
-          "ongoing": false,
-          "declaredRole": "Presidente do Conselho Diretivo",
-          "declaredStartDate": "2022-12-28T00:07:00Z",
-          "declaredEndDate": "2025-12-27T00:08:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

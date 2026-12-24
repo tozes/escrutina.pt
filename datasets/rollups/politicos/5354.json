@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5354,
   "name": "João Manuel Moura Rodrigues",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5354/declaracoes",
@@ -88,108 +88,6 @@
   },
   "companies": [
     {
-      "nif": "508254493",
-      "displayName": "Quadrado ao metro, Lda",
-      "canonicalName": "QUADRADOAOMETRO - Consultores de Engenharia. Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 6586,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6585,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6584,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2390,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2389,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 443,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 442,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 246050,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 79150,
-        "distinctBuyers": 3,
-        "firstYear": 2017,
-        "lastYear": 2023,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 246050,
-        "byYear": [
-          [
-            2017,
-            1,
-            64900
-          ],
-          [
-            2019,
-            1,
-            32500
-          ],
-          [
-            2020,
-            1,
-            64500
-          ],
-          [
-            2022,
-            1,
-            69900
-          ],
-          [
-            2023,
-            1,
-            14250
-          ]
-        ]
-      }
-    },
-    {
       "nif": "501202749",
       "displayName": "Associação Humanitária Bombeiros Ourém",
       "canonicalName": "Associação Humanitária dos Bombeiros Voluntários de Ourém",
@@ -254,54 +152,124 @@
       "tier": "B",
       "exposure": {
         "contractCount": 15,
-        "totalValueEUR": 185415.73,
-        "ajusteDiretoCount": 11,
-        "ajusteDiretoValueEUR": 149591.61,
-        "distinctBuyers": 4,
         "firstYear": 2019,
         "lastYear": 2026,
-        "duringLinkCount": 9,
-        "duringLinkValueEUR": 93000.47,
         "byYear": [
           [
             2019,
-            1,
-            20000
+            1
           ],
           [
             2020,
-            2,
-            31680
+            2
           ],
           [
             2021,
-            2,
-            20735.26
+            2
           ],
           [
             2022,
-            1,
-            20000
+            1
           ],
           [
             2023,
-            2,
-            21520
+            2
           ],
           [
             2024,
-            2,
-            33674
+            2
           ],
           [
             2025,
-            3,
-            22580.63
+            3
           ],
           [
             2026,
-            2,
-            15225.84
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "508254493",
+      "displayName": "Quadrado ao metro, Lda",
+      "canonicalName": "QUADRADOAOMETRO - Consultores de Engenharia. Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 6586,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6585,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6584,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2390,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2389,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 443,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 442,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 5,
+        "firstYear": 2017,
+        "lastYear": 2023,
+        "byYear": [
+          [
+            2017,
+            1
+          ],
+          [
+            2019,
+            1
+          ],
+          [
+            2020,
+            1
+          ],
+          [
+            2022,
+            1
+          ],
+          [
+            2023,
+            1
           ]
         ]
       }
@@ -411,22 +379,98 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 720,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 720,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2019,
-            1,
-            720
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2390,
+          "ongoing": true,
+          "declaredRole": "Deputado - XIV, XV e XVI Legislatura",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2389,
+          "ongoing": false,
+          "declaredRole": "Deputado - XIV e XV Legislatura",
+          "declaredStartDate": "2019-10-25T17:39:00Z",
+          "declaredEndDate": "2024-03-25T18:39:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "516072285",
+      "displayName": "Metric Memory, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 6586,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6585,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6584,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2390,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2389,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 443,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 442,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "500835012",
@@ -491,102 +535,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "516072285",
-      "displayName": "Metric Memory, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 6586,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 125000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6585,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 125000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6584,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 125000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2390,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 125000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2389,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 125000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 443,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 125000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 442,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 125000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2390,
-          "ongoing": true,
-          "declaredRole": "Deputado - XIV, XV e XVI Legislatura",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2389,
-          "ongoing": false,
-          "declaredRole": "Deputado - XIV e XV Legislatura",
-          "declaredStartDate": "2019-10-25T17:39:00Z",
-          "declaredEndDate": "2024-03-25T18:39:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 432185.73
+    "companiesWithContracts": 3
   }
 }

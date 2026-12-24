@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085805",
   "name": "Agrupamento de Escolas de Vila Viçosa",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "503994138",
         "name": "Companhia Própria",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10355,
-            "name": "Maria Gabriela Escobar Rodrigues Marques"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 180410
       },
@@ -64,12 +58,6 @@
         "nif": "501306390",
         "name": "Associação Humanitária dos Bombeiros Voluntários de Vila Viçosa",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5882,
-            "name": "Anabela da Conceição Calado Canhoto Consolado"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 16703.5
       },
@@ -77,14 +65,37 @@
         "nif": "503274240",
         "name": "Viçoclima, Lda",
         "tier": "A",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1997.52
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501306390",
+        "holders": [
           {
             "holderId": 5882,
             "name": "Anabela da Conceição Calado Canhoto Consolado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1997.52
+        ]
+      },
+      {
+        "nif": "503274240",
+        "holders": [
+          {
+            "holderId": 5882,
+            "name": "Anabela da Conceição Calado Canhoto Consolado"
+          }
+        ]
+      },
+      {
+        "nif": "503994138",
+        "holders": [
+          {
+            "holderId": 10355,
+            "name": "Maria Gabriela Escobar Rodrigues Marques"
+          }
+        ]
       }
     ]
   }

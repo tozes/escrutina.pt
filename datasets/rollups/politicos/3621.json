@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3621,
   "name": "João Pedro Pereira Nunes Madeira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3621/declaracoes",
@@ -35,82 +35,79 @@
       "tier": "C",
       "exposure": {
         "contractCount": 28,
-        "totalValueEUR": 808010.8,
-        "ajusteDiretoCount": 20,
-        "ajusteDiretoValueEUR": 438513.8,
-        "distinctBuyers": 19,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 16,
-        "duringLinkValueEUR": 459143.8,
         "byYear": [
           [
             2012,
-            1,
-            41580
+            1
           ],
           [
             2013,
-            3,
-            54930
+            3
           ],
           [
             2014,
-            3,
-            140100
+            3
           ],
           [
             2015,
-            1,
-            41307
+            1
           ],
           [
             2016,
-            3,
-            61050
+            3
           ],
           [
             2017,
-            1,
-            9900
+            1
           ],
           [
             2018,
-            2,
-            19511.8
+            2
           ],
           [
             2021,
-            1,
-            11400
+            1
           ],
           [
             2022,
-            1,
-            18500
+            1
           ],
           [
             2023,
-            1,
-            16500
+            1
           ],
           [
             2024,
-            3,
-            50285
+            3
           ],
           [
             2025,
-            6,
-            311227
+            6
           ],
           [
             2026,
-            2,
-            31720
+            2
           ]
         ]
       }
+    },
+    {
+      "nif": "509519326",
+      "displayName": "Norfin Serviços SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13179,
+          "ongoing": true,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2026-02-09T12:26:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "500286159",
@@ -128,28 +125,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "509519326",
-      "displayName": "Norfin Serviços SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13179,
-          "ongoing": true,
-          "declaredRole": "Administrador",
-          "declaredStartDate": "2026-02-09T12:26:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 808010.8
+    "companiesWithContracts": 1
   }
 }

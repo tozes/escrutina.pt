@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502327669",
   "name": "Cooptécnica - Gustave Eiffel, Cooperativa de Ensino e Formação Técnico Profissional, CRL",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 1561607.02
       },
@@ -54,7 +48,35 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 97975.74
+      },
+      {
+        "nif": "502535369",
+        "name": "Global Noticias - Media Group, SA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 4349
+      },
+      {
+        "nif": "502801034",
+        "name": "Medialivre SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 3350
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2147.45
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -87,15 +109,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 97975.74
+        ]
       },
       {
         "nif": "502535369",
-        "name": "Global Noticias - Media Group, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5169,
             "name": "Mariana Rodrigues Mortágua"
@@ -112,15 +130,11 @@
             "holderId": 8809,
             "name": "António José Martins Seguro"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 4349
+        ]
       },
       {
         "nif": "502801034",
-        "name": "Medialivre SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1799,
             "name": "Carlos Manuel Félix Moedas"
@@ -161,15 +175,11 @@
             "holderId": 11608,
             "name": "Paulo Alexandre Baptista Teixeira de Morais"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 3350
+        ]
       },
       {
         "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -182,9 +192,16 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2147.45
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

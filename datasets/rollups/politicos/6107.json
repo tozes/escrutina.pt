@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6107,
   "name": "Joaquim Maria Reis Catarino Biancard Cruz ",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6107/declaracoes",
@@ -54,54 +54,40 @@
       "tier": "B",
       "exposure": {
         "contractCount": 25,
-        "totalValueEUR": 1368360.54,
-        "ajusteDiretoCount": 25,
-        "ajusteDiretoValueEUR": 1368360.54,
-        "distinctBuyers": 5,
         "firstYear": 2012,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            2,
-            100123.36
+            2
           ],
           [
             2014,
-            6,
-            639323.8
+            6
           ],
           [
             2015,
-            9,
-            375552.76
+            9
           ],
           [
             2016,
-            1,
-            119921
+            1
           ],
           [
             2017,
-            3,
-            89741.29
+            3
           ],
           [
             2020,
-            1,
-            5192
+            1
           ],
           [
             2021,
-            1,
-            9500
+            1
           ],
           [
             2025,
-            2,
-            29006.33
+            2
           ]
         ]
       }
@@ -141,106 +127,31 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 21419.76,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 21419.76,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 12000,
         "byYear": [
           [
             2013,
-            2,
-            2844.96
+            2
           ],
           [
             2014,
-            2,
-            3216.8
+            2
           ],
           [
             2015,
-            1,
-            1679
+            1
           ],
           [
             2016,
-            1,
-            1679
+            1
           ],
           [
             2025,
-            1,
-            12000
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "501931627",
-      "displayName": "Quinta da Cortezia, Vinhos, S.A.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 7130,
-          "ongoing": true,
-          "declaredSharePercent": 0.0625,
-          "declaredSocialValueEUR": 2625000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6521,
-          "ongoing": true,
-          "declaredSharePercent": 0.0625,
-          "declaredSocialValueEUR": 2625000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 886,
-          "ongoing": true,
-          "declaredSharePercent": 0.0625,
-          "declaredSocialValueEUR": 2625000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "504999559",
-      "displayName": "Serareis - Imobiliária, S.A.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 7130,
-          "ongoing": true,
-          "declaredSharePercent": 0.0625,
-          "declaredSocialValueEUR": 312500,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6521,
-          "ongoing": true,
-          "declaredSharePercent": 0.0625,
-          "declaredSocialValueEUR": 312500,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 886,
-          "ongoing": true,
-          "declaredSharePercent": 0.0625,
-          "declaredSocialValueEUR": 312500,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "600056112",
@@ -268,12 +179,68 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501931627",
+      "displayName": "Quinta da Cortezia, Vinhos, S.A.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 7130,
+          "ongoing": true,
+          "declaredSharePercent": 0.0625,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6521,
+          "ongoing": true,
+          "declaredSharePercent": 0.0625,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 886,
+          "ongoing": true,
+          "declaredSharePercent": 0.0625,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "504999559",
+      "displayName": "Serareis - Imobiliária, S.A.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 7130,
+          "ongoing": true,
+          "declaredSharePercent": 0.0625,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6521,
+          "ongoing": true,
+          "declaredSharePercent": 0.0625,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 886,
+          "ongoing": true,
+          "declaredSharePercent": 0.0625,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1389780.3
+    "companiesWithContracts": 2
   }
 }

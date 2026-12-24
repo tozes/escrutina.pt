@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5162,
   "name": "Maria Germana de Sousa Rocha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5162/declaracoes",
@@ -60,39 +60,6 @@
     "committeeCount": 14
   },
   "companies": [
-    {
-      "nif": "500835012",
-      "displayName": "Partido Social Democrata",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2889,
-          "ongoing": true,
-          "declaredRole": "Membro da Comissão Política Nacional do PSD",
-          "declaredStartDate": "2024-10-20T14:22:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2889,
-          "ongoing": false,
-          "declaredRole": "Membro da Comissão Política Nacional do PSD",
-          "declaredStartDate": "2022-07-03T14:24:00Z",
-          "declaredEndDate": "2024-10-19T14:24:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2889,
-          "ongoing": true,
-          "declaredRole": "Presidente da Comissão Política Concelhia PSD Gondomar",
-          "declaredStartDate": "2023-04-21T14:27:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "600054128",
       "displayName": "Assembleia  da República",
@@ -173,12 +140,43 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "500835012",
+      "displayName": "Partido Social Democrata",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2889,
+          "ongoing": true,
+          "declaredRole": "Membro da Comissão Política Nacional do PSD",
+          "declaredStartDate": "2024-10-20T14:22:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2889,
+          "ongoing": false,
+          "declaredRole": "Membro da Comissão Política Nacional do PSD",
+          "declaredStartDate": "2022-07-03T14:24:00Z",
+          "declaredEndDate": "2024-10-19T14:24:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2889,
+          "ongoing": true,
+          "declaredRole": "Presidente da Comissão Política Concelhia PSD Gondomar",
+          "declaredStartDate": "2023-04-21T14:27:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

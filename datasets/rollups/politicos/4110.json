@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4110,
   "name": "Mário Jorge da Costa Rodrigues Nunes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4110/declaracoes",
@@ -19,24 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "503497720",
-      "displayName": "TERRAS DE SICO ASSOC DE DESENVOLVIMENTO",
-      "canonicalName": "Terras de Sicó - Associação de Desenvolvimento",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9885,
-          "ongoing": false,
-          "declaredRole": "VOGALDA DIREÇÃO",
-          "declaredStartDate": "2013-10-23T15:32:00Z",
-          "declaredEndDate": "2025-10-23T15:32:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "515620491",
       "displayName": "ABMG - AGUAS DO BAIXO MONDEGO E GANDARA E I M S A",
       "canonicalName": "ABMG - Águas do Baixo Mondego e Gândara, EIM, SA",
@@ -53,12 +35,28 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "503497720",
+      "displayName": "TERRAS DE SICO ASSOC DE DESENVOLVIMENTO",
+      "canonicalName": "Terras de Sicó - Associação de Desenvolvimento",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9885,
+          "ongoing": false,
+          "declaredRole": "VOGALDA DIREÇÃO",
+          "declaredStartDate": "2013-10-23T15:32:00Z",
+          "declaredEndDate": "2025-10-23T15:32:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

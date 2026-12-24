@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8279,
   "name": "Luís Manuel Ferreira Parreirão Gonçalves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8279/declaracoes",
@@ -28,6 +28,30 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "503590991",
+      "displayName": "Agrimota , SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14564,
+          "ongoing": true,
+          "declaredRole": "administrador",
+          "declaredStartDate": "2016-03-15T14:24:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7120,
+          "ongoing": true,
+          "declaredRole": "administrador",
+          "declaredStartDate": "2016-03-15T14:24:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "500024774",
       "displayName": "Antônio Lago Cerqueira, SA",
       "links": [
@@ -52,73 +76,23 @@
       "exposure": null
     },
     {
-      "nif": "500263825",
-      "displayName": "Sociedade Agrícola Moura Basto,SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14564,
-          "ongoing": false,
-          "declaredRole": "Administrador",
-          "declaredStartDate": "2019-06-03T13:29:00Z",
-          "declaredEndDate": "2024-09-06T13:29:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7120,
-          "ongoing": false,
-          "declaredRole": "Administrador",
-          "declaredStartDate": "2019-06-03T13:29:00Z",
-          "declaredEndDate": "2024-09-06T13:29:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "503101524",
-      "displayName": "MGP,SGPS,SA",
+      "nif": "518051544",
+      "displayName": "Family Hub. Lda",
       "links": [
         {
           "kind": "activity",
           "declarationId": 14564,
           "ongoing": true,
-          "declaredRole": "Administrador",
-          "declaredStartDate": "2016-01-14T14:20:00Z",
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2024-04-04T13:32:00Z",
           "declarationYear": 2026
         },
         {
           "kind": "activity",
           "declarationId": 7120,
           "ongoing": true,
-          "declaredRole": "Administrador",
-          "declaredStartDate": "2016-01-14T14:20:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "503590991",
-      "displayName": "Agrimota , SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14564,
-          "ongoing": true,
-          "declaredRole": "administrador",
-          "declaredStartDate": "2016-03-15T14:24:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7120,
-          "ongoing": true,
-          "declaredRole": "administrador",
-          "declaredStartDate": "2016-03-15T14:24:00Z",
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2024-04-04T13:32:00Z",
           "declarationYear": 2025
         }
       ],
@@ -150,6 +124,30 @@
       "exposure": null
     },
     {
+      "nif": "503101524",
+      "displayName": "MGP,SGPS,SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14564,
+          "ongoing": true,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2016-01-14T14:20:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7120,
+          "ongoing": true,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2016-01-14T14:20:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "517616165",
       "displayName": "Mota Gestão Concessões, SGPS,SA",
       "links": [
@@ -174,23 +172,25 @@
       "exposure": null
     },
     {
-      "nif": "518051544",
-      "displayName": "Family Hub. Lda",
+      "nif": "500263825",
+      "displayName": "Sociedade Agrícola Moura Basto,SA",
       "links": [
         {
           "kind": "activity",
           "declarationId": 14564,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2024-04-04T13:32:00Z",
+          "ongoing": false,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2019-06-03T13:29:00Z",
+          "declaredEndDate": "2024-09-06T13:29:00Z",
           "declarationYear": 2026
         },
         {
           "kind": "activity",
           "declarationId": 7120,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2024-04-04T13:32:00Z",
+          "ongoing": false,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2019-06-03T13:29:00Z",
+          "declaredEndDate": "2024-09-06T13:29:00Z",
           "declarationYear": 2025
         }
       ],
@@ -198,10 +198,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 7,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

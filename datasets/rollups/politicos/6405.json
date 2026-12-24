@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6405,
   "name": "Emídio Emanuel Campos Vieira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6405/declaracoes",
@@ -18,31 +18,6 @@
   "mostRecentDeclarationId": 8460,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "500835012",
-      "displayName": "Comissão Política de Secção - PSD Santarém",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8460,
-          "ongoing": false,
-          "declaredRole": "Secretário",
-          "declaredStartDate": "2022-11-26T00:00:00Z",
-          "declaredEndDate": "2025-01-17T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 8460,
-          "ongoing": true,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2025-01-17T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "505941350",
       "displayName": "Câmara Municipal de Santarém",
@@ -69,12 +44,35 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "500835012",
+      "displayName": "Comissão Política de Secção - PSD Santarém",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8460,
+          "ongoing": false,
+          "declaredRole": "Secretário",
+          "declaredStartDate": "2022-11-26T00:00:00Z",
+          "declaredEndDate": "2025-01-17T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 8460,
+          "ongoing": true,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2025-01-17T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

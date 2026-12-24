@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502286296",
   "name": "Nerlei",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "506567559",
         "name": "Cunha Vaz & Associados-Consultores em Comunicação, S.A..",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4965,
-            "name": "Bernardo Forjaz Vieira Ivo Cruz"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74025
       },
@@ -44,12 +38,6 @@
         "nif": "502010401",
         "name": "Jorlis, Edições e Publicações, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6043,
-            "name": "Rui Alípio Fernandes Brites Pereira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 48225
       },
@@ -57,14 +45,37 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 18000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502010401",
+        "holders": [
+          {
+            "holderId": 6043,
+            "name": "Rui Alípio Fernandes Brites Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18000
+        ]
+      },
+      {
+        "nif": "506567559",
+        "holders": [
+          {
+            "holderId": 4965,
+            "name": "Bernardo Forjaz Vieira Ivo Cruz"
+          }
+        ]
       }
     ]
   }

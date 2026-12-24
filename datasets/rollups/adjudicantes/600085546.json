@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085546",
   "name": "Agrupamento de Escolas n.º 2 de Serpa",
   "lifetime": {
@@ -46,14 +46,19 @@
         "nif": "503994138",
         "name": "Companhia Própria",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 70400
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503994138",
+        "holders": [
           {
             "holderId": 10355,
             "name": "Maria Gabriela Escobar Rodrigues Marques"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 70400
+        ]
       }
     ]
   }

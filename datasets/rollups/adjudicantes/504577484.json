@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504577484",
   "name": "APEPO - Associação Para o Ensino Profissional do Oeste",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 257375.94
       },
@@ -39,14 +33,28 @@
         "nif": "501278699",
         "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 28308.84
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501278699",
+        "holders": [
           {
             "holderId": 7788,
             "name": "Luís Manuel Gonçalves Marques Mendes"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 28308.84
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6386,
   "name": "Carina João Reis Oliveira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6386/declaracoes",
@@ -37,6 +37,57 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "502964685",
+      "displayName": "INSIGNARE",
+      "canonicalName": "INSIGNARE - Associação de Ensino e Formação",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5220,
+          "ongoing": true,
+          "declaredRole": "Directora-Executiva",
+          "declaredStartDate": "2018-01-08T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5219,
+          "ongoing": true,
+          "declaredRole": "Directora-Executiva",
+          "declaredStartDate": "2018-01-08T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2162,
+          "ongoing": true,
+          "declaredRole": "Directora-Executiva",
+          "declaredStartDate": "2018-01-08T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 4,
+        "firstYear": 2019,
+        "lastYear": 2021,
+        "byYear": [
+          [
+            2019,
+            1
+          ],
+          [
+            2020,
+            1
+          ],
+          [
+            2021,
+            2
+          ]
+        ]
+      }
+    },
+    {
       "nif": "515833860",
       "displayName": "Blue September",
       "canonicalName": "BLUE SEPTEMBER - CONSULTORIA E GESTÃO, LDA",
@@ -72,84 +123,16 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 74800,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 18400,
-        "distinctBuyers": 1,
         "firstYear": 2023,
         "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2023,
-            1,
-            18400
+            1
           ],
           [
             2024,
-            1,
-            56400
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "502964685",
-      "displayName": "INSIGNARE",
-      "canonicalName": "INSIGNARE - Associação de Ensino e Formação",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 5220,
-          "ongoing": true,
-          "declaredRole": "Directora-Executiva",
-          "declaredStartDate": "2018-01-08T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5219,
-          "ongoing": true,
-          "declaredRole": "Directora-Executiva",
-          "declaredStartDate": "2018-01-08T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2162,
-          "ongoing": true,
-          "declaredRole": "Directora-Executiva",
-          "declaredStartDate": "2018-01-08T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 72083.7,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 72083.7,
-        "distinctBuyers": 2,
-        "firstYear": 2019,
-        "lastYear": 2021,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 72083.7,
-        "byYear": [
-          [
-            2019,
-            1,
-            17482.5
-          ],
-          [
-            2020,
-            1,
-            17482.5
-          ],
-          [
-            2021,
-            2,
-            37118.7
+            1
           ]
         ]
       }
@@ -191,10 +174,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 146883.7
+    "companiesWithContracts": 2
   }
 }

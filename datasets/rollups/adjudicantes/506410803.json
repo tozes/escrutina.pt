@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506410803",
   "name": "EEA - Empresa de Engenharia Aeronáutica e Automóvel, S. A.",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "505988283",
         "name": "Ernst & Young Audit & Associados - SROC, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5249,
-            "name": "Susana Isabel Quintal Barroso"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 70800
       },
@@ -49,7 +43,30 @@
         "nif": "503794619",
         "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 11707.5
+      },
+      {
+        "nif": "503095303",
+        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503095303",
+        "holders": [
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          }
+        ]
+      },
+      {
+        "nif": "503794619",
+        "holders": [
           {
             "holderId": 4361,
             "name": "Arlindo Manuel Limede de Oliveira"
@@ -58,22 +75,16 @@
             "holderId": 12333,
             "name": "José Maria de Eça de Queiroz Couceiro da Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11707.5
+        ]
       },
       {
-        "nif": "503095303",
-        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
-        "tier": "C",
-        "politicians": [
+        "nif": "505988283",
+        "holders": [
           {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
+            "holderId": 5249,
+            "name": "Susana Isabel Quintal Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8000
+        ]
       }
     ]
   }

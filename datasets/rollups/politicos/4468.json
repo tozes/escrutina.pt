@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4468,
   "name": "Gabriel da Silva Pereira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4468/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "511233620",
-      "displayName": "Municipio de Câmara de Lobos",
-      "canonicalName": "Câmara Municipal de Câmara de Lobos",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8873,
-          "ongoing": true,
-          "declaredRole": "Encarregado Geral Operacional",
-          "declaredStartDate": "1982-05-23T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "671000624",
       "displayName": "Assembleia Legislativa RAM",
       "canonicalName": "Assembleia Legislativa da Região Autónoma da Madeira",
@@ -52,12 +35,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "511233620",
+      "displayName": "Municipio de Câmara de Lobos",
+      "canonicalName": "Câmara Municipal de Câmara de Lobos",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8873,
+          "ongoing": true,
+          "declaredRole": "Encarregado Geral Operacional",
+          "declaredStartDate": "1982-05-23T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

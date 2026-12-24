@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4469,
   "name": "Paulo Sérgio França Rodrigues",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4469/declaracoes",
@@ -35,39 +35,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 14728,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 14728,
-        "distinctBuyers": 1,
         "firstYear": 2023,
         "lastYear": 2023,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2023,
-            1,
-            14728
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "600087379",
-      "displayName": "Secretaria Regional de Economia, Mar e Pescas",
-      "canonicalName": "Secretaria Regional de Economia, Mar e Pescas",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13130,
-          "ongoing": true,
-          "declaredRole": "Técnico Especialista",
-          "declaredStartDate": "2023-10-17T11:29:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "671001299",
@@ -85,12 +61,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600087379",
+      "displayName": "Secretaria Regional de Economia, Mar e Pescas",
+      "canonicalName": "Secretaria Regional de Economia, Mar e Pescas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13130,
+          "ongoing": true,
+          "declaredRole": "Técnico Especialista",
+          "declaredStartDate": "2023-10-17T11:29:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 14728
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "517091178",
   "name": "Mecanismo Nacional Anticorrupção",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "507246152",
         "name": "CLOSER - Consultoria, Unipessoal Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 171628.33
       },
@@ -44,7 +38,14 @@
         "nif": "501810285",
         "name": "El Corte Inglés Grandes Armazéns S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9295.8
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501810285",
+        "holders": [
           {
             "holderId": 5204,
             "name": "Pedro Filipe Mota Delgado Simões Alves"
@@ -53,9 +54,16 @@
             "holderId": 8340,
             "name": "Tânia Alexandra Martins Liberato"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9295.8
+        ]
+      },
+      {
+        "nif": "507246152",
+        "holders": [
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
       }
     ]
   }

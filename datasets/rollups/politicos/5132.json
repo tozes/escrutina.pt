@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5132,
   "name": "Luís Miguel de Freitas Marques Carvalho Soares",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5132/declaracoes",
@@ -45,38 +45,32 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 16437,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 16437,
-        "distinctBuyers": 1,
         "firstYear": 2022,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 4460,
         "byYear": [
           [
             2022,
-            1,
-            11977
+            1
           ],
           [
             2025,
-            1,
-            4460
+            1
           ]
         ]
       }
     },
     {
-      "nif": "501312188",
-      "displayName": "Partido Socialista",
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
       "links": [
         {
           "kind": "activity",
           "declarationId": 14372,
-          "ongoing": true,
-          "declaredRole": "Chefe de Gabinete",
-          "declaredStartDate": "2025-06-30T23:00:00Z",
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-12-03T00:00:00Z",
+          "declaredEndDate": "2024-03-26T00:00:00Z",
           "declarationYear": 2026
         }
       ],
@@ -110,7 +104,6 @@
           "declarationId": 14372,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 50000,
           "declarationYear": 2026
         }
       ],
@@ -118,17 +111,15 @@
       "exposure": null
     },
     {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
+      "nif": "501312188",
+      "displayName": "Partido Socialista",
       "links": [
         {
           "kind": "activity",
           "declarationId": 14372,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-12-03T00:00:00Z",
-          "declaredEndDate": "2024-03-26T00:00:00Z",
+          "ongoing": true,
+          "declaredRole": "Chefe de Gabinete",
+          "declaredStartDate": "2025-06-30T23:00:00Z",
           "declarationYear": 2026
         }
       ],
@@ -136,10 +127,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 16437
+    "companiesWithContracts": 1
   }
 }

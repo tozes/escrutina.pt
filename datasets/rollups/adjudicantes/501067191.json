@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501067191",
   "name": "Municipio de Tavira",
   "lifetime": {
@@ -91,20 +91,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 2462000
       },
@@ -112,12 +98,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 1369570.02
       },
@@ -125,12 +105,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 1315769.9
       },
@@ -138,7 +112,182 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 1147938.42
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 11,
+        "totalValueEUR": 670849.71
+      },
+      {
+        "nif": "500197814",
+        "name": "MOTA-ENGIL - ENGENHARIA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 597591
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 15,
+        "totalValueEUR": 476829
+      },
+      {
+        "nif": "500987076",
+        "name": "STAP, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 293750
+      },
+      {
+        "nif": "500745749",
+        "name": "Cruz Vermelha Portuguesa",
+        "tier": "B",
+        "contractCount": 5,
+        "totalValueEUR": 189159.99
+      },
+      {
+        "nif": "508569974",
+        "name": "COPS - Companhia Operacional de Segurança, Lda.",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 150716.82
+      },
+      {
+        "nif": "501069542",
+        "name": "Casa do Povo de São Bartolomeu de Messines",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 143138
+      },
+      {
+        "nif": "503633089",
+        "name": "Atelier Teresa Correia, Arquitectura e Urbanismo,Lda",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 126262
+      },
+      {
+        "nif": "505387271",
+        "name": "Universidade do Algarve",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 84687.39
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 74880
+      },
+      {
+        "nif": "514132353",
+        "name": "Periodic Table of Events, lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 64000
+      },
+      {
+        "nif": "501214534",
+        "name": "BPI",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 60000
+      },
+      {
+        "nif": "500221103",
+        "name": "Porto Editora, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 43000
+      },
+      {
+        "nif": "513753362",
+        "name": "Laboratório da Paisagem de Guimarães - Associação para a Promoção do Desenvolvimento Sustentável",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 42000
+      },
+      {
+        "nif": "505323184",
+        "name": "Espalha Ideias - Actividades de Tempos Livres, L.da",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 39893
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 30000
+      },
+      {
+        "nif": "508122554",
+        "name": "Fundação Caixa Geral de Depósitos - Culturgest",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 29500
+      },
+      {
+        "nif": "502503661",
+        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 25500
+      },
+      {
+        "nif": "504547739",
+        "name": "Gomes da Silva & Associados",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 24000
+      },
+      {
+        "nif": "503657190",
+        "name": "Escola Nacional de Bombeiros",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 23161.5
+      },
+      {
+        "nif": "502265094",
+        "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 21000
+      },
+      {
+        "nif": "514072172",
+        "name": "PBN Partners, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 16000
+      },
+      {
+        "nif": "507346947",
+        "name": "EDIÇÕES TINTA DA CHINA LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      },
+      {
+        "nif": "500900469",
+        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 193.72
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -159,75 +308,71 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 1147938.42
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500077568",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 11,
-        "totalValueEUR": 670849.71
+        ]
       },
       {
         "nif": "500197814",
-        "name": "MOTA-ENGIL - ENGENHARIA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12306,
             "name": "Manuel António Mendes Teixeira "
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 597591
+        ]
       },
       {
-        "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
+        "nif": "500221103",
+        "holders": [
           {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
           },
           {
-            "holderId": 1806,
-            "name": "Nuno Miguel Martins Rondão Moita da Costa"
-          },
-          {
-            "holderId": 5498,
-            "name": "Paulo Martins de Almeida"
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 15,
-        "totalValueEUR": 476829
+        ]
       },
       {
-        "nif": "500987076",
-        "name": "STAP, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 1604,
-            "name": "Cláudio André Serrano Horta Salema"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 293750
+        ]
       },
       {
         "nif": "500745749",
-        "name": "Cruz Vermelha Portuguesa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -256,54 +401,198 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 189159.99
+        ]
       },
       {
-        "nif": "508569974",
-        "name": "COPS - Companhia Operacional de Segurança, Lda.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500900469",
+        "holders": [
           {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 150716.82
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "500987076",
+        "holders": [
+          {
+            "holderId": 1604,
+            "name": "Cláudio André Serrano Horta Salema"
+          }
+        ]
       },
       {
         "nif": "501069542",
-        "name": "Casa do Povo de São Bartolomeu de Messines",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9256,
             "name": "José Carlos de Sousa Araújo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 143138
+        ]
+      },
+      {
+        "nif": "501214534",
+        "holders": [
+          {
+            "holderId": 5206,
+            "name": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
+          },
+          {
+            "holderId": 8238,
+            "name": "Bárbara Miranda Dinis Costa Pinto"
+          },
+          {
+            "holderId": 9072,
+            "name": "Cristina Maria Nunes da Veiga Casalinho"
+          },
+          {
+            "holderId": 9790,
+            "name": "Octávio Manuel Matias Correia"
+          },
+          {
+            "holderId": 10699,
+            "name": "Mónica Cristina Lopes Piedade"
+          },
+          {
+            "holderId": 12334,
+            "name": "Francisco Maria Rosa Fialho Camacho"
+          }
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
+          {
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 1806,
+            "name": "Nuno Miguel Martins Rondão Moita da Costa"
+          },
+          {
+            "holderId": 5498,
+            "name": "Paulo Martins de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "502265094",
+        "holders": [
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
       },
       {
         "nif": "503633089",
-        "name": "Atelier Teresa Correia, Arquitectura e Urbanismo,Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11878,
             "name": "Teresa Alexandra Viegas Correia"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 126262
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "503657190",
+        "holders": [
+          {
+            "holderId": 3182,
+            "name": "Pedro Miguel César Ribeiro"
+          },
+          {
+            "holderId": 7639,
+            "name": "Vítor Emanuel Gonçalves Martins da Silva"
+          },
+          {
+            "holderId": 9587,
+            "name": "Hugo Manuel Marques da Silva"
+          },
+          {
+            "holderId": 12428,
+            "name": "Albertino Pereira Ventura"
+          }
+        ]
+      },
+      {
+        "nif": "504475606",
+        "holders": [
+          {
+            "holderId": 111,
+            "name": "Maria Madalena Pereira da Silva Castro"
+          },
+          {
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
+          }
+        ]
+      },
+      {
+        "nif": "504547739",
+        "holders": [
+          {
+            "holderId": 12289,
+            "name": "Rui Manuel Lobo Gomes da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505323184",
+        "holders": [
+          {
+            "holderId": 11055,
+            "name": "Regina Marisa Farinha Fernandes"
+          }
+        ]
       },
       {
         "nif": "505387271",
-        "name": "Universidade do Algarve",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 227,
             "name": "José Carlos Capucho Queimado"
@@ -348,248 +637,11 @@
             "holderId": 12336,
             "name": "Joel David Valente Guerreiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 84687.39
-      },
-      {
-        "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
-          },
-          {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
-          },
-          {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
-          },
-          {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74880
-      },
-      {
-        "nif": "514132353",
-        "name": "Periodic Table of Events, lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 7294,
-            "name": "Ana Maria Esteves Fernandes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 64000
-      },
-      {
-        "nif": "501214534",
-        "name": "BPI",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5206,
-            "name": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
-          },
-          {
-            "holderId": 8238,
-            "name": "Bárbara Miranda Dinis Costa Pinto"
-          },
-          {
-            "holderId": 9072,
-            "name": "Cristina Maria Nunes da Veiga Casalinho"
-          },
-          {
-            "holderId": 9790,
-            "name": "Octávio Manuel Matias Correia"
-          },
-          {
-            "holderId": 10699,
-            "name": "Mónica Cristina Lopes Piedade"
-          },
-          {
-            "holderId": 12334,
-            "name": "Francisco Maria Rosa Fialho Camacho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 60000
-      },
-      {
-        "nif": "500221103",
-        "name": "Porto Editora, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
-          },
-          {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 43000
-      },
-      {
-        "nif": "513753362",
-        "name": "Laboratório da Paisagem de Guimarães - Associação para a Promoção do Desenvolvimento Sustentável",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6930,
-            "name": "Alice Sofia de Freitas Soares Ferreira Fernandes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 42000
-      },
-      {
-        "nif": "505323184",
-        "name": "Espalha Ideias - Actividades de Tempos Livres, L.da",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11055,
-            "name": "Regina Marisa Farinha Fernandes"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 39893
-      },
-      {
-        "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 111,
-            "name": "Maria Madalena Pereira da Silva Castro"
-          },
-          {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 30000
-      },
-      {
-        "nif": "508122554",
-        "name": "Fundação Caixa Geral de Depósitos - Culturgest",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 577,
-            "name": "Maria Manuela Correia Duro Teixeira"
-          },
-          {
-            "holderId": 6171,
-            "name": "Anabela Lopes Rodrigues"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 29500
-      },
-      {
-        "nif": "502503661",
-        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25500
-      },
-      {
-        "nif": "504547739",
-        "name": "Gomes da Silva & Associados",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12289,
-            "name": "Rui Manuel Lobo Gomes da Silva"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 24000
-      },
-      {
-        "nif": "503657190",
-        "name": "Escola Nacional de Bombeiros",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3182,
-            "name": "Pedro Miguel César Ribeiro"
-          },
-          {
-            "holderId": 7639,
-            "name": "Vítor Emanuel Gonçalves Martins da Silva"
-          },
-          {
-            "holderId": 9587,
-            "name": "Hugo Manuel Marques da Silva"
-          },
-          {
-            "holderId": 12428,
-            "name": "Albertino Pereira Ventura"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 23161.5
-      },
-      {
-        "nif": "502265094",
-        "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21000
-      },
-      {
-        "nif": "514072172",
-        "name": "PBN Partners, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 3618,
-            "name": "Paulo Alexandre Ribeiro Bito"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16000
+        ]
       },
       {
         "nif": "507346947",
-        "name": "EDIÇÕES TINTA DA CHINA LDA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5169,
             "name": "Mariana Rodrigues Mortágua"
@@ -598,22 +650,56 @@
             "holderId": 5233,
             "name": "Rui Miguel Marcelino Tavares Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
+        ]
       },
       {
-        "nif": "500900469",
-        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
-        "tier": "C",
-        "politicians": [
+        "nif": "508122554",
+        "holders": [
           {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
+            "holderId": 577,
+            "name": "Maria Manuela Correia Duro Teixeira"
+          },
+          {
+            "holderId": 6171,
+            "name": "Anabela Lopes Rodrigues"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 193.72
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "513753362",
+        "holders": [
+          {
+            "holderId": 6930,
+            "name": "Alice Sofia de Freitas Soares Ferreira Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "514072172",
+        "holders": [
+          {
+            "holderId": 3618,
+            "name": "Paulo Alexandre Ribeiro Bito"
+          }
+        ]
+      },
+      {
+        "nif": "514132353",
+        "holders": [
+          {
+            "holderId": 7294,
+            "name": "Ana Maria Esteves Fernandes"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1481,
   "name": "Eduardo de Carvalho Seixas",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1481/declaracoes",
@@ -35,23 +35,6 @@
       "exposure": null
     },
     {
-      "nif": "506664686",
-      "displayName": "Municipio de Moimenta d Beira",
-      "canonicalName": "Município de Moimenta da Beira",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9308,
-          "ongoing": true,
-          "declaredRole": "Técnico Superior",
-          "declaredStartDate": "2006-01-02T11:03:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "508663180",
       "displayName": "Freguesia de Sarzedo",
       "canonicalName": "Freguesia de Sarzedo",
@@ -67,12 +50,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "506664686",
+      "displayName": "Municipio de Moimenta d Beira",
+      "canonicalName": "Município de Moimenta da Beira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9308,
+          "ongoing": true,
+          "declaredRole": "Técnico Superior",
+          "declaredStartDate": "2006-01-02T11:03:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

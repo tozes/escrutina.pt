@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503393088",
   "name": "AD ELO Associação de Desenvolvimento Local da Bairrada e Mondego",
   "lifetime": {
@@ -51,7 +51,42 @@
         "nif": "501345361",
         "name": "Universidade de Trás-os-Montes e Alto Douro",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 74400
+      },
+      {
+        "nif": "506297373",
+        "name": "AIBAP - Associação da Incubadora do Beira Atlântico Parque",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 27180
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 14598.68
+      },
+      {
+        "nif": "501507930",
+        "name": "Instituto Superior Técnico",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12780
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 6292.39
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501345361",
+        "holders": [
           {
             "holderId": 3707,
             "name": "Emídio Ferreira dos Santos Gomes"
@@ -88,49 +123,11 @@
             "holderId": 12517,
             "name": "João Manuel Pereira Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74400
-      },
-      {
-        "nif": "506297373",
-        "name": "AIBAP - Associação da Incubadora do Beira Atlântico Parque",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6931,
-            "name": "Artur Jorge Ribeiro Fresco"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 27180
-      },
-      {
-        "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 14598.68
+        ]
       },
       {
         "nif": "501507930",
-        "name": "Instituto Superior Técnico",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -175,22 +172,42 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12780
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 6292.39
+        ]
+      },
+      {
+        "nif": "506297373",
+        "holders": [
+          {
+            "holderId": 6931,
+            "name": "Artur Jorge Ribeiro Fresco"
+          }
+        ]
       }
     ]
   }

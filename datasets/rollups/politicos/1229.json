@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1229,
   "name": "Valdemar Mota de Faria",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1229/declaracoes",
@@ -18,23 +18,6 @@
   "mostRecentDeclarationId": 13170,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "503297623",
-      "displayName": "ESPOSENDE SOLIDÁRIO- ASSOCIAÇÃO CONCELHIA PARA O DESENVOLVIM",
-      "canonicalName": "Esposende Solidario - Associação Concelhia para o Desenvolvimento Integrado",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13170,
-          "ongoing": true,
-          "declaredRole": "VOGAL",
-          "declaredStartDate": "2026-01-05T16:38:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "506617599",
       "displayName": "CAMARA MUNICIPAL ESPOSENDE",
@@ -61,7 +44,6 @@
           "kind": "support",
           "declarationId": 13170,
           "ongoing": false,
-          "declaredRole": "65 775,76€",
           "declaredStartDate": "2023-01-01T00:00:00Z",
           "declaredEndDate": "2025-12-31T00:00:00Z",
           "declarationYear": 2026
@@ -70,8 +52,41 @@
           "kind": "support",
           "declarationId": 13170,
           "ongoing": false,
-          "declaredRole": "1 508,38€",
           "declaredStartDate": "2023-01-01T00:00:00Z",
+          "declaredEndDate": "2025-12-31T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "503297623",
+      "displayName": "ESPOSENDE SOLIDÁRIO- ASSOCIAÇÃO CONCELHIA PARA O DESENVOLVIM",
+      "canonicalName": "Esposende Solidario - Associação Concelhia para o Desenvolvimento Integrado",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13170,
+          "ongoing": true,
+          "declaredRole": "VOGAL",
+          "declaredStartDate": "2026-01-05T16:38:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "519048857",
+      "displayName": "JUNTA DE FREGUESIA DE FÃO",
+      "canonicalName": "Freguesia de Fão",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 13170,
+          "ongoing": false,
+          "declaredStartDate": "2025-11-01T00:00:00Z",
           "declaredEndDate": "2025-12-31T00:00:00Z",
           "declarationYear": 2026
         }
@@ -97,7 +112,6 @@
           "kind": "support",
           "declarationId": 13170,
           "ongoing": false,
-          "declaredRole": "39 181.03€",
           "declaredStartDate": "2023-01-01T00:00:00Z",
           "declaredEndDate": "2025-10-31T00:00:00Z",
           "declarationYear": 2026
@@ -105,30 +119,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "519048857",
-      "displayName": "JUNTA DE FREGUESIA DE FÃO",
-      "canonicalName": "Freguesia de Fão",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 13170,
-          "ongoing": false,
-          "declaredRole": "2 410,62€",
-          "declaredStartDate": "2025-11-01T00:00:00Z",
-          "declaredEndDate": "2025-12-31T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

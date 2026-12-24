@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9621,
   "name": "João Norberto da Silva Pita",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9621/declaracoes",
@@ -18,6 +18,23 @@
   "mostRecentDeclarationId": 12899,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "511278241",
+      "displayName": "GESBA",
+      "canonicalName": "GESBA - Empresa de Gestão do Sector da Banana, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12899,
+          "ongoing": true,
+          "declaredRole": "TECNICO SUPERIOR",
+          "declaredStartDate": "2018-12-01T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "511235364",
       "displayName": "JUNTA DE FREGUESIA DOS CANHAS",
@@ -51,29 +68,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "511278241",
-      "displayName": "GESBA",
-      "canonicalName": "GESBA - Empresa de Gestão do Sector da Banana, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12899,
-          "ongoing": true,
-          "declaredRole": "TECNICO SUPERIOR",
-          "declaredStartDate": "2018-12-01T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600021424",
   "name": "Estádio Universitário de Lisboa",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "505323184",
         "name": "Espalha Ideias - Actividades de Tempos Livres, L.da",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11055,
-            "name": "Regina Marisa Farinha Fernandes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 498821.7
       },
@@ -39,14 +33,28 @@
         "nif": "504963783",
         "name": "TDGI - Tecnologia de Gestão de Imóveis, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 157210.76
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504963783",
+        "holders": [
           {
             "holderId": 6591,
             "name": "Luís de Melo Mascarenhas Nunes Cardoso"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 157210.76
+        ]
+      },
+      {
+        "nif": "505323184",
+        "holders": [
+          {
+            "holderId": 11055,
+            "name": "Regina Marisa Farinha Fernandes"
+          }
+        ]
       }
     ]
   }

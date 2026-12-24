@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10112,
   "name": "Ana Rita Ferreira Dias Bastos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10112/declaracoes",
@@ -35,39 +35,28 @@
       "tier": "B",
       "exposure": {
         "contractCount": 16,
-        "totalValueEUR": 657862,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 127710,
-        "distinctBuyers": 4,
         "firstYear": 2014,
         "lastYear": 2022,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            8,
-            398952
+            8
           ],
           [
             2016,
-            1,
-            21100
+            1
           ],
           [
             2017,
-            3,
-            98480
+            3
           ],
           [
             2018,
-            3,
-            131200
+            3
           ],
           [
             2022,
-            1,
-            8130
+            1
           ]
         ]
       }
@@ -89,27 +78,36 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 18991.78,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6159.17,
-        "distinctBuyers": 2,
         "firstYear": 2018,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            1,
-            6159.17
+            1
           ],
           [
             2025,
-            2,
-            12832.61
+            2
           ]
         ]
       }
+    },
+    {
+      "nif": "513903682",
+      "displayName": "AMAE",
+      "canonicalName": "Associação das Mulheres Aguiarenses Empreendedoras",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10415,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2016-04-08T14:29:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "502924055",
@@ -129,32 +127,16 @@
       "exposure": null
     },
     {
-      "nif": "509271146",
-      "displayName": "INOVAGUIAR",
+      "nif": "600074404",
+      "displayName": "CCDR-N",
+      "canonicalName": "Comissão de Coordenação e Desenvolvimento Regional do Norte",
       "links": [
         {
           "kind": "activity",
           "declarationId": 10415,
           "ongoing": true,
-          "declaredRole": "Presidente do Conselho de Administração",
-          "declaredStartDate": "2024-05-05T14:26:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "513903682",
-      "displayName": "AMAE",
-      "canonicalName": "Associação das Mulheres Aguiarenses Empreendedoras",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10415,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2016-04-08T14:29:00Z",
+          "declaredRole": "Suplente do Conselho Económico e Social",
+          "declaredStartDate": "2025-07-15T14:34:00Z",
           "declarationYear": 2025
         }
       ],
@@ -178,16 +160,15 @@
       "exposure": null
     },
     {
-      "nif": "600074404",
-      "displayName": "CCDR-N",
-      "canonicalName": "Comissão de Coordenação e Desenvolvimento Regional do Norte",
+      "nif": "509271146",
+      "displayName": "INOVAGUIAR",
       "links": [
         {
           "kind": "activity",
           "declarationId": 10415,
           "ongoing": true,
-          "declaredRole": "Suplente do Conselho Económico e Social",
-          "declaredStartDate": "2025-07-15T14:34:00Z",
+          "declaredRole": "Presidente do Conselho de Administração",
+          "declaredStartDate": "2024-05-05T14:26:00Z",
           "declarationYear": 2025
         }
       ],
@@ -195,10 +176,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 7,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 676853.78
+    "companiesWithContracts": 2
   }
 }

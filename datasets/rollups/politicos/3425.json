@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3425,
   "name": "Manuel António Azevedo Vitorino",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3425/declaracoes",
@@ -28,60 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "513882367",
-      "displayName": "ZEPAM - Zé Pedro Associação Musical",
-      "canonicalName": "ZEPAM Associação Musical",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13942,
-          "ongoing": false,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "2021-12-17T00:00:00Z",
-          "declaredEndDate": "2029-10-22T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 12229,
-          "ongoing": false,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "2021-12-17T00:00:00Z",
-          "declaredEndDate": "2029-10-22T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 72700,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 72700,
-        "distinctBuyers": 2,
-        "firstYear": 2017,
-        "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2017,
-            1,
-            7000
-          ],
-          [
-            2018,
-            1,
-            31100
-          ],
-          [
-            2019,
-            2,
-            34600
-          ]
-        ]
-      }
-    },
-    {
       "nif": "515486159",
       "displayName": "A.d.A.M. - Águas do Alto Minho, S.A.",
       "canonicalName": "A. D. A. M. - Águas do Alto Minho, SA",
@@ -108,29 +54,65 @@
       "tier": "B",
       "exposure": {
         "contractCount": 19,
-        "totalValueEUR": 53945.39,
-        "ajusteDiretoCount": 17,
-        "ajusteDiretoValueEUR": 11201.99,
-        "distinctBuyers": 3,
         "firstYear": 2021,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 42743.4,
         "byYear": [
           [
             2021,
-            17,
-            11201.99
+            17
           ],
           [
             2024,
-            1,
-            9743.4
+            1
           ],
           [
             2025,
-            1,
-            33000
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "513882367",
+      "displayName": "ZEPAM - Zé Pedro Associação Musical",
+      "canonicalName": "ZEPAM Associação Musical",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13942,
+          "ongoing": false,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2021-12-17T00:00:00Z",
+          "declaredEndDate": "2029-10-22T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 12229,
+          "ongoing": false,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2021-12-17T00:00:00Z",
+          "declaredEndDate": "2029-10-22T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 4,
+        "firstYear": 2017,
+        "lastYear": 2019,
+        "byYear": [
+          [
+            2017,
+            1
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2019,
+            2
           ]
         ]
       }
@@ -162,27 +144,45 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 33750,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 33750,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            24000
+            1
           ],
           [
             2025,
-            1,
-            9750
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "508038430",
+      "displayName": "AMPV – Associação de Municípios Portugueses do Vinho",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13942,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente da Mesa da Assembleia Intermunicipal",
+          "declaredStartDate": "2025-12-03T00:00:00Z",
+          "declaredEndDate": "2029-10-22T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 12229,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente da Mesa da Assembleia Intermunicipal",
+          "declaredStartDate": "2025-12-03T00:00:00Z",
+          "declaredEndDate": "2029-10-22T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "504740830",
@@ -237,38 +237,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "508038430",
-      "displayName": "AMPV – Associação de Municípios Portugueses do Vinho",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13942,
-          "ongoing": false,
-          "declaredRole": "Vice-Presidente da Mesa da Assembleia Intermunicipal",
-          "declaredStartDate": "2025-12-03T00:00:00Z",
-          "declaredEndDate": "2029-10-22T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 12229,
-          "ongoing": false,
-          "declaredRole": "Vice-Presidente da Mesa da Assembleia Intermunicipal",
-          "declaredStartDate": "2025-12-03T00:00:00Z",
-          "declaredEndDate": "2029-10-22T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 160395.39
+    "companiesWithContracts": 3
   }
 }

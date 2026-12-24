@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509674321",
   "name": "Sociedade de Gestão Ambiental e Conservação da Natureza - Azorina, S. A.",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "510571913",
         "name": "IPDT - Instituto de Planeamento e Desenvolvimento do Turismo",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4903,
-            "name": "Paulo Manuel Roque Águas"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 316900
       },
@@ -69,7 +63,28 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 241438.84
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 23,
+        "totalValueEUR": 126415.98
+      },
+      {
+        "nif": "512013632",
+        "name": "Nova Gráfica - Artes Gráficas",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10010
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -82,35 +97,34 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 241438.84
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 23,
-        "totalValueEUR": 126415.98
+        ]
+      },
+      {
+        "nif": "510571913",
+        "holders": [
+          {
+            "holderId": 4903,
+            "name": "Paulo Manuel Roque Águas"
+          }
+        ]
       },
       {
         "nif": "512013632",
-        "name": "Nova Gráfica - Artes Gráficas",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2226,
             "name": "Pedro Miguel da Silva Melo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10010
+        ]
       }
     ]
   }

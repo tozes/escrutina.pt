@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507866673",
   "name": "REN - Rede Eléctrica Nacional, SA",
   "lifetime": {
@@ -91,12 +91,6 @@
         "nif": "500247480",
         "name": "Siemens, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 61,
         "totalValueEUR": 97390883.35
       },
@@ -104,12 +98,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 40124783.56
       },
@@ -117,12 +105,6 @@
         "nif": "515673579",
         "name": "SIEMENS ENERGY, UNIPESSOAL LDA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12292,
-            "name": "Maria Antonieta Facha Loureiro"
-          }
-        ],
         "contractCount": 19,
         "totalValueEUR": 36078199.97
       },
@@ -130,12 +112,6 @@
         "nif": "501489126",
         "name": "Domingos da Silva teixeira, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5371,
-            "name": "João Diogo da Silva Semedo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 14526749.69
       },
@@ -143,12 +119,6 @@
         "nif": "501884955",
         "name": "NRV - Consultores de Engenharia S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5810,
-            "name": "Luís Manuel Madureira de Almeida"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 6753946.68
       },
@@ -156,12 +126,6 @@
         "nif": "502877472",
         "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 1871570.55
       },
@@ -169,14 +133,73 @@
         "nif": "502586745",
         "name": "MSFT, Software para Microcomputadores, Lda.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 150000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "501489126",
+        "holders": [
+          {
+            "holderId": 5371,
+            "name": "João Diogo da Silva Semedo"
+          }
+        ]
+      },
+      {
+        "nif": "501884955",
+        "holders": [
+          {
+            "holderId": 5810,
+            "name": "Luís Manuel Madureira de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "502586745",
+        "holders": [
           {
             "holderId": 5646,
             "name": "Pedro Miguel de Azeredo Duarte"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 150000
+        ]
+      },
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "515673579",
+        "holders": [
+          {
+            "holderId": 12292,
+            "name": "Maria Antonieta Facha Loureiro"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4107,
   "name": "Manuel João Sampaio Tibo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4107/declaracoes",
@@ -36,69 +36,52 @@
       "tier": "B",
       "exposure": {
         "contractCount": 53,
-        "totalValueEUR": 843629.86,
-        "ajusteDiretoCount": 51,
-        "ajusteDiretoValueEUR": 805829.86,
-        "distinctBuyers": 22,
         "firstYear": 2013,
         "lastYear": 2025,
-        "duringLinkCount": 45,
-        "duringLinkValueEUR": 689807.5,
         "byYear": [
           [
             2013,
-            1,
-            32520.33
+            1
           ],
           [
             2014,
-            1,
-            32052.03
+            1
           ],
           [
             2016,
-            1,
-            8250
+            1
           ],
           [
             2017,
-            1,
-            15000
+            1
           ],
           [
             2018,
-            2,
-            22000
+            2
           ],
           [
             2019,
-            2,
-            44000
+            2
           ],
           [
             2020,
-            1,
-            6000
+            1
           ],
           [
             2022,
-            10,
-            192420
+            10
           ],
           [
             2023,
-            13,
-            163800
+            13
           ],
           [
             2024,
-            16,
-            187587.5
+            16
           ],
           [
             2025,
-            5,
-            140000
+            5
           ]
         ]
       }
@@ -121,89 +104,36 @@
       "tier": "B",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 171680.06,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 171680.06,
-        "distinctBuyers": 3,
         "firstYear": 2012,
         "lastYear": 2023,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 19850,
         "byYear": [
           [
             2012,
-            1,
-            68381.06
+            1
           ],
           [
             2014,
-            1,
-            7300
+            1
           ],
           [
             2015,
-            1,
-            14819
+            1
           ],
           [
             2017,
-            1,
-            44850
+            1
           ],
           [
             2020,
-            1,
-            8350
+            1
           ],
           [
             2022,
-            1,
-            8130
+            1
           ],
           [
             2023,
-            1,
-            19850
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "502037067",
-      "displayName": "Aliança Artesanal",
-      "canonicalName": "ALIANÇA ARTESANAL - Cooperativa de Interesse Público de Responsabilidade Li",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11676,
-          "ongoing": false,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2017-10-16T23:00:00Z",
-          "declaredEndDate": "2029-10-31T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 48503.77,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 48503.77,
-        "distinctBuyers": 1,
-        "firstYear": 2013,
-        "lastYear": 2024,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 15000,
-        "byYear": [
-          [
-            2013,
-            1,
-            33503.77
-          ],
-          [
-            2024,
-            1,
-            15000
+            1
           ]
         ]
       }
@@ -226,29 +156,52 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 37432.69,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 17400,
-        "distinctBuyers": 3,
         "firstYear": 2022,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 28290,
         "byYear": [
           [
             2022,
-            1,
-            19890
+            1
           ],
           [
             2025,
-            1,
-            8400
+            1
           ],
           [
             2026,
-            2,
-            9142.69
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "502037067",
+      "displayName": "Aliança Artesanal",
+      "canonicalName": "ALIANÇA ARTESANAL - Cooperativa de Interesse Público de Responsabilidade Li",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11676,
+          "ongoing": false,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2017-10-16T23:00:00Z",
+          "declaredEndDate": "2029-10-31T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2013,
+        "lastYear": 2024,
+        "byYear": [
+          [
+            2013,
+            1
+          ],
+          [
+            2024,
+            1
           ]
         ]
       }
@@ -272,10 +225,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 4,
-    "totalExposureEUR": 1101246.38
+    "companiesWithContracts": 4
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508761395",
   "name": "PRODUTECH - Associação para as Tecnologias de Produção Sustentável",
   "lifetime": {
@@ -56,7 +56,58 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 165280
+      },
+      {
+        "nif": "501082522",
+        "name": "Universidade Católica Portuguesa",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 159100
+      },
+      {
+        "nif": "510914713",
+        "name": "Observador On Time SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 74990
+      },
+      {
+        "nif": "500048347",
+        "name": "Câmara de Comércio Luso-Britânica",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 44840
+      },
+      {
+        "nif": "504441361",
+        "name": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 41860
+      },
+      {
+        "nif": "509037321",
+        "name": "Cluster Habitat - Plataforma para a Constr. Sustent",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 16300
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500048347",
+        "holders": [
+          {
+            "holderId": 10353,
+            "name": "Sara Azevedo Vilela Montenegro"
+          }
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -69,15 +120,11 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 165280
+        ]
       },
       {
         "nif": "501082522",
-        "name": "Universidade Católica Portuguesa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -262,15 +309,29 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 159100
+        ]
+      },
+      {
+        "nif": "504441361",
+        "holders": [
+          {
+            "holderId": 6717,
+            "name": "Ana Paula de Sousa Freitas Madureira Serra"
+          }
+        ]
+      },
+      {
+        "nif": "509037321",
+        "holders": [
+          {
+            "holderId": 6933,
+            "name": "Jorge Eduardo Ferreira Sampaio "
+          }
+        ]
       },
       {
         "nif": "510914713",
-        "name": "Observador On Time SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5657,
             "name": "Inês Carmelo Rosa Calado Lopes Domingos"
@@ -279,48 +340,7 @@
             "holderId": 5673,
             "name": "Manuel Alexandre Mateus Homem Cristo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74990
-      },
-      {
-        "nif": "500048347",
-        "name": "Câmara de Comércio Luso-Britânica",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10353,
-            "name": "Sara Azevedo Vilela Montenegro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 44840
-      },
-      {
-        "nif": "504441361",
-        "name": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6717,
-            "name": "Ana Paula de Sousa Freitas Madureira Serra"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 41860
-      },
-      {
-        "nif": "509037321",
-        "name": "Cluster Habitat - Plataforma para a Constr. Sustent",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6933,
-            "name": "Jorge Eduardo Ferreira Sampaio "
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16300
+        ]
       }
     ]
   }

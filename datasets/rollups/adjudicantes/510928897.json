@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510928897",
   "name": "Instituto da Segurança Social dos Açores, IPRA",
   "lifetime": {
@@ -81,12 +81,6 @@
         "nif": "506402568",
         "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7980,
-            "name": "António Aguiar"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 606374.97
       },
@@ -94,12 +88,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 455496.24
       },
@@ -107,28 +95,6 @@
         "nif": "501525882",
         "name": "Banco Comercial Português S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4592,
-            "name": "Francisco Alves Laranjeira"
-          },
-          {
-            "holderId": 5652,
-            "name": "Pedro Trigo de Morais de Albuquerque Reis"
-          },
-          {
-            "holderId": 5658,
-            "name": "José Maria Gonçalves Pereira Brandão de Brito"
-          },
-          {
-            "holderId": 5818,
-            "name": "Alberto Jorge Torres da Silva Fonseca"
-          },
-          {
-            "holderId": 8672,
-            "name": "Rui Manuel Estrela da Silva"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 260136.18
       },
@@ -136,7 +102,49 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 230286.98
+      },
+      {
+        "nif": "512049718",
+        "name": "Cresaçor - Cooperativa Regional de Economia Solidaria, CRL",
+        "tier": "B",
+        "contractCount": 7,
+        "totalValueEUR": 190656.08
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 10,
+        "totalValueEUR": 163875.7
+      },
+      {
+        "nif": "512047707",
+        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
+        "tier": "B",
+        "contractCount": 18,
+        "totalValueEUR": 110057.29
+      },
+      {
+        "nif": "512036845",
+        "name": "ACCIONAL AÇÕES PROMOÇÕES REPRESENTAÇÕES Lda",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 15610.05
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -161,75 +169,11 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 230286.98
-      },
-      {
-        "nif": "512049718",
-        "name": "Cresaçor - Cooperativa Regional de Economia Solidaria, CRL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12404,
-            "name": "Célia Otelinda Borges Pereira"
-          }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 190656.08
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 10,
-        "totalValueEUR": 163875.7
-      },
-      {
-        "nif": "512047707",
-        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          },
-          {
-            "holderId": 4343,
-            "name": "Francisco Manuel Sousa Botelho"
-          },
-          {
-            "holderId": 6965,
-            "name": "João Carlos Santos Correia"
-          }
-        ],
-        "contractCount": 18,
-        "totalValueEUR": 110057.29
-      },
-      {
-        "nif": "512036845",
-        "name": "ACCIONAL AÇÕES PROMOÇÕES REPRESENTAÇÕES Lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 15610.05
+        ]
       },
       {
         "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7864,
             "name": "Vítor Hugo Miranda Faria"
@@ -242,9 +186,94 @@
             "holderId": 12350,
             "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6500
+        ]
+      },
+      {
+        "nif": "501525882",
+        "holders": [
+          {
+            "holderId": 4592,
+            "name": "Francisco Alves Laranjeira"
+          },
+          {
+            "holderId": 5652,
+            "name": "Pedro Trigo de Morais de Albuquerque Reis"
+          },
+          {
+            "holderId": 5658,
+            "name": "José Maria Gonçalves Pereira Brandão de Brito"
+          },
+          {
+            "holderId": 5818,
+            "name": "Alberto Jorge Torres da Silva Fonseca"
+          },
+          {
+            "holderId": 8672,
+            "name": "Rui Manuel Estrela da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506402568",
+        "holders": [
+          {
+            "holderId": 7980,
+            "name": "António Aguiar"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "512036845",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
+      },
+      {
+        "nif": "512047707",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          },
+          {
+            "holderId": 4343,
+            "name": "Francisco Manuel Sousa Botelho"
+          },
+          {
+            "holderId": 6965,
+            "name": "João Carlos Santos Correia"
+          }
+        ]
+      },
+      {
+        "nif": "512049718",
+        "holders": [
+          {
+            "holderId": 12404,
+            "name": "Célia Otelinda Borges Pereira"
+          }
+        ]
       }
     ]
   }

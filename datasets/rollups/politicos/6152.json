@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6152,
   "name": "Tiago Miguel Santos Feijão",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6152/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "513584099",
-      "displayName": "Ocean Quest, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10764,
-          "ongoing": false,
-          "declaredRole": "Funcionário",
-          "declaredStartDate": "2022-02-14T16:30:00Z",
-          "declaredEndDate": "2023-02-13T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "515300691",
       "displayName": "Floating Prestige Unipessoal Lda",
       "links": [
@@ -46,6 +29,23 @@
           "declaredRole": "Funcionário",
           "declaredStartDate": "2023-04-01T15:23:00Z",
           "declaredEndDate": "2023-09-15T15:26:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "513584099",
+      "displayName": "Ocean Quest, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10764,
+          "ongoing": false,
+          "declaredRole": "Funcionário",
+          "declaredStartDate": "2022-02-14T16:30:00Z",
+          "declaredEndDate": "2023-02-13T00:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -69,10 +69,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

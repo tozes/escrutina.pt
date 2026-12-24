@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512013241",
   "name": "Município da Ribeira Grande",
   "lifetime": {
@@ -91,16 +91,6 @@
         "nif": "513243305",
         "name": "A Ponte Norte, Cooperativa de Ensino e Desenvolvimento da Ribeira Grande, CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3676,
-            "name": "Sofia da Loura Inácio"
-          },
-          {
-            "holderId": 5869,
-            "name": "João Paulo Melo Dâmaso Moniz"
-          }
-        ],
         "contractCount": 27,
         "totalValueEUR": 1794661.24
       },
@@ -108,12 +98,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 13,
         "totalValueEUR": 1031011.98
       },
@@ -121,20 +105,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 25,
         "totalValueEUR": 609984.43
       },
@@ -142,20 +112,6 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 1806,
-            "name": "Nuno Miguel Martins Rondão Moita da Costa"
-          },
-          {
-            "holderId": 5498,
-            "name": "Paulo Martins de Almeida"
-          }
-        ],
         "contractCount": 17,
         "totalValueEUR": 327074
       },
@@ -163,7 +119,159 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 9,
+        "totalValueEUR": 298853.22
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 199474.03
+      },
+      {
+        "nif": "512046468",
+        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 129110.9
+      },
+      {
+        "nif": "512024707",
+        "name": "José Dâmaso & Filhas, Lda.",
+        "tier": "B",
+        "contractCount": 5,
+        "totalValueEUR": 119825
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 108889.45
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 101878
+      },
+      {
+        "nif": "504527380",
+        "name": "TIS PT - CONSULTORES EM TRANSPORTES, INOVAÇÃO E SISTEMAS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 74900
+      },
+      {
+        "nif": "512026840",
+        "name": "EDA Renováveis, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 66715
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 64275.89
+      },
+      {
+        "nif": "512047707",
+        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 35966.53
+      },
+      {
+        "nif": "512022798",
+        "name": "José de Simas Moniz & Filhos, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 35671.6
+      },
+      {
+        "nif": "512036845",
+        "name": "ACCIONAL AÇÕES PROMOÇÕES REPRESENTAÇÕES Lda",
+        "tier": "A",
+        "contractCount": 8,
+        "totalValueEUR": 29960.11
+      },
+      {
+        "nif": "500069514",
+        "name": "Companhia de Seguros Allianz Portugal, S.A",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 14523.67
+      },
+      {
+        "nif": "600006662",
+        "name": "Comando Distrital Psp de Beja",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 7376.46
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          },
+          {
+            "holderId": 2425,
+            "name": "Manuel Lima Soares"
+          },
+          {
+            "holderId": 10478,
+            "name": "Luís Miguel Gonçalves da Paixão"
+          }
+        ]
+      },
+      {
+        "nif": "500077568",
+        "holders": [
+          {
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -196,138 +304,45 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 298853.22
+        ]
       },
       {
-        "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
+        "nif": "500940231",
+        "holders": [
           {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
           },
           {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
           },
           {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
-          },
-          {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
-          },
-          {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 199474.03
+        ]
       },
       {
-        "nif": "512046468",
-        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "501378669",
+        "holders": [
           {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 129110.9
-      },
-      {
-        "nif": "512024707",
-        "name": "José Dâmaso & Filhas, Lda.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7556,
-            "name": "José António Pereira Garcia"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 119825
-      },
-      {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 108889.45
-      },
-      {
-        "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 111,
-            "name": "Maria Madalena Pereira da Silva Castro"
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
           },
           {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 101878
-      },
-      {
-        "nif": "504527380",
-        "name": "TIS PT - CONSULTORES EM TRANSPORTES, INOVAÇÃO E SISTEMAS, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4956,
-            "name": "Frederico André Branco dos Reis Francisco"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74900
-      },
-      {
-        "nif": "512026840",
-        "name": "EDA Renováveis, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+            "holderId": 1806,
+            "name": "Nuno Miguel Martins Rondão Moita da Costa"
           },
           {
-            "holderId": 4343,
-            "name": "Francisco Manuel Sousa Botelho"
-          },
-          {
-            "holderId": 6959,
-            "name": "Paulo Jorge da Costa André"
+            "holderId": 5498,
+            "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 66715
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -340,15 +355,104 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 64275.89
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504475606",
+        "holders": [
+          {
+            "holderId": 111,
+            "name": "Maria Madalena Pereira da Silva Castro"
+          },
+          {
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
+          }
+        ]
+      },
+      {
+        "nif": "504527380",
+        "holders": [
+          {
+            "holderId": 4956,
+            "name": "Frederico André Branco dos Reis Francisco"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "512022798",
+        "holders": [
+          {
+            "holderId": 2235,
+            "name": "António José Pacheco Dutra"
+          }
+        ]
+      },
+      {
+        "nif": "512024707",
+        "holders": [
+          {
+            "holderId": 7556,
+            "name": "José António Pereira Garcia"
+          }
+        ]
+      },
+      {
+        "nif": "512026840",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          },
+          {
+            "holderId": 4343,
+            "name": "Francisco Manuel Sousa Botelho"
+          },
+          {
+            "holderId": 6959,
+            "name": "Paulo Jorge da Costa André"
+          }
+        ]
+      },
+      {
+        "nif": "512036845",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
       },
       {
         "nif": "512047707",
-        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -361,70 +465,24 @@
             "holderId": 6965,
             "name": "João Carlos Santos Correia"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 35966.53
+        ]
       },
       {
-        "nif": "512022798",
-        "name": "José de Simas Moniz & Filhos, Lda.",
-        "tier": "C",
-        "politicians": [
+        "nif": "513243305",
+        "holders": [
           {
-            "holderId": 2235,
-            "name": "António José Pacheco Dutra"
+            "holderId": 3676,
+            "name": "Sofia da Loura Inácio"
+          },
+          {
+            "holderId": 5869,
+            "name": "João Paulo Melo Dâmaso Moniz"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 35671.6
-      },
-      {
-        "nif": "512036845",
-        "name": "ACCIONAL AÇÕES PROMOÇÕES REPRESENTAÇÕES Lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 29960.11
-      },
-      {
-        "nif": "500069514",
-        "name": "Companhia de Seguros Allianz Portugal, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          },
-          {
-            "holderId": 2425,
-            "name": "Manuel Lima Soares"
-          },
-          {
-            "holderId": 10478,
-            "name": "Luís Miguel Gonçalves da Paixão"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 14523.67
+        ]
       },
       {
         "nif": "600006662",
-        "name": "Comando Distrital Psp de Beja",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3287,
             "name": "Rui Manuel dos Santos Ferreira"
@@ -465,9 +523,7 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 7376.46
+        ]
       }
     ]
   }

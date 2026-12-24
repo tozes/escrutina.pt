@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4344,
   "name": "Marta Sofia Silva Maia Mendes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4344/declaracoes",
@@ -28,60 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "500463964",
-      "displayName": "Faz Cultura - Empresa Municipal de Cultura de Braga, E.M.",
-      "canonicalName": "Faz Cultura - Empresa Municipal de Cultura de Braga, EM",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14233,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2026-01-08T00:04:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 9,
-        "totalValueEUR": 689772.75,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 32857.75,
-        "distinctBuyers": 5,
-        "firstYear": 2016,
-        "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 218430.08,
-        "byYear": [
-          [
-            2016,
-            1,
-            14500
-          ],
-          [
-            2017,
-            1,
-            11967.75
-          ],
-          [
-            2024,
-            2,
-            196690
-          ],
-          [
-            2025,
-            3,
-            248184.92
-          ],
-          [
-            2026,
-            2,
-            218430.08
-          ]
-        ]
-      }
-    },
-    {
       "nif": "502547952",
       "displayName": "Associação Portuguesa de Apoio à Vítima (APAV)",
       "canonicalName": "Associação Portuguesa de Apoio à Vítima",
@@ -106,53 +52,82 @@
       "tier": "C",
       "exposure": {
         "contractCount": 9,
-        "totalValueEUR": 252049,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 65389,
-        "distinctBuyers": 7,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 232189,
         "byYear": [
           [
             2013,
-            2,
-            19860
+            2
           ],
           [
             2018,
-            1,
-            1150
+            1
           ],
           [
             2022,
-            2,
-            30879
+            2
           ],
           [
             2023,
-            1,
-            7150
+            1
           ],
           [
             2024,
-            1,
-            7500
+            1
           ],
           [
             2026,
-            2,
-            185510
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "500463964",
+      "displayName": "Faz Cultura - Empresa Municipal de Cultura de Braga, E.M.",
+      "canonicalName": "Faz Cultura - Empresa Municipal de Cultura de Braga, EM",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14233,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2026-01-08T00:04:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 9,
+        "firstYear": 2016,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2016,
+            1
+          ],
+          [
+            2017,
+            1
+          ],
+          [
+            2024,
+            2
+          ],
+          [
+            2025,
+            3
+          ],
+          [
+            2026,
+            2
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 941821.75
+    "companiesWithContracts": 2
   }
 }

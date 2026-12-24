@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600000869",
   "name": "Secretaria-Geral da Presidência da República",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 859900
       },
@@ -69,16 +63,6 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 194812.09
       },
@@ -86,12 +70,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 175711.05
       },
@@ -99,12 +77,6 @@
         "nif": "508720311",
         "name": "Germano de Sousa",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10246,
-            "name": "Sónia Patrícia Carvalho Jerónimo"
-          }
-        ],
         "contractCount": 12,
         "totalValueEUR": 138461
       },
@@ -112,12 +84,6 @@
         "nif": "503935107",
         "name": "LUSA - Agência de Notícias de Portugal S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 129869.28
       },
@@ -125,12 +91,6 @@
         "nif": "502457210",
         "name": "Hotel Quinta das Lágrimas Sociedade Imobiliária e de Construção S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5631,
-            "name": "Rita Fragoso de Rhodes Alarcão Júdice de Abreu e Mota"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 53924.93
       },
@@ -138,16 +98,6 @@
         "nif": "505065630",
         "name": "IP Telecom - Serviços de Telecomunicações, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2182,
-            "name": "Gina Maria dos Santos Pimentel"
-          },
-          {
-            "holderId": 12290,
-            "name": "Rui Miguel Alves de Oliveira Coutinho"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 49752
       },
@@ -155,20 +105,6 @@
         "nif": "502857145",
         "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4905,
-            "name": "Nuno Filipe Morais Pimentel Gomes"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 7963,
-            "name": "Bernardo Xavier Alabaça"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 23849.9
       },
@@ -176,16 +112,6 @@
         "nif": "600010686",
         "name": "Estado Maior da Força Aérea",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11726,
-            "name": "Sérgio Roberto Leite da Costa Pereira"
-          },
-          {
-            "holderId": 11958,
-            "name": "João Guilherme Rosado Cartaxo Alves"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 23693.43
       },
@@ -193,12 +119,6 @@
         "nif": "505135973",
         "name": "CMC Identificação Comercio e Desenvolvimento de Soluções Informaticas Para Industria e Retalho Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5884,
-            "name": "Gonçalo Oliveira Lage"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 18873
       },
@@ -206,12 +126,6 @@
         "nif": "980226511",
         "name": "Uría Menéndez Abogados, S.L.P. – Sucursal em Portugal",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5659,
-            "name": "Cláudia Maria dos Reis Duarte Melo de Carvalho"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 12500
       },
@@ -219,7 +133,30 @@
         "nif": "501082522",
         "name": "Universidade Católica Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9680
+      },
+      {
+        "nif": "509744036",
+        "name": "IPPS-IUL - Instituto para as Políticas Públicas e Sociais",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5250
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501082522",
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -404,15 +341,99 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9680
+        ]
+      },
+      {
+        "nif": "502457210",
+        "holders": [
+          {
+            "holderId": 5631,
+            "name": "Rita Fragoso de Rhodes Alarcão Júdice de Abreu e Mota"
+          }
+        ]
+      },
+      {
+        "nif": "502857145",
+        "holders": [
+          {
+            "holderId": 4905,
+            "name": "Nuno Filipe Morais Pimentel Gomes"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 7963,
+            "name": "Bernardo Xavier Alabaça"
+          }
+        ]
+      },
+      {
+        "nif": "503935107",
+        "holders": [
+          {
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505065630",
+        "holders": [
+          {
+            "holderId": 2182,
+            "name": "Gina Maria dos Santos Pimentel"
+          },
+          {
+            "holderId": 12290,
+            "name": "Rui Miguel Alves de Oliveira Coutinho"
+          }
+        ]
+      },
+      {
+        "nif": "505135973",
+        "holders": [
+          {
+            "holderId": 5884,
+            "name": "Gonçalo Oliveira Lage"
+          }
+        ]
+      },
+      {
+        "nif": "508720311",
+        "holders": [
+          {
+            "holderId": 10246,
+            "name": "Sónia Patrícia Carvalho Jerónimo"
+          }
+        ]
       },
       {
         "nif": "509744036",
-        "name": "IPPS-IUL - Instituto para as Políticas Públicas e Sociais",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1344,
             "name": "César Augusto Gundersen Rodrigues Pestana"
@@ -449,9 +470,29 @@
             "holderId": 8335,
             "name": "Daniel Alexandre Teixeira Salgueiro da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5250
+        ]
+      },
+      {
+        "nif": "600010686",
+        "holders": [
+          {
+            "holderId": 11726,
+            "name": "Sérgio Roberto Leite da Costa Pereira"
+          },
+          {
+            "holderId": 11958,
+            "name": "João Guilherme Rosado Cartaxo Alves"
+          }
+        ]
+      },
+      {
+        "nif": "980226511",
+        "holders": [
+          {
+            "holderId": 5659,
+            "name": "Cláudia Maria dos Reis Duarte Melo de Carvalho"
+          }
+        ]
       }
     ]
   }

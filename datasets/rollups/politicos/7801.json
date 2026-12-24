@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7801,
   "name": "João Jorge Arêde Correia Neves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7801/declaracoes",
@@ -60,74 +60,56 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2551,
-        "totalValueEUR": 37348025.83,
-        "ajusteDiretoCount": 548,
-        "ajusteDiretoValueEUR": 3108680.74,
-        "distinctBuyers": 53,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 907,
-        "duringLinkValueEUR": 10421993.34,
         "byYear": [
           [
             2015,
-            26,
-            60314.52
+            26
           ],
           [
             2016,
-            29,
-            45085.31
+            29
           ],
           [
             2017,
-            79,
-            594472.56
+            79
           ],
           [
             2018,
-            179,
-            2935008.37
+            179
           ],
           [
             2019,
-            233,
-            4968668.12
+            233
           ],
           [
             2020,
-            244,
-            6371681.77
+            244
           ],
           [
             2021,
-            318,
-            2615615.97
+            318
           ],
           [
             2022,
-            311,
-            6031531.39
+            311
           ],
           [
             2023,
-            280,
-            3490582.06
+            280
           ],
           [
             2024,
-            291,
-            3202594.19
+            291
           ],
           [
             2025,
-            294,
-            1901314.53
+            294
           ],
           [
             2026,
-            267,
-            5131157.04
+            267
           ]
         ]
       }
@@ -157,79 +139,60 @@
       "tier": "C",
       "exposure": {
         "contractCount": 203,
-        "totalValueEUR": 5500726.17,
-        "ajusteDiretoCount": 147,
-        "ajusteDiretoValueEUR": 3364760.31,
-        "distinctBuyers": 96,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 102,
-        "duringLinkValueEUR": 2474445.69,
         "byYear": [
           [
             2014,
-            4,
-            175000
+            4
           ],
           [
             2015,
-            10,
-            368511.94
+            10
           ],
           [
             2016,
-            13,
-            486675.17
+            13
           ],
           [
             2017,
-            2,
-            57807.87
+            2
           ],
           [
             2018,
-            6,
-            255800
+            6
           ],
           [
             2019,
-            7,
-            208330
+            7
           ],
           [
             2020,
-            9,
-            286065.15
+            9
           ],
           [
             2021,
-            17,
-            312650
+            17
           ],
           [
             2022,
-            24,
-            684035.35
+            24
           ],
           [
             2023,
-            34,
-            833561.08
+            34
           ],
           [
             2024,
-            31,
-            677499.5
+            31
           ],
           [
             2025,
-            17,
-            399690
+            17
           ],
           [
             2026,
-            29,
-            755100.11
+            29
           ]
         ]
       }
@@ -261,46 +224,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 42000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 42000,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2025,
-            1,
-            42000
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "504537466",
-      "displayName": "Valormed",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10288,
-          "ongoing": true,
-          "declaredRole": "Presidente Conselho Fiscal",
-          "declaredStartDate": "2025-03-27T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4877,
-          "ongoing": true,
-          "declaredRole": "Presidente Conselho Fiscal",
-          "declaredStartDate": "2025-03-27T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "508209072",
@@ -343,12 +275,34 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "504537466",
+      "displayName": "Valormed",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10288,
+          "ongoing": true,
+          "declaredRole": "Presidente Conselho Fiscal",
+          "declaredStartDate": "2025-03-27T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4877,
+          "ongoing": true,
+          "declaredRole": "Presidente Conselho Fiscal",
+          "declaredStartDate": "2025-03-27T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 42890752
+    "companiesWithContracts": 3
   }
 }

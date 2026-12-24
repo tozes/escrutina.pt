@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "680031065",
   "name": "Serviços Municipalizados de Água e Transportes da Câmara Municipal de Portalegre",
   "lifetime": {
@@ -66,20 +66,6 @@
         "nif": "500906840",
         "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 628,
-            "name": "Pedro Pinto de Jesus"
-          },
-          {
-            "holderId": 5443,
-            "name": "Marcos Sá Rodrigues"
-          },
-          {
-            "holderId": 7951,
-            "name": "Luísa Maria Branco dos Santos Mota Delgado"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 124307.1
       },
@@ -87,20 +73,6 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 1806,
-            "name": "Nuno Miguel Martins Rondão Moita da Costa"
-          },
-          {
-            "holderId": 5498,
-            "name": "Paulo Martins de Almeida"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 54457
       },
@@ -108,12 +80,6 @@
         "nif": "503899550",
         "name": "Senpapor - Construções e Obras Públicas, Lda.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1113,
-            "name": "Bruno José Marchão Calha"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 43848.62
       },
@@ -121,12 +87,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 31400
       },
@@ -134,7 +94,21 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 20238.52
+      },
+      {
+        "nif": "504085840",
+        "name": "A.LOGOS - ASSOCIAÇÃO PARA O DESENVOLVIMENTO DE ASSESSORIA E ENSAIOS TÉCNICOS",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 3141
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -159,15 +133,63 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 20238.52
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500906840",
+        "holders": [
+          {
+            "holderId": 628,
+            "name": "Pedro Pinto de Jesus"
+          },
+          {
+            "holderId": 5443,
+            "name": "Marcos Sá Rodrigues"
+          },
+          {
+            "holderId": 7951,
+            "name": "Luísa Maria Branco dos Santos Mota Delgado"
+          }
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
+          {
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 1806,
+            "name": "Nuno Miguel Martins Rondão Moita da Costa"
+          },
+          {
+            "holderId": 5498,
+            "name": "Paulo Martins de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "503899550",
+        "holders": [
+          {
+            "holderId": 1113,
+            "name": "Bruno José Marchão Calha"
+          }
+        ]
       },
       {
         "nif": "504085840",
-        "name": "A.LOGOS - ASSOCIAÇÃO PARA O DESENVOLVIMENTO DE ASSESSORIA E ENSAIOS TÉCNICOS",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2516,
             "name": "Vasco António Mendonça Sequeira Estrela"
@@ -176,9 +198,7 @@
             "holderId": 12062,
             "name": "Pedro José Lopes Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3141
+        ]
       }
     ]
   }

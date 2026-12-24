@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9509,
   "name": "Ana Cristina Tiago Martins",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9509/declaracoes",
@@ -36,24 +36,16 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 13500,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 13500,
-        "distinctBuyers": 3,
         "firstYear": 2013,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            500
+            1
           ],
           [
             2014,
-            2,
-            13000
+            2
           ]
         ]
       }
@@ -67,7 +59,6 @@
           "declarationId": 10811,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2025
         }
       ],
@@ -75,10 +66,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 13500
+    "companiesWithContracts": 1
   }
 }

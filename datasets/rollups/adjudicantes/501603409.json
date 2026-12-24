@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501603409",
   "name": "Cinemateca Portuguesa - Museu do Cinema, IP",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 1243209.81
       },
@@ -84,12 +78,6 @@
         "nif": "500131210",
         "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 169696.8
       },
@@ -97,12 +85,6 @@
         "nif": "500247480",
         "name": "Siemens, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 55975.65
       },
@@ -110,12 +92,6 @@
         "nif": "504121103",
         "name": "Carpilux - Industria de Carpintaria, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 9924,
-            "name": "Serafim António Louraço da Silva"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 17615.52
       },
@@ -123,12 +99,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 16128
       },
@@ -136,12 +106,6 @@
         "nif": "980420636",
         "name": "ZURICH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 8855.04
       },
@@ -149,16 +113,6 @@
         "nif": "507346947",
         "name": "EDIÇÕES TINTA DA CHINA LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5169,
-            "name": "Mariana Rodrigues Mortágua"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 5997.6
       },
@@ -166,7 +120,41 @@
         "nif": "502535369",
         "name": "Global Noticias - Media Group, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1100
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "502535369",
+        "holders": [
           {
             "holderId": 5169,
             "name": "Mariana Rodrigues Mortágua"
@@ -183,9 +171,47 @@
             "holderId": 8809,
             "name": "António José Martins Seguro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1100
+        ]
+      },
+      {
+        "nif": "504121103",
+        "holders": [
+          {
+            "holderId": 9924,
+            "name": "Serafim António Louraço da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507346947",
+        "holders": [
+          {
+            "holderId": 5169,
+            "name": "Mariana Rodrigues Mortágua"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "980420636",
+        "holders": [
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          }
+        ]
       }
     ]
   }

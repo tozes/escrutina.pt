@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506248585",
   "name": "Gestitomé - Formação Profissional, Sociedade Unipessoal, Lda",
   "lifetime": {
@@ -26,7 +26,14 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 13414.19
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -47,9 +54,7 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 13414.19
+        ]
       }
     ]
   }

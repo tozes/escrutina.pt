@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501775501",
   "name": "ANJE",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "506337626",
         "name": "LUSOQUAL – Qualidade Industrial e Serviços, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3878,
-            "name": "Ana Carolina Pimenta de Jesus"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 1125619.75
       },
@@ -59,12 +53,6 @@
         "nif": "502723157",
         "name": "Associação para o Museu dos Transportes e Comunicações",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5776,
-            "name": "Ana Catarina da Rocha Araújo"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 77500
       },
@@ -72,7 +60,59 @@
         "nif": "501082522",
         "name": "Universidade Católica Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 61449
+      },
+      {
+        "nif": "503024554",
+        "name": "Rádio Noticias, Produções e Publicidade, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 22932
+      },
+      {
+        "nif": "505253739",
+        "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12000
+      },
+      {
+        "nif": "515742392",
+        "name": "Th1nk Mate, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 10425
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5525
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "501082522",
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -257,15 +297,20 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 61449
+        ]
+      },
+      {
+        "nif": "502723157",
+        "holders": [
+          {
+            "holderId": 5776,
+            "name": "Ana Catarina da Rocha Araújo"
+          }
+        ]
       },
       {
         "nif": "503024554",
-        "name": "Rádio Noticias, Produções e Publicidade, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4979,
             "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
@@ -282,56 +327,34 @@
             "holderId": 5646,
             "name": "Pedro Miguel de Azeredo Duarte"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22932
+        ]
       },
       {
         "nif": "505253739",
-        "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6113,
             "name": "Márcia Isabel Duarte Passos Resende"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000
+        ]
+      },
+      {
+        "nif": "506337626",
+        "holders": [
+          {
+            "holderId": 3878,
+            "name": "Ana Carolina Pimenta de Jesus"
+          }
+        ]
       },
       {
         "nif": "515742392",
-        "name": "Th1nk Mate, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5880,
             "name": "Francisco Sérgio Covelinhas Lopes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10425
-      },
-      {
-        "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5525
+        ]
       }
     ]
   }

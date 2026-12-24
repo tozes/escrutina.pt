@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3234,
   "name": "Maria Paula dos Reis Vaz Freire",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3234/declaracoes",
@@ -28,60 +28,33 @@
           "declarationId": 5201,
           "ongoing": true,
           "declaredSharePercent": 0.2,
-          "declaredSocialValueEUR": 1000000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 221040,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 49490,
-        "distinctBuyers": 3,
         "firstYear": 2012,
         "lastYear": 2023,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 221040,
         "byYear": [
           [
             2012,
-            1,
-            22500
+            1
           ],
           [
             2019,
-            1,
-            19990
+            1
           ],
           [
             2022,
-            3,
-            143050
+            3
           ],
           [
             2023,
-            2,
-            35500
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "509738508",
-      "displayName": "Safre SGPS",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 5201,
-          "ongoing": true,
-          "declaredSharePercent": 0.002,
-          "declaredSocialValueEUR": 10000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "514155019",
@@ -92,7 +65,21 @@
           "declarationId": 5201,
           "ongoing": true,
           "declaredSharePercent": 0.4,
-          "declaredSocialValueEUR": 800000,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "509738508",
+      "displayName": "Safre SGPS",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 5201,
+          "ongoing": true,
+          "declaredSharePercent": 0.002,
           "declarationYear": 2025
         }
       ],
@@ -100,10 +87,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 221040
+    "companiesWithContracts": 1
   }
 }

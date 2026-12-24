@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12523,
   "name": "Sérgio Fernando Alves Brochado",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12523/declaracoes",
@@ -36,69 +36,76 @@
           "declarationId": 14839,
           "ongoing": true,
           "declaredSharePercent": 0.17,
-          "declaredSocialValueEUR": 1615000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 77,
-        "totalValueEUR": 145637.9,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 6268.21,
-        "distinctBuyers": 5,
         "firstYear": 2017,
         "lastYear": 2025,
-        "duringLinkCount": 77,
-        "duringLinkValueEUR": 145637.9,
         "byYear": [
           [
             2017,
-            2,
-            1382.29
+            2
           ],
           [
             2018,
-            3,
-            1504.99
+            3
           ],
           [
             2019,
-            7,
-            12072.67
+            7
           ],
           [
             2020,
-            5,
-            4083.65
+            5
           ],
           [
             2021,
-            7,
-            45901.43
+            7
           ],
           [
             2022,
-            7,
-            5249.62
+            7
           ],
           [
             2023,
-            16,
-            30333.76
+            16
           ],
           [
             2024,
-            25,
-            36869.41
+            25
           ],
           [
             2025,
-            5,
-            8240.08
+            5
           ]
         ]
       }
+    },
+    {
+      "nif": "517029863",
+      "displayName": "Academia Basgest",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14839,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2022-09-01T10:54:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14839,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "504434209",
@@ -117,7 +124,21 @@
           "declarationId": 14839,
           "ongoing": true,
           "declaredSharePercent": 0.07,
-          "declaredSocialValueEUR": 525000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "519315413",
+      "displayName": "Ciberfalcon, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14839,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
           "declarationYear": 2026
         }
       ],
@@ -141,47 +162,6 @@
           "declarationId": 14839,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "517029863",
-      "displayName": "Academia Basgest",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14839,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2022-09-01T10:54:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 14839,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "519315413",
-      "displayName": "Ciberfalcon, Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14839,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 200000,
           "declarationYear": 2026
         }
       ],
@@ -189,10 +169,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 145637.9
+    "companiesWithContracts": 1
   }
 }

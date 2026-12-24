@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600017753",
   "name": "Escola Secundária Campos de Melo, Covilhã",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 381948.95
       },
@@ -59,14 +53,28 @@
         "nif": "502046511",
         "name": "António Ezequiel Lda.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 12,
+        "totalValueEUR": 37271.99
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502046511",
+        "holders": [
           {
             "holderId": 11370,
             "name": "Alexandra Gonçalves Morais"
           }
-        ],
-        "contractCount": 12,
-        "totalValueEUR": 37271.99
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5964,
   "name": "Patrícia Alexandra da Silva Bento Caixinha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5964/declaracoes",
@@ -77,89 +77,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3313,
-        "totalValueEUR": 481138744.59,
-        "ajusteDiretoCount": 1179,
-        "ajusteDiretoValueEUR": 55292189.63,
-        "distinctBuyers": 627,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 3302,
-        "duringLinkValueEUR": 481134580.31,
         "byYear": [
           [
             2012,
-            59,
-            7557694.49
+            59
           ],
           [
             2013,
-            94,
-            12364440.59
+            94
           ],
           [
             2014,
-            132,
-            8358721.97
+            132
           ],
           [
             2015,
-            156,
-            19121065.26
+            156
           ],
           [
             2016,
-            179,
-            15952774.97
+            179
           ],
           [
             2017,
-            226,
-            21675637.9
+            226
           ],
           [
             2018,
-            213,
-            30422614.28
+            213
           ],
           [
             2019,
-            270,
-            40117532.93
+            270
           ],
           [
             2020,
-            246,
-            26998158.36
+            246
           ],
           [
             2021,
-            242,
-            38053688.22
+            242
           ],
           [
             2022,
-            272,
-            26276901.98
+            272
           ],
           [
             2023,
-            288,
-            52789341.77
+            288
           ],
           [
             2024,
-            344,
-            75175910.33
+            344
           ],
           [
             2025,
-            322,
-            52430768
+            322
           ],
           [
             2026,
-            270,
-            53843493.54
+            270
           ]
         ]
       }
@@ -213,37 +192,102 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 32174.12,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 32174.12,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2016,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            3,
-            8063.96
+            3
           ],
           [
             2014,
-            1,
-            8036.72
+            1
           ],
           [
             2015,
-            1,
-            8036.72
+            1
           ],
           [
             2016,
-            1,
-            8036.72
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12410,
+          "ongoing": false,
+          "declaredRole": "Deputada à Assembleia da República",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "506916880",
+      "displayName": "Assembleia de Freguesia de Pinhal Novo",
+      "canonicalName": "Freguesia de Pinhal Novo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12410,
+          "ongoing": true,
+          "declaredRole": "Membro Assembleia de Freguesia",
+          "declaredStartDate": "2017-04-30T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 12410,
+          "ongoing": true,
+          "declaredRole": "Compensação para encargos",
+          "declaredStartDate": "2025-11-27T15:37:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4786,
+          "ongoing": true,
+          "declaredRole": "Membro Assembleia de Freguesia",
+          "declaredStartDate": "2017-04-30T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "support",
+          "declarationId": 4786,
+          "ongoing": true,
+          "declaredRole": "Senhas de Presença",
+          "declaredStartDate": "2017-04-30T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2438,
+          "ongoing": true,
+          "declaredRole": "Membro Assembleia de Freguesia",
+          "declaredStartDate": "2017-04-30T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 538,
+          "ongoing": true,
+          "declaredRole": "Membro Assembleia de Freguesia",
+          "declaredStartDate": "2017-04-30T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "213188716",
@@ -324,87 +368,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "506916880",
-      "displayName": "Assembleia de Freguesia de Pinhal Novo",
-      "canonicalName": "Freguesia de Pinhal Novo",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12410,
-          "ongoing": true,
-          "declaredRole": "Membro Assembleia de Freguesia",
-          "declaredStartDate": "2017-04-30T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "support",
-          "declarationId": 12410,
-          "ongoing": true,
-          "declaredRole": "Compensação para encargos",
-          "declaredStartDate": "2025-11-27T15:37:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4786,
-          "ongoing": true,
-          "declaredRole": "Membro Assembleia de Freguesia",
-          "declaredStartDate": "2017-04-30T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "support",
-          "declarationId": 4786,
-          "ongoing": true,
-          "declaredRole": "Senhas de Presença",
-          "declaredStartDate": "2017-04-30T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2438,
-          "ongoing": true,
-          "declaredRole": "Membro Assembleia de Freguesia",
-          "declaredStartDate": "2017-04-30T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 538,
-          "ongoing": true,
-          "declaredRole": "Membro Assembleia de Freguesia",
-          "declaredStartDate": "2017-04-30T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12410,
-          "ongoing": false,
-          "declaredRole": "Deputada à Assembleia da República",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declaredEndDate": "2025-06-01T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 481170918.71
+    "companiesWithContracts": 2
   }
 }

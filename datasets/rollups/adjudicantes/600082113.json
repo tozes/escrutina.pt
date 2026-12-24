@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600082113",
   "name": "Gabinete do Ministro de Estado e das Finanças",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 322246.55
       },
@@ -74,12 +68,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 70304.8
       },
@@ -87,12 +75,6 @@
         "nif": "501356126",
         "name": "Instituto Nacional de Emergência Médica, IP",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10396,
-            "name": "Ana Paula Fernandes da Rocha Cunha Costa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 44625
       },
@@ -100,7 +82,53 @@
         "nif": "503794619",
         "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 32925
+      },
+      {
+        "nif": "503935107",
+        "name": "LUSA - Agência de Notícias de Portugal S.A.",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 29232
+      },
+      {
+        "nif": "980226511",
+        "name": "Uría Menéndez Abogados, S.L.P. – Sucursal em Portugal",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19000
+      },
+      {
+        "nif": "600021610",
+        "name": "Estado-Maior do Exército",
+        "tier": "B",
+        "contractCount": 5,
+        "totalValueEUR": 884.1
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501356126",
+        "holders": [
+          {
+            "holderId": 10396,
+            "name": "Ana Paula Fernandes da Rocha Cunha Costa"
+          }
+        ]
+      },
+      {
+        "nif": "503794619",
+        "holders": [
           {
             "holderId": 4361,
             "name": "Arlindo Manuel Limede de Oliveira"
@@ -109,41 +137,29 @@
             "holderId": 12333,
             "name": "José Maria de Eça de Queiroz Couceiro da Costa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 32925
+        ]
       },
       {
         "nif": "503935107",
-        "name": "LUSA - Agência de Notícias de Portugal S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6949,
             "name": "Maria João Dias Pessoa de Araújo"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 29232
+        ]
       },
       {
-        "nif": "980226511",
-        "name": "Uría Menéndez Abogados, S.L.P. – Sucursal em Portugal",
-        "tier": "C",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 5659,
-            "name": "Cláudia Maria dos Reis Duarte Melo de Carvalho"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19000
+        ]
       },
       {
         "nif": "600021610",
-        "name": "Estado-Maior do Exército",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3414,
             "name": "Paulo Fernando Viegas Nunes"
@@ -168,9 +184,16 @@
             "holderId": 8854,
             "name": "Ricardo Manuel de Carvalho Varandas dos Santos"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 884.1
+        ]
+      },
+      {
+        "nif": "980226511",
+        "holders": [
+          {
+            "holderId": 5659,
+            "name": "Cláudia Maria dos Reis Duarte Melo de Carvalho"
+          }
+        ]
       }
     ]
   }

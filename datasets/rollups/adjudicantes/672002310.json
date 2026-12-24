@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672002310",
   "name": "Escola Básica e Secundária da Povoação",
   "lifetime": {
@@ -61,7 +61,21 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 580500.38
+      },
+      {
+        "nif": "512005982",
+        "name": "Sodril - Representações Insulares, Lda.",
+        "tier": "B",
+        "contractCount": 27,
+        "totalValueEUR": 55889.27
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -70,22 +84,16 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 580500.38
+        ]
       },
       {
         "nif": "512005982",
-        "name": "Sodril - Representações Insulares, Lda.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3756,
             "name": "Pedro Filipe Goulart Almeida"
           }
-        ],
-        "contractCount": 27,
-        "totalValueEUR": 55889.27
+        ]
       }
     ]
   }

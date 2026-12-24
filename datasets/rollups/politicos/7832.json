@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7832,
   "name": "Sofía Ataíde Rodrigues Pereira de Penha Monteiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7832/declaracoes",
@@ -37,50 +37,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "517091402",
-      "displayName": "Hospital de Cascais",
-      "canonicalName": "GALO SAÚDE - PARCERIAS CASCAIS, S.A.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 15110,
-          "ongoing": false,
-          "declaredRole": "Psicóloga Clínica",
-          "declaredStartDate": "2025-11-11T00:26:00Z",
-          "declaredEndDate": "2026-01-31T00:26:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13397,
-          "ongoing": false,
-          "declaredRole": "Psicóloga Clínica",
-          "declaredStartDate": "2025-11-11T00:26:00Z",
-          "declaredEndDate": "2026-01-31T00:26:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 881534656.11,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2022,
-        "lastYear": 2022,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2022,
-            1,
-            881534656.11
-          ]
-        ]
-      }
-    },
-    {
       "nif": "500051070",
       "displayName": "Câmara Municipal de Lisboa",
       "canonicalName": "Município de Lisboa",
@@ -107,84 +63,64 @@
       "tier": "C",
       "exposure": {
         "contractCount": 80,
-        "totalValueEUR": 3511694.56,
-        "ajusteDiretoCount": 39,
-        "ajusteDiretoValueEUR": 770521.32,
-        "distinctBuyers": 40,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 26,
-        "duringLinkValueEUR": 643270.78,
         "byYear": [
           [
             2012,
-            4,
-            21509.31
+            4
           ],
           [
             2013,
-            3,
-            28589.1
+            3
           ],
           [
             2014,
-            2,
-            35219.52
+            2
           ],
           [
             2015,
-            3,
-            47659.23
+            3
           ],
           [
             2016,
-            5,
-            160859.75
+            5
           ],
           [
             2017,
-            2,
-            60984.19
+            2
           ],
           [
             2018,
-            1,
-            6056.49
+            1
           ],
           [
             2019,
-            8,
-            303996.14
+            8
           ],
           [
             2020,
-            3,
-            7656.1
+            3
           ],
           [
             2021,
-            1,
-            7423.05
+            1
           ],
           [
             2023,
-            1,
-            12574.8
+            1
           ],
           [
             2024,
-            14,
-            409554.82
+            14
           ],
           [
             2025,
-            16,
-            292545.71
+            16
           ],
           [
             2026,
-            17,
-            2117066.35
+            17
           ]
         ]
       }
@@ -207,28 +143,56 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 921421.83,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2017,
         "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2017,
-            1,
-            921421.83
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "517091402",
+      "displayName": "Hospital de Cascais",
+      "canonicalName": "GALO SAÚDE - PARCERIAS CASCAIS, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15110,
+          "ongoing": false,
+          "declaredRole": "Psicóloga Clínica",
+          "declaredStartDate": "2025-11-11T00:26:00Z",
+          "declaredEndDate": "2026-01-31T00:26:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13397,
+          "ongoing": false,
+          "declaredRole": "Psicóloga Clínica",
+          "declaredStartDate": "2025-11-11T00:26:00Z",
+          "declaredEndDate": "2026-01-31T00:26:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2022,
+        "lastYear": 2022,
+        "byYear": [
+          [
+            2022,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 885967772.5
+    "companiesWithContracts": 3
   }
 }

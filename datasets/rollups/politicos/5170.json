@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5170,
   "name": "Marta Alexandra Fartura Braga Temido de Almeida Simões",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5170/declaracoes",
@@ -54,31 +54,6 @@
   "mostRecentDeclarationId": 6609,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "600054128",
-      "displayName": "Parlamento Europeu",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2695,
-          "ongoing": true,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2024-07-16T14:07:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2234,
-          "ongoing": true,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2024-07-16T14:07:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
     {
       "nif": "600080684",
       "displayName": "Ministério da Saúde",
@@ -141,12 +116,35 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Parlamento Europeu",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2695,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2024-07-16T14:07:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2234,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2024-07-16T14:07:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

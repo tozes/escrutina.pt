@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8224,
   "name": "Luísa Marta Santos Soares da Silva Amaro de Matos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8224/declaracoes",
@@ -46,6 +46,89 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "500960046",
+      "displayName": "Caixa Geral de Depósitos, S.A.",
+      "canonicalName": "Caixa Geral de Depósitos",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13282,
+          "ongoing": true,
+          "declaredRole": "administradora não executiva",
+          "declaredStartDate": "2025-07-18T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 575,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2012,
+            13
+          ],
+          [
+            2013,
+            11
+          ],
+          [
+            2014,
+            16
+          ],
+          [
+            2015,
+            9
+          ],
+          [
+            2016,
+            7
+          ],
+          [
+            2017,
+            12
+          ],
+          [
+            2018,
+            12
+          ],
+          [
+            2019,
+            10
+          ],
+          [
+            2020,
+            11
+          ],
+          [
+            2021,
+            77
+          ],
+          [
+            2022,
+            53
+          ],
+          [
+            2023,
+            105
+          ],
+          [
+            2024,
+            101
+          ],
+          [
+            2025,
+            91
+          ],
+          [
+            2026,
+            47
+          ]
+        ]
+      }
+    },
+    {
       "nif": "513204016",
       "displayName": "Novo Banco, S.A.",
       "canonicalName": "Novo Banco SA",
@@ -63,192 +146,67 @@
       "tier": "B",
       "exposure": {
         "contractCount": 103,
-        "totalValueEUR": 81731900.52,
-        "ajusteDiretoCount": 46,
-        "ajusteDiretoValueEUR": 2406349.17,
-        "distinctBuyers": 32,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 63,
-        "duringLinkValueEUR": 57150950.33,
         "byYear": [
           [
             2014,
-            4,
-            1787091.5
+            4
           ],
           [
             2015,
-            11,
-            413614.3
+            11
           ],
           [
             2016,
-            8,
-            5769029.62
+            8
           ],
           [
             2017,
-            14,
-            492475.64
+            14
           ],
           [
             2018,
-            10,
-            3270012.49
+            10
           ],
           [
             2019,
-            9,
-            5376889.77
+            9
           ],
           [
             2020,
-            5,
-            21274594.34
+            5
           ],
           [
             2021,
-            12,
-            1887198.15
+            12
           ],
           [
             2022,
-            7,
-            18481408.94
+            7
           ],
           [
             2023,
-            6,
-            356988.31
+            6
           ],
           [
             2024,
-            7,
-            6080477.14
+            7
           ],
           [
             2025,
-            9,
-            16466888.92
+            9
           ],
           [
             2026,
-            1,
-            75231.4
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "500960046",
-      "displayName": "Caixa Geral de Depósitos, S.A.",
-      "canonicalName": "Caixa Geral de Depósitos",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13282,
-          "ongoing": true,
-          "declaredRole": "administradora não executiva",
-          "declaredStartDate": "2025-07-18T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 575,
-        "totalValueEUR": 73027789.55,
-        "ajusteDiretoCount": 121,
-        "ajusteDiretoValueEUR": 2271743.65,
-        "distinctBuyers": 214,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 71,
-        "duringLinkValueEUR": 10999003.79,
-        "byYear": [
-          [
-            2012,
-            13,
-            53509.52
-          ],
-          [
-            2013,
-            11,
-            3671490.53
-          ],
-          [
-            2014,
-            16,
-            1223413.2
-          ],
-          [
-            2015,
-            9,
-            53301.21
-          ],
-          [
-            2016,
-            7,
-            2162141.01
-          ],
-          [
-            2017,
-            12,
-            1006542.97
-          ],
-          [
-            2018,
-            12,
-            1636859.84
-          ],
-          [
-            2019,
-            10,
-            76555.84
-          ],
-          [
-            2020,
-            11,
-            2331850.93
-          ],
-          [
-            2021,
-            77,
-            4568394.84
-          ],
-          [
-            2022,
-            53,
-            4145531.72
-          ],
-          [
-            2023,
-            105,
-            17432403.61
-          ],
-          [
-            2024,
-            101,
-            13945047.94
-          ],
-          [
-            2025,
-            91,
-            14931209.41
-          ],
-          [
-            2026,
-            47,
-            5789536.98
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 154759690.07
+    "companiesWithContracts": 2
   }
 }

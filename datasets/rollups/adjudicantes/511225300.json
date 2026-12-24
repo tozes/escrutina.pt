@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511225300",
   "name": "Freguesia de São Martinho (Funchal)",
   "lifetime": {
@@ -31,7 +31,77 @@
         "nif": "500122237",
         "name": "Fundação INATEL",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 39299.28
+      },
+      {
+        "nif": "511254334",
+        "name": "GestLíder Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 9825
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 9,
+        "totalValueEUR": 1412.07
+      },
+      {
+        "nif": "511026340",
+        "name": "Horários do Funchal - Transportes Públicos, SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 1284.94
+      },
+      {
+        "nif": "511010435",
+        "name": "EEM - Empresa de Electricidade da Madeira, SA",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 1184.99
+      },
+      {
+        "nif": "501525882",
+        "name": "Banco Comercial Português S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 585.19
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 215.86
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 143.19
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 119.49
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 79.22
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500122237",
+        "holders": [
           {
             "holderId": 866,
             "name": "Armindo Manuel Costa Vilas Boas"
@@ -44,125 +114,37 @@
             "holderId": 9859,
             "name": "Paulo Alexandre Ribeiro Sabino"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 39299.28
+        ]
       },
       {
-        "nif": "511254334",
-        "name": "GestLíder Lda",
-        "tier": "A",
-        "politicians": [
+        "nif": "500792887",
+        "holders": [
           {
-            "holderId": 5432,
-            "name": "Maria Cristina Andrade Pedra Costa"
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
+          },
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          },
+          {
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9825
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500906181",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 1412.07
-      },
-      {
-        "nif": "511026340",
-        "name": "Horários do Funchal - Transportes Públicos, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 599,
-            "name": "Ricardo Nuno Pestana Abreu"
-          },
-          {
-            "holderId": 1259,
-            "name": "Alejandro Marcelino Gonçalves Gonçalves"
-          },
-          {
-            "holderId": 1263,
-            "name": "Susana Maria Florença Pinto Correia"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 1284.94
-      },
-      {
-        "nif": "511010435",
-        "name": "EEM - Empresa de Electricidade da Madeira, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5722,
-            "name": "Rúben Dinarte Silva Abreu"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 1184.99
-      },
-      {
-        "nif": "501525882",
-        "name": "Banco Comercial Português S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4592,
-            "name": "Francisco Alves Laranjeira"
-          },
-          {
-            "holderId": 5652,
-            "name": "Pedro Trigo de Morais de Albuquerque Reis"
-          },
-          {
-            "holderId": 5658,
-            "name": "José Maria Gonçalves Pereira Brandão de Brito"
-          },
-          {
-            "holderId": 5818,
-            "name": "Alberto Jorge Torres da Silva Fonseca"
-          },
-          {
-            "holderId": 8672,
-            "name": "Rui Manuel Estrela da Silva"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 585.19
-      },
-      {
-        "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 215.86
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -195,43 +177,93 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 143.19
+        ]
       },
       {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "501525882",
+        "holders": [
           {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
+            "holderId": 4592,
+            "name": "Francisco Alves Laranjeira"
+          },
+          {
+            "holderId": 5652,
+            "name": "Pedro Trigo de Morais de Albuquerque Reis"
+          },
+          {
+            "holderId": 5658,
+            "name": "José Maria Gonçalves Pereira Brandão de Brito"
+          },
+          {
+            "holderId": 5818,
+            "name": "Alberto Jorge Torres da Silva Fonseca"
+          },
+          {
+            "holderId": 8672,
+            "name": "Rui Manuel Estrela da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 119.49
+        ]
       },
       {
-        "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "503454109",
+        "holders": [
           {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
           },
           {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
           },
           {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 79.22
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "511010435",
+        "holders": [
+          {
+            "holderId": 5722,
+            "name": "Rúben Dinarte Silva Abreu"
+          }
+        ]
+      },
+      {
+        "nif": "511026340",
+        "holders": [
+          {
+            "holderId": 599,
+            "name": "Ricardo Nuno Pestana Abreu"
+          },
+          {
+            "holderId": 1259,
+            "name": "Alejandro Marcelino Gonçalves Gonçalves"
+          },
+          {
+            "holderId": 1263,
+            "name": "Susana Maria Florença Pinto Correia"
+          }
+        ]
+      },
+      {
+        "nif": "511254334",
+        "holders": [
+          {
+            "holderId": 5432,
+            "name": "Maria Cristina Andrade Pedra Costa"
+          }
+        ]
       }
     ]
   }

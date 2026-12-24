@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510839118",
   "name": "União das Freguesias de Real, Dume e Semelhe",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "513033440",
         "name": "Bonus Itineris - Coop.Qualificação Turística e Territorial Crl",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 10428,
-            "name": "Jorge Tiago de Freitas Correia"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 23750
       },
@@ -44,14 +38,28 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 22074.72
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 22074.72
+        ]
+      },
+      {
+        "nif": "513033440",
+        "holders": [
+          {
+            "holderId": 10428,
+            "name": "Jorge Tiago de Freitas Correia"
+          }
+        ]
       }
     ]
   }

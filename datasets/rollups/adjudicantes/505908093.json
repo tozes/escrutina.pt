@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505908093",
   "name": "SIMTEJO Saneamento Integrado dos Municípios do Tejo e Trancão, S.A.",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "500512884",
         "name": "Egeo Tecnologia e Ambiente, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11014,
-            "name": "Vasco Miguel Cordeiro Lopes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 595093.2
       },
@@ -49,12 +43,6 @@
         "nif": "502877472",
         "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 189351.82
       },
@@ -62,12 +50,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 102788.51
       },
@@ -75,16 +57,6 @@
         "nif": "501804625",
         "name": "Associação para o Desenvolvimento do Instituto Superior Técnico",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7220,
-            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
-          },
-          {
-            "holderId": 9071,
-            "name": "Manuel Inácio Veladas Dias"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 88538
       },
@@ -92,7 +64,90 @@
         "nif": "501507930",
         "name": "Instituto Superior Técnico",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 48067.4
+      },
+      {
+        "nif": "503075736",
+        "name": "A2O - Água, Ambiente e Organização, Lda.",
+        "tier": "A",
+        "contractCount": 3,
+        "totalValueEUR": 36720
+      },
+      {
+        "nif": "500247480",
+        "name": "Siemens, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 29750
+      },
+      {
+        "nif": "504394029",
+        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 24189.22
+      },
+      {
+        "nif": "500833982",
+        "name": "F.Fonseca,S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6611.3
+      },
+      {
+        "nif": "507031059",
+        "name": "IPAC - Instituto Português de Acreditação, IP",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6213.48
+      },
+      {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 6000
+      },
+      {
+        "nif": "501995560",
+        "name": "AGROENO",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 5723.6
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "500512884",
+        "holders": [
+          {
+            "holderId": 11014,
+            "name": "Vasco Miguel Cordeiro Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "500833982",
+        "holders": [
+          {
+            "holderId": 5989,
+            "name": "Tiago Lopes Maia"
+          }
+        ]
+      },
+      {
+        "nif": "501507930",
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -137,41 +192,64 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 48067.4
+        ]
+      },
+      {
+        "nif": "501804625",
+        "holders": [
+          {
+            "holderId": 7220,
+            "name": "Sara Maria Pinto Carrasqueiro Sequeira"
+          },
+          {
+            "holderId": 9071,
+            "name": "Manuel Inácio Veladas Dias"
+          }
+        ]
+      },
+      {
+        "nif": "501995560",
+        "holders": [
+          {
+            "holderId": 12750,
+            "name": "Vasco Filipe Rodrigues Tomás"
+          }
+        ]
+      },
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
       },
       {
         "nif": "503075736",
-        "name": "A2O - Água, Ambiente e Organização, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12222,
             "name": "Joana da Costa Baptista Gomes Barrocas"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 36720
+        ]
       },
       {
-        "nif": "500247480",
-        "name": "Siemens, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "504193279",
+        "holders": [
           {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 29750
+        ]
       },
       {
         "nif": "504394029",
-        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3478,
             "name": "Marco André Fernandes Martins"
@@ -184,65 +262,25 @@
             "holderId": 12305,
             "name": "Eugénio Baptista da Cruz"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 24189.22
+        ]
       },
       {
-        "nif": "500833982",
-        "name": "F.Fonseca,S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 5989,
-            "name": "Tiago Lopes Maia"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6611.3
+        ]
       },
       {
         "nif": "507031059",
-        "name": "IPAC - Instituto Português de Acreditação, IP",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5536,
             "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6213.48
-      },
-      {
-        "nif": "504193279",
-        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6000
-      },
-      {
-        "nif": "501995560",
-        "name": "AGROENO",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12750,
-            "name": "Vasco Filipe Rodrigues Tomás"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5723.6
+        ]
       }
     ]
   }

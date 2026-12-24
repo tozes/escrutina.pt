@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501295097",
   "name": "União das Misericórdias Portuguesas",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 753035.18
       },
@@ -54,12 +48,6 @@
         "nif": "509295967",
         "name": "Edubox, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11823,
-            "name": "Sérgio Bruno da Graça Quintaneiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 29429.76
       },
@@ -67,14 +55,37 @@
         "nif": "508457467",
         "name": "Science4You, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 13200
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508457467",
+        "holders": [
           {
             "holderId": 5338,
             "name": "Ivan da Costa Gonçalves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13200
+        ]
+      },
+      {
+        "nif": "509295967",
+        "holders": [
+          {
+            "holderId": 11823,
+            "name": "Sérgio Bruno da Graça Quintaneiro"
+          }
+        ]
       }
     ]
   }

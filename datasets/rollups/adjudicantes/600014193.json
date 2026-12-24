@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600014193",
   "name": "Tribunal Constitucional",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 165299.4
       },
@@ -69,12 +63,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 89493.51
       },
@@ -82,12 +70,6 @@
         "nif": "510342191",
         "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 60400
       },
@@ -95,12 +77,6 @@
         "nif": "508602289",
         "name": "Wonderlevel Partners, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6216,
-            "name": "João Manuel Varandas Fernandes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 47800
       },
@@ -108,7 +84,81 @@
         "nif": "500792887",
         "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 25118.42
+      },
+      {
+        "nif": "501263888",
+        "name": "Edições Almedina, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 24340.6
+      },
+      {
+        "nif": "501082522",
+        "name": "Universidade Católica Portuguesa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 18500
+      },
+      {
+        "nif": "502857145",
+        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 17149
+      },
+      {
+        "nif": "508951917",
+        "name": "- SGEHR – sociedade gestora e exploradora de hotéis e resorts SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10166.5
+      },
+      {
+        "nif": "501510184",
+        "name": "ISCTE - Instituto Universitário de Lisboa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 9950
+      },
+      {
+        "nif": "513584595",
+        "name": "GESTLEGAL, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7480
+      },
+      {
+        "nif": "500247480",
+        "name": "Siemens, S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 3822.21
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500792887",
+        "holders": [
           {
             "holderId": 7864,
             "name": "Vítor Hugo Miranda Faria"
@@ -121,48 +171,11 @@
             "holderId": 12350,
             "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 25118.42
-      },
-      {
-        "nif": "501263888",
-        "name": "Edições Almedina, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3716,
-            "name": "Cátia Filipa Carreiro Sousa"
-          },
-          {
-            "holderId": 5525,
-            "name": "Ana Raquel Gonçalves Moniz"
-          },
-          {
-            "holderId": 5632,
-            "name": "Maria do Rosário Valente Rebelo Pinto Palma Ramalho"
-          },
-          {
-            "holderId": 5653,
-            "name": "Maria da Graça Martins da Silva Carvalho"
-          },
-          {
-            "holderId": 6877,
-            "name": "Susana Maria Aires de Sousa"
-          },
-          {
-            "holderId": 11001,
-            "name": "Ana Sofia Fadigas Barraca"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 24340.6
+        ]
       },
       {
         "nif": "501082522",
-        "name": "Universidade Católica Portuguesa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -347,49 +360,40 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18500
+        ]
       },
       {
-        "nif": "502857145",
-        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
-        "tier": "B",
-        "politicians": [
+        "nif": "501263888",
+        "holders": [
           {
-            "holderId": 4905,
-            "name": "Nuno Filipe Morais Pimentel Gomes"
+            "holderId": 3716,
+            "name": "Cátia Filipa Carreiro Sousa"
           },
           {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
+            "holderId": 5525,
+            "name": "Ana Raquel Gonçalves Moniz"
           },
           {
-            "holderId": 7963,
-            "name": "Bernardo Xavier Alabaça"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17149
-      },
-      {
-        "nif": "508951917",
-        "name": "- SGEHR – sociedade gestora e exploradora de hotéis e resorts SA",
-        "tier": "B",
-        "politicians": [
+            "holderId": 5632,
+            "name": "Maria do Rosário Valente Rebelo Pinto Palma Ramalho"
+          },
           {
-            "holderId": 10987,
-            "name": "Emília de Noronha Galvão Franco Frazão"
+            "holderId": 5653,
+            "name": "Maria da Graça Martins da Silva Carvalho"
+          },
+          {
+            "holderId": 6877,
+            "name": "Susana Maria Aires de Sousa"
+          },
+          {
+            "holderId": 11001,
+            "name": "Ana Sofia Fadigas Barraca"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10166.5
+        ]
       },
       {
         "nif": "501510184",
-        "name": "ISCTE - Instituto Universitário de Lisboa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2154,
             "name": "Rui Pedro Soares Ferreira"
@@ -474,15 +478,64 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9950
+        ]
+      },
+      {
+        "nif": "502857145",
+        "holders": [
+          {
+            "holderId": 4905,
+            "name": "Nuno Filipe Morais Pimentel Gomes"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 7963,
+            "name": "Bernardo Xavier Alabaça"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "508602289",
+        "holders": [
+          {
+            "holderId": 6216,
+            "name": "João Manuel Varandas Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "508951917",
+        "holders": [
+          {
+            "holderId": 10987,
+            "name": "Emília de Noronha Galvão Franco Frazão"
+          }
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
       },
       {
         "nif": "513584595",
-        "name": "GESTLEGAL, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6877,
             "name": "Susana Maria Aires de Sousa"
@@ -491,22 +544,7 @@
             "holderId": 12375,
             "name": "Maria Paula Bonifácio Ribeiro de Faria"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7480
-      },
-      {
-        "nif": "500247480",
-        "name": "Siemens, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 3822.21
+        ]
       }
     ]
   }

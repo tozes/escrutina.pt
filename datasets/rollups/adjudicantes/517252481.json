@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "517252481",
   "name": "Agência de Inovação e Modernização da Região Autónoma da Madeira, IP-RAM",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 723219.73
       },
@@ -44,12 +38,6 @@
         "nif": "510539084",
         "name": "Ferreira Pinto & Associados - Sociedade de Advogados, SP, RL",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6977,
-            "name": "Ricardo João da Silva Marcos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 76750
       },
@@ -57,7 +45,14 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 50600
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504344285",
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -66,9 +61,25 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 50600
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "510539084",
+        "holders": [
+          {
+            "holderId": 6977,
+            "name": "Ricardo João da Silva Marcos"
+          }
+        ]
       }
     ]
   }

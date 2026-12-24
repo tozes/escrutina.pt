@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7287,
   "name": "Filipe Dias Cardoso Jorge",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7287/declaracoes",
@@ -28,6 +28,24 @@
           "ongoing": true,
           "declaredRole": "Treinador Futebol - Formação",
           "declaredStartDate": "2021-11-01T01:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "672002655",
+      "displayName": "Escola Básica Integrada de Arrifes",
+      "canonicalName": "Escola Básica Integrada de Arrifes",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 3074,
+          "ongoing": false,
+          "declaredRole": "Docente",
+          "declaredStartDate": "2023-09-01T00:00:00Z",
+          "declaredEndDate": "2024-08-31T00:00:00Z",
           "declarationYear": 2024
         }
       ],
@@ -70,24 +88,6 @@
       "exposure": null
     },
     {
-      "nif": "672002655",
-      "displayName": "Escola Básica Integrada de Arrifes",
-      "canonicalName": "Escola Básica Integrada de Arrifes",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 3074,
-          "ongoing": false,
-          "declaredRole": "Docente",
-          "declaredStartDate": "2023-09-01T00:00:00Z",
-          "declaredEndDate": "2024-08-31T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "672002701",
       "displayName": "Escola Básica Secundária Armando Cortes Rodrigues",
       "canonicalName": "Escola Básica e Secundária Armando Côrtes-Rodrigues",
@@ -106,10 +106,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

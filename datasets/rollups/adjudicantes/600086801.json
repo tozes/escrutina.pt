@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600086801",
   "name": "Gabinete da Secretária de Estado da Mobilidade",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 103213.32
       },
@@ -59,14 +53,28 @@
         "nif": "502790652",
         "name": "TELLES DE ABREU E ASSOCIADOS SOCIEDADE DE ADVOGADOS RL",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "502790652",
+        "holders": [
           {
             "holderId": 5696,
             "name": "João Rodrigo Pinho de Almeida"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19000
+        ]
       }
     ]
   }

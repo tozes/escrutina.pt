@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508459125",
   "name": "FCM - Fundação para as Comunicações Móveis",
   "lifetime": {
@@ -36,7 +36,37 @@
         "nif": "504193279",
         "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
         "tier": "A",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 59250
+      },
+      {
+        "nif": "502220473",
+        "name": "Ageas Portugal, Companhia de Seguros de Vida, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5155.71
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 600
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502220473",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          }
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
           {
             "holderId": 5120,
             "name": "Alexandre Damasceno da Silva Poço"
@@ -45,28 +75,11 @@
             "holderId": 11630,
             "name": "Joana Cristina Veiga Carvalho Barbosa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 59250
-      },
-      {
-        "nif": "502220473",
-        "name": "Ageas Portugal, Companhia de Seguros de Vida, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5155.71
+        ]
       },
       {
         "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -75,9 +88,7 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 600
+        ]
       }
     ]
   }

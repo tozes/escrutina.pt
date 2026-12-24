@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1557,
   "name": "Telmo Manuel Isidro Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1557/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "508375258",
-      "displayName": "junta de freguesia de alguber",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10955,
-          "ongoing": false,
-          "declaredRole": "presidente",
-          "declaredStartDate": "2013-10-14T23:00:00Z",
-          "declaredEndDate": "2025-10-29T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "513591761",
       "displayName": "associação de freguesias",
       "links": [
@@ -51,12 +34,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "508375258",
+      "displayName": "junta de freguesia de alguber",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10955,
+          "ongoing": false,
+          "declaredRole": "presidente",
+          "declaredStartDate": "2013-10-14T23:00:00Z",
+          "declaredEndDate": "2025-10-29T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

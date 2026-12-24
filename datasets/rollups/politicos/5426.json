@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5426,
   "name": "Tânia Sarmento da Silva Reis Cardoso Simões",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5426/declaracoes",
@@ -28,6 +28,24 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "506557057",
+      "displayName": "Autoridade da Concorrência",
+      "canonicalName": "Autoridade da Concorrência",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 1005,
+          "ongoing": false,
+          "declaredRole": "Assessora do Conselho de Administração",
+          "declaredStartDate": "2024-01-01T16:26:00Z",
+          "declaredEndDate": "2024-06-25T15:26:47.724Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "504288806",
       "displayName": "Autoridade Nacional da Aviação Civil",
       "canonicalName": "Autoridade Nacional da Aviação Civil",
@@ -53,30 +71,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "506557057",
-      "displayName": "Autoridade da Concorrência",
-      "canonicalName": "Autoridade da Concorrência",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 1005,
-          "ongoing": false,
-          "declaredRole": "Assessora do Conselho de Administração",
-          "declaredStartDate": "2024-01-01T16:26:00Z",
-          "declaredEndDate": "2024-06-25T15:26:47.724Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

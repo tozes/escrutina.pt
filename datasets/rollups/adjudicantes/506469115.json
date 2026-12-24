@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506469115",
   "name": "Inforpreparação - Formação Profissional e Comércio de Equipamento Informático, Lda",
   "lifetime": {
@@ -36,7 +36,28 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 140000
+      },
+      {
+        "nif": "501278699",
+        "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 33600
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 18000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -49,28 +70,20 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 140000
+        ]
       },
       {
         "nif": "501278699",
-        "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7788,
             "name": "Luís Manuel Gonçalves Marques Mendes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 33600
+        ]
       },
       {
         "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -83,9 +96,7 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18000
+        ]
       }
     ]
   }

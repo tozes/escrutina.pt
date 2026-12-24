@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600073599",
   "name": "Agrupamento de Escolas do Cadaval",
   "lifetime": {
@@ -26,14 +26,19 @@
         "nif": "501957855",
         "name": "Frijobel Indústria e Comércio Alimentar, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 57766.7
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501957855",
+        "holders": [
           {
             "holderId": 9320,
             "name": "Paulo Alexandre dos Santos Matias"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 57766.7
+        ]
       }
     ]
   }

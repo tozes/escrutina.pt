@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11779,
   "name": "José Carlos Oliveira Magalhães",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11779/declaracoes",
@@ -35,22 +35,32 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 24647,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 24647,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            24647
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "508560730",
+      "displayName": "Freguesia de Guilhabreu",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13383,
+          "ongoing": false,
+          "declaredRole": "Secretário da Junta",
+          "declaredStartDate": "2013-10-19T23:00:00Z",
+          "declaredEndDate": "2025-10-22T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "506047237",
@@ -69,35 +79,15 @@
           "declarationId": 13383,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "508560730",
-      "displayName": "Freguesia de Guilhabreu",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13383,
-          "ongoing": false,
-          "declaredRole": "Secretário da Junta",
-          "declaredStartDate": "2013-10-19T23:00:00Z",
-          "declaredEndDate": "2025-10-22T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 24647
+    "companiesWithContracts": 1
   }
 }

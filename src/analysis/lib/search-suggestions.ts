@@ -1,9 +1,10 @@
 /**
  * Suggestions over the published /search-index.json, shared by the browser
- * search box and its tests. Reads names, offices and identifiers only: the
- * money slots of the index are neither kept nor used to order anything.
+ * search box and its tests. Reads names, offices and identifiers only: what
+ * the index says of money is about organisations, and is not kept here.
  */
 import { baseContractUrl, baseEntitySearchUrl } from "./base-links.ts";
+import { isPersonalNif } from "./publication.ts";
 
 export interface Suggestion {
   key: string;
@@ -46,10 +47,12 @@ const isNif: Check = (cell) => typeof cell === "string" && /^\d{9}$/.test(cell);
 const isText: Check = (cell) => typeof cell === "string";
 const isTextOrNull: Check = (cell) => cell === null || isText(cell);
 
-/** The cells of each v1 tuple, in order. A missing cell passes no check. */
+const isNull: Check = (cell) => cell === null;
+
+/** The cells of each v2 tuple, in order. A missing cell passes no check. */
 const TUPLES = {
-  // Holder, name, office, euros, entities, link class.
-  p: [isId, isText, isTextOrNull, Number.isFinite, isCount, isTextOrNull],
+  // Holder, name, office, reserved, entities, link class, entities with contracts.
+  p: [isId, isText, isTextOrNull, isNull, isCount, isTextOrNull, isCount],
   // NIF, name, euros, holders, link class.
   e: [isNif, isText, Number.isFinite, isCount, isTextOrNull],
   // NIF, name, euros, entities.
@@ -84,8 +87,8 @@ function holderEntry([id, name, office]: HolderTuple): Entry {
 }
 
 function organisationEntry(kind: "entidade" | "adjudicante", [nif, name]: OrganisationTuple): Entry {
-  // Numbers starting with 1 to 4 are personal; a sole trader's is not shown.
-  const isPersonal = /^[1-4]/.test(nif);
+  // A sole trader's number is personal and is not shown.
+  const isPersonal = isPersonalNif(nif);
   const type = kind === "entidade" ? "Entidade" : "Adjudicante";
   return {
     key: `${kind[0]}${nif}`,
@@ -100,12 +103,12 @@ function organisationEntry(kind: "entidade" | "adjudicante", [nif, name]: Organi
 }
 
 /**
- * Throws on anything but a complete v1 index generated on the day of the page's
+ * Throws on anything but a complete v2 index generated on the day of the page's
  * own data (YYYY-MM-DD); the caller offers a retry.
  */
 export function parseSearchIndex(raw: unknown, snapshotDate: string): SuggestionIndex {
   const index = raw as Record<string, unknown> | null;
-  if (typeof index !== "object" || index === null || index.v !== 1) {
+  if (typeof index !== "object" || index === null || index.v !== 2) {
     throw new Error("índice inválido");
   }
   const { generatedAt } = index;

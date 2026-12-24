@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5836,
   "name": "António Filipe Gaião Rodrigues",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5836/declaracoes",
@@ -61,50 +61,6 @@
   },
   "companies": [
     {
-      "nif": "504669788",
-      "displayName": "Universidade Europeia",
-      "canonicalName": "ENSILIS - EDUCAÇÃO E FORMAÇÃO UNIPESSOAL LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8741,
-          "ongoing": false,
-          "declaredRole": "Professor",
-          "declaredStartDate": "2012-08-31T23:00:00Z",
-          "declaredEndDate": "2024-08-30T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6553,
-          "ongoing": false,
-          "declaredRole": "Professor",
-          "declaredStartDate": "2012-08-31T23:00:00Z",
-          "declaredEndDate": "2024-08-30T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2420,
-          "ongoing": false,
-          "declaredRole": "Professor",
-          "declaredStartDate": "2012-08-31T23:00:00Z",
-          "declaredEndDate": "2024-08-30T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 427,
-          "ongoing": true,
-          "declaredRole": "Professor",
-          "declaredStartDate": "2012-08-31T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600054128",
       "displayName": "Assembleia da República",
       "canonicalName": "Assembleia da República",
@@ -147,12 +103,54 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "504669788",
+      "displayName": "Universidade Europeia",
+      "canonicalName": "ENSILIS - EDUCAÇÃO E FORMAÇÃO UNIPESSOAL LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8741,
+          "ongoing": false,
+          "declaredRole": "Professor",
+          "declaredStartDate": "2012-08-31T23:00:00Z",
+          "declaredEndDate": "2024-08-30T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6553,
+          "ongoing": false,
+          "declaredRole": "Professor",
+          "declaredStartDate": "2012-08-31T23:00:00Z",
+          "declaredEndDate": "2024-08-30T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2420,
+          "ongoing": false,
+          "declaredRole": "Professor",
+          "declaredStartDate": "2012-08-31T23:00:00Z",
+          "declaredEndDate": "2024-08-30T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 427,
+          "ongoing": true,
+          "declaredRole": "Professor",
+          "declaredStartDate": "2012-08-31T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4951,
   "name": "Jorge Afonso Correia Pinto Pereira Freitas",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4951/declaracoes",
@@ -28,66 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "680041982",
-      "displayName": "Universidade da Madeira",
-      "canonicalName": "Universidade da Madeira",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9332,
-          "ongoing": false,
-          "declaredRole": "Professor",
-          "declaredStartDate": "2010-07-31T23:00:00Z",
-          "declaredEndDate": "2024-06-29T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 11,
-        "totalValueEUR": 609560.15,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 497493.75,
-        "distinctBuyers": 8,
-        "firstYear": 2013,
-        "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 553043.75,
-        "byYear": [
-          [
-            2013,
-            1,
-            395000
-          ],
-          [
-            2018,
-            1,
-            18093.75
-          ],
-          [
-            2020,
-            2,
-            34800
-          ],
-          [
-            2023,
-            4,
-            109658.2
-          ],
-          [
-            2024,
-            2,
-            4508.2
-          ],
-          [
-            2026,
-            1,
-            47500
-          ]
-        ]
-      }
-    },
-    {
       "nif": "511217315",
       "displayName": "Câmara Municipal do Funchal",
       "canonicalName": "Município do Funchal",
@@ -105,48 +45,83 @@
       "tier": "B",
       "exposure": {
         "contractCount": 35,
-        "totalValueEUR": 160736.41,
-        "ajusteDiretoCount": 29,
-        "ajusteDiretoValueEUR": 6538.37,
-        "distinctBuyers": 3,
         "firstYear": 2019,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 238.44,
         "byYear": [
           [
             2019,
-            12,
-            2022.56
+            12
           ],
           [
             2021,
-            16,
-            4277.37
+            16
           ],
           [
             2024,
-            1,
-            238.44
+            1
           ],
           [
             2025,
-            3,
-            92670.84
+            3
           ],
           [
             2026,
-            3,
-            61527.2
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "680041982",
+      "displayName": "Universidade da Madeira",
+      "canonicalName": "Universidade da Madeira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9332,
+          "ongoing": false,
+          "declaredRole": "Professor",
+          "declaredStartDate": "2010-07-31T23:00:00Z",
+          "declaredEndDate": "2024-06-29T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 11,
+        "firstYear": 2013,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2013,
+            1
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2020,
+            2
+          ],
+          [
+            2023,
+            4
+          ],
+          [
+            2024,
+            2
+          ],
+          [
+            2026,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 770296.56
+    "companiesWithContracts": 2
   }
 }

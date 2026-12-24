@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11658,
   "name": "Marta Cristina Ferreira Martins",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11658/declaracoes",
@@ -19,6 +19,22 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "502424486",
+      "displayName": "Associação 20kms de Almeirim",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12887,
+          "ongoing": true,
+          "declaredRole": "Presidente da Secção de Motocross",
+          "declaredStartDate": "2024-11-28T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "501273433",
       "displayName": "Município de Almeirim",
       "canonicalName": "Município de Almeirim",
@@ -35,28 +51,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "502424486",
-      "displayName": "Associação 20kms de Almeirim",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12887,
-          "ongoing": true,
-          "declaredRole": "Presidente da Secção de Motocross",
-          "declaredStartDate": "2024-11-28T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

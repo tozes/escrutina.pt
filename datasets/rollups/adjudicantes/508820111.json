@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508820111",
   "name": "Escola Superior Náutica Infante D. Henrique",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 554629.87
       },
@@ -49,12 +43,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 122450.67
       },
@@ -62,12 +50,6 @@
         "nif": "504813480",
         "name": "Wavecom - Soluções Rádio, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5973,
-            "name": "Paulo César Lima Cavaleiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 88999.69
       },
@@ -75,12 +57,6 @@
         "nif": "502503661",
         "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 80000
       },
@@ -88,7 +64,96 @@
         "nif": "501507930",
         "name": "Instituto Superior Técnico",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 18427.59
+      },
+      {
+        "nif": "503009482",
+        "name": "Abreu & Associados – Sociedade de Advogados, SP, RL",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 17500
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 15877.6
+      },
+      {
+        "nif": "600083853",
+        "name": "Instituto de Educação",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9068.1
+      },
+      {
+        "nif": "600016234",
+        "name": "Instituto Superior de Engenharia de Lisboa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7738.5
+      },
+      {
+        "nif": "501469460",
+        "name": "MDS - Corretor de Seguros, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
+          {
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
+      },
+      {
+        "nif": "501507930",
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -133,94 +198,61 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 18427.59
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
       },
       {
         "nif": "503009482",
-        "name": "Abreu & Associados – Sociedade de Advogados, SP, RL",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5645,
             "name": "Manuel Castro de Almeida"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 17500
+        ]
       },
       {
-        "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
+        "nif": "504813480",
+        "holders": [
           {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
-          },
-          {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
-          },
-          {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
-          },
-          {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
+            "holderId": 5973,
+            "name": "Paulo César Lima Cavaleiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15877.6
+        ]
       },
       {
-        "nif": "600083853",
-        "name": "Instituto de Educação",
-        "tier": "C",
-        "politicians": [
+        "nif": "508569974",
+        "holders": [
           {
-            "holderId": 6475,
-            "name": "António Manuel Seixas Sampaio da Nóvoa"
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9068.1
+        ]
       },
       {
         "nif": "600016234",
-        "name": "Instituto Superior de Engenharia de Lisboa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8152,
             "name": "José Manuel Peixoto do Nascimento"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7738.5
+        ]
       },
       {
-        "nif": "501469460",
-        "name": "MDS - Corretor de Seguros, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "600083853",
+        "holders": [
           {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
+            "holderId": 6475,
+            "name": "António Manuel Seixas Sampaio da Nóvoa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
       }
     ]
   }

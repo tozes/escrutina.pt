@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12358,
   "name": "André Filipe Andrade Amaral",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12358/declaracoes",
@@ -18,6 +18,24 @@
   "mostRecentDeclarationId": 14589,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "672001012",
+      "displayName": "Direção Regional de Empreendedorismo e Competitividade",
+      "canonicalName": "Direção Regional de Apoio ao Investimento e à Competitividade",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14589,
+          "ongoing": false,
+          "declaredRole": "Técnico Superior",
+          "declaredStartDate": "2012-06-01T14:22:00Z",
+          "declaredEndDate": "2024-02-29T15:22:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "510133088",
       "displayName": "NONAGON",
@@ -52,30 +70,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "672001012",
-      "displayName": "Direção Regional de Empreendedorismo e Competitividade",
-      "canonicalName": "Direção Regional de Apoio ao Investimento e à Competitividade",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14589,
-          "ongoing": false,
-          "declaredRole": "Técnico Superior",
-          "declaredStartDate": "2012-06-01T14:22:00Z",
-          "declaredEndDate": "2024-02-29T15:22:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

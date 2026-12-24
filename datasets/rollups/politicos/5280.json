@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5280,
   "name": "Bernardo Alves Martinho Amaral Blanco",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5280/declaracoes",
@@ -36,62 +36,6 @@
   "mostRecentDeclarationId": 6596,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "518615189",
-      "displayName": "BAST.IA, UNIPESSOAL LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6596,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2025-02-12T17:11:25.897Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6596,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 10000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6593,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2025-02-12T17:11:25.897Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6593,
-          "ongoing": true,
-          "declaredSharePercent": 0.95,
-          "declaredSocialValueEUR": 10000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4508,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2025-02-12T17:11:25.897Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 4508,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 10000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
     {
       "nif": "600054128",
       "displayName": "Assembleia da Republica",
@@ -199,12 +143,63 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "518615189",
+      "displayName": "BAST.IA, UNIPESSOAL LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6596,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2025-02-12T17:11:25.897Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6596,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6593,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2025-02-12T17:11:25.897Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6593,
+          "ongoing": true,
+          "declaredSharePercent": 0.95,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4508,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2025-02-12T17:11:25.897Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 4508,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

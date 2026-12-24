@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "680012664",
   "name": "Escola Básica e Secundária Bispo D. Manuel Ferreira Cabral, Santana",
   "lifetime": {
@@ -61,7 +61,42 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 671940.48
+      },
+      {
+        "nif": "511007116",
+        "name": "TIIM - TRANSPORTES INTEGRADOS E INTERMODAIS DA MADEIRA, S.A.",
+        "tier": "B",
+        "contractCount": 6,
+        "totalValueEUR": 402999.1
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 77002.18
+      },
+      {
+        "nif": "509574513",
+        "name": "ARM - Águas e Resíduos da Madeira, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3827.44
+      },
+      {
+        "nif": "511254334",
+        "name": "GestLíder Lda",
+        "tier": "A",
+        "contractCount": 4,
+        "totalValueEUR": 3377.53
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -70,15 +105,29 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 671940.48
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "509574513",
+        "holders": [
+          {
+            "holderId": 8715,
+            "name": "Ivo Moniz Ribeira"
+          }
+        ]
       },
       {
         "nif": "511007116",
-        "name": "TIIM - TRANSPORTES INTEGRADOS E INTERMODAIS DA MADEIRA, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 598,
             "name": "Duarte Leovigildo de Faria Sousa"
@@ -95,48 +144,16 @@
             "holderId": 10991,
             "name": "Bruno Desidério Pinto Correia de Sousa"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 402999.1
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 77002.18
-      },
-      {
-        "nif": "509574513",
-        "name": "ARM - Águas e Resíduos da Madeira, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8715,
-            "name": "Ivo Moniz Ribeira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3827.44
+        ]
       },
       {
         "nif": "511254334",
-        "name": "GestLíder Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5432,
             "name": "Maria Cristina Andrade Pedra Costa"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 3377.53
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600067971",
   "name": "Escola Profissional de Agricultura e Desenvolvimento Rural de Ponte de Lima",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "502117940",
         "name": "SORGAL - SOCIEDADE DE ÓLEOS E RAÇÕES, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4538,
-            "name": "Filipe Rodrigues Fernandes Antunes"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 105987.16
       },
@@ -64,12 +58,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 2399.98
       },
@@ -77,7 +65,14 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 2054
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -102,9 +97,25 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2054
+        ]
+      },
+      {
+        "nif": "502117940",
+        "holders": [
+          {
+            "holderId": 4538,
+            "name": "Filipe Rodrigues Fernandes Antunes"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

@@ -1,35 +1,39 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Badge from "../../components/Badge.astro";
+import DataTable from "../../components/ds/DataTable.astro";
+import Disclaimer from "../../components/ds/Disclaimer.astro";
 import IdPill from "../../components/ds/IdPill.astro";
+import LinkKindTag from "../../components/ds/LinkKindTag.astro";
 import StatPanel from "../../components/StatPanel.astro";
 import Sparkline from "../../components/viz/Sparkline.astro";
-import { getSearchIndex, getAdjudicanteRollup, formatEUR, contractPeriod } from "../../lib/data";
+import { field, linkLabel } from "../../../../src/analysis/lib/person-guard";
+import { isPersonalNif } from "../../../../src/analysis/lib/publication";
+import { dataStamp, getSearchIndex, getAdjudicanteRollup, formatEUR, contractPeriod } from "../../lib/data";
 import {
-  tierVariant,
   formatCompactEUR,
   formatCount,
   baseEntitySearchUrl,
 } from "../../lib/ui";
 
 export async function getStaticPaths() {
-  const idx = getSearchIndex();
-  if (!idx?.b) return [];
-  return idx.b.map(([nif]) => ({ params: { nif: String(nif) } }));
+  return getSearchIndex().b.map(([nif]) => ({ params: { nif: String(nif) } }));
 }
 
 const nif = String(Astro.params.nif);
 const a = getAdjudicanteRollup(nif);
 if (!a) throw new Error(`rollup em falta para o adjudicante ${nif}`);
 
-const companies = (a.tracked?.companies ?? []) as any[];
-const perYear = (a.tracked?.perYear ?? []) as [number, number, number][];
-const politicianCount = new Set(
-  companies.flatMap((c) => (c.politicians ?? []).map((p: any) => p.holderId)),
-).size;
+const { companies, holders, perYear } = a.tracked;
+/** One row per declared entity and holder, by the holder's name. */
+const nameOf = new Map(companies.map((c) => [c.nif, c]));
+const pairs = holders
+  .flatMap(({ nif: entity, holders: named }) => named.map((h) => ({ ...h, entity: nameOf.get(entity)! })))
+  .sort((x, y) => x.name.localeCompare(y.name, "pt") || x.holderId - y.holderId || x.entity.name.localeCompare(y.entity.name, "pt"));
+const holderCount = new Set(pairs.map((p) => p.holderId)).size;
 
 const description =
-  `${a.name}: ${formatEUR(a.tracked?.totalValueEUR ?? 0)} adjudicados a ` +
+  `${a.name}: ${formatEUR(a.tracked.totalValueEUR)} adjudicados a ` +
   `${companies.length} empresas declaradas por titulares de cargos políticos.`;
 ---
 
@@ -55,8 +59,8 @@ const description =
     items={[
       {
         label: "Adjudicado a empresas seguidas",
-        value: formatEUR(a.tracked?.totalValueEUR ?? 0),
-        note: `${formatCount(a.tracked?.contractCount ?? 0)} contratos · ${contractPeriod()}${
+        value: formatEUR(a.tracked.totalValueEUR),
+        note: `${formatCount(a.tracked.contractCount)} contratos · ${contractPeriod()}${
           a.lifetime
             ? ` · registo BASE completo como adjudicante: ${formatCount(a.lifetime.buyerCount)} / ${formatCompactEUR(a.lifetime.buyerTotalEUR)}`
             : ""
@@ -65,12 +69,12 @@ const description =
       {
         label: "Empresas seguidas",
         value: formatCount(companies.length),
-        note: "com vínculo declarado por titular de cargo político",
+        note: "com ligação declarada por titular de cargo político",
       },
       {
-        label: "Titulares por trás",
-        value: formatCount(politicianCount),
-        note: "políticos com vínculo declarado a estas empresas",
+        label: "Titulares",
+        value: formatCount(holderCount),
+        note: "com ligação declarada a estas entidades",
       },
     ]}
   />
@@ -84,18 +88,16 @@ const description =
 
   <h2>Empresas seguidas adjudicatárias</h2>
   <p class="small muted" style="max-width:68ch;">
-    Empresas com vínculo declarado por um titular (tier A = participação
-    social, B = cargo dirigente, C = emprego/apoio) a quem esta entidade
-    adjudicou contratos. A coexistência não constitui, por si, uma acusação
-    de ilegalidade.
+    Entidades declaradas por titulares a quem este adjudicante atribuiu
+    contratos. O tipo de ligação é atribuído automaticamente a partir do
+    texto declarado.
   </p>
   <div class="table-wrap">
     <table class="data">
       <thead>
         <tr>
           <th>Empresa</th>
-          <th>Vínculo mais forte</th>
-          <th>Titulares</th>
+          <th>Tipo de ligação</th>
           <th class="num">Contratos</th>
           <th class="num">Valor</th>
         </tr>
@@ -105,24 +107,14 @@ const description =
           <tr>
             <td>
               <a class="cell-main" href={`/empresas/${c.nif}`}>{c.name}</a>
-              <span class="cell-sub mono">{c.nif}</span>
+              {!isPersonalNif(c.nif) && <span class="cell-sub mono">{c.nif}</span>}
             </td>
             <td>
               {c.tier ? (
-                <Badge variant={tierVariant(c.tier)} label={`tier ${c.tier}`} />
+                <LinkKindTag label={linkLabel(c.tier)} />
               ) : (
                 <span class="muted tiny">—</span>
               )}
-            </td>
-            <td>
-              <span class="cell-sub" style="max-width:32ch; white-space:normal;">
-                {(c.politicians ?? []).map((p: any, i: number) => (
-                  <>
-                    {i > 0 && " · "}
-                    <a href={`/politicos/${p.holderId}`}>{p.name}</a>
-                  </>
-                ))}
-              </span>
             </td>
             <td class="num">{formatCount(c.contractCount)}</td>
             <td class="num">{formatCompactEUR(c.totalValueEUR)}</td>
@@ -131,4 +123,21 @@ const description =
       </tbody>
     </table>
   </div>
+
+  <h2>Titulares e entidades declaradas</h2>
+  <div class="ds-limitada">
+  <DataTable
+    id="tabela-titulares"
+    scope="person"
+    caption="Titulares com ligação declarada a estas entidades"
+    empty="Sem titulares."
+    stamp={dataStamp("EpT", "BASE")}
+    columns={[field("holder"), field("holderId"), field("entity")]}
+    rows={pairs.map((p) => ({
+      cells: { holder: p.name, holderId: String(p.holderId), entity: p.entity.name },
+      hrefs: { holder: `/politicos/${p.holderId}/`, entity: `/empresas/${p.entity.nif}/` },
+    }))}
+  />
+  </div>
+  <Disclaimer />
 </Base>

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507065743",
   "name": "Moveltex - Centro de Competências e de Incubação de Empresas, Associação",
   "lifetime": {
@@ -31,7 +31,21 @@
         "nif": "501082522",
         "name": "Universidade Católica Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 43750
+      },
+      {
+        "nif": "508541832",
+        "name": "Associação Porto Business School",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8900
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501082522",
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -216,15 +230,11 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 43750
+        ]
       },
       {
         "nif": "508541832",
-        "name": "Associação Porto Business School",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1344,
             "name": "César Augusto Gundersen Rodrigues Pestana"
@@ -281,9 +291,7 @@
             "holderId": 12216,
             "name": "Maria das Dores Barroso Moura Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8900
+        ]
       }
     ]
   }

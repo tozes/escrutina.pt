@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5357,
   "name": "João Paulo de Loureiro Rebelo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5357/declaracoes",
@@ -117,49 +117,36 @@
       "tier": "C",
       "exposure": {
         "contractCount": 11,
-        "totalValueEUR": 2965984.52,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 140496.71,
-        "distinctBuyers": 8,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 2825487.81,
         "byYear": [
           [
             2016,
-            1,
-            6303.36
+            1
           ],
           [
             2018,
-            1,
-            16000
+            1
           ],
           [
             2022,
-            1,
-            35000
+            1
           ],
           [
             2023,
-            1,
-            15975.2
+            1
           ],
           [
             2024,
-            2,
-            51043.26
+            2
           ],
           [
             2025,
-            2,
-            1391174.89
+            2
           ],
           [
             2026,
-            3,
-            1450487.81
+            3
           ]
         ]
       }
@@ -221,47 +208,58 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 27730.94,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 27730.94,
-        "distinctBuyers": 1,
         "firstYear": 2024,
         "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 27730.94,
         "byYear": [
           [
             2024,
-            2,
-            1512.18
+            2
           ],
           [
             2025,
-            2,
-            1358.05
+            2
           ],
           [
             2026,
-            2,
-            24860.71
+            2
           ]
         ]
       }
     },
     {
-      "nif": "501312188",
-      "displayName": "Partido Socialista",
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
       "links": [
         {
           "kind": "activity",
           "declarationId": 14966,
-          "ongoing": true,
-          "declaredRole": "Diretor Geral",
-          "declaredStartDate": "2025-05-01T15:57:00Z",
+          "ongoing": false,
+          "declaredRole": "Deputado na XV Legislatura",
+          "declaredStartDate": "2022-03-30T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
           "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4920,
+          "ongoing": false,
+          "declaredRole": "Deputado na XV Legislatura",
+          "declaredStartDate": "2022-03-30T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4805,
+          "ongoing": false,
+          "declaredRole": "Deputado na XV Legislatura",
+          "declaredStartDate": "2022-03-30T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2025
         }
       ],
-      "tier": "B",
+      "tier": "C",
       "exposure": null
     },
     {
@@ -322,74 +320,6 @@
       "exposure": null
     },
     {
-      "nif": "510495133",
-      "displayName": "João Paulo Rebelo Unipessoal, Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14966,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 2500000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 4920,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 2500000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 4805,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 2500000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14966,
-          "ongoing": false,
-          "declaredRole": "Deputado na XV Legislatura",
-          "declaredStartDate": "2022-03-30T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4920,
-          "ongoing": false,
-          "declaredRole": "Deputado na XV Legislatura",
-          "declaredStartDate": "2022-03-30T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4805,
-          "ongoing": false,
-          "declaredRole": "Deputado na XV Legislatura",
-          "declaredStartDate": "2022-03-30T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600087760",
       "displayName": "Governo da República",
       "canonicalName": "Gabinete da Ministra da Cultura, Juventude e Desporto",
@@ -424,12 +354,55 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "510495133",
+      "displayName": "João Paulo Rebelo Unipessoal, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14966,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 4920,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 4805,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "501312188",
+      "displayName": "Partido Socialista",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14966,
+          "ongoing": true,
+          "declaredRole": "Diretor Geral",
+          "declaredStartDate": "2025-05-01T15:57:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 7,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 2993715.46
+    "companiesWithContracts": 2
   }
 }

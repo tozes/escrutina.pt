@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506134466",
   "name": "Instituto de Medicina Molecular",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "503009482",
         "name": "Abreu & Associados – Sociedade de Advogados, SP, RL",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5645,
-            "name": "Manuel Castro de Almeida"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 33000
       },
@@ -44,12 +38,6 @@
         "nif": "600018571",
         "name": "Faculdade de Ciências Médicas da Universidade Nova de Lisboa",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5141,
-            "name": "Maria Antónia Moreno Areias de Almeida Santos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 26561.36
       },
@@ -57,7 +45,55 @@
         "nif": "506619508",
         "name": "Grupo Pestana Pousadas - Investimentos Turísticos, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 16992
+      },
+      {
+        "nif": "501278699",
+        "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 13953.5
+      },
+      {
+        "nif": "500399670",
+        "name": "Quilaban, S.A",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500399670",
+        "holders": [
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          }
+        ]
+      },
+      {
+        "nif": "501278699",
+        "holders": [
+          {
+            "holderId": 7788,
+            "name": "Luís Manuel Gonçalves Marques Mendes"
+          }
+        ]
+      },
+      {
+        "nif": "503009482",
+        "holders": [
+          {
+            "holderId": 5645,
+            "name": "Manuel Castro de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "506619508",
+        "holders": [
           {
             "holderId": 7178,
             "name": "Miguel Tomás Cabral Gonçalves"
@@ -66,35 +102,16 @@
             "holderId": 7321,
             "name": "Luís Alberto Castanheira Lopes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16992
+        ]
       },
       {
-        "nif": "501278699",
-        "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
-        "tier": "B",
-        "politicians": [
+        "nif": "600018571",
+        "holders": [
           {
-            "holderId": 7788,
-            "name": "Luís Manuel Gonçalves Marques Mendes"
+            "holderId": 5141,
+            "name": "Maria Antónia Moreno Areias de Almeida Santos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13953.5
-      },
-      {
-        "nif": "500399670",
-        "name": "Quilaban, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 0
+        ]
       }
     ]
   }

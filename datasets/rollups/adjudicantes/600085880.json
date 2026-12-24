@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085880",
   "name": "Direção Regional do Ambiente e Ação Climática",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 785224.42
       },
@@ -69,12 +63,6 @@
         "nif": "512103380",
         "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3629,
-            "name": "Miguel Ângelo Couto Bernardo"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 503098.6
       },
@@ -82,7 +70,95 @@
         "nif": "501559094",
         "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 427000
+      },
+      {
+        "nif": "502011378",
+        "name": "Universidade do Minho",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 427000
+      },
+      {
+        "nif": "512017050",
+        "name": "Universidade dos Açores",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 427000
+      },
+      {
+        "nif": "513781978",
+        "name": "TERRITÓRIO XXI - GESTÃO INTEGRADA DO TERRITÓRIO E DO AMBIENTE",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 248460
+      },
+      {
+        "nif": "505988283",
+        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 28900
+      },
+      {
+        "nif": "502503661",
+        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 16900
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 16812.76
+      },
+      {
+        "nif": "500802025",
+        "name": "Ordem dos Arquitectos",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      },
+      {
+        "nif": "512036845",
+        "name": "ACCIONAL AÇÕES PROMOÇÕES REPRESENTAÇÕES Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 2023.99
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500802025",
+        "holders": [
+          {
+            "holderId": 6281,
+            "name": "Andreia Sofia Abrantes Oliveira"
+          },
+          {
+            "holderId": 6282,
+            "name": "Cláudia Alexandra de Oliveira Calado Gaspar"
+          },
+          {
+            "holderId": 6465,
+            "name": "Lia Andreia Cristóvão Ferreira"
+          },
+          {
+            "holderId": 6640,
+            "name": "Patrícia Andreia Robalo Ribeiro"
+          },
+          {
+            "holderId": 9486,
+            "name": "Fábia Luísa Sousa de Freitas"
+          }
+        ]
+      },
+      {
+        "nif": "501559094",
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -203,15 +279,11 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 427000
+        ]
       },
       {
         "nif": "502011378",
-        "name": "Universidade do Minho",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4431,
             "name": "Luís Miguel dos Santos Ferreira"
@@ -292,15 +364,38 @@
             "holderId": 12394,
             "name": "Alberto de Sousa Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 427000
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505988283",
+        "holders": [
+          {
+            "holderId": 5249,
+            "name": "Susana Isabel Quintal Barroso"
+          }
+        ]
       },
       {
         "nif": "512017050",
-        "name": "Universidade dos Açores",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7646,
             "name": "Rute Isabel Rodrigues Dias Gregório"
@@ -317,103 +412,43 @@
             "holderId": 12392,
             "name": "Artur José Freire Gil"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 427000
-      },
-      {
-        "nif": "513781978",
-        "name": "TERRITÓRIO XXI - GESTÃO INTEGRADA DO TERRITÓRIO E DO AMBIENTE",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 4960,
-            "name": "Eduardo Nuno Rodrigues e Pinheiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 248460
-      },
-      {
-        "nif": "505988283",
-        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5249,
-            "name": "Susana Isabel Quintal Barroso"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 28900
-      },
-      {
-        "nif": "502503661",
-        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16900
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 16812.76
-      },
-      {
-        "nif": "500802025",
-        "name": "Ordem dos Arquitectos",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6281,
-            "name": "Andreia Sofia Abrantes Oliveira"
-          },
-          {
-            "holderId": 6282,
-            "name": "Cláudia Alexandra de Oliveira Calado Gaspar"
-          },
-          {
-            "holderId": 6465,
-            "name": "Lia Andreia Cristóvão Ferreira"
-          },
-          {
-            "holderId": 6640,
-            "name": "Patrícia Andreia Robalo Ribeiro"
-          },
-          {
-            "holderId": 9486,
-            "name": "Fábia Luísa Sousa de Freitas"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
       },
       {
         "nif": "512036845",
-        "name": "ACCIONAL AÇÕES PROMOÇÕES REPRESENTAÇÕES Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2023.99
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
+      },
+      {
+        "nif": "512103380",
+        "holders": [
+          {
+            "holderId": 3629,
+            "name": "Miguel Ângelo Couto Bernardo"
+          }
+        ]
+      },
+      {
+        "nif": "513781978",
+        "holders": [
+          {
+            "holderId": 4960,
+            "name": "Eduardo Nuno Rodrigues e Pinheiro"
+          }
+        ]
       }
     ]
   }

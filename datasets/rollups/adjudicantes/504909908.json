@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504909908",
   "name": "Associação de Municípios Loulé/Faro - AMLF",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 369753.1
       },
@@ -69,12 +63,6 @@
         "nif": "502910852",
         "name": "Multiplacas - Comércio de Madeiras e Derivados, Lda",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 11788,
-            "name": "Ricardo Vicente Parreiras Fernandes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 66399.06
       },
@@ -82,12 +70,6 @@
         "nif": "501278699",
         "name": "CONCENTRA GLOBAL Corretores de Seguros, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7788,
-            "name": "Luís Manuel Gonçalves Marques Mendes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 38862.77
       },
@@ -95,12 +77,6 @@
         "nif": "500131210",
         "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 24906
       },
@@ -108,14 +84,55 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19992.88
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
           {
             "holderId": 9839,
             "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19992.88
+        ]
+      },
+      {
+        "nif": "501278699",
+        "holders": [
+          {
+            "holderId": 7788,
+            "name": "Luís Manuel Gonçalves Marques Mendes"
+          }
+        ]
+      },
+      {
+        "nif": "502910852",
+        "holders": [
+          {
+            "holderId": 11788,
+            "name": "Ricardo Vicente Parreiras Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
       }
     ]
   }

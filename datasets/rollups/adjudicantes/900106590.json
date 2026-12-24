@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "900106590",
   "name": "Centro de Formação Profissional da Indústria do Calçado",
   "lifetime": {
@@ -61,7 +61,49 @@
         "nif": "500122237",
         "name": "Fundação INATEL",
         "tier": "B",
-        "politicians": [
+        "contractCount": 9,
+        "totalValueEUR": 908929.38
+      },
+      {
+        "nif": "503095303",
+        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
+        "tier": "C",
+        "contractCount": 7,
+        "totalValueEUR": 187500
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 110795.09
+      },
+      {
+        "nif": "514724650",
+        "name": "RVB CATERING, UNIPESSOAL LDA",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 46307
+      },
+      {
+        "nif": "502556773",
+        "name": "Fundação Terras de Santa Maria da Feira",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19500
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 11500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500122237",
+        "holders": [
           {
             "holderId": 866,
             "name": "Armindo Manuel Costa Vilas Boas"
@@ -74,62 +116,20 @@
             "holderId": 9859,
             "name": "Paulo Alexandre Ribeiro Sabino"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 908929.38
+        ]
       },
       {
-        "nif": "503095303",
-        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
-        "tier": "C",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 187500
-      },
-      {
-        "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 110795.09
-      },
-      {
-        "nif": "514724650",
-        "name": "RVB CATERING, UNIPESSOAL LDA",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 1587,
-            "name": "Ricardo Xavier Gomes Vilas Boas"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 46307
+        ]
       },
       {
         "nif": "502556773",
-        "name": "Fundação Terras de Santa Maria da Feira",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4780,
             "name": "Emídio Ferreira dos Santos Sousa"
@@ -142,22 +142,42 @@
             "holderId": 9124,
             "name": "Paulo Jorge Leitão Marcelo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19500
+        ]
       },
       {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "503095303",
+        "holders": [
           {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11500
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
+      },
+      {
+        "nif": "514724650",
+        "holders": [
+          {
+            "holderId": 1587,
+            "name": "Ricardo Xavier Gomes Vilas Boas"
+          }
+        ]
       }
     ]
   }

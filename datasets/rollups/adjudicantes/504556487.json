@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504556487",
   "name": "Centro Ciência Viva do Algarve",
   "lifetime": {
@@ -21,12 +21,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 3834
       },
@@ -34,7 +28,28 @@
         "nif": "500498601",
         "name": "CP - Comboios de Portugal, E.P.E.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 33.11
+      },
+      {
+        "nif": "503003808",
+        "name": "Auchan Retail Portugal, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 27.58
+      },
+      {
+        "nif": "503933813",
+        "name": "Infraestruturas de Portugal",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 0.89
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500498601",
+        "holders": [
           {
             "holderId": 1304,
             "name": "Ana Maria dos Santos Malho"
@@ -47,28 +62,20 @@
             "holderId": 5614,
             "name": "Carlos António Cristino Alves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 33.11
+        ]
       },
       {
         "nif": "503003808",
-        "name": "Auchan Retail Portugal, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9653,
             "name": "Rui Miguel Faria de Jesus Fazenda"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 27.58
+        ]
       },
       {
         "nif": "503933813",
-        "name": "Infraestruturas de Portugal",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1285,
             "name": "José Manuel Santinho Faísca"
@@ -97,9 +104,16 @@
             "holderId": 12290,
             "name": "Rui Miguel Alves de Oliveira Coutinho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0.89
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

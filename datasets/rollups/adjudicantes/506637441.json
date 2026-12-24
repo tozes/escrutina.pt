@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506637441",
   "name": "Município de Santa Comba Dão",
   "lifetime": {
@@ -71,7 +71,72 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 8,
+        "totalValueEUR": 168557.13
+      },
+      {
+        "nif": "504255070",
+        "name": "Edições Convite à Música, Lda",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 118484.75
+      },
+      {
+        "nif": "500197814",
+        "name": "MOTA-ENGIL - ENGENHARIA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 59950
+      },
+      {
+        "nif": "509746470",
+        "name": "AMAD - Associação de Música e Artes do Dão",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 51328.06
+      },
+      {
+        "nif": "504474170",
+        "name": "FNWAY CONSULTING, LDA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 39930
+      },
+      {
+        "nif": "517391392",
+        "name": "Comba-Pedra, Unipessoal, Lda",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 20410
+      },
+      {
+        "nif": "502801034",
+        "name": "Medialivre SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7000
+      },
+      {
+        "nif": "503578126",
+        "name": "Associação Musical das Beiras",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -84,80 +149,11 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 168557.13
-      },
-      {
-        "nif": "504255070",
-        "name": "Edições Convite à Música, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1995,
-            "name": "Silvio Figueiredo Simões"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 118484.75
-      },
-      {
-        "nif": "500197814",
-        "name": "MOTA-ENGIL - ENGENHARIA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 59950
-      },
-      {
-        "nif": "509746470",
-        "name": "AMAD - Associação de Música e Artes do Dão",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1995,
-            "name": "Silvio Figueiredo Simões"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 51328.06
-      },
-      {
-        "nif": "504474170",
-        "name": "FNWAY CONSULTING, LDA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7801,
-            "name": "João Jorge Arêde Correia Neves"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 39930
-      },
-      {
-        "nif": "517391392",
-        "name": "Comba-Pedra, Unipessoal, Lda",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7794,
-            "name": "Anabela Soares Veloso"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20410
+        ]
       },
       {
         "nif": "502801034",
-        "name": "Medialivre SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1799,
             "name": "Carlos Manuel Félix Moedas"
@@ -198,15 +194,11 @@
             "holderId": 11608,
             "name": "Paulo Alexandre Baptista Teixeira de Morais"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7000
+        ]
       },
       {
         "nif": "503578126",
-        "name": "Associação Musical das Beiras",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7442,
             "name": "Anabela Fernandes da Graça"
@@ -215,9 +207,43 @@
             "holderId": 8265,
             "name": "Delfim dos Santos Bismarck Álvares Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7000
+        ]
+      },
+      {
+        "nif": "504255070",
+        "holders": [
+          {
+            "holderId": 1995,
+            "name": "Silvio Figueiredo Simões"
+          }
+        ]
+      },
+      {
+        "nif": "504474170",
+        "holders": [
+          {
+            "holderId": 7801,
+            "name": "João Jorge Arêde Correia Neves"
+          }
+        ]
+      },
+      {
+        "nif": "509746470",
+        "holders": [
+          {
+            "holderId": 1995,
+            "name": "Silvio Figueiredo Simões"
+          }
+        ]
+      },
+      {
+        "nif": "517391392",
+        "holders": [
+          {
+            "holderId": 7794,
+            "name": "Anabela Soares Veloso"
+          }
+        ]
       }
     ]
   }

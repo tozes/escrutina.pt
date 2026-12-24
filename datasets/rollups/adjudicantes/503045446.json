@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503045446",
   "name": "SIMAB - Sociedade Instaladora de Mercados Abastecedores, SA",
   "lifetime": {
@@ -61,7 +61,56 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 10,
+        "totalValueEUR": 85298.1
+      },
+      {
+        "nif": "505253739",
+        "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 41040
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 33754.84
+      },
+      {
+        "nif": "502535369",
+        "name": "Global Noticias - Media Group, SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 24742
+      },
+      {
+        "nif": "503024554",
+        "name": "Rádio Noticias, Produções e Publicidade, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 14742
+      },
+      {
+        "nif": "501105026",
+        "name": "AESE",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9400
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5286.92
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -74,91 +123,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 10,
-        "totalValueEUR": 85298.1
-      },
-      {
-        "nif": "505253739",
-        "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6113,
-            "name": "Márcia Isabel Duarte Passos Resende"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 41040
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 33754.84
-      },
-      {
-        "nif": "502535369",
-        "name": "Global Noticias - Media Group, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5169,
-            "name": "Mariana Rodrigues Mortágua"
-          },
-          {
-            "holderId": 5671,
-            "name": "Telmo Augusto Gomes de Noronha Correia"
-          },
-          {
-            "holderId": 5843,
-            "name": "Bruno Miguel Pedrosa Ventura"
-          },
-          {
-            "holderId": 8809,
-            "name": "António José Martins Seguro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 24742
-      },
-      {
-        "nif": "503024554",
-        "name": "Rádio Noticias, Produções e Publicidade, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4979,
-            "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
-          },
-          {
-            "holderId": 5115,
-            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
-          },
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 5646,
-            "name": "Pedro Miguel de Azeredo Duarte"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14742
+        ]
       },
       {
         "nif": "501105026",
-        "name": "AESE",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5005,
             "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
@@ -175,15 +144,11 @@
             "holderId": 12337,
             "name": "Jorge Gustavo Paupério Ribeirinho Machado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9400
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -196,9 +161,67 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5286.92
+        ]
+      },
+      {
+        "nif": "502535369",
+        "holders": [
+          {
+            "holderId": 5169,
+            "name": "Mariana Rodrigues Mortágua"
+          },
+          {
+            "holderId": 5671,
+            "name": "Telmo Augusto Gomes de Noronha Correia"
+          },
+          {
+            "holderId": 5843,
+            "name": "Bruno Miguel Pedrosa Ventura"
+          },
+          {
+            "holderId": 8809,
+            "name": "António José Martins Seguro"
+          }
+        ]
+      },
+      {
+        "nif": "503024554",
+        "holders": [
+          {
+            "holderId": 4979,
+            "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
+          },
+          {
+            "holderId": 5115,
+            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
+          },
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 5646,
+            "name": "Pedro Miguel de Azeredo Duarte"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505253739",
+        "holders": [
+          {
+            "holderId": 6113,
+            "name": "Márcia Isabel Duarte Passos Resende"
+          }
+        ]
       }
     ]
   }

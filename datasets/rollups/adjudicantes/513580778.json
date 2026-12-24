@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "513580778",
   "name": "COOPCUIDAR - Cooperativa para o Desenvolvimento e Apoio Bio-Psico-Social do Portador de Deficiência, C. R. L.",
   "lifetime": {
@@ -36,7 +36,14 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 14384.72
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501689168",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -49,9 +56,7 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 14384.72
+        ]
       }
     ]
   }

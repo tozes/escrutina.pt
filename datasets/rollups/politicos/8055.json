@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8055,
   "name": "Firmino Marques Ferreira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8055/declaracoes",
@@ -42,30 +42,6 @@
     "committeeCount": 2
   },
   "companies": [
-    {
-      "nif": "500835012",
-      "displayName": "PSD",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14222,
-          "ongoing": true,
-          "declaredRole": "Presidente Secção PSD Aveiro",
-          "declaredStartDate": "2025-04-01T17:36:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6746,
-          "ongoing": true,
-          "declaredRole": "Presidente Secção PSD Aveiro",
-          "declaredStartDate": "2025-04-01T17:36:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "507099230",
       "displayName": "Junta de Freguesia de Oliveirinha",
@@ -115,12 +91,34 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "500835012",
+      "displayName": "PSD",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14222,
+          "ongoing": true,
+          "declaredRole": "Presidente Secção PSD Aveiro",
+          "declaredStartDate": "2025-04-01T17:36:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6746,
+          "ongoing": true,
+          "declaredRole": "Presidente Secção PSD Aveiro",
+          "declaredStartDate": "2025-04-01T17:36:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

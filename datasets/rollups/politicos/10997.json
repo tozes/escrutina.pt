@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10997,
   "name": "Adelino Alberto Monteiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10997/declaracoes",
@@ -19,6 +19,22 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "515378615",
+      "displayName": "Fragmentconcept, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10658,
+          "ongoing": true,
+          "declaredRole": "Carpinteiro 1ª",
+          "declaredStartDate": "2019-03-18T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "510834884",
       "displayName": "FREGUESIA DE BAIÃO (SANTA LEOCÁDIA) E MESQUINHATA",
       "links": [
@@ -34,28 +50,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "515378615",
-      "displayName": "Fragmentconcept, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10658,
-          "ongoing": true,
-          "declaredRole": "Carpinteiro 1ª",
-          "declaredStartDate": "2019-03-18T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

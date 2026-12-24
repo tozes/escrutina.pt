@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501057501",
   "name": "Santa Casa da Misericórdia de Penela",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "501517227",
         "name": "Odraude - Construção Civil e Obras Públicas, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 7073,
-            "name": "Célia Margarida Gomes Marques"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 53000
       },
@@ -39,12 +33,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 2340
       },
@@ -52,7 +40,32 @@
         "nif": "515515507",
         "name": "APIN - Empresa Intermunicipal de Ambiente do Pinhal Interior, EIM, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501517227",
+        "holders": [
+          {
+            "holderId": 7073,
+            "name": "Célia Margarida Gomes Marques"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "515515507",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -61,9 +74,7 @@
             "holderId": 302,
             "name": "Marta Inês Dinis Brás Cardoso Fernandes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1000
+        ]
       }
     ]
   }

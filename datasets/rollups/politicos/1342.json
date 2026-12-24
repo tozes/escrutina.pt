@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1342,
   "name": "João Manuel Domingos da Silva Rolo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1342/declaracoes",
@@ -69,84 +69,64 @@
       "tier": "C",
       "exposure": {
         "contractCount": 104,
-        "totalValueEUR": 2295864.86,
-        "ajusteDiretoCount": 81,
-        "ajusteDiretoValueEUR": 1550822.14,
-        "distinctBuyers": 44,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 104,
-        "duringLinkValueEUR": 2295864.86,
         "byYear": [
           [
             2012,
-            4,
-            296284.91
+            4
           ],
           [
             2013,
-            11,
-            278634.31
+            11
           ],
           [
             2014,
-            12,
-            338071.8
+            12
           ],
           [
             2015,
-            6,
-            63049.42
+            6
           ],
           [
             2016,
-            10,
-            89289.5
+            10
           ],
           [
             2017,
-            12,
-            138178
+            12
           ],
           [
             2018,
-            16,
-            294206
+            16
           ],
           [
             2019,
-            7,
-            122455.28
+            7
           ],
           [
             2020,
-            8,
-            266200
+            8
           ],
           [
             2021,
-            2,
-            46300
+            2
           ],
           [
             2022,
-            5,
-            210220.34
+            5
           ],
           [
             2023,
-            5,
-            73140
+            5
           ],
           [
             2024,
-            4,
-            60815.3
+            4
           ],
           [
             2026,
-            2,
-            19020
+            2
           ]
         ]
       }
@@ -184,39 +164,28 @@
       "tier": "C",
       "exposure": {
         "contractCount": 100,
-        "totalValueEUR": 1631546.84,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 109580,
-        "distinctBuyers": 43,
         "firstYear": 2022,
         "lastYear": 2026,
-        "duringLinkCount": 100,
-        "duringLinkValueEUR": 1631546.84,
         "byYear": [
           [
             2022,
-            1,
-            210
+            1
           ],
           [
             2023,
-            1,
-            5460
+            1
           ],
           [
             2024,
-            33,
-            549500
+            33
           ],
           [
             2025,
-            34,
-            579837
+            34
           ],
           [
             2026,
-            31,
-            496539.84
+            31
           ]
         ]
       }
@@ -254,82 +223,81 @@
       "tier": "C",
       "exposure": {
         "contractCount": 48,
-        "totalValueEUR": 1550805.45,
-        "ajusteDiretoCount": 30,
-        "ajusteDiretoValueEUR": 613331.88,
-        "distinctBuyers": 30,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 31,
-        "duringLinkValueEUR": 1024832.47,
         "byYear": [
           [
             2013,
-            2,
-            81164.23
+            2
           ],
           [
             2014,
-            4,
-            209460
+            4
           ],
           [
             2015,
-            7,
-            174468.75
+            7
           ],
           [
             2016,
-            1,
-            10080
+            1
           ],
           [
             2017,
-            3,
-            50800
+            3
           ],
           [
             2019,
-            2,
-            84500
+            2
           ],
           [
             2020,
-            6,
-            161820.3
+            6
           ],
           [
             2021,
-            3,
-            128698
+            3
           ],
           [
             2022,
-            5,
-            171579.84
+            5
           ],
           [
             2023,
-            1,
-            40000
+            1
           ],
           [
             2024,
-            4,
-            48692.02
+            4
           ],
           [
             2025,
-            8,
-            370557.26
+            8
           ],
           [
             2026,
-            2,
-            18985.05
+            2
           ]
         ]
       }
+    },
+    {
+      "nif": "600088103",
+      "displayName": "Secretaria Geral do Governo",
+      "canonicalName": "Secretaria-Geral do Governo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14322,
+          "ongoing": false,
+          "declaredRole": "Secretário Geral Adjunto",
+          "declaredStartDate": "2025-01-01T09:33:00Z",
+          "declaredEndDate": "2026-05-17T08:33:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "500909534",
@@ -370,30 +338,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600088103",
-      "displayName": "Secretaria Geral do Governo",
-      "canonicalName": "Secretaria-Geral do Governo",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14322,
-          "ongoing": false,
-          "declaredRole": "Secretário Geral Adjunto",
-          "declaredStartDate": "2025-01-01T09:33:00Z",
-          "declaredEndDate": "2026-05-17T08:33:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 5478217.15
+    "companiesWithContracts": 3
   }
 }

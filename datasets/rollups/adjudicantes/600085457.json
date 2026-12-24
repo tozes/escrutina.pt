@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085457",
   "name": "Agrupamento de Escolas de Valongo",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 713450.69
       },
@@ -39,7 +33,14 @@
         "nif": "501138960",
         "name": "Município de Valongo",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9511.37
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501138960",
+        "holders": [
           {
             "holderId": 1758,
             "name": "José Manuel Pereira Ribeiro"
@@ -56,9 +57,16 @@
             "holderId": 5915,
             "name": "José António Ribeiro de Carvalho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9511.37
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

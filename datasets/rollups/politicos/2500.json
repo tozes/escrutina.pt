@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2500,
   "name": "António Miguel Cabedal Borges",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2500/declaracoes",
@@ -36,84 +36,64 @@
       "tier": "B",
       "exposure": {
         "contractCount": 65,
-        "totalValueEUR": 659431.14,
-        "ajusteDiretoCount": 55,
-        "ajusteDiretoValueEUR": 554851.01,
-        "distinctBuyers": 17,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 26,
-        "duringLinkValueEUR": 270627.85,
         "byYear": [
           [
             2013,
-            1,
-            14257
+            1
           ],
           [
             2014,
-            3,
-            19511.91
+            3
           ],
           [
             2015,
-            4,
-            28616.58
+            4
           ],
           [
             2016,
-            7,
-            46384.27
+            7
           ],
           [
             2017,
-            2,
-            16780
+            2
           ],
           [
             2018,
-            3,
-            60472.94
+            3
           ],
           [
             2019,
-            3,
-            30542.37
+            3
           ],
           [
             2020,
-            5,
-            54665
+            5
           ],
           [
             2021,
-            5,
-            58245.99
+            5
           ],
           [
             2022,
-            6,
-            55900
+            6
           ],
           [
             2023,
-            6,
-            58746.75
+            6
           ],
           [
             2024,
-            6,
-            63828
+            6
           ],
           [
             2025,
-            8,
-            92153.1
+            8
           ],
           [
             2026,
-            6,
-            59327.23
+            6
           ]
         ]
       }
@@ -136,69 +116,52 @@
       "tier": "C",
       "exposure": {
         "contractCount": 18,
-        "totalValueEUR": 587121.59,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 144043.28,
-        "distinctBuyers": 5,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 13,
-        "duringLinkValueEUR": 434402.3,
         "byYear": [
           [
             2012,
-            1,
-            14700
+            1
           ],
           [
             2013,
-            1,
-            3200
+            1
           ],
           [
             2016,
-            3,
-            90536.64
+            3
           ],
           [
             2017,
-            1,
-            20636.64
+            1
           ],
           [
             2018,
-            2,
-            15173.2
+            2
           ],
           [
             2019,
-            1,
-            49890
+            1
           ],
           [
             2020,
-            1,
-            9813.82
+            1
           ],
           [
             2021,
-            1,
-            57000
+            1
           ],
           [
             2024,
-            1,
-            70500
+            1
           ],
           [
             2025,
-            3,
-            120852
+            3
           ],
           [
             2026,
-            3,
-            134819.29
+            3
           ]
         ]
       }
@@ -221,44 +184,19 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 367000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 180000,
         "byYear": [
           [
             2025,
-            1,
-            180000
+            1
           ],
           [
             2026,
-            2,
-            187000
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "501157549",
-      "displayName": "Santa Casa da Misericórdia de Sardoal",
-      "canonicalName": "Santa Casa da Misericórdia de Sardoal",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9158,
-          "ongoing": true,
-          "declaredRole": "Membro da Assembleia Geral",
-          "declaredStartDate": "2017-12-20T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "513231030",
@@ -276,12 +214,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "501157549",
+      "displayName": "Santa Casa da Misericórdia de Sardoal",
+      "canonicalName": "Santa Casa da Misericórdia de Sardoal",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9158,
+          "ongoing": true,
+          "declaredRole": "Membro da Assembleia Geral",
+          "declaredStartDate": "2017-12-20T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 1613552.73
+    "companiesWithContracts": 3
   }
 }

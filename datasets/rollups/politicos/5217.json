@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5217,
   "name": "Ricardo Jorge Monteiro Lima",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5217/declaracoes",
@@ -85,27 +85,46 @@
       "tier": "C",
       "exposure": {
         "contractCount": 10,
-        "totalValueEUR": 61802.58,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 61802.58,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            9,
-            53672.5
+            9
           ],
           [
             2015,
-            1,
-            8130.08
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6633,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-29T18:34:00Z",
+          "declaredEndDate": "2024-03-26T19:34:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 309,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-29T18:34:00Z",
+          "declaredEndDate": "2024-03-26T19:34:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "510838162",
@@ -183,39 +202,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6633,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-29T18:34:00Z",
-          "declaredEndDate": "2024-03-26T19:34:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 309,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-29T18:34:00Z",
-          "declaredEndDate": "2024-03-26T19:34:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 61802.58
+    "companiesWithContracts": 1
   }
 }

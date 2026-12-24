@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503010952",
   "name": "Centro Municipal de Cultura e Desenvolvimento de Idanha-a-Nova",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "510585310",
         "name": "BGI S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 6560,
-            "name": "Gabriela Maria Azevedo Pinheiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 35000
       },
@@ -54,36 +48,6 @@
         "nif": "504152980",
         "name": "Universidade Politécnica de Castelo Branco",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1341,
-            "name": "Luís Filipe Reis dos Santos"
-          },
-          {
-            "holderId": 5464,
-            "name": "Luís Manuel do Carmo Farinha"
-          },
-          {
-            "holderId": 7461,
-            "name": "Ana Teresa Vaz Ferreira"
-          },
-          {
-            "holderId": 8189,
-            "name": "Maria Eduarda Soares Monteiro Pereira Nogueira Rodrigues"
-          },
-          {
-            "holderId": 9588,
-            "name": "Susana Sequeira Salvado"
-          },
-          {
-            "holderId": 12413,
-            "name": "Francisco Manuel Peraboa Mendes"
-          },
-          {
-            "holderId": 12491,
-            "name": "Daniela Dias José"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19800
       },
@@ -91,7 +55,52 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 14620.85
+      },
+      {
+        "nif": "502139978",
+        "name": "Filarmónica Idanhense",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12355
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 11029.15
+      },
+      {
+        "nif": "502083514",
+        "name": "Universidade da Beira Interior",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7200
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "500960046",
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -120,49 +129,11 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14620.85
-      },
-      {
-        "nif": "502139978",
-        "name": "Filarmónica Idanhense",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9418,
-            "name": "Carla Maria Afonso Perquilhas da Costa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12355
-      },
-      {
-        "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 11029.15
+        ]
       },
       {
         "nif": "502083514",
-        "name": "Universidade da Beira Interior",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1250,
             "name": "Pedro Manuel Figueiredo Neto"
@@ -183,9 +154,58 @@
             "holderId": 7471,
             "name": "Ana Isabel de Jesus Martinho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7200
+        ]
+      },
+      {
+        "nif": "502139978",
+        "holders": [
+          {
+            "holderId": 9418,
+            "name": "Carla Maria Afonso Perquilhas da Costa"
+          }
+        ]
+      },
+      {
+        "nif": "504152980",
+        "holders": [
+          {
+            "holderId": 1341,
+            "name": "Luís Filipe Reis dos Santos"
+          },
+          {
+            "holderId": 5464,
+            "name": "Luís Manuel do Carmo Farinha"
+          },
+          {
+            "holderId": 7461,
+            "name": "Ana Teresa Vaz Ferreira"
+          },
+          {
+            "holderId": 8189,
+            "name": "Maria Eduarda Soares Monteiro Pereira Nogueira Rodrigues"
+          },
+          {
+            "holderId": 9588,
+            "name": "Susana Sequeira Salvado"
+          },
+          {
+            "holderId": 12413,
+            "name": "Francisco Manuel Peraboa Mendes"
+          },
+          {
+            "holderId": 12491,
+            "name": "Daniela Dias José"
+          }
+        ]
+      },
+      {
+        "nif": "510585310",
+        "holders": [
+          {
+            "holderId": 6560,
+            "name": "Gabriela Maria Azevedo Pinheiro"
+          }
+        ]
       }
     ]
   }

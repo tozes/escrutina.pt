@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510841350",
   "name": "União das Freguesias do Seixal, Arrentela e Aldeia de Paio Pires",
   "lifetime": {
@@ -41,20 +41,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 87810.91
       },
@@ -62,7 +48,21 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 39196.7
+      },
+      {
+        "nif": "510767753",
+        "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 3600
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -95,22 +95,33 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 39196.7
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
       },
       {
         "nif": "510767753",
-        "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1999,
             "name": "António Joaquim da Silva Danado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3600
+        ]
       }
     ]
   }

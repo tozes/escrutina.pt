@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10191,
   "name": "Fernando Manuel Farinha Amaral",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10191/declaracoes",
@@ -35,89 +35,68 @@
       "tier": "B",
       "exposure": {
         "contractCount": 47,
-        "totalValueEUR": 1933470.08,
-        "ajusteDiretoCount": 41,
-        "ajusteDiretoValueEUR": 1181773.28,
-        "distinctBuyers": 10,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 47,
-        "duringLinkValueEUR": 1933470.08,
         "byYear": [
           [
             2012,
-            1,
-            118971.5
+            1
           ],
           [
             2013,
-            2,
-            71367.5
+            2
           ],
           [
             2014,
-            1,
-            21000
+            1
           ],
           [
             2015,
-            3,
-            45664
+            3
           ],
           [
             2016,
-            4,
-            85056
+            4
           ],
           [
             2017,
-            2,
-            61246
+            2
           ],
           [
             2018,
-            4,
-            189543.64
+            4
           ],
           [
             2019,
-            3,
-            90149.63
+            3
           ],
           [
             2020,
-            5,
-            291719
+            5
           ],
           [
             2021,
-            5,
-            178347
+            5
           ],
           [
             2022,
-            2,
-            69105.6
+            2
           ],
           [
             2023,
-            4,
-            277348.65
+            4
           ],
           [
             2024,
-            2,
-            26211.6
+            2
           ],
           [
             2025,
-            4,
-            64575.88
+            4
           ],
           [
             2026,
-            5,
-            343164.08
+            5
           ]
         ]
       }
@@ -139,59 +118,44 @@
       "tier": "B",
       "exposure": {
         "contractCount": 19,
-        "totalValueEUR": 305992.36,
-        "ajusteDiretoCount": 9,
-        "ajusteDiretoValueEUR": 89314.2,
-        "distinctBuyers": 9,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 11,
-        "duringLinkValueEUR": 244609.7,
         "byYear": [
           [
             2012,
-            2,
-            13138
+            2
           ],
           [
             2013,
-            2,
-            13354.2
+            2
           ],
           [
             2020,
-            5,
-            38310.66
+            5
           ],
           [
             2021,
-            3,
-            49301.5
+            3
           ],
           [
             2022,
-            1,
-            13725
+            1
           ],
           [
             2023,
-            1,
-            18561
+            1
           ],
           [
             2024,
-            2,
-            23735
+            2
           ],
           [
             2025,
-            1,
-            2157
+            1
           ],
           [
             2026,
-            2,
-            133710
+            2
           ]
         ]
       }
@@ -213,62 +177,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 4187.86,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": null,
         "lastYear": null,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2020,
-            1,
-            4187.86
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "509893724",
-      "displayName": "LARAMASEAL, LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14923,
-          "ongoing": true,
-          "declaredRole": "Sócio Gerente",
-          "declaredStartDate": "2011-05-25T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 14923,
-          "ongoing": true,
-          "declaredSharePercent": 0.8,
-          "declaredSocialValueEUR": 4000000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "513590030",
-      "displayName": "LABSEAL - INVESTIGAÇÃO E TECNOLOGIA, LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14923,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2015-06-11T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "513800590",
@@ -287,7 +204,6 @@
           "declarationId": 14923,
           "ongoing": true,
           "declaredSharePercent": 0.6,
-          "declaredSocialValueEUR": 300000,
           "declarationYear": 2026
         }
       ],
@@ -311,7 +227,45 @@
           "declarationId": 14923,
           "ongoing": true,
           "declaredSharePercent": 0.4,
-          "declaredSocialValueEUR": 2000000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "513590030",
+      "displayName": "LABSEAL - INVESTIGAÇÃO E TECNOLOGIA, LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14923,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2015-06-11T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "509893724",
+      "displayName": "LARAMASEAL, LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14923,
+          "ongoing": true,
+          "declaredRole": "Sócio Gerente",
+          "declaredStartDate": "2011-05-25T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14923,
+          "ongoing": true,
+          "declaredSharePercent": 0.8,
           "declarationYear": 2026
         }
       ],
@@ -327,7 +281,6 @@
           "declarationId": 14923,
           "ongoing": true,
           "declaredSharePercent": 0.49,
-          "declaredSocialValueEUR": 49000,
           "declarationYear": 2026
         }
       ],
@@ -335,10 +288,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 8,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 2243650.3
+    "companiesWithContracts": 3
   }
 }

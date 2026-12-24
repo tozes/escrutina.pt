@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600083195",
   "name": "Agrupamento de Escolas Santos Simões, Guimarães",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "503785814",
         "name": "Consultâmega - Consultoria e Formação, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 3178,
-            "name": "José Luís Gaspar Jorge"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 15000
       },
@@ -44,14 +38,28 @@
         "nif": "503077089",
         "name": "Sol do Ave - Associação para o Desenvolvimento Integrado do Vale do Ave",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503077089",
+        "holders": [
           {
             "holderId": 10960,
             "name": "António Afonso Ribeiro Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
+        ]
+      },
+      {
+        "nif": "503785814",
+        "holders": [
+          {
+            "holderId": 3178,
+            "name": "José Luís Gaspar Jorge"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600084639",
   "name": "Ação Governativa - Gabinete do Secretária de Estado da Segurança Social",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 81655.84
       },
@@ -74,12 +68,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 15092.04
       },
@@ -87,7 +75,49 @@
         "nif": "500278725",
         "name": "TAP AIR PORTUGAL",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 9682
+      },
+      {
+        "nif": "503935107",
+        "name": "LUSA - Agência de Notícias de Portugal S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8100
+      },
+      {
+        "nif": "500498601",
+        "name": "CP - Comboios de Portugal, E.P.E.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 5600
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5000
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 3878.01
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 853
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500278725",
+        "holders": [
           {
             "holderId": 7602,
             "name": "Inês de Drummond Ludovice Mendes Gomes"
@@ -100,28 +130,11 @@
             "holderId": 12582,
             "name": "José Eduardo Russo Moreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 9682
-      },
-      {
-        "nif": "503935107",
-        "name": "LUSA - Agência de Notícias de Portugal S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8100
+        ]
       },
       {
         "nif": "500498601",
-        "name": "CP - Comboios de Portugal, E.P.E.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1304,
             "name": "Ana Maria dos Santos Malho"
@@ -134,15 +147,20 @@
             "holderId": 5614,
             "name": "Carlos António Cristino Alves"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 5600
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
       },
       {
         "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7864,
             "name": "Vítor Hugo Miranda Faria"
@@ -155,15 +173,11 @@
             "holderId": 12350,
             "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5000
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -196,22 +210,34 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3878.01
+        ]
       },
       {
         "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 853
+        ]
+      },
+      {
+        "nif": "503935107",
+        "holders": [
+          {
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

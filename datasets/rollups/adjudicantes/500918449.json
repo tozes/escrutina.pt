@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500918449",
   "name": "Cáritas Diocesana de Beja",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "505991527",
         "name": "Emas Empresa Municipal de Água e Saneamento de Beja Em",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8522,
-            "name": "Liliana Cristina Baião Cabecinha"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 18000
       },
@@ -44,7 +38,39 @@
         "nif": "680038671",
         "name": "Universidade Politécnica de Beja",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9756
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6200
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505991527",
+        "holders": [
+          {
+            "holderId": 8522,
+            "name": "Liliana Cristina Baião Cabecinha"
+          }
+        ]
+      },
+      {
+        "nif": "680038671",
+        "holders": [
           {
             "holderId": 5969,
             "name": "João José Severo Arnedo Rolha"
@@ -57,22 +83,7 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9756
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6200
+        ]
       }
     ]
   }

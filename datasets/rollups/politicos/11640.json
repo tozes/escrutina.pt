@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11640,
   "name": "David Miguel Sousa Fernandes Correia Pinto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11640/declaracoes",
@@ -18,40 +18,6 @@
   "mostRecentDeclarationId": 12782,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "503408808",
-      "displayName": "ADIBER",
-      "canonicalName": "ADIBER - Associação de Desenvolvimento Integrado da Beira Serra",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12782,
-          "ongoing": true,
-          "declaredRole": "Tesoureiro",
-          "declaredStartDate": "2023-10-27T15:52:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 398952,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2014,
-        "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2014,
-            8,
-            398952
-          ]
-        ]
-      }
-    },
     {
       "nif": "504739980",
       "displayName": "ADEPTOLIVA",
@@ -78,78 +44,86 @@
       "tier": "B",
       "exposure": {
         "contractCount": 26,
-        "totalValueEUR": 172547.66,
-        "ajusteDiretoCount": 16,
-        "ajusteDiretoValueEUR": 97820.66,
-        "distinctBuyers": 3,
         "firstYear": 2012,
         "lastYear": 2024,
-        "duringLinkCount": 9,
-        "duringLinkValueEUR": 50680,
         "byYear": [
           [
             2012,
-            1,
-            10500
+            1
           ],
           [
             2014,
-            1,
-            9176.16
+            1
           ],
           [
             2016,
-            2,
-            11800
+            2
           ],
           [
             2017,
-            3,
-            26200
+            3
           ],
           [
             2018,
-            3,
-            35750
+            3
           ],
           [
             2019,
-            2,
-            12000
+            2
           ],
           [
             2020,
-            2,
-            10591.5
+            2
           ],
           [
             2021,
-            5,
-            12948
+            5
           ],
           [
             2022,
-            4,
-            13372
+            4
           ],
           [
             2023,
-            2,
-            10710
+            2
           ],
           [
             2024,
-            1,
-            19500
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "503408808",
+      "displayName": "ADIBER",
+      "canonicalName": "ADIBER - Associação de Desenvolvimento Integrado da Beira Serra",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12782,
+          "ongoing": true,
+          "declaredRole": "Tesoureiro",
+          "declaredStartDate": "2023-10-27T15:52:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 8,
+        "firstYear": 2014,
+        "lastYear": 2014,
+        "byYear": [
+          [
+            2014,
+            8
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 571499.66
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501399003",
   "name": "Escola de Saúde Pública -  Universidade Nova de Lisboa",
   "lifetime": {
@@ -46,20 +46,6 @@
         "nif": "509821197",
         "name": "Unidade Local de Saúde de São João, EPE",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          },
-          {
-            "holderId": 8118,
-            "name": "Maria João Magalhães Pereira Campos"
-          },
-          {
-            "holderId": 12196,
-            "name": "Helder David Ribeiro Pereira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 15000
       },
@@ -67,20 +53,6 @@
         "nif": "501984046",
         "name": "IMPRESA PUBLISHING, S.A",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5115,
-            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 5334,
-            "name": "Isabel de Lima Mayer Alves Moreira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 10000
       },
@@ -88,12 +60,6 @@
         "nif": "503783382",
         "name": "Faculdade de Direito da Universidade Nova de Lisboa",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6654,
-            "name": "Vasco Emanuel Vinagre Becker-Weinberg"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 7500
       },
@@ -101,20 +67,6 @@
         "nif": "500792887",
         "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          },
-          {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 3312.59
       },
@@ -122,12 +74,6 @@
         "nif": "502265094",
         "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 3302
       },
@@ -135,7 +81,35 @@
         "nif": "500498601",
         "name": "CP - Comboios de Portugal, E.P.E.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 15,
+        "totalValueEUR": 1234.33
+      },
+      {
+        "nif": "506046540",
+        "name": "APDH - ASSOC. PORT. P\\ DESENVOL. HOSPITALAR",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 628.76
+      },
+      {
+        "nif": "501559094",
+        "name": "Universidade Nova de Lisboa - Reitoria",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 567
+      },
+      {
+        "nif": "502225610",
+        "name": "Instituto Portugues da Qualidade",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 35
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500498601",
+        "holders": [
           {
             "holderId": 1304,
             "name": "Ana Maria dos Santos Malho"
@@ -148,28 +122,28 @@
             "holderId": 5614,
             "name": "Carlos António Cristino Alves"
           }
-        ],
-        "contractCount": 15,
-        "totalValueEUR": 1234.33
+        ]
       },
       {
-        "nif": "506046540",
-        "name": "APDH - ASSOC. PORT. P\\ DESENVOL. HOSPITALAR",
-        "tier": "B",
-        "politicians": [
+        "nif": "500792887",
+        "holders": [
           {
-            "holderId": 5090,
-            "name": "Francisco António Alvelos de Sousa Matoso"
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
+          },
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          },
+          {
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 628.76
+        ]
       },
       {
         "nif": "501559094",
-        "name": "Universidade Nova de Lisboa - Reitoria",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -290,15 +264,28 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 567
+        ]
+      },
+      {
+        "nif": "501984046",
+        "holders": [
+          {
+            "holderId": 5115,
+            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 5334,
+            "name": "Isabel de Lima Mayer Alves Moreira"
+          }
+        ]
       },
       {
         "nif": "502225610",
-        "name": "Instituto Portugues da Qualidade",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3325,
             "name": "Maria Lídia Martins Francisco de Paula Jacob"
@@ -307,9 +294,51 @@
             "holderId": 6465,
             "name": "Lia Andreia Cristóvão Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 35
+        ]
+      },
+      {
+        "nif": "502265094",
+        "holders": [
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "503783382",
+        "holders": [
+          {
+            "holderId": 6654,
+            "name": "Vasco Emanuel Vinagre Becker-Weinberg"
+          }
+        ]
+      },
+      {
+        "nif": "506046540",
+        "holders": [
+          {
+            "holderId": 5090,
+            "name": "Francisco António Alvelos de Sousa Matoso"
+          }
+        ]
+      },
+      {
+        "nif": "509821197",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          },
+          {
+            "holderId": 8118,
+            "name": "Maria João Magalhães Pereira Campos"
+          },
+          {
+            "holderId": 12196,
+            "name": "Helder David Ribeiro Pereira"
+          }
+        ]
       }
     ]
   }

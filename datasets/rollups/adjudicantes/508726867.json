@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508726867",
   "name": "Associação para o Pólo das Tecnologias de Informação, Comunicação e Electrónica - TICE.PT",
   "lifetime": {
@@ -46,16 +46,6 @@
         "nif": "505355108",
         "name": "Leadership Business Consulting, S.A",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5662,
-            "name": "Hélder Manuel Gomes dos Reis"
-          },
-          {
-            "holderId": 12495,
-            "name": "João Carlos Pires Mateus"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 82000
       },
@@ -63,12 +53,6 @@
         "nif": "509037321",
         "name": "Cluster Habitat - Plataforma para a Constr. Sustent",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6933,
-            "name": "Jorge Eduardo Ferreira Sampaio "
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 46500
       },
@@ -76,7 +60,42 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 38300
+      },
+      {
+        "nif": "508977495",
+        "name": "InovCluster - Associação do Cluster Agro-Industrial do Centro",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 14000
+      },
+      {
+        "nif": "505475260",
+        "name": "APDSI",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10200
+      },
+      {
+        "nif": "504441361",
+        "name": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6700
+      },
+      {
+        "nif": "506971244",
+        "name": "Universidade de Leiria e Oeste",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6700
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -89,54 +108,42 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 38300
-      },
-      {
-        "nif": "508977495",
-        "name": "InovCluster - Associação do Cluster Agro-Industrial do Centro",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8234,
-            "name": "João Carlos Correia Leitão"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14000
-      },
-      {
-        "nif": "505475260",
-        "name": "APDSI",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5816,
-            "name": "Ana Sofia Aureliano da Silva Dias"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10200
+        ]
       },
       {
         "nif": "504441361",
-        "name": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6717,
             "name": "Ana Paula de Sousa Freitas Madureira Serra"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6700
+        ]
+      },
+      {
+        "nif": "505355108",
+        "holders": [
+          {
+            "holderId": 5662,
+            "name": "Hélder Manuel Gomes dos Reis"
+          },
+          {
+            "holderId": 12495,
+            "name": "João Carlos Pires Mateus"
+          }
+        ]
+      },
+      {
+        "nif": "505475260",
+        "holders": [
+          {
+            "holderId": 5816,
+            "name": "Ana Sofia Aureliano da Silva Dias"
+          }
+        ]
       },
       {
         "nif": "506971244",
-        "name": "Universidade de Leiria e Oeste",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3336,
             "name": "Jorge Alexandre Barroca de Sousa Varela"
@@ -173,9 +180,25 @@
             "holderId": 11756,
             "name": "Ricardo de Jesus Gomes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6700
+        ]
+      },
+      {
+        "nif": "508977495",
+        "holders": [
+          {
+            "holderId": 8234,
+            "name": "João Carlos Correia Leitão"
+          }
+        ]
+      },
+      {
+        "nif": "509037321",
+        "holders": [
+          {
+            "holderId": 6933,
+            "name": "Jorge Eduardo Ferreira Sampaio "
+          }
+        ]
       }
     ]
   }

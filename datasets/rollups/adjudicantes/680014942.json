@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "680014942",
   "name": "Serviços Municipalizados de Alcobaça",
   "lifetime": {
@@ -81,12 +81,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 543419.85
       },
@@ -94,12 +88,6 @@
         "nif": "500870578",
         "name": "Matos & Neves",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8470,
-            "name": "Jorge Marcelo Bernardino Ferreira"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 430611.93
       },
@@ -107,20 +95,6 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 1806,
-            "name": "Nuno Miguel Martins Rondão Moita da Costa"
-          },
-          {
-            "holderId": 5498,
-            "name": "Paulo Martins de Almeida"
-          }
-        ],
         "contractCount": 16,
         "totalValueEUR": 257188.36
       },
@@ -128,12 +102,6 @@
         "nif": "503195758",
         "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4669,
-            "name": "André Miguel Ferreira Ribeiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 241223.5
       },
@@ -141,12 +109,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 189879.77
       },
@@ -154,12 +116,6 @@
         "nif": "503075736",
         "name": "A2O - Água, Ambiente e Organização, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12222,
-            "name": "Joana da Costa Baptista Gomes Barrocas"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 137564.4
       },
@@ -167,12 +123,6 @@
         "nif": "502496878",
         "name": "CONSTRUÇÕES PRAGOSA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9694,
-            "name": "Paulo César da Costa Lourenço"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 114317.86
       },
@@ -180,7 +130,70 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 43590
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 21382
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19950.75
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 14790.88
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 2592.86
+      },
+      {
+        "nif": "504394029",
+        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 1087.39
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 7,
+        "totalValueEUR": 899.09
+      },
+      {
+        "nif": "506424863",
+        "name": "Pedro Pombo Extintores Unipessoal, Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 267
+      },
+      {
+        "nif": "502535369",
+        "name": "Global Noticias - Media Group, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 98
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -205,70 +218,46 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 43590
+        ]
       },
       {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21382
+        ]
       },
       {
-        "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500792887",
+        "holders": [
           {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
           },
           {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
           },
           {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19950.75
+        ]
       },
       {
-        "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "500870578",
+        "holders": [
           {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
+            "holderId": 8470,
+            "name": "Jorge Marcelo Bernardino Ferreira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 14790.88
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -301,70 +290,71 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 2592.86
+        ]
       },
       {
-        "nif": "504394029",
-        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "500940231",
+        "holders": [
           {
-            "holderId": 3478,
-            "name": "Marco André Fernandes Martins"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
           },
           {
-            "holderId": 5635,
-            "name": "Paulo José Martins Raposo Lopes Marcelo"
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
           },
           {
-            "holderId": 12305,
-            "name": "Eugénio Baptista da Cruz"
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 1087.39
+        ]
       },
       {
-        "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "501378669",
+        "holders": [
           {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
           },
           {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
+            "holderId": 1806,
+            "name": "Nuno Miguel Martins Rondão Moita da Costa"
           },
           {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
+            "holderId": 5498,
+            "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 899.09
+        ]
       },
       {
-        "nif": "506424863",
-        "name": "Pedro Pombo Extintores Unipessoal, Lda",
-        "tier": "A",
-        "politicians": [
+        "nif": "501689168",
+        "holders": [
           {
-            "holderId": 4589,
-            "name": "Pedro Pombo da Silva Domingos"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 267
+        ]
+      },
+      {
+        "nif": "502496878",
+        "holders": [
+          {
+            "holderId": 9694,
+            "name": "Paulo César da Costa Lourenço"
+          }
+        ]
       },
       {
         "nif": "502535369",
-        "name": "Global Noticias - Media Group, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5169,
             "name": "Mariana Rodrigues Mortágua"
@@ -381,9 +371,69 @@
             "holderId": 8809,
             "name": "António José Martins Seguro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 98
+        ]
+      },
+      {
+        "nif": "503075736",
+        "holders": [
+          {
+            "holderId": 12222,
+            "name": "Joana da Costa Baptista Gomes Barrocas"
+          }
+        ]
+      },
+      {
+        "nif": "503195758",
+        "holders": [
+          {
+            "holderId": 4669,
+            "name": "André Miguel Ferreira Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504394029",
+        "holders": [
+          {
+            "holderId": 3478,
+            "name": "Marco André Fernandes Martins"
+          },
+          {
+            "holderId": 5635,
+            "name": "Paulo José Martins Raposo Lopes Marcelo"
+          },
+          {
+            "holderId": 12305,
+            "name": "Eugénio Baptista da Cruz"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506424863",
+        "holders": [
+          {
+            "holderId": 4589,
+            "name": "Pedro Pombo da Silva Domingos"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506664686",
   "name": "Município de Moimenta da Beira",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "502877472",
         "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 389799
       },
@@ -74,7 +68,77 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 161688.41
+      },
+      {
+        "nif": "514072172",
+        "name": "PBN Partners, Lda.",
+        "tier": "A",
+        "contractCount": 3,
+        "totalValueEUR": 150050
+      },
+      {
+        "nif": "501108300",
+        "name": "Inerbeiral - Agregados e Betuminosos Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 149391.14
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 119209.6
+      },
+      {
+        "nif": "503222364",
+        "name": "INDRA III SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO PORTUGAL, UNIPESSOAL LDA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 82550.01
+      },
+      {
+        "nif": "504474170",
+        "name": "FNWAY CONSULTING, LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 74900
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 51734.12
+      },
+      {
+        "nif": "517289580",
+        "name": "Dower CMNS - Sociedade de Advogados, SP, RL",
+        "tier": "B",
+        "contractCount": 5,
+        "totalValueEUR": 51600
+      },
+      {
+        "nif": "513781978",
+        "name": "TERRITÓRIO XXI - GESTÃO INTEGRADA DO TERRITÓRIO E DO AMBIENTE",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 18000
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 4375
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -107,54 +171,29 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 161688.41
-      },
-      {
-        "nif": "514072172",
-        "name": "PBN Partners, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 3618,
-            "name": "Paulo Alexandre Ribeiro Bito"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 150050
+        ]
       },
       {
         "nif": "501108300",
-        "name": "Inerbeiral - Agregados e Betuminosos Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2359,
             "name": "Nuno Paulo Ferreira Marques"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 149391.14
+        ]
       },
       {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "502877472",
+        "holders": [
           {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 119209.6
+        ]
       },
       {
         "nif": "503222364",
-        "name": "INDRA III SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO PORTUGAL, UNIPESSOAL LDA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1238,
             "name": "Francisca Leal da Silva Ramalhosa"
@@ -163,67 +202,29 @@
             "holderId": 6081,
             "name": "Rui André Alves Castilho Dias"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 82550.01
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
       },
       {
         "nif": "504474170",
-        "name": "FNWAY CONSULTING, LDA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7801,
             "name": "João Jorge Arêde Correia Neves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74900
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 51734.12
-      },
-      {
-        "nif": "517289580",
-        "name": "Dower CMNS - Sociedade de Advogados, SP, RL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5984,
-            "name": "Pedro Miguel Neves de Sousa"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 51600
-      },
-      {
-        "nif": "513781978",
-        "name": "TERRITÓRIO XXI - GESTÃO INTEGRADA DO TERRITÓRIO E DO AMBIENTE",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 4960,
-            "name": "Eduardo Nuno Rodrigues e Pinheiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18000
+        ]
       },
       {
         "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 111,
             "name": "Maria Madalena Pereira da Silva Castro"
@@ -232,9 +233,43 @@
             "holderId": 498,
             "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4375
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "513781978",
+        "holders": [
+          {
+            "holderId": 4960,
+            "name": "Eduardo Nuno Rodrigues e Pinheiro"
+          }
+        ]
+      },
+      {
+        "nif": "514072172",
+        "holders": [
+          {
+            "holderId": 3618,
+            "name": "Paulo Alexandre Ribeiro Bito"
+          }
+        ]
+      },
+      {
+        "nif": "517289580",
+        "holders": [
+          {
+            "holderId": 5984,
+            "name": "Pedro Miguel Neves de Sousa"
+          }
+        ]
       }
     ]
   }

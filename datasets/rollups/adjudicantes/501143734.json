@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501143734",
   "name": "Município de Vidigueira",
   "lifetime": {
@@ -86,7 +86,142 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 564791.96
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 9,
+        "totalValueEUR": 326235.01
+      },
+      {
+        "nif": "500960046",
+        "name": "Caixa Geral de Depósitos",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 210017.16
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 206077.75
+      },
+      {
+        "nif": "500069514",
+        "name": "Companhia de Seguros Allianz Portugal, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 141735.21
+      },
+      {
+        "nif": "509295967",
+        "name": "Edubox, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 120171.9
+      },
+      {
+        "nif": "501525882",
+        "name": "Banco Comercial Português S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 75231.74
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 50731.5
+      },
+      {
+        "nif": "502744057",
+        "name": "E.C.L - Empreendimentos Costa Lopes, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 23000
+      },
+      {
+        "nif": "500912645",
+        "name": "Ernst & Young, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19200
+      },
+      {
+        "nif": "517289580",
+        "name": "Dower CMNS - Sociedade de Advogados, SP, RL",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 18000
+      },
+      {
+        "nif": "502605367",
+        "name": "Terras Dentro - Associação para o Desenvolvimento Integrado",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 9870
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          },
+          {
+            "holderId": 2425,
+            "name": "Manuel Lima Soares"
+          },
+          {
+            "holderId": 10478,
+            "name": "Luís Miguel Gonçalves da Paixão"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
+          {
+            "holderId": 8784,
+            "name": "Mariana Campos Carvalho Coelho"
+          },
+          {
+            "holderId": 9270,
+            "name": "Bruno Manuel Curto Marques"
+          },
+          {
+            "holderId": 12184,
+            "name": "Carla Cristina Martins de Sá Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -99,28 +234,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 564791.96
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 326235.01
+        ]
       },
       {
         "nif": "500960046",
-        "name": "Caixa Geral de Depósitos",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -149,70 +267,28 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 210017.16
+        ]
       },
       {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "501378669",
+        "holders": [
           {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 1806,
+            "name": "Nuno Miguel Martins Rondão Moita da Costa"
+          },
+          {
+            "holderId": 5498,
+            "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 206077.75
-      },
-      {
-        "nif": "500069514",
-        "name": "Companhia de Seguros Allianz Portugal, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          },
-          {
-            "holderId": 2425,
-            "name": "Manuel Lima Soares"
-          },
-          {
-            "holderId": 10478,
-            "name": "Luís Miguel Gonçalves da Paixão"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 141735.21
-      },
-      {
-        "nif": "509295967",
-        "name": "Edubox, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11823,
-            "name": "Sérgio Bruno da Graça Quintaneiro"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 120171.9
+        ]
       },
       {
         "nif": "501525882",
-        "name": "Banco Comercial Português S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4592,
             "name": "Francisco Alves Laranjeira"
@@ -233,90 +309,52 @@
             "holderId": 8672,
             "name": "Rui Manuel Estrela da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 75231.74
-      },
-      {
-        "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 1806,
-            "name": "Nuno Miguel Martins Rondão Moita da Costa"
-          },
-          {
-            "holderId": 5498,
-            "name": "Paulo Martins de Almeida"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 50731.5
-      },
-      {
-        "nif": "502744057",
-        "name": "E.C.L - Empreendimentos Costa Lopes, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1942,
-            "name": "Manuel Augusto Peixoto Bandarra"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 23000
-      },
-      {
-        "nif": "500912645",
-        "name": "Ernst & Young, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8784,
-            "name": "Mariana Campos Carvalho Coelho"
-          },
-          {
-            "holderId": 9270,
-            "name": "Bruno Manuel Curto Marques"
-          },
-          {
-            "holderId": 12184,
-            "name": "Carla Cristina Martins de Sá Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19200
-      },
-      {
-        "nif": "517289580",
-        "name": "Dower CMNS - Sociedade de Advogados, SP, RL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5984,
-            "name": "Pedro Miguel Neves de Sousa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18000
+        ]
       },
       {
         "nif": "502605367",
-        "name": "Terras Dentro - Associação para o Desenvolvimento Integrado",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6561,
             "name": "Rui Manuel Alves Mendonça Veríssimo Baptista"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9870
+        ]
+      },
+      {
+        "nif": "502744057",
+        "holders": [
+          {
+            "holderId": 1942,
+            "name": "Manuel Augusto Peixoto Bandarra"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "509295967",
+        "holders": [
+          {
+            "holderId": 11823,
+            "name": "Sérgio Bruno da Graça Quintaneiro"
+          }
+        ]
+      },
+      {
+        "nif": "517289580",
+        "holders": [
+          {
+            "holderId": 5984,
+            "name": "Pedro Miguel Neves de Sousa"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672002639",
   "name": "Escola Básica Integrada de Ribeira Grande",
   "lifetime": {
@@ -86,12 +86,6 @@
         "nif": "506402568",
         "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7980,
-            "name": "António Aguiar"
-          }
-        ],
         "contractCount": 15,
         "totalValueEUR": 473194.2
       },
@@ -99,7 +93,21 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 424287.6
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 70271
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -108,22 +116,25 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 424287.6
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 70271
+        ]
+      },
+      {
+        "nif": "506402568",
+        "holders": [
+          {
+            "holderId": 7980,
+            "name": "António Aguiar"
+          }
+        ]
       }
     ]
   }

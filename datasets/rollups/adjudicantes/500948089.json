@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500948089",
   "name": "Confederação do Comércio e Serviços de Portugal - CCP",
   "lifetime": {
@@ -61,7 +61,63 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 212500
+      },
+      {
+        "nif": "502503661",
+        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 124000
+      },
+      {
+        "nif": "502857145",
+        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 42118.5
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 18733.88
+      },
+      {
+        "nif": "502535369",
+        "name": "Global Noticias - Media Group, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 11000
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 9477.94
+      },
+      {
+        "nif": "513893970",
+        "name": "SWIPE NEWS SA",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 5500
+      },
+      {
+        "nif": "508122554",
+        "name": "Fundação Caixa Geral de Depósitos - Culturgest",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1440
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -74,70 +130,20 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 212500
+        ]
       },
       {
         "nif": "502503661",
-        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2668,
             "name": "Joana Taveira Almodovar"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 124000
-      },
-      {
-        "nif": "502857145",
-        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4905,
-            "name": "Nuno Filipe Morais Pimentel Gomes"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 7963,
-            "name": "Bernardo Xavier Alabaça"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 42118.5
-      },
-      {
-        "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18733.88
+        ]
       },
       {
         "nif": "502535369",
-        "name": "Global Noticias - Media Group, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5169,
             "name": "Mariana Rodrigues Mortágua"
@@ -154,45 +160,54 @@
             "holderId": 8809,
             "name": "António José Martins Seguro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11000
+        ]
+      },
+      {
+        "nif": "502857145",
+        "holders": [
+          {
+            "holderId": 4905,
+            "name": "Nuno Filipe Morais Pimentel Gomes"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 7963,
+            "name": "Bernardo Xavier Alabaça"
+          }
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 9477.94
-      },
-      {
-        "nif": "513893970",
-        "name": "SWIPE NEWS SA",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5661,
-            "name": "Rui Armindo da Costa Freitas"
-          },
-          {
-            "holderId": 5677,
-            "name": "Cristina Alexandra Rodrigues da Cruz Vaz Tomé"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5500
+        ]
       },
       {
         "nif": "508122554",
-        "name": "Fundação Caixa Geral de Depósitos - Culturgest",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 577,
             "name": "Maria Manuela Correia Duro Teixeira"
@@ -201,9 +216,20 @@
             "holderId": 6171,
             "name": "Anabela Lopes Rodrigues"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1440
+        ]
+      },
+      {
+        "nif": "513893970",
+        "holders": [
+          {
+            "holderId": 5661,
+            "name": "Rui Armindo da Costa Freitas"
+          },
+          {
+            "holderId": 5677,
+            "name": "Cristina Alexandra Rodrigues da Cruz Vaz Tomé"
+          }
+        ]
       }
     ]
   }

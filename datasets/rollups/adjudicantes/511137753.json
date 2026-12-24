@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511137753",
   "name": "APRAM - Administração dos Portos da Região Autónoma da Madeira, SA",
   "lifetime": {
@@ -76,7 +76,182 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 16,
+        "totalValueEUR": 708281.5
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 450485.64
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 372704.78
+      },
+      {
+        "nif": "600006662",
+        "name": "Comando Distrital Psp de Beja",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 255000
+      },
+      {
+        "nif": "506567559",
+        "name": "Cunha Vaz & Associados-Consultores em Comunicação, S.A..",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 185500
+      },
+      {
+        "nif": "511008740",
+        "name": "ITI - Sociedade de Investimento Turístico na Ilha da Madeira, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 164985.68
+      },
+      {
+        "nif": "514132353",
+        "name": "Periodic Table of Events, lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 145750
+      },
+      {
+        "nif": "511060408",
+        "name": "ARDITI - Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação - Associação",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 135000
+      },
+      {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 87900
+      },
+      {
+        "nif": "505128985",
+        "name": "NOESIS PORTUGAL - CONSULTADORIA EM SISTEMAS INFORMÁTICOS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 78000
+      },
+      {
+        "nif": "508820111",
+        "name": "Escola Superior Náutica Infante D. Henrique",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 77700
+      },
+      {
+        "nif": "501449752",
+        "name": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 74000
+      },
+      {
+        "nif": "500197814",
+        "name": "MOTA-ENGIL - ENGENHARIA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 27816
+      },
+      {
+        "nif": "504527380",
+        "name": "TIS PT - CONSULTORES EM TRANSPORTES, INOVAÇÃO E SISTEMAS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 25000
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 17712
+      },
+      {
+        "nif": "512106088",
+        "name": "Blue Ocean Medical, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 14600
+      },
+      {
+        "nif": "501884955",
+        "name": "NRV - Consultores de Engenharia S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9750
+      },
+      {
+        "nif": "509574513",
+        "name": "ARM - Águas e Resíduos da Madeira, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5006.16
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501449752",
+        "holders": [
+          {
+            "holderId": 3589,
+            "name": "Vítor Bruno Fitas Preto"
+          }
+        ]
+      },
+      {
+        "nif": "501884955",
+        "holders": [
+          {
+            "holderId": 5810,
+            "name": "Luís Manuel Madureira de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -85,41 +260,122 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 16,
-        "totalValueEUR": 708281.5
+        ]
       },
       {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "504475606",
+        "holders": [
           {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
+            "holderId": 111,
+            "name": "Maria Madalena Pereira da Silva Castro"
+          },
+          {
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 450485.64
+        ]
+      },
+      {
+        "nif": "504527380",
+        "holders": [
+          {
+            "holderId": 4956,
+            "name": "Frederico André Branco dos Reis Francisco"
+          }
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 372704.78
+        ]
+      },
+      {
+        "nif": "505128985",
+        "holders": [
+          {
+            "holderId": 8921,
+            "name": "Miguel Filipe Nunes da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "506567559",
+        "holders": [
+          {
+            "holderId": 4965,
+            "name": "Bernardo Forjaz Vieira Ivo Cruz"
+          }
+        ]
+      },
+      {
+        "nif": "508820111",
+        "holders": [
+          {
+            "holderId": 8246,
+            "name": "Vítor Manuel dos Ramos Caldeirinha"
+          },
+          {
+            "holderId": 12509,
+            "name": "Jorge Miguel Alberto de Miranda"
+          }
+        ]
+      },
+      {
+        "nif": "509574513",
+        "holders": [
+          {
+            "holderId": 8715,
+            "name": "Ivo Moniz Ribeira"
+          }
+        ]
+      },
+      {
+        "nif": "511008740",
+        "holders": [
+          {
+            "holderId": 5724,
+            "name": "Micaela Gomes Camacho"
+          },
+          {
+            "holderId": 7321,
+            "name": "Luís Alberto Castanheira Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "511060408",
+        "holders": [
+          {
+            "holderId": 8113,
+            "name": "José Sílvio Moreira Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "512106088",
+        "holders": [
+          {
+            "holderId": 8878,
+            "name": "Luís Mendes Cabral"
+          }
+        ]
+      },
+      {
+        "nif": "514132353",
+        "holders": [
+          {
+            "holderId": 7294,
+            "name": "Ana Maria Esteves Fernandes"
+          }
+        ]
       },
       {
         "nif": "600006662",
-        "name": "Comando Distrital Psp de Beja",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3287,
             "name": "Rui Manuel dos Santos Ferreira"
@@ -160,207 +416,7 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 255000
-      },
-      {
-        "nif": "506567559",
-        "name": "Cunha Vaz & Associados-Consultores em Comunicação, S.A..",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4965,
-            "name": "Bernardo Forjaz Vieira Ivo Cruz"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 185500
-      },
-      {
-        "nif": "511008740",
-        "name": "ITI - Sociedade de Investimento Turístico na Ilha da Madeira, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5724,
-            "name": "Micaela Gomes Camacho"
-          },
-          {
-            "holderId": 7321,
-            "name": "Luís Alberto Castanheira Lopes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 164985.68
-      },
-      {
-        "nif": "514132353",
-        "name": "Periodic Table of Events, lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 7294,
-            "name": "Ana Maria Esteves Fernandes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 145750
-      },
-      {
-        "nif": "511060408",
-        "name": "ARDITI - Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação - Associação",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8113,
-            "name": "José Sílvio Moreira Fernandes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 135000
-      },
-      {
-        "nif": "504193279",
-        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 87900
-      },
-      {
-        "nif": "505128985",
-        "name": "NOESIS PORTUGAL - CONSULTADORIA EM SISTEMAS INFORMÁTICOS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8921,
-            "name": "Miguel Filipe Nunes da Silva"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 78000
-      },
-      {
-        "nif": "508820111",
-        "name": "Escola Superior Náutica Infante D. Henrique",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8246,
-            "name": "Vítor Manuel dos Ramos Caldeirinha"
-          },
-          {
-            "holderId": 12509,
-            "name": "Jorge Miguel Alberto de Miranda"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 77700
-      },
-      {
-        "nif": "501449752",
-        "name": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3589,
-            "name": "Vítor Bruno Fitas Preto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74000
-      },
-      {
-        "nif": "500197814",
-        "name": "MOTA-ENGIL - ENGENHARIA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 27816
-      },
-      {
-        "nif": "504527380",
-        "name": "TIS PT - CONSULTORES EM TRANSPORTES, INOVAÇÃO E SISTEMAS, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4956,
-            "name": "Frederico André Branco dos Reis Francisco"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25000
-      },
-      {
-        "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 111,
-            "name": "Maria Madalena Pereira da Silva Castro"
-          },
-          {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17712
-      },
-      {
-        "nif": "512106088",
-        "name": "Blue Ocean Medical, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8878,
-            "name": "Luís Mendes Cabral"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14600
-      },
-      {
-        "nif": "501884955",
-        "name": "NRV - Consultores de Engenharia S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5810,
-            "name": "Luís Manuel Madureira de Almeida"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9750
-      },
-      {
-        "nif": "509574513",
-        "name": "ARM - Águas e Resíduos da Madeira, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8715,
-            "name": "Ivo Moniz Ribeira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5006.16
+        ]
       }
     ]
   }

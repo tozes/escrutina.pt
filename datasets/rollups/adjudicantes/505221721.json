@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505221721",
   "name": "Freguesia de Caparica",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "504646788",
         "name": "APPACDM DE LISBOA - Associação Portuguesa de Pais e Amigos do Cidadão Deficiente Mental",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9329,
-            "name": "Luís Miguel Borges Fernandes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 9600
       },
@@ -39,7 +33,28 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9389.45
+      },
+      {
+        "nif": "600008878",
+        "name": "Guarda Nacional Republicana",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7486.5
+      },
+      {
+        "nif": "510130984",
+        "name": "Índice Numérico, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 6000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -72,15 +87,29 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9389.45
+        ]
+      },
+      {
+        "nif": "504646788",
+        "holders": [
+          {
+            "holderId": 9329,
+            "name": "Luís Miguel Borges Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "510130984",
+        "holders": [
+          {
+            "holderId": 7194,
+            "name": "Afonso Augusto da Silva Luz"
+          }
+        ]
       },
       {
         "nif": "600008878",
-        "name": "Guarda Nacional Republicana",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3972,
             "name": "Adelino Manuel Almeida Miguéns"
@@ -89,22 +118,7 @@
             "holderId": 7740,
             "name": "Pedro Miguel Pinto Patrício"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7486.5
-      },
-      {
-        "nif": "510130984",
-        "name": "Índice Numérico, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 7194,
-            "name": "Afonso Augusto da Silva Luz"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6000
+        ]
       }
     ]
   }

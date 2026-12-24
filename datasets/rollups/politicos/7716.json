@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7716,
   "name": "Paulo Jorge de Carvalho Mateus",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7716/declaracoes",
@@ -36,6 +36,21 @@
       "exposure": null
     },
     {
+      "nif": "508250080",
+      "displayName": "Palmhabita",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 11608,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "508079772",
       "displayName": "PEBO",
       "links": [
@@ -44,7 +59,6 @@
           "declarationId": 11608,
           "ongoing": true,
           "declaredSharePercent": 0.025,
-          "declaredSocialValueEUR": 125000,
           "declarationYear": 2025
         }
       ],
@@ -60,23 +74,6 @@
           "declarationId": 11608,
           "ongoing": true,
           "declaredSharePercent": 0.025,
-          "declaredSocialValueEUR": 125000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "508250080",
-      "displayName": "Palmhabita",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 11608,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 125000,
           "declarationYear": 2025
         }
       ],
@@ -84,10 +81,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

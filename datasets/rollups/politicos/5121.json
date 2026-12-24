@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5121,
   "name": "José Maria Lopes Silvano",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5121/declaracoes",
@@ -54,41 +54,6 @@
   "mostRecentDeclarationId": 14790,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "500835012",
-      "displayName": "Partido Social Democrata",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14790,
-          "ongoing": false,
-          "declaredRole": "Secretário-Geral",
-          "declaredStartDate": "2021-12-18T15:34:00Z",
-          "declaredEndDate": "2022-07-03T14:35:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7195,
-          "ongoing": false,
-          "declaredRole": "Secretário-Geral",
-          "declaredStartDate": "2021-12-18T15:34:00Z",
-          "declaredEndDate": "2022-07-03T14:35:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6766,
-          "ongoing": false,
-          "declaredRole": "Secretário-Geral",
-          "declaredStartDate": "2021-12-18T15:34:00Z",
-          "declaredEndDate": "2022-07-03T14:35:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
     {
       "nif": "600054128",
       "displayName": "Assembleia da República",
@@ -214,12 +179,45 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "500835012",
+      "displayName": "Partido Social Democrata",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14790,
+          "ongoing": false,
+          "declaredRole": "Secretário-Geral",
+          "declaredStartDate": "2021-12-18T15:34:00Z",
+          "declaredEndDate": "2022-07-03T14:35:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7195,
+          "ongoing": false,
+          "declaredRole": "Secretário-Geral",
+          "declaredStartDate": "2021-12-18T15:34:00Z",
+          "declaredEndDate": "2022-07-03T14:35:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6766,
+          "ongoing": false,
+          "declaredRole": "Secretário-Geral",
+          "declaredStartDate": "2021-12-18T15:34:00Z",
+          "declaredEndDate": "2022-07-03T14:35:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

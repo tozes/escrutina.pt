@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7070,
   "name": "José Miguel Pires d'Almeida",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7070/declaracoes",
@@ -35,24 +35,44 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 76856.19,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 4,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 72400,
         "byYear": [
           [
             2020,
-            3,
-            4456.19
+            3
           ],
           [
             2026,
-            1,
-            72400
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "502370467",
+      "displayName": "CÉREBRO - Centro de Formação, Lda.",
+      "canonicalName": "CÉREBRO FORMAÇÃO E CONSULTADORIA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2780,
+          "ongoing": false,
+          "declaredRole": "Sócio-Gerente",
+          "declaredStartDate": "2020-03-03T00:00:00Z",
+          "declaredEndDate": "2022-12-05T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2017,
+        "lastYear": 2017,
+        "byYear": [
+          [
+            2017,
+            2
           ]
         ]
       }
@@ -83,57 +103,47 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 46500,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 46500,
         "byYear": [
           [
             2026,
-            1,
-            46500
+            1
           ]
         ]
       }
     },
     {
-      "nif": "502370467",
-      "displayName": "CÉREBRO - Centro de Formação, Lda.",
-      "canonicalName": "CÉREBRO FORMAÇÃO E CONSULTADORIA",
+      "nif": "514730560",
+      "displayName": "A.V. Global, Lda.",
       "links": [
         {
           "kind": "activity",
           "declarationId": 2780,
-          "ongoing": false,
+          "ongoing": true,
           "declaredRole": "Sócio-Gerente",
-          "declaredStartDate": "2020-03-03T00:00:00Z",
-          "declaredEndDate": "2022-12-05T00:00:00Z",
+          "declaredStartDate": "2018-02-07T00:00:00Z",
           "declarationYear": 2024
         }
       ],
       "tier": "B",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 402.5,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 402.5,
-        "distinctBuyers": 1,
-        "firstYear": 2017,
-        "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2017,
-            2,
-            402.5
-          ]
-        ]
-      }
+      "exposure": null
+    },
+    {
+      "nif": "516804774",
+      "displayName": "APROVESA - Associação de Vinhos e Espirituosas do Alentejo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2780,
+          "ongoing": true,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2022-04-04T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "501069380",
@@ -150,6 +160,23 @@
         }
       ],
       "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "504508199",
+      "displayName": "Centro de Formação Aquiles Estaço, Unipessoal, Lda.",
+      "canonicalName": "Centro de Estudos e Formação Aquiles Estaço, Sociedade Unipessoal, Lda.",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 2780,
+          "ongoing": true,
+          "declaredRole": "Formação Profissional",
+          "declaredStartDate": "2020-07-31T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
       "exposure": null
     },
     {
@@ -176,23 +203,6 @@
         }
       ],
       "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "504508199",
-      "displayName": "Centro de Formação Aquiles Estaço, Unipessoal, Lda.",
-      "canonicalName": "Centro de Estudos e Formação Aquiles Estaço, Sociedade Unipessoal, Lda.",
-      "links": [
-        {
-          "kind": "other_activity",
-          "declarationId": 2780,
-          "ongoing": true,
-          "declaredRole": "Formação Profissional",
-          "declaredStartDate": "2020-07-31T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
       "exposure": null
     },
     {
@@ -227,44 +237,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "514730560",
-      "displayName": "A.V. Global, Lda.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2780,
-          "ongoing": true,
-          "declaredRole": "Sócio-Gerente",
-          "declaredStartDate": "2018-02-07T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "516804774",
-      "displayName": "APROVESA - Associação de Vinhos e Espirituosas do Alentejo",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2780,
-          "ongoing": true,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "2022-04-04T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 10,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 123758.69
+    "companiesWithContracts": 3
   }
 }

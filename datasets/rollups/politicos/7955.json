@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7955,
   "name": "Miguel de Brito Malaquias Pereira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7955/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "515132012",
-      "displayName": "FRASMA Global Advisory, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 5200,
-          "ongoing": false,
-          "declaredRole": "Co-Gerente",
-          "declaredStartDate": "2018-10-24T17:26:00Z",
-          "declaredEndDate": "2023-03-21T18:27:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "515880655",
       "displayName": "CI&T",
       "links": [
@@ -51,12 +34,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "515132012",
+      "displayName": "FRASMA Global Advisory, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5200,
+          "ongoing": false,
+          "declaredRole": "Co-Gerente",
+          "declaredStartDate": "2018-10-24T17:26:00Z",
+          "declaredEndDate": "2023-03-21T18:27:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

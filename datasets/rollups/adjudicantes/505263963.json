@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505263963",
   "name": "Infratróia - Infraestruturas de Tróia, E.M.",
   "lifetime": {
@@ -81,12 +81,6 @@
         "nif": "501469460",
         "name": "MDS - Corretor de Seguros, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
-          }
-        ],
         "contractCount": 13,
         "totalValueEUR": 180471.95
       },
@@ -94,12 +88,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 122582.89
       },
@@ -107,12 +95,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 114185.46
       },
@@ -120,12 +102,6 @@
         "nif": "502095857",
         "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11565,
-            "name": "Ricardo Filipe Carvalho de Figueiredo"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 88580.56
       },
@@ -133,12 +109,6 @@
         "nif": "501209174",
         "name": "SISGARBE,LDA.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7059,
-            "name": "Ana Luisa Bárbara dos Santos Reis"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 81919
       },
@@ -146,36 +116,6 @@
         "nif": "501940626",
         "name": "SIC - SOCIEDADE INDEPENDENTE DE COMUNICAÇÃO S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5169,
-            "name": "Mariana Rodrigues Mortágua"
-          },
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          },
-          {
-            "holderId": 5210,
-            "name": "Pedro Nuno de Oliveira Santos"
-          },
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          },
-          {
-            "holderId": 5939,
-            "name": "Maria Cristina Pacheco Rodrigues"
-          },
-          {
-            "holderId": 6868,
-            "name": "Catarina Soares Martins"
-          },
-          {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74999.6
       },
@@ -183,7 +123,37 @@
         "nif": "500844321",
         "name": "BANCO SANTANDER TOTTA, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 49534.2
+      },
+      {
+        "nif": "500960046",
+        "name": "Caixa Geral de Depósitos",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 26802.55
+      },
+      {
+        "nif": "500906840",
+        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19880
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500844321",
+        "holders": [
           {
             "holderId": 4140,
             "name": "Bruno Alexandre Ornelas de Freitas"
@@ -208,15 +178,28 @@
             "holderId": 11462,
             "name": "Gregória Fátima de Sousa Pereira Pita"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 49534.2
+        ]
+      },
+      {
+        "nif": "500906840",
+        "holders": [
+          {
+            "holderId": 628,
+            "name": "Pedro Pinto de Jesus"
+          },
+          {
+            "holderId": 5443,
+            "name": "Marcos Sá Rodrigues"
+          },
+          {
+            "holderId": 7951,
+            "name": "Luísa Maria Branco dos Santos Mota Delgado"
+          }
+        ]
       },
       {
         "nif": "500960046",
-        "name": "Caixa Geral de Depósitos",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -245,30 +228,76 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 26802.55
+        ]
       },
       {
-        "nif": "500906840",
-        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "501209174",
+        "holders": [
           {
-            "holderId": 628,
-            "name": "Pedro Pinto de Jesus"
-          },
-          {
-            "holderId": 5443,
-            "name": "Marcos Sá Rodrigues"
-          },
-          {
-            "holderId": 7951,
-            "name": "Luísa Maria Branco dos Santos Mota Delgado"
+            "holderId": 7059,
+            "name": "Ana Luisa Bárbara dos Santos Reis"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19880
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
+      },
+      {
+        "nif": "501940626",
+        "holders": [
+          {
+            "holderId": 5169,
+            "name": "Mariana Rodrigues Mortágua"
+          },
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          },
+          {
+            "holderId": 5210,
+            "name": "Pedro Nuno de Oliveira Santos"
+          },
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          },
+          {
+            "holderId": 5939,
+            "name": "Maria Cristina Pacheco Rodrigues"
+          },
+          {
+            "holderId": 6868,
+            "name": "Catarina Soares Martins"
+          },
+          {
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
+          }
+        ]
+      },
+      {
+        "nif": "502095857",
+        "holders": [
+          {
+            "holderId": 11565,
+            "name": "Ricardo Filipe Carvalho de Figueiredo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

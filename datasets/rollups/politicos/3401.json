@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3401,
   "name": "José Maria Patinho Pereira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3401/declaracoes",
@@ -18,24 +18,6 @@
   "mostRecentDeclarationId": 9455,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "501340300",
-      "displayName": "Fundação Viscondes de Messangil",
-      "canonicalName": "Fundação dos Viscondes de Messangil",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9455,
-          "ongoing": false,
-          "declaredRole": "Tesoureiro - Diretor de serviços",
-          "declaredStartDate": "2022-05-14T12:15:00Z",
-          "declaredEndDate": "2026-05-13T12:15:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "503418811",
       "displayName": "AJPRA - Ass.de Desenvolvimento Comunitário Cultural  e Educ.",
@@ -70,12 +52,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501340300",
+      "displayName": "Fundação Viscondes de Messangil",
+      "canonicalName": "Fundação dos Viscondes de Messangil",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9455,
+          "ongoing": false,
+          "declaredRole": "Tesoureiro - Diretor de serviços",
+          "declaredStartDate": "2022-05-14T12:15:00Z",
+          "declaredEndDate": "2026-05-13T12:15:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

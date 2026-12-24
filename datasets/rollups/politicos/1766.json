@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1766,
   "name": "Aires Henrique do Couto Pereira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1766/declaracoes",
@@ -19,40 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "503278602",
-      "displayName": "Metro do Porto, SA",
-      "canonicalName": "Metro do Porto, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10286,
-          "ongoing": true,
-          "declaredRole": "Vogal Efetivo do Conselho Fiscal",
-          "declaredStartDate": "2025-09-28T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 7723.18,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 7723.18,
-        "distinctBuyers": 1,
-        "firstYear": 2014,
-        "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2014,
-            1,
-            7723.18
-          ]
-        ]
-      }
-    },
-    {
       "nif": "506741400",
       "displayName": "Município da Povoa de Varzim",
       "canonicalName": "Município de Póvoa de Varzim",
@@ -70,33 +36,50 @@
       "tier": "B",
       "exposure": {
         "contractCount": 8,
-        "totalValueEUR": 1784.62,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 1784.62,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2021,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            736.24
+            1
           ],
           [
             2021,
-            7,
-            1048.38
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "503278602",
+      "displayName": "Metro do Porto, SA",
+      "canonicalName": "Metro do Porto, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10286,
+          "ongoing": true,
+          "declaredRole": "Vogal Efetivo do Conselho Fiscal",
+          "declaredStartDate": "2025-09-28T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2014,
+        "lastYear": 2014,
+        "byYear": [
+          [
+            2014,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 9507.8
+    "companiesWithContracts": 2
   }
 }

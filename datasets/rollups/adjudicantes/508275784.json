@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508275784",
   "name": "ENZIFARMA",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "500399670",
         "name": "Quilaban, S.A",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          }
-        ],
         "contractCount": 25,
         "totalValueEUR": 34641.27
       },
@@ -44,12 +38,6 @@
         "nif": "501738916",
         "name": "NIPPON GASES PORTUGAL - UNIPESSOAL, LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1391,
-            "name": "Alexandre José Lourenço Carvalho"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 27493.67
       },
@@ -57,12 +45,6 @@
         "nif": "510345271",
         "name": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3711,
-            "name": "Patrícia Mónica Guilherme Tavares Inácio"
-          }
-        ],
         "contractCount": 19,
         "totalValueEUR": 25098.55
       },
@@ -70,12 +52,6 @@
         "nif": "506340473",
         "name": "Biocant - Associação de Transferência de Tecnologia",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2554,
-            "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 19808.72
       },
@@ -83,7 +59,70 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 3277.21
+      },
+      {
+        "nif": "502275570",
+        "name": "Centro Social Paroquial de São Tiago de Silvalde",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 2987
+      },
+      {
+        "nif": "500730733",
+        "name": "Fundação Eugénio de Almeida",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 2720
+      },
+      {
+        "nif": "500247480",
+        "name": "Siemens, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 2574.96
+      },
+      {
+        "nif": "500512884",
+        "name": "Egeo Tecnologia e Ambiente, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1031.8
+      },
+      {
+        "nif": "500697248",
+        "name": "Louricoop - Coop Apoio e Serviços Concelho Lourinhã, CRL",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 500
+      },
+      {
+        "nif": "505869721",
+        "name": "Instituto Superior de Agronomia",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 495
+      },
+      {
+        "nif": "502225610",
+        "name": "Instituto Portugues da Qualidade",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 155.28
+      },
+      {
+        "nif": "502578874",
+        "name": "RELACRE-ASSOC. LAB. ACREDITADOS",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 60
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -104,28 +143,47 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 3277.21
+        ]
       },
       {
-        "nif": "502275570",
-        "name": "Centro Social Paroquial de São Tiago de Silvalde",
-        "tier": "B",
-        "politicians": [
+        "nif": "500247480",
+        "holders": [
           {
-            "holderId": 11102,
-            "name": "Francisco Mendes Moreira"
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 2987
+        ]
+      },
+      {
+        "nif": "500399670",
+        "holders": [
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          }
+        ]
+      },
+      {
+        "nif": "500512884",
+        "holders": [
+          {
+            "holderId": 11014,
+            "name": "Vasco Miguel Cordeiro Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "500697248",
+        "holders": [
+          {
+            "holderId": 9377,
+            "name": "António Rodrigo da Silva Oliveira Gomes"
+          }
+        ]
       },
       {
         "nif": "500730733",
-        "name": "Fundação Eugénio de Almeida",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5675,
             "name": "Ana Maria Severino de Almeida e Paiva"
@@ -134,67 +192,20 @@
             "holderId": 10544,
             "name": "David Emanuel Vieira da Silva Prazeres"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 2720
+        ]
       },
       {
-        "nif": "500247480",
-        "name": "Siemens, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "501738916",
+        "holders": [
           {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
+            "holderId": 1391,
+            "name": "Alexandre José Lourenço Carvalho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2574.96
-      },
-      {
-        "nif": "500512884",
-        "name": "Egeo Tecnologia e Ambiente, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11014,
-            "name": "Vasco Miguel Cordeiro Lopes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1031.8
-      },
-      {
-        "nif": "500697248",
-        "name": "Louricoop - Coop Apoio e Serviços Concelho Lourinhã, CRL",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9377,
-            "name": "António Rodrigo da Silva Oliveira Gomes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 500
-      },
-      {
-        "nif": "505869721",
-        "name": "Instituto Superior de Agronomia",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5017,
-            "name": "Gonçalo Pereira Fernandes Caleia Rodrigues"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 495
+        ]
       },
       {
         "nif": "502225610",
-        "name": "Instituto Portugues da Qualidade",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3325,
             "name": "Maria Lídia Martins Francisco de Paula Jacob"
@@ -203,22 +214,52 @@
             "holderId": 6465,
             "name": "Lia Andreia Cristóvão Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 155.28
+        ]
+      },
+      {
+        "nif": "502275570",
+        "holders": [
+          {
+            "holderId": 11102,
+            "name": "Francisco Mendes Moreira"
+          }
+        ]
       },
       {
         "nif": "502578874",
-        "name": "RELACRE-ASSOC. LAB. ACREDITADOS",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5536,
             "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 60
+        ]
+      },
+      {
+        "nif": "505869721",
+        "holders": [
+          {
+            "holderId": 5017,
+            "name": "Gonçalo Pereira Fernandes Caleia Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "506340473",
+        "holders": [
+          {
+            "holderId": 2554,
+            "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "510345271",
+        "holders": [
+          {
+            "holderId": 3711,
+            "name": "Patrícia Mónica Guilherme Tavares Inácio"
+          }
+        ]
       }
     ]
   }

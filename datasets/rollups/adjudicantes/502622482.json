@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502622482",
   "name": "Associação de Municípios do Vale do Ave",
   "lifetime": {
@@ -51,7 +51,51 @@
         "nif": "503092584",
         "name": "Associação CCG / ZGDV - Centro de Computação Gráfica",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 148036.59
+      },
+      {
+        "nif": "503077089",
+        "name": "Sol do Ave - Associação para o Desenvolvimento Integrado do Vale do Ave",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 74000
+      },
+      {
+        "nif": "504441361",
+        "name": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 73950
+      },
+      {
+        "nif": "509295967",
+        "name": "Edubox, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 73500
+      },
+      {
+        "nif": "505065630",
+        "name": "IP Telecom - Serviços de Telecomunicações, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10140
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503077089",
+        "holders": [
+          {
+            "holderId": 10960,
+            "name": "António Afonso Ribeiro Barroso"
+          }
+        ]
+      },
+      {
+        "nif": "503092584",
+        "holders": [
           {
             "holderId": 7171,
             "name": "Vítor Manuel de Freitas Moreira"
@@ -60,54 +104,20 @@
             "holderId": 8108,
             "name": "João Miguel Castro de Oliveira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 148036.59
-      },
-      {
-        "nif": "503077089",
-        "name": "Sol do Ave - Associação para o Desenvolvimento Integrado do Vale do Ave",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10960,
-            "name": "António Afonso Ribeiro Barroso"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74000
+        ]
       },
       {
         "nif": "504441361",
-        "name": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6717,
             "name": "Ana Paula de Sousa Freitas Madureira Serra"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 73950
-      },
-      {
-        "nif": "509295967",
-        "name": "Edubox, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11823,
-            "name": "Sérgio Bruno da Graça Quintaneiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 73500
+        ]
       },
       {
         "nif": "505065630",
-        "name": "IP Telecom - Serviços de Telecomunicações, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2182,
             "name": "Gina Maria dos Santos Pimentel"
@@ -116,9 +126,16 @@
             "holderId": 12290,
             "name": "Rui Miguel Alves de Oliveira Coutinho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10140
+        ]
+      },
+      {
+        "nif": "509295967",
+        "holders": [
+          {
+            "holderId": 11823,
+            "name": "Sérgio Bruno da Graça Quintaneiro"
+          }
+        ]
       }
     ]
   }

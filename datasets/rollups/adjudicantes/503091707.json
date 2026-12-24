@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503091707",
   "name": "Sociedade Portuguesa Para O Estudo das Aves",
   "lifetime": {
@@ -26,7 +26,28 @@
         "nif": "501201920",
         "name": "Universidade de Évora",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 86520
+      },
+      {
+        "nif": "506971244",
+        "name": "Universidade de Leiria e Oeste",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 43917.3
+      },
+      {
+        "nif": "501345361",
+        "name": "Universidade de Trás-os-Montes e Alto Douro",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 32520
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501201920",
+        "holders": [
           {
             "holderId": 2115,
             "name": "António João Coelho de Sousa"
@@ -55,60 +76,11 @@
             "holderId": 12416,
             "name": "Tiago Fernandes Teotónio Pereira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 86520
-      },
-      {
-        "nif": "506971244",
-        "name": "Universidade de Leiria e Oeste",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3336,
-            "name": "Jorge Alexandre Barroca de Sousa Varela"
-          },
-          {
-            "holderId": 3724,
-            "name": "Licínio Oliveira de Carvalho"
-          },
-          {
-            "holderId": 5257,
-            "name": "Catarina Maria Gonçalves Faria"
-          },
-          {
-            "holderId": 5649,
-            "name": "Fernando Manuel de Almeida Alexandre"
-          },
-          {
-            "holderId": 6166,
-            "name": "Pedro Rebelo Botelho Alfaro Velez"
-          },
-          {
-            "holderId": 6524,
-            "name": "Diogo Miguel Alcaçarenho Rosa"
-          },
-          {
-            "holderId": 7585,
-            "name": "Luís Ricardo Castilho Reinales"
-          },
-          {
-            "holderId": 8850,
-            "name": "Luís Filipe Jesus Correia"
-          },
-          {
-            "holderId": 11756,
-            "name": "Ricardo de Jesus Gomes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 43917.3
+        ]
       },
       {
         "nif": "501345361",
-        "name": "Universidade de Trás-os-Montes e Alto Douro",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3707,
             "name": "Emídio Ferreira dos Santos Gomes"
@@ -145,9 +117,48 @@
             "holderId": 12517,
             "name": "João Manuel Pereira Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 32520
+        ]
+      },
+      {
+        "nif": "506971244",
+        "holders": [
+          {
+            "holderId": 3336,
+            "name": "Jorge Alexandre Barroca de Sousa Varela"
+          },
+          {
+            "holderId": 3724,
+            "name": "Licínio Oliveira de Carvalho"
+          },
+          {
+            "holderId": 5257,
+            "name": "Catarina Maria Gonçalves Faria"
+          },
+          {
+            "holderId": 5649,
+            "name": "Fernando Manuel de Almeida Alexandre"
+          },
+          {
+            "holderId": 6166,
+            "name": "Pedro Rebelo Botelho Alfaro Velez"
+          },
+          {
+            "holderId": 6524,
+            "name": "Diogo Miguel Alcaçarenho Rosa"
+          },
+          {
+            "holderId": 7585,
+            "name": "Luís Ricardo Castilho Reinales"
+          },
+          {
+            "holderId": 8850,
+            "name": "Luís Filipe Jesus Correia"
+          },
+          {
+            "holderId": 11756,
+            "name": "Ricardo de Jesus Gomes"
+          }
+        ]
       }
     ]
   }

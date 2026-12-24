@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "680038647",
   "name": "Escola Secundária de Caldas das Taipas, Guimarães",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 993577.08
       },
@@ -54,24 +48,6 @@
         "nif": "501676430",
         "name": "Taipas-Turitermas-Cooperativa de Interesse Público, RL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1206,
-            "name": "Vítor Manuel da Silva Pais"
-          },
-          {
-            "holderId": 5132,
-            "name": "Luís Miguel de Freitas Marques Carvalho Soares"
-          },
-          {
-            "holderId": 6930,
-            "name": "Alice Sofia de Freitas Soares Ferreira Fernandes"
-          },
-          {
-            "holderId": 8108,
-            "name": "João Miguel Castro de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 16437
       },
@@ -79,12 +55,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 15000
       },
@@ -92,20 +62,6 @@
         "nif": "502141999",
         "name": "Domingos Teixeira & Ca, Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2859,
-            "name": "Inácio Manuel da Mota Oliveira"
-          },
-          {
-            "holderId": 10197,
-            "name": "Domingos Jorge da Cunha Teixeira"
-          },
-          {
-            "holderId": 11215,
-            "name": "Miguel Fernando Cunha Teixeira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 5017
       },
@@ -113,7 +69,23 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 727.5
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -146,9 +118,54 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 727.5
+        ]
+      },
+      {
+        "nif": "501676430",
+        "holders": [
+          {
+            "holderId": 1206,
+            "name": "Vítor Manuel da Silva Pais"
+          },
+          {
+            "holderId": 5132,
+            "name": "Luís Miguel de Freitas Marques Carvalho Soares"
+          },
+          {
+            "holderId": 6930,
+            "name": "Alice Sofia de Freitas Soares Ferreira Fernandes"
+          },
+          {
+            "holderId": 8108,
+            "name": "João Miguel Castro de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "502141999",
+        "holders": [
+          {
+            "holderId": 2859,
+            "name": "Inácio Manuel da Mota Oliveira"
+          },
+          {
+            "holderId": 10197,
+            "name": "Domingos Jorge da Cunha Teixeira"
+          },
+          {
+            "holderId": 11215,
+            "name": "Miguel Fernando Cunha Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

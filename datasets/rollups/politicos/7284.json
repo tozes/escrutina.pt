@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7284,
   "name": "João Pedro Guimarães Gonçalves Pereira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7284/declaracoes",
@@ -52,50 +52,56 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 3644626.41,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2024,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 3644626.41,
         "byYear": [
           [
             2024,
-            1,
-            53128.3
+            1
           ],
           [
             2025,
-            1,
-            3591498.11
+            1
           ]
         ]
       }
     },
     {
-      "nif": "202673103",
-      "displayName": "LCG Holding, Lda",
+      "nif": "513067302",
+      "displayName": "Attributequation Lda",
       "links": [
         {
           "kind": "activity",
           "declarationId": 4195,
           "ongoing": true,
-          "declaredRole": "Administrador Não Executivo",
-          "declaredStartDate": "2024-01-01T16:10:00Z",
+          "declaredRole": "Sócio-Gerente",
+          "declaredStartDate": "2014-04-01T14:57:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 4195,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
           "declarationYear": 2025
         },
         {
           "kind": "activity",
           "declarationId": 3064,
           "ongoing": true,
-          "declaredRole": "Administrador Não Executivo",
-          "declaredStartDate": "2024-01-01T16:10:00Z",
+          "declaredRole": "Sócio-Gerente",
+          "declaredStartDate": "2014-04-01T14:57:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 3064,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
           "declarationYear": 2024
         }
       ],
-      "tier": "B",
+      "tier": "A",
       "exposure": null
     },
     {
@@ -125,50 +131,32 @@
       "exposure": null
     },
     {
-      "nif": "513067302",
-      "displayName": "Attributequation Lda",
+      "nif": "202673103",
+      "displayName": "LCG Holding, Lda",
       "links": [
         {
           "kind": "activity",
           "declarationId": 4195,
           "ongoing": true,
-          "declaredRole": "Sócio-Gerente",
-          "declaredStartDate": "2014-04-01T14:57:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 4195,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 100,
+          "declaredRole": "Administrador Não Executivo",
+          "declaredStartDate": "2024-01-01T16:10:00Z",
           "declarationYear": 2025
         },
         {
           "kind": "activity",
           "declarationId": 3064,
           "ongoing": true,
-          "declaredRole": "Sócio-Gerente",
-          "declaredStartDate": "2014-04-01T14:57:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 3064,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 100,
+          "declaredRole": "Administrador Não Executivo",
+          "declaredStartDate": "2024-01-01T16:10:00Z",
           "declarationYear": 2024
         }
       ],
-      "tier": "A",
+      "tier": "B",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 3644626.41
+    "companiesWithContracts": 1
   }
 }

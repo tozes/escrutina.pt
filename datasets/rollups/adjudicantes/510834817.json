@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510834817",
   "name": "União das Freguesias de Azeitão (São Lourenço e São Simão)",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "501489126",
         "name": "Domingos da Silva teixeira, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5371,
-            "name": "João Diogo da Silva Semedo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 31739
       },
@@ -44,12 +38,6 @@
         "nif": "508881048",
         "name": "Arsenal do Alfeite, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1302,
-            "name": "Maria José Gomes Monteiro Jesus de Almeida"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 29950
       },
@@ -57,7 +45,14 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 12267.48
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -66,9 +61,25 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12267.48
+        ]
+      },
+      {
+        "nif": "501489126",
+        "holders": [
+          {
+            "holderId": 5371,
+            "name": "João Diogo da Silva Semedo"
+          }
+        ]
+      },
+      {
+        "nif": "508881048",
+        "holders": [
+          {
+            "holderId": 1302,
+            "name": "Maria José Gomes Monteiro Jesus de Almeida"
+          }
+        ]
       }
     ]
   }

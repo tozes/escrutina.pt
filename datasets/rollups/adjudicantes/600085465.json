@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085465",
   "name": "Agrupamento de Escolas n.º 1 de Gondomar",
   "lifetime": {
@@ -31,14 +31,19 @@
         "nif": "509295967",
         "name": "Edubox, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 36904.97
+      }
+    ],
+    "holders": [
+      {
+        "nif": "509295967",
+        "holders": [
           {
             "holderId": 11823,
             "name": "Sérgio Bruno da Graça Quintaneiro"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 36904.97
+        ]
       }
     ]
   }

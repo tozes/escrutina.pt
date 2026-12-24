@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5293,
   "name": "Carlos Filipe de Andrade Neto Brandão",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5293/declaracoes",
@@ -132,34 +132,24 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 23798.71,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 23798.71,
-        "distinctBuyers": 2,
         "firstYear": 2014,
         "lastYear": 2024,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 1418.71,
         "byYear": [
           [
             2014,
-            1,
-            6380
+            1
           ],
           [
             2020,
-            1,
-            1418.71
+            1
           ],
           [
             2023,
-            1,
-            6000
+            1
           ],
           [
             2024,
-            1,
-            10000
+            1
           ]
         ]
       }
@@ -173,7 +163,6 @@
           "declarationId": 10517,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2025
         },
         {
@@ -181,7 +170,6 @@
           "declarationId": 6645,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2025
         },
         {
@@ -189,7 +177,6 @@
           "declarationId": 5316,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2025
         },
         {
@@ -197,7 +184,6 @@
           "declarationId": 2230,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2024
         },
         {
@@ -205,7 +191,6 @@
           "declarationId": 454,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
           "declarationYear": 2024
         }
       ],
@@ -366,10 +351,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 23798.71
+    "companiesWithContracts": 1
   }
 }

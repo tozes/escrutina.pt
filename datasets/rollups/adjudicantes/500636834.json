@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500636834",
   "name": "CERCIGUI - Cooperativa de Educação e Reabilitação de Cidadãos Inadaptados do Concelho de Guimarães, CRL",
   "lifetime": {
@@ -41,7 +41,74 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 134306.82
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 93596.08
+      },
+      {
+        "nif": "505993082",
+        "name": "Vimágua - Empresa de Água e Saneamento de Guimarães e Vizela, EIM, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 25473.55
+      },
+      {
+        "nif": "501957855",
+        "name": "Frijobel Indústria e Comércio Alimentar, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 3677.55
+      },
+      {
+        "nif": "500876053",
+        "name": "Centro Juvenil de S. José",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1132
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 277
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500876053",
+        "holders": [
+          {
+            "holderId": 3658,
+            "name": "Eduardo Bravo Soares Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -54,28 +121,38 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 134306.82
+        ]
+      },
+      {
+        "nif": "501957855",
+        "holders": [
+          {
+            "holderId": 9320,
+            "name": "Paulo Alexandre dos Santos Matias"
+          }
+        ]
       },
       {
         "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 93596.08
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "505993082",
-        "name": "Vimágua - Empresa de Água e Saneamento de Guimarães e Vizela, EIM, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3136,
             "name": "Vitor Hugo Machado da Costa Salgado de Abreu"
@@ -88,61 +165,7 @@
             "holderId": 3595,
             "name": "Maria Agostinha Ribeiro de Freitas"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25473.55
-      },
-      {
-        "nif": "501957855",
-        "name": "Frijobel Indústria e Comércio Alimentar, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9320,
-            "name": "Paulo Alexandre dos Santos Matias"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 3677.55
-      },
-      {
-        "nif": "500876053",
-        "name": "Centro Juvenil de S. José",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3658,
-            "name": "Eduardo Bravo Soares Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1132
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 277
-      },
-      {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 0
+        ]
       }
     ]
   }

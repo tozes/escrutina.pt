@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505542331",
   "name": "Resíduos do Nordeste, EIM, SA",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "502877472",
         "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 7339940
       },
@@ -64,12 +58,6 @@
         "nif": "500635781",
         "name": "Capsfil - Carlos Augusto Pinto dos Santos & Filhos SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5868,
-            "name": "Gilberto Milton Fonseca Vieira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 3017184.43
       },
@@ -77,12 +65,6 @@
         "nif": "500247480",
         "name": "Siemens, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 1917691.98
       },
@@ -90,12 +72,6 @@
         "nif": "501383018",
         "name": "Associação de Municípios da Terra Quente Transmontana",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1757,
-            "name": "Pedro Miguel Saraiva Lima Cordeiro de Melo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 100000
       },
@@ -103,14 +79,55 @@
         "nif": "501489126",
         "name": "Domingos da Silva teixeira, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 74908.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "500635781",
+        "holders": [
+          {
+            "holderId": 5868,
+            "name": "Gilberto Milton Fonseca Vieira"
+          }
+        ]
+      },
+      {
+        "nif": "501383018",
+        "holders": [
+          {
+            "holderId": 1757,
+            "name": "Pedro Miguel Saraiva Lima Cordeiro de Melo"
+          }
+        ]
+      },
+      {
+        "nif": "501489126",
+        "holders": [
           {
             "holderId": 5371,
             "name": "João Diogo da Silva Semedo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74908.25
+        ]
+      },
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
       }
     ]
   }

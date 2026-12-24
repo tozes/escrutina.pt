@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5106,
   "name": "Jorge Gabriel Duarte Catana Monteiro Martins",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5106/declaracoes",
@@ -19,6 +19,21 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "517886545",
+      "displayName": "Janica, Design & Living Home, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 622,
+          "ongoing": true,
+          "declaredSharePercent": 0.3,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "501049045",
       "displayName": "União Cultural e Recreativa Bombarral",
       "links": [
@@ -33,28 +48,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "517886545",
-      "displayName": "Janica, Design & Living Home, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 622,
-          "ongoing": true,
-          "declaredSharePercent": 0.3,
-          "declaredSocialValueEUR": 300000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505115042",
   "name": "Águas do Zêzere e Côa, SA",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "505103800",
         "name": "GINTEGRAL - GESTÃO AMBIENTAL, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1080,
-            "name": "Silvia Andreia Gomes da Costa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 53468.44
       },
@@ -44,12 +38,6 @@
         "nif": "505988283",
         "name": "Ernst & Young Audit & Associados - SROC, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5249,
-            "name": "Susana Isabel Quintal Barroso"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 30600
       },
@@ -57,12 +45,6 @@
         "nif": "502095857",
         "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11565,
-            "name": "Ricardo Filipe Carvalho de Figueiredo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 9000
       },
@@ -70,14 +52,46 @@
         "nif": "503888460",
         "name": "Tabique - Engenharia, Lda.",
         "tier": "A",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7173.75
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502095857",
+        "holders": [
+          {
+            "holderId": 11565,
+            "name": "Ricardo Filipe Carvalho de Figueiredo"
+          }
+        ]
+      },
+      {
+        "nif": "503888460",
+        "holders": [
           {
             "holderId": 12072,
             "name": "Fernando Manuel de Almeida Santos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7173.75
+        ]
+      },
+      {
+        "nif": "505103800",
+        "holders": [
+          {
+            "holderId": 1080,
+            "name": "Silvia Andreia Gomes da Costa"
+          }
+        ]
+      },
+      {
+        "nif": "505988283",
+        "holders": [
+          {
+            "holderId": 5249,
+            "name": "Susana Isabel Quintal Barroso"
+          }
+        ]
       }
     ]
   }

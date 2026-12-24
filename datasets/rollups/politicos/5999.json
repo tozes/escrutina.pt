@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5999,
   "name": "Rodrigo Santos Alves Taxa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5999/declaracoes",
@@ -60,50 +60,6 @@
     "committeeCount": 9
   },
   "companies": [
-    {
-      "nif": "515540420",
-      "displayName": "Partido Chega",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8052,
-          "ongoing": false,
-          "declaredRole": "Presidente do Conselho de Jurisdição Nacional",
-          "declaredStartDate": "2021-05-29T23:00:00Z",
-          "declaredEndDate": "2023-01-27T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6732,
-          "ongoing": false,
-          "declaredRole": "Presidente do Conselho de Jurisdição Nacional",
-          "declaredStartDate": "2021-05-29T23:00:00Z",
-          "declaredEndDate": "2023-01-27T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2236,
-          "ongoing": false,
-          "declaredRole": "Presidente do Conselho de Jurisdição Nacional",
-          "declaredStartDate": "2021-05-29T23:00:00Z",
-          "declaredEndDate": "2023-01-27T00:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 498,
-          "ongoing": false,
-          "declaredRole": "Presidente do Conselho de Jurisdição Nacional",
-          "declaredStartDate": "2021-05-29T23:00:00Z",
-          "declaredEndDate": "2023-01-27T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "600054128",
       "displayName": "Assembleia da República",
@@ -189,12 +145,54 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "515540420",
+      "displayName": "Partido Chega",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8052,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho de Jurisdição Nacional",
+          "declaredStartDate": "2021-05-29T23:00:00Z",
+          "declaredEndDate": "2023-01-27T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6732,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho de Jurisdição Nacional",
+          "declaredStartDate": "2021-05-29T23:00:00Z",
+          "declaredEndDate": "2023-01-27T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2236,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho de Jurisdição Nacional",
+          "declaredStartDate": "2021-05-29T23:00:00Z",
+          "declaredEndDate": "2023-01-27T00:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 498,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho de Jurisdição Nacional",
+          "declaredStartDate": "2021-05-29T23:00:00Z",
+          "declaredEndDate": "2023-01-27T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510832890",
   "name": "Freguesia de Arroios (Lisboa)",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 290875.82
       },
@@ -79,12 +73,6 @@
         "nif": "502877472",
         "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 129643.1
       },
@@ -92,7 +80,114 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 8,
+        "totalValueEUR": 108538.8
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 70000
+      },
+      {
+        "nif": "501507930",
+        "name": "Instituto Superior Técnico",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 37890
+      },
+      {
+        "nif": "500221103",
+        "name": "Porto Editora, Lda",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 36666.5
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13609.76
+      },
+      {
+        "nif": "514452820",
+        "name": "Fundação FEFAL-Fundação Estudos e Form. Aut. Locais",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10275
+      },
+      {
+        "nif": "502657456",
+        "name": "FACULDADE DE LETRAS DA UNIVERSIDADE DE LISBOA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8130.08
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 172
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
+          {
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500221103",
+        "holders": [
+          {
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
+          },
+          {
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -105,28 +200,11 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 108538.8
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 70000
+        ]
       },
       {
         "nif": "501507930",
-        "name": "Instituto Superior Técnico",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -171,45 +249,51 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 37890
+        ]
       },
       {
-        "nif": "500221103",
-        "name": "Porto Editora, Lda",
-        "tier": "C",
-        "politicians": [
+        "nif": "502657456",
+        "holders": [
           {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
+            "holderId": 6128,
+            "name": "Luís Urbano de Oliveira Afonso"
           },
           {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
+            "holderId": 10069,
+            "name": "Bruno Miguel Góis Carreira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 36666.5
+        ]
+      },
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13609.76
+        ]
       },
       {
         "nif": "514452820",
-        "name": "Fundação FEFAL-Fundação Estudos e Form. Aut. Locais",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2554,
             "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
@@ -234,59 +318,7 @@
             "holderId": 7558,
             "name": "Eugénio Manuel de Lima Antunes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10275
-      },
-      {
-        "nif": "502657456",
-        "name": "FACULDADE DE LETRAS DA UNIVERSIDADE DE LISBOA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6128,
-            "name": "Luís Urbano de Oliveira Afonso"
-          },
-          {
-            "holderId": 10069,
-            "name": "Bruno Miguel Góis Carreira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8130.08
-      },
-      {
-        "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
-          },
-          {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
-          },
-          {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
-          },
-          {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 172
+        ]
       }
     ]
   }

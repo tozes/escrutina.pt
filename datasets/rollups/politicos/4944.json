@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4944,
   "name": "Marta Cristina Marques Gomes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4944/declaracoes",
@@ -28,22 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "505484412",
-      "displayName": "quotas",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 519,
-          "ongoing": true,
-          "declaredSharePercent": 0.05,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "506361381",
       "displayName": "Hospital santa Maria maior EPE",
       "canonicalName": "Unidade Local de Saúde de Barcelos/Esposende, EPE",
@@ -60,12 +44,25 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "505484412",
+      "displayName": "quotas",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 519,
+          "ongoing": true,
+          "declaredSharePercent": 0.05,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

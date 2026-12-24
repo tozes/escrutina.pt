@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2705,
   "name": "Hugo Fernando Carvalho Gonçalves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2705/declaracoes",
@@ -35,44 +35,19 @@
       "tier": "C",
       "exposure": {
         "contractCount": 8,
-        "totalValueEUR": 1784.62,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 1784.62,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2021,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            736.24
+            1
           ],
           [
             2021,
-            7,
-            1048.38
+            7
           ]
         ]
       }
-    },
-    {
-      "nif": "600087824",
-      "displayName": "Gabinete da Secretária de Estado da Habitação",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 790,
-          "ongoing": false,
-          "declaredRole": "Adjunto",
-          "declaredStartDate": "2020-09-17T23:00:00Z",
-          "declaredEndDate": "2023-01-03T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600087883",
@@ -100,12 +75,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600087824",
+      "displayName": "Gabinete da Secretária de Estado da Habitação",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 790,
+          "ongoing": false,
+          "declaredRole": "Adjunto",
+          "declaredStartDate": "2020-09-17T23:00:00Z",
+          "declaredEndDate": "2023-01-03T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 1784.62
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12488,
   "name": "Rui Manuel Duarte Vieira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12488/declaracoes",
@@ -19,40 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501498958",
-      "displayName": "Comité Olímpico de Portugal",
-      "canonicalName": "COMITÉ OLÍMPICO DE PORTUGAL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14756,
-          "ongoing": true,
-          "declaredRole": "Vogal Executivo",
-          "declaredStartDate": "2022-03-16T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 1285000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2026,
-        "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 1285000,
-        "byYear": [
-          [
-            2026,
-            2,
-            1285000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "501136517",
       "displayName": "Federação Portuguesa de Atletismo",
       "canonicalName": "FEDERAÇÃO PORTUGUESA DE ATLETISMO",
@@ -70,38 +36,54 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 59020,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 39020,
-        "distinctBuyers": 3,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2016,
-            1,
-            16020
+            1
           ],
           [
             2025,
-            1,
-            23000
+            1
           ],
           [
             2026,
-            1,
-            20000
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501498958",
+      "displayName": "Comité Olímpico de Portugal",
+      "canonicalName": "COMITÉ OLÍMPICO DE PORTUGAL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14756,
+          "ongoing": true,
+          "declaredRole": "Vogal Executivo",
+          "declaredStartDate": "2022-03-16T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2026,
+            2
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1344020
+    "companiesWithContracts": 2
   }
 }

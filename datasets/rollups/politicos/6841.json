@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6841,
   "name": "Luís Filipe Loureiro Goes Pinheiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6841/declaracoes",
@@ -18,6 +18,33 @@
   "mostRecentDeclarationId": 13580,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "510856861",
+      "displayName": "Assembleia de Freguesia de Avenidas Novas",
+      "canonicalName": "Freguesia de Avenidas Novas",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 13580,
+          "ongoing": true,
+          "declaredRole": "Senhas de Presença",
+          "declaredStartDate": "2025-11-03T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2025,
+            1
+          ]
+        ]
+      }
+    },
     {
       "nif": "500963126",
       "displayName": "Ordem dos Solicitadores e dos Agentes de Execução",
@@ -45,53 +72,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 16000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 16000,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2013,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            16000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "510856861",
-      "displayName": "Assembleia de Freguesia de Avenidas Novas",
-      "canonicalName": "Freguesia de Avenidas Novas",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 13580,
-          "ongoing": true,
-          "declaredRole": "Senhas de Presença",
-          "declaredStartDate": "2025-11-03T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 4950,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 4950,
-        "distinctBuyers": 1,
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2025,
-            1,
-            4950
+            1
           ]
         ]
       }
@@ -124,10 +110,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 20950
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1489,
   "name": "Manuel António Carvalho da Silva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1489/declaracoes",
@@ -19,16 +19,16 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506601455",
-      "displayName": "Municipio de Tabuaço",
-      "canonicalName": "Município de Tabuaço",
+      "nif": "508730406",
+      "displayName": "Confifruit Douro, lda",
       "links": [
         {
           "kind": "activity",
           "declarationId": 10575,
-          "ongoing": true,
-          "declaredRole": "Deputado Assembleia",
-          "declaredStartDate": "2017-10-13T16:52:00Z",
+          "ongoing": false,
+          "declaredRole": "Operário Fabril",
+          "declaredStartDate": "2017-05-29T16:45:00Z",
+          "declaredEndDate": "2024-10-31T17:46:00Z",
           "declarationYear": 2025
         }
       ],
@@ -53,16 +53,16 @@
       "exposure": null
     },
     {
-      "nif": "508730406",
-      "displayName": "Confifruit Douro, lda",
+      "nif": "506601455",
+      "displayName": "Municipio de Tabuaço",
+      "canonicalName": "Município de Tabuaço",
       "links": [
         {
           "kind": "activity",
           "declarationId": 10575,
-          "ongoing": false,
-          "declaredRole": "Operário Fabril",
-          "declaredStartDate": "2017-05-29T16:45:00Z",
-          "declaredEndDate": "2024-10-31T17:46:00Z",
+          "ongoing": true,
+          "declaredRole": "Deputado Assembleia",
+          "declaredStartDate": "2017-10-13T16:52:00Z",
           "declarationYear": 2025
         }
       ],
@@ -70,10 +70,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

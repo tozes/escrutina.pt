@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672002701",
   "name": "Escola Básica e Secundária Armando Côrtes-Rodrigues",
   "lifetime": {
@@ -71,7 +71,49 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 889797.57
+      },
+      {
+        "nif": "512066345",
+        "name": "Freguesia de Ribeira das Tainhas",
+        "tier": "B",
+        "contractCount": 10,
+        "totalValueEUR": 109360.72
+      },
+      {
+        "nif": "512092931",
+        "name": "Freguesia de Ribeira Seca",
+        "tier": "B",
+        "contractCount": 14,
+        "totalValueEUR": 66359.6
+      },
+      {
+        "nif": "512005982",
+        "name": "Sodril - Representações Insulares, Lda.",
+        "tier": "B",
+        "contractCount": 15,
+        "totalValueEUR": 34298.31
+      },
+      {
+        "nif": "512007942",
+        "name": "Casa do Povo de Vila Franca do Campo",
+        "tier": "B",
+        "contractCount": 11,
+        "totalValueEUR": 26642.03
+      },
+      {
+        "nif": "506402568",
+        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 8073.28
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -80,15 +122,38 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 889797.57
+        ]
+      },
+      {
+        "nif": "506402568",
+        "holders": [
+          {
+            "holderId": 7980,
+            "name": "António Aguiar"
+          }
+        ]
+      },
+      {
+        "nif": "512005982",
+        "holders": [
+          {
+            "holderId": 3756,
+            "name": "Pedro Filipe Goulart Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "512007942",
+        "holders": [
+          {
+            "holderId": 4443,
+            "name": "Rui Simas Santos"
+          }
+        ]
       },
       {
         "nif": "512066345",
-        "name": "Freguesia de Ribeira das Tainhas",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3746,
             "name": "Arménio Maurino Correia Jardim"
@@ -97,61 +162,16 @@
             "holderId": 11249,
             "name": "Carla de Fátima Rodrigues Botelho Vieira"
           }
-        ],
-        "contractCount": 10,
-        "totalValueEUR": 109360.72
+        ]
       },
       {
         "nif": "512092931",
-        "name": "Freguesia de Ribeira Seca",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4443,
             "name": "Rui Simas Santos"
           }
-        ],
-        "contractCount": 14,
-        "totalValueEUR": 66359.6
-      },
-      {
-        "nif": "512005982",
-        "name": "Sodril - Representações Insulares, Lda.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3756,
-            "name": "Pedro Filipe Goulart Almeida"
-          }
-        ],
-        "contractCount": 15,
-        "totalValueEUR": 34298.31
-      },
-      {
-        "nif": "512007942",
-        "name": "Casa do Povo de Vila Franca do Campo",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4443,
-            "name": "Rui Simas Santos"
-          }
-        ],
-        "contractCount": 11,
-        "totalValueEUR": 26642.03
-      },
-      {
-        "nif": "506402568",
-        "name": "Lactaçores - União das Cooperativas de Lacticínios dos Açores, UCRL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7980,
-            "name": "António Aguiar"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 8073.28
+        ]
       }
     ]
   }

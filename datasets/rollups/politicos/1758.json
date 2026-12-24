@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1758,
   "name": "José Manuel Pereira Ribeiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1758/declaracoes",
@@ -72,29 +72,20 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 40000,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 40000,
-        "distinctBuyers": 2,
         "firstYear": 2024,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 15000,
         "byYear": [
           [
             2024,
-            1,
-            15000
+            1
           ],
           [
             2025,
-            1,
-            19000
+            1
           ],
           [
             2026,
-            1,
-            6000
+            1
           ]
         ]
       }
@@ -135,58 +126,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 9511.37,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 9511.37,
-        "distinctBuyers": 1,
         "firstYear": 2015,
         "lastYear": 2015,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 9511.37,
         "byYear": [
           [
             2015,
-            1,
-            9511.37
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "513966927",
-      "displayName": "Serras do Porto",
-      "canonicalName": "Associação de Municípios Parque das Serras do Porto",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14073,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2023-12-06T00:00:00Z",
-          "declaredEndDate": "2024-12-12T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13500,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2023-12-06T00:00:00Z",
-          "declaredEndDate": "2024-12-12T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 11699,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2023-12-06T00:00:00Z",
-          "declaredEndDate": "2024-12-12T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "516230140",
@@ -223,12 +171,46 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "513966927",
+      "displayName": "Serras do Porto",
+      "canonicalName": "Associação de Municípios Parque das Serras do Porto",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14073,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2023-12-06T00:00:00Z",
+          "declaredEndDate": "2024-12-12T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13500,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2023-12-06T00:00:00Z",
+          "declaredEndDate": "2024-12-12T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 11699,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2023-12-06T00:00:00Z",
+          "declaredEndDate": "2024-12-12T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 49511.37
+    "companiesWithContracts": 2
   }
 }

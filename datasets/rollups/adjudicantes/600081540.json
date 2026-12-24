@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600081540",
   "name": "Agrupamento de Escolas de Nisa",
   "lifetime": {
@@ -15,7 +15,44 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 502.87
+      },
+      {
+        "nif": "600012662",
+        "name": "Superintendência do Material - Direção de Infraestruturas",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 208
+      },
+      {
+        "nif": "500674205",
+        "name": "Rádio Popular - Electrodomésticos, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 177.98
+      },
+      {
+        "nif": "506998070",
+        "name": "Centro Ciência Viva de Proença-a-Nova",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 58
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500674205",
+        "holders": [
+          {
+            "holderId": 5630,
+            "name": "Luís Filipe Montenegro Cardoso de Morais Esteves"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -28,15 +65,20 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 502.87
+        ]
+      },
+      {
+        "nif": "506998070",
+        "holders": [
+          {
+            "holderId": 9438,
+            "name": "João Crisóstomo Pereira Cavalheiro Manso"
+          }
+        ]
       },
       {
         "nif": "600012662",
-        "name": "Superintendência do Material - Direção de Infraestruturas",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3485,
             "name": "Carlos Manuel da Costa Ventura Soares"
@@ -57,35 +99,7 @@
             "holderId": 12449,
             "name": "José Diogo Pessoa Arroteia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 208
-      },
-      {
-        "nif": "500674205",
-        "name": "Rádio Popular - Electrodomésticos, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5630,
-            "name": "Luís Filipe Montenegro Cardoso de Morais Esteves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 177.98
-      },
-      {
-        "nif": "506998070",
-        "name": "Centro Ciência Viva de Proença-a-Nova",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9438,
-            "name": "João Crisóstomo Pereira Cavalheiro Manso"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 58
+        ]
       }
     ]
   }

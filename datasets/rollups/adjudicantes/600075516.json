@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600075516",
   "name": "Agrupamento de Escolas Frei João de Vila do Conde, Vila do Conde",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 18700
       },
@@ -69,12 +63,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 131,
         "totalValueEUR": 16179.23
       },
@@ -82,7 +70,84 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 31,
+        "totalValueEUR": 7273.04
+      },
+      {
+        "nif": "600012662",
+        "name": "Superintendência do Material - Direção de Infraestruturas",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1300
+      },
+      {
+        "nif": "501461108",
+        "name": "Universidade de Aveiro",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 400
+      },
+      {
+        "nif": "506240266",
+        "name": "TIP - Transportes Intermodais do Porto ACE",
+        "tier": "B",
+        "contractCount": 9,
+        "totalValueEUR": 283.41
+      },
+      {
+        "nif": "500291950",
+        "name": "AGROS UNIÃO COOPS PRODUTORES LEITE ENTRE DOURO E MINHO E TRAS OS MONTES UCRL",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 267.46
+      },
+      {
+        "nif": "505120151",
+        "name": "FEIRA VIVA - CULTURA E DESPORTO, E.M.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 220.35
+      },
+      {
+        "nif": "500960046",
+        "name": "Caixa Geral de Depósitos",
+        "tier": "B",
+        "contractCount": 7,
+        "totalValueEUR": 195
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 6,
+        "totalValueEUR": 188.81
+      },
+      {
+        "nif": "501984046",
+        "name": "IMPRESA PUBLISHING, S.A",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 136.63
+      },
+      {
+        "nif": "502535369",
+        "name": "Global Noticias - Media Group, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 80
+      },
+      {
+        "nif": "500221103",
+        "name": "Porto Editora, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 18.42
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -107,44 +172,92 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 31,
-        "totalValueEUR": 7273.04
+        ]
       },
       {
-        "nif": "600012662",
-        "name": "Superintendência do Material - Direção de Infraestruturas",
-        "tier": "B",
-        "politicians": [
+        "nif": "500221103",
+        "holders": [
           {
-            "holderId": 3485,
-            "name": "Carlos Manuel da Costa Ventura Soares"
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
           },
           {
-            "holderId": 7669,
-            "name": "Henrique Eduardo Passaláqua de Gouveia e Melo"
-          },
-          {
-            "holderId": 7676,
-            "name": "Jorge Manuel Nobre de Sousa"
-          },
-          {
-            "holderId": 8278,
-            "name": "António Fernando dos Santos Rodrigues Mateus"
-          },
-          {
-            "holderId": 12449,
-            "name": "José Diogo Pessoa Arroteia"
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1300
+        ]
+      },
+      {
+        "nif": "500291950",
+        "holders": [
+          {
+            "holderId": 5076,
+            "name": "José Manuel Teixeira Vieira"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500792887",
+        "holders": [
+          {
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
+          },
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          },
+          {
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
+          }
+        ]
+      },
+      {
+        "nif": "500960046",
+        "holders": [
+          {
+            "holderId": 2744,
+            "name": "José Fernando Mendes Martins"
+          },
+          {
+            "holderId": 4362,
+            "name": "Francisco Ravara Cary"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
+          },
+          {
+            "holderId": 7060,
+            "name": "Martinho Manuel Casaca Azinheira"
+          },
+          {
+            "holderId": 8224,
+            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
+          },
+          {
+            "holderId": 9141,
+            "name": "Paulo Manuel Maia da Silva"
+          }
+        ]
       },
       {
         "nif": "501461108",
-        "name": "Universidade de Aveiro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -181,124 +294,11 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 400
-      },
-      {
-        "nif": "506240266",
-        "name": "TIP - Transportes Intermodais do Porto ACE",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4916,
-            "name": "Maria João Ferreira da Silva Santos"
-          }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 283.41
-      },
-      {
-        "nif": "500291950",
-        "name": "AGROS UNIÃO COOPS PRODUTORES LEITE ENTRE DOURO E MINHO E TRAS OS MONTES UCRL",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5076,
-            "name": "José Manuel Teixeira Vieira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 267.46
-      },
-      {
-        "nif": "505120151",
-        "name": "FEIRA VIVA - CULTURA E DESPORTO, E.M.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4780,
-            "name": "Emídio Ferreira dos Santos Sousa"
-          },
-          {
-            "holderId": 9124,
-            "name": "Paulo Jorge Leitão Marcelo"
-          },
-          {
-            "holderId": 9126,
-            "name": "Ana Beatriz Soares Pereira da Silva"
-          },
-          {
-            "holderId": 11009,
-            "name": "José António dos Santos Ribeiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 220.35
-      },
-      {
-        "nif": "500960046",
-        "name": "Caixa Geral de Depósitos",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2744,
-            "name": "José Fernando Mendes Martins"
-          },
-          {
-            "holderId": 4362,
-            "name": "Francisco Ravara Cary"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          },
-          {
-            "holderId": 7060,
-            "name": "Martinho Manuel Casaca Azinheira"
-          },
-          {
-            "holderId": 8224,
-            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
-          },
-          {
-            "holderId": 9141,
-            "name": "Paulo Manuel Maia da Silva"
-          }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 195
-      },
-      {
-        "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          },
-          {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 188.81
+        ]
       },
       {
         "nif": "501984046",
-        "name": "IMPRESA PUBLISHING, S.A",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5115,
             "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
@@ -311,15 +311,11 @@
             "holderId": 5334,
             "name": "Isabel de Lima Mayer Alves Moreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 136.63
+        ]
       },
       {
         "nif": "502535369",
-        "name": "Global Noticias - Media Group, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5169,
             "name": "Mariana Rodrigues Mortágua"
@@ -336,26 +332,71 @@
             "holderId": 8809,
             "name": "António José Martins Seguro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 80
+        ]
       },
       {
-        "nif": "500221103",
-        "name": "Porto Editora, Lda",
-        "tier": "C",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505120151",
+        "holders": [
+          {
+            "holderId": 4780,
+            "name": "Emídio Ferreira dos Santos Sousa"
           },
           {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
+            "holderId": 9124,
+            "name": "Paulo Jorge Leitão Marcelo"
+          },
+          {
+            "holderId": 9126,
+            "name": "Ana Beatriz Soares Pereira da Silva"
+          },
+          {
+            "holderId": 11009,
+            "name": "José António dos Santos Ribeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18.42
+        ]
+      },
+      {
+        "nif": "506240266",
+        "holders": [
+          {
+            "holderId": 4916,
+            "name": "Maria João Ferreira da Silva Santos"
+          }
+        ]
+      },
+      {
+        "nif": "600012662",
+        "holders": [
+          {
+            "holderId": 3485,
+            "name": "Carlos Manuel da Costa Ventura Soares"
+          },
+          {
+            "holderId": 7669,
+            "name": "Henrique Eduardo Passaláqua de Gouveia e Melo"
+          },
+          {
+            "holderId": 7676,
+            "name": "Jorge Manuel Nobre de Sousa"
+          },
+          {
+            "holderId": 8278,
+            "name": "António Fernando dos Santos Rodrigues Mateus"
+          },
+          {
+            "holderId": 12449,
+            "name": "José Diogo Pessoa Arroteia"
+          }
+        ]
       }
     ]
   }

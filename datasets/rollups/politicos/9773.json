@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9773,
   "name": "Eduardo Jorge Glória Quinta Nova ",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9773/declaracoes",
@@ -53,34 +53,24 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 403821.86,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
         "firstYear": 2015,
         "lastYear": 2025,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 277626.02,
         "byYear": [
           [
             2015,
-            1,
-            126195.84
+            1
           ],
           [
             2022,
-            3,
-            178000
+            3
           ],
           [
             2023,
-            1,
-            90000
+            1
           ],
           [
             2025,
-            1,
-            9626.02
+            1
           ]
         ]
       }
@@ -110,48 +100,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 23.15,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 23.15,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2019,
-            1,
-            23.15
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "502794674",
-      "displayName": "União Geral de Consumidores",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13012,
-          "ongoing": false,
-          "declaredRole": "Direção",
-          "declaredStartDate": "2023-01-02T00:52:00Z",
-          "declaredEndDate": "2026-01-01T00:52:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 12620,
-          "ongoing": false,
-          "declaredRole": "Direção",
-          "declaredStartDate": "2023-01-02T00:52:00Z",
-          "declaredEndDate": "2026-01-01T00:52:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "503681490",
@@ -179,12 +136,36 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "502794674",
+      "displayName": "União Geral de Consumidores",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13012,
+          "ongoing": false,
+          "declaredRole": "Direção",
+          "declaredStartDate": "2023-01-02T00:52:00Z",
+          "declaredEndDate": "2026-01-01T00:52:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 12620,
+          "ongoing": false,
+          "declaredRole": "Direção",
+          "declaredStartDate": "2023-01-02T00:52:00Z",
+          "declaredEndDate": "2026-01-01T00:52:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 403845.01
+    "companiesWithContracts": 2
   }
 }

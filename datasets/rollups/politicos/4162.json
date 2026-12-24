@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4162,
   "name": "Tiago António da Fonseca Mendes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4162/declaracoes",
@@ -28,76 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506361470",
-      "displayName": "Unidade Local de Saúde de Almada-Seixal, E.P.E.",
-      "canonicalName": "Unidade Local de Saúde de Almada-Seixal, EPE",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11801,
-          "ongoing": false,
-          "declaredRole": "Vogal do Conselho de Administração",
-          "declaredStartDate": "2024-01-15T00:00:00Z",
-          "declaredEndDate": "2025-02-13T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 10,
-        "totalValueEUR": 1696524.28,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 188598.4,
-        "distinctBuyers": 6,
-        "firstYear": 2013,
-        "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 492.5,
-        "byYear": [
-          [
-            2013,
-            2,
-            30734
-          ],
-          [
-            2014,
-            1,
-            12700.29
-          ],
-          [
-            2017,
-            1,
-            143570.71
-          ],
-          [
-            2021,
-            1,
-            163350
-          ],
-          [
-            2022,
-            1,
-            35.3
-          ],
-          [
-            2023,
-            2,
-            1065.6
-          ],
-          [
-            2024,
-            1,
-            492.5
-          ],
-          [
-            2026,
-            1,
-            1344575.88
-          ]
-        ]
-      }
-    },
-    {
       "nif": "508188423",
       "displayName": "Administração Central do Sistema de Saúde, I.P.",
       "canonicalName": "Administração Central Sistema de Saúde, IP",
@@ -115,74 +45,112 @@
       "tier": "C",
       "exposure": {
         "contractCount": 49,
-        "totalValueEUR": 893352.01,
-        "ajusteDiretoCount": 47,
-        "ajusteDiretoValueEUR": 831870.81,
-        "distinctBuyers": 14,
         "firstYear": 2012,
         "lastYear": 2023,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            5,
-            93431.12
+            5
           ],
           [
             2013,
-            2,
-            4122
+            2
           ],
           [
             2014,
-            5,
-            103141.44
+            5
           ],
           [
             2015,
-            2,
-            66356.16
+            2
           ],
           [
             2016,
-            2,
-            66240.72
+            2
           ],
           [
             2017,
-            14,
-            157790.47
+            14
           ],
           [
             2018,
-            4,
-            57139.2
+            4
           ],
           [
             2019,
-            2,
-            47995.2
+            2
           ],
           [
             2020,
-            4,
-            80364.96
+            4
           ],
           [
             2021,
-            2,
-            25258.8
+            2
           ],
           [
             2022,
-            3,
-            72334.9
+            3
           ],
           [
             2023,
-            4,
-            119177.04
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "506361470",
+      "displayName": "Unidade Local de Saúde de Almada-Seixal, E.P.E.",
+      "canonicalName": "Unidade Local de Saúde de Almada-Seixal, EPE",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11801,
+          "ongoing": false,
+          "declaredRole": "Vogal do Conselho de Administração",
+          "declaredStartDate": "2024-01-15T00:00:00Z",
+          "declaredEndDate": "2025-02-13T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 10,
+        "firstYear": 2013,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2013,
+            2
+          ],
+          [
+            2014,
+            1
+          ],
+          [
+            2017,
+            1
+          ],
+          [
+            2021,
+            1
+          ],
+          [
+            2022,
+            1
+          ],
+          [
+            2023,
+            2
+          ],
+          [
+            2024,
+            1
+          ],
+          [
+            2026,
+            1
           ]
         ]
       }
@@ -206,10 +174,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 2589876.29
+    "companiesWithContracts": 2
   }
 }

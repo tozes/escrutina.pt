@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2250,
   "name": "Valentim Marcelino da Silva João",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2250/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "178055964",
-      "displayName": "VALENTIM MARCELINO DA SILVA JOÃO",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10200,
-          "ongoing": true,
-          "declaredRole": "MOTORISTA DE TÁXI",
-          "declaredStartDate": "2013-05-23T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "511270771",
       "displayName": "JUNTA DE FREGUESIA DO JARDIM DA SERRA",
       "canonicalName": "Freguesia de Jardim da Serra",
@@ -50,12 +34,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "178055964",
+      "displayName": "VALENTIM MARCELINO DA SILVA JOÃO",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10200,
+          "ongoing": true,
+          "declaredRole": "MOTORISTA DE TÁXI",
+          "declaredStartDate": "2013-05-23T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

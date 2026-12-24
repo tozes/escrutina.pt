@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8942,
   "name": "Ricardo Manuel Rodrigues Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8942/declaracoes",
@@ -35,68 +35,39 @@
       "tier": "B",
       "exposure": {
         "contractCount": 23,
-        "totalValueEUR": 4195210.61,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 459865.48,
-        "distinctBuyers": 9,
         "firstYear": 2012,
         "lastYear": 2021,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            5,
-            692285.26
+            5
           ],
           [
             2013,
-            9,
-            1463802.83
+            9
           ],
           [
             2014,
-            2,
-            78190.4
+            2
           ],
           [
             2015,
-            4,
-            1631687.24
+            4
           ],
           [
             2016,
-            1,
-            39348.72
+            1
           ],
           [
             2017,
-            1,
-            144617.33
+            1
           ],
           [
             2021,
-            1,
-            145278.83
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "506699323",
-      "displayName": "ZUME - SIC Imobiliária Fechada, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9076,
-          "ongoing": true,
-          "declaredRole": "Presidente da Mesa da Assembleia Geral",
-          "declaredStartDate": "2025-04-01T22:05:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "516738836",
@@ -113,12 +84,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "506699323",
+      "displayName": "ZUME - SIC Imobiliária Fechada, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9076,
+          "ongoing": true,
+          "declaredRole": "Presidente da Mesa da Assembleia Geral",
+          "declaredStartDate": "2025-04-01T22:05:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 4195210.61
+    "companiesWithContracts": 1
   }
 }

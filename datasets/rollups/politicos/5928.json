@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5928,
   "name": "Luís Paulo Pereira Fernandes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5928/declaracoes",
@@ -128,54 +128,40 @@
       "tier": "C",
       "exposure": {
         "contractCount": 11,
-        "totalValueEUR": 436993.8,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 335912.1,
-        "distinctBuyers": 4,
         "firstYear": 2012,
         "lastYear": 2023,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 19955.85,
         "byYear": [
           [
             2012,
-            1,
-            16202.52
+            1
           ],
           [
             2015,
-            1,
-            5921
+            1
           ],
           [
             2016,
-            3,
-            81947.01
+            3
           ],
           [
             2017,
-            1,
-            24120
+            1
           ],
           [
             2018,
-            1,
-            48780.74
+            1
           ],
           [
             2019,
-            1,
-            138984.98
+            1
           ],
           [
             2020,
-            1,
-            101081.7
+            1
           ],
           [
             2023,
-            2,
-            19955.85
+            2
           ]
         ]
       }
@@ -199,7 +185,6 @@
           "declarationId": 9621,
           "ongoing": true,
           "declaredSharePercent": 0.9002,
-          "declaredSocialValueEUR": 450120,
           "declarationYear": 2025
         },
         {
@@ -216,7 +201,6 @@
           "declarationId": 6594,
           "ongoing": true,
           "declaredSharePercent": 0.9002,
-          "declaredSocialValueEUR": 450120,
           "declarationYear": 2025
         },
         {
@@ -233,7 +217,6 @@
           "declarationId": 4300,
           "ongoing": true,
           "declaredSharePercent": 0.9002,
-          "declaredSocialValueEUR": 450120,
           "declarationYear": 2025
         },
         {
@@ -250,65 +233,29 @@
           "declarationId": 417,
           "ongoing": true,
           "declaredSharePercent": 0.7,
-          "declaredSocialValueEUR": 350000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 45746,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 45746,
-        "distinctBuyers": 3,
         "firstYear": 2018,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 45746,
         "byYear": [
           [
             2018,
-            1,
-            11800
+            1
           ],
           [
             2024,
-            1,
-            8946
+            1
           ],
           [
             2026,
-            1,
-            25000
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "513035010",
-      "displayName": "Itinerantambition - Eventos e Diversões, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4300,
-          "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2014-05-14T18:06:00Z",
-          "declaredEndDate": "2023-12-01T19:06:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 417,
-          "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2014-05-14T18:06:00Z",
-          "declaredEndDate": "2023-12-01T19:06:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -360,12 +307,36 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "513035010",
+      "displayName": "Itinerantambition - Eventos e Diversões, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4300,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2014-05-14T18:06:00Z",
+          "declaredEndDate": "2023-12-01T19:06:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 417,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2014-05-14T18:06:00Z",
+          "declaredEndDate": "2023-12-01T19:06:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 482739.8
+    "companiesWithContracts": 2
   }
 }

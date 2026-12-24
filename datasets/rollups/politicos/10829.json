@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10829,
   "name": "Carla Isabel Esteves Marques Loubet",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10829/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501807209",
-      "displayName": "Lusitano Futebol Clube Portomugense",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12209,
-          "ongoing": true,
-          "declaredRole": "Presidente Assembleia",
-          "declaredStartDate": "2023-12-01T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "507164474",
       "displayName": "Junta Freguesia Valada",
       "canonicalName": "Freguesia de Valada",
@@ -51,12 +35,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "501807209",
+      "displayName": "Lusitano Futebol Clube Portomugense",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12209,
+          "ongoing": true,
+          "declaredRole": "Presidente Assembleia",
+          "declaredStartDate": "2023-12-01T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

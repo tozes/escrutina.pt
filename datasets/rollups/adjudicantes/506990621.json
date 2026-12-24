@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506990621",
   "name": "Freguesia de Samora Correia",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 116250
       },
@@ -44,7 +38,23 @@
         "nif": "507846044",
         "name": "SU Eletricidade, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 5718.36
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "507846044",
+        "holders": [
           {
             "holderId": 841,
             "name": "Luís Manuel Prata Bernardo"
@@ -57,9 +67,7 @@
             "holderId": 5640,
             "name": "Jorge Manuel de Almeida Campino"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5718.36
+        ]
       }
     ]
   }

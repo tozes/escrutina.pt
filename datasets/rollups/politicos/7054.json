@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7054,
   "name": "Manuel Maria de Araújo Lopes Machado ",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7054/declaracoes",
@@ -35,48 +35,23 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 98307.6,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 14807.6,
-        "distinctBuyers": 4,
         "firstYear": 2020,
         "lastYear": 2025,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 98307.6,
         "byYear": [
           [
             2020,
-            1,
-            44000
+            1
           ],
           [
             2021,
-            2,
-            47307.6
+            2
           ],
           [
             2025,
-            1,
-            7000
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "181197014",
-      "displayName": "MANUEL MARIA DE ARAUJO LOPES MACHADO",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7907,
-          "ongoing": true,
-          "declaredRole": "ENGENHEIRO CIVIL",
-          "declaredStartDate": "1986-02-07T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "508018609",
@@ -112,31 +87,6 @@
           "declarationId": 7907,
           "ongoing": true,
           "declaredSharePercent": 0.38,
-          "declaredSocialValueEUR": 25517000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "518205860",
-      "displayName": "GOLOMAC LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7907,
-          "ongoing": true,
-          "declaredRole": "GERENTE",
-          "declaredStartDate": "2024-09-15T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 7907,
-          "ongoing": true,
-          "declaredSharePercent": 0.84,
-          "declaredSocialValueEUR": 160888200,
           "declarationYear": 2025
         }
       ],
@@ -158,12 +108,49 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "518205860",
+      "displayName": "GOLOMAC LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7907,
+          "ongoing": true,
+          "declaredRole": "GERENTE",
+          "declaredStartDate": "2024-09-15T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 7907,
+          "ongoing": true,
+          "declaredSharePercent": 0.84,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "181197014",
+      "displayName": "MANUEL MARIA DE ARAUJO LOPES MACHADO",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7907,
+          "ongoing": true,
+          "declaredRole": "ENGENHEIRO CIVIL",
+          "declaredStartDate": "1986-02-07T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 98307.6
+    "companiesWithContracts": 1
   }
 }

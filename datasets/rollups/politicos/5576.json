@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5576,
   "name": "Fernanda da Conceição de Abreu Lacerda",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5576/declaracoes",
@@ -37,60 +37,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "513606084",
-      "displayName": "Águas do Norte",
-      "canonicalName": "Águas do Norte, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13646,
-          "ongoing": false,
-          "declaredRole": "Vogal Executiva do Conselho de Administração",
-          "declaredStartDate": "2025-06-23T23:00:00Z",
-          "declaredEndDate": "2027-12-31T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13528,
-          "ongoing": false,
-          "declaredRole": "Vogal Executivo do Conselho de Administração",
-          "declaredStartDate": "2025-06-23T23:00:00Z",
-          "declaredEndDate": "2027-12-31T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 13,
-        "totalValueEUR": 102960.67,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 11600,
-        "distinctBuyers": 4,
-        "firstYear": 2019,
-        "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 86792.5,
-        "byYear": [
-          [
-            2019,
-            2,
-            11600
-          ],
-          [
-            2020,
-            10,
-            4568.17
-          ],
-          [
-            2026,
-            1,
-            86792.5
-          ]
-        ]
-      }
-    },
-    {
       "nif": "515486159",
       "displayName": "Águas do Alto Minho, SA",
       "canonicalName": "A. D. A. M. - Águas do Alto Minho, SA",
@@ -126,29 +72,65 @@
       "tier": "B",
       "exposure": {
         "contractCount": 19,
-        "totalValueEUR": 53945.39,
-        "ajusteDiretoCount": 17,
-        "ajusteDiretoValueEUR": 11201.99,
-        "distinctBuyers": 3,
         "firstYear": 2021,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 42743.4,
         "byYear": [
           [
             2021,
-            17,
-            11201.99
+            17
           ],
           [
             2024,
-            1,
-            9743.4
+            1
           ],
           [
             2025,
-            1,
-            33000
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "513606084",
+      "displayName": "Águas do Norte",
+      "canonicalName": "Águas do Norte, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13646,
+          "ongoing": false,
+          "declaredRole": "Vogal Executiva do Conselho de Administração",
+          "declaredStartDate": "2025-06-23T23:00:00Z",
+          "declaredEndDate": "2027-12-31T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13528,
+          "ongoing": false,
+          "declaredRole": "Vogal Executivo do Conselho de Administração",
+          "declaredStartDate": "2025-06-23T23:00:00Z",
+          "declaredEndDate": "2027-12-31T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 13,
+        "firstYear": 2019,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2019,
+            2
+          ],
+          [
+            2020,
+            10
+          ],
+          [
+            2026,
+            1
           ]
         ]
       }
@@ -189,10 +171,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 156906.06
+    "companiesWithContracts": 2
   }
 }

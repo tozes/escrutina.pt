@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510839665",
   "name": "União das Freguesias de Santo António dos Cavaleiros e Frielas",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "501489126",
         "name": "Domingos da Silva teixeira, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5371,
-            "name": "João Diogo da Silva Semedo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 37027.7
       },
@@ -54,12 +48,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 20877.84
       },
@@ -67,12 +55,6 @@
         "nif": "500512884",
         "name": "Egeo Tecnologia e Ambiente, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11014,
-            "name": "Vasco Miguel Cordeiro Lopes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19320
       },
@@ -80,12 +62,6 @@
         "nif": "501136827",
         "name": "Movex S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 8924,
-            "name": "António Manuel Pereira Caldas de Castro Henriques"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 13855
       },
@@ -93,7 +69,21 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 13534.8
+      },
+      {
+        "nif": "506695018",
+        "name": "Gestão de Equipamentos do Município de Chaves, EM, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5876
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -114,15 +104,47 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13534.8
+        ]
+      },
+      {
+        "nif": "500512884",
+        "holders": [
+          {
+            "holderId": 11014,
+            "name": "Vasco Miguel Cordeiro Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "501136827",
+        "holders": [
+          {
+            "holderId": 8924,
+            "name": "António Manuel Pereira Caldas de Castro Henriques"
+          }
+        ]
+      },
+      {
+        "nif": "501489126",
+        "holders": [
+          {
+            "holderId": 5371,
+            "name": "João Diogo da Silva Semedo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "506695018",
-        "name": "Gestão de Equipamentos do Município de Chaves, EM, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1807,
             "name": "Nuno Vaz Ribeiro"
@@ -135,9 +157,7 @@
             "holderId": 9053,
             "name": "Tiago José da Mata Morais Caldas"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5876
+        ]
       }
     ]
   }

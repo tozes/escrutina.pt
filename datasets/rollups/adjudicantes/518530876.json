@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "518530876",
   "name": "Instituto de Mobilidade e Transportes, IP-RAM",
   "lifetime": {
@@ -26,20 +26,6 @@
         "nif": "500792887",
         "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          },
-          {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 590027.21
       },
@@ -47,12 +33,6 @@
         "nif": "508203970",
         "name": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4918,
-            "name": "Américo dos Santos Afonso"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 180125
       },
@@ -60,12 +40,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 171097.56
       },
@@ -73,7 +47,35 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 68637.8
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 58362
+      },
+      {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 52650
+      },
+      {
+        "nif": "508184258",
+        "name": "iRN - Instituto dos Registos e Notariado",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 32000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -98,32 +100,28 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 68637.8
+        ]
       },
       {
-        "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500792887",
+        "holders": [
           {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
           },
           {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          },
+          {
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 58362
+        ]
       },
       {
         "nif": "504193279",
-        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5120,
             "name": "Alexandre Damasceno da Silva Poço"
@@ -132,15 +130,33 @@
             "holderId": 11630,
             "name": "Joana Cristina Veiga Carvalho Barbosa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 52650
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "508184258",
-        "name": "iRN - Instituto dos Registos e Notariado",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5550,
             "name": "Adolfo Viana Soares dos Reis"
@@ -153,9 +169,16 @@
             "holderId": 12181,
             "name": "Carlos Alberto Tavares Salomão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 32000
+        ]
+      },
+      {
+        "nif": "508203970",
+        "holders": [
+          {
+            "holderId": 4918,
+            "name": "Américo dos Santos Afonso"
+          }
+        ]
       }
     ]
   }

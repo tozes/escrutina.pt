@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2046,
   "name": "Jorge Manuel Rodrigues Vultos Sequeira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2046/declaracoes",
@@ -28,6 +28,50 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "506538575",
+      "displayName": "Camara Municipal de São João da Madeira",
+      "canonicalName": "Município de São João da Madeira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14730,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-10-12T23:00:00Z",
+          "declaredEndDate": "2025-11-02T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 7,
+        "firstYear": 2016,
+        "lastYear": 2022,
+        "byYear": [
+          [
+            2016,
+            1
+          ],
+          [
+            2019,
+            1
+          ],
+          [
+            2020,
+            2
+          ],
+          [
+            2021,
+            1
+          ],
+          [
+            2022,
+            2
+          ]
+        ]
+      }
+    },
+    {
       "nif": "508326567",
       "displayName": "Águas de S. João - EM, SA",
       "canonicalName": "Águas de São João, EM, SA",
@@ -54,83 +98,19 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 75471.7,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2026,
-            1,
-            75471.7
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "506538575",
-      "displayName": "Camara Municipal de São João da Madeira",
-      "canonicalName": "Município de São João da Madeira",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14730,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2021-10-12T23:00:00Z",
-          "declaredEndDate": "2025-11-02T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 7,
-        "totalValueEUR": 49456.88,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 44906.88,
-        "distinctBuyers": 2,
-        "firstYear": 2016,
-        "lastYear": 2022,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 17376.88,
-        "byYear": [
-          [
-            2016,
-            1,
-            7160
-          ],
-          [
-            2019,
-            1,
-            6670
-          ],
-          [
-            2020,
-            2,
-            18250
-          ],
-          [
-            2021,
-            1,
-            4550
-          ],
-          [
-            2022,
-            2,
-            12826.88
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 124928.58
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4958,
   "name": "Tiago Daniel de Barros Fernandes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4958/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506227332",
-      "displayName": "MAY - MEDIAÇÃO IMOBILIÁRIA, LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7444,
-          "ongoing": true,
-          "declaredRole": "GERENTE",
-          "declaredStartDate": "2022-02-18T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "507699157",
       "displayName": "BARCOVEZ - MEDIAÇÃO IMOBILIÁRIA, LDA",
       "links": [
@@ -51,11 +35,26 @@
           "declarationId": 7444,
           "ongoing": true,
           "declaredSharePercent": 0.75,
-          "declaredSocialValueEUR": 1125000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "902000900",
+      "displayName": "COMUNIDADE LOCAL DOS BALDIOS DE CARRALCOVA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7444,
+          "ongoing": true,
+          "declaredRole": "VICE-PRESIDENTE",
+          "declaredStartDate": "2014-02-15T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
       "exposure": null
     },
     {
@@ -93,7 +92,6 @@
           "declarationId": 7444,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 300000,
           "declarationYear": 2025
         }
       ],
@@ -101,15 +99,15 @@
       "exposure": null
     },
     {
-      "nif": "902000900",
-      "displayName": "COMUNIDADE LOCAL DOS BALDIOS DE CARRALCOVA",
+      "nif": "506227332",
+      "displayName": "MAY - MEDIAÇÃO IMOBILIÁRIA, LDA",
       "links": [
         {
           "kind": "activity",
           "declarationId": 7444,
           "ongoing": true,
-          "declaredRole": "VICE-PRESIDENTE",
-          "declaredStartDate": "2014-02-15T00:00:00Z",
+          "declaredRole": "GERENTE",
+          "declaredStartDate": "2022-02-18T00:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -117,10 +115,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

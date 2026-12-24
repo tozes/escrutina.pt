@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511028091",
   "name": "Casa do Povo de Santo António (Funchal)",
   "lifetime": {
@@ -21,12 +21,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 48012.3
       },
@@ -34,14 +28,28 @@
         "nif": "511060408",
         "name": "ARDITI - Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação - Associação",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 16750
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "511060408",
+        "holders": [
           {
             "holderId": 8113,
             "name": "José Sílvio Moreira Fernandes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16750
+        ]
       }
     ]
   }

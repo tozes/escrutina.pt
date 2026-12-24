@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1391,
   "name": "Alexandre José Lourenço Carvalho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1391/declaracoes",
@@ -28,120 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501738916",
-      "displayName": "Nippon gases Portugal - Unipessoal Lda.",
-      "canonicalName": "NIPPON GASES PORTUGAL - UNIPESSOAL, LDA",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 14518,
-          "ongoing": false,
-          "declaredRole": "Inscrição e despesas de viagem no ESRS Congress 20",
-          "declaredStartDate": "2022-09-27T16:05:00Z",
-          "declaredEndDate": "2022-09-27T16:06:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "support",
-          "declarationId": 205,
-          "ongoing": false,
-          "declaredRole": "Inscrição e despesas de viagem no ESRS Congress 20",
-          "declaredStartDate": "2022-09-27T16:05:00Z",
-          "declaredEndDate": "2022-09-27T16:06:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 883,
-        "totalValueEUR": 37949818.23,
-        "ajusteDiretoCount": 626,
-        "ajusteDiretoValueEUR": 15264832.38,
-        "distinctBuyers": 85,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2012,
-            25,
-            121634.38
-          ],
-          [
-            2013,
-            51,
-            347454.18
-          ],
-          [
-            2014,
-            85,
-            3729133.54
-          ],
-          [
-            2015,
-            107,
-            919356.03
-          ],
-          [
-            2016,
-            70,
-            687346.17
-          ],
-          [
-            2017,
-            44,
-            910673.4
-          ],
-          [
-            2018,
-            31,
-            1754699.72
-          ],
-          [
-            2019,
-            34,
-            2576720.6
-          ],
-          [
-            2020,
-            66,
-            1697717.29
-          ],
-          [
-            2021,
-            102,
-            3247711.16
-          ],
-          [
-            2022,
-            41,
-            2895890.96
-          ],
-          [
-            2023,
-            51,
-            4756786.64
-          ],
-          [
-            2024,
-            53,
-            4151044.6
-          ],
-          [
-            2025,
-            61,
-            5572713.37
-          ],
-          [
-            2026,
-            62,
-            4580936.19
-          ]
-        ]
-      }
-    },
-    {
       "nif": "500583650",
       "displayName": "Angelini Pharma Portugal, Unipessoal Lda",
       "canonicalName": "ANGELINI PHARMA PORTUGAL, UNIPESSOAL, LDA.",
@@ -168,89 +54,161 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1496,
-        "totalValueEUR": 27586756.69,
-        "ajusteDiretoCount": 520,
-        "ajusteDiretoValueEUR": 8218543.78,
-        "distinctBuyers": 63,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 130500,
         "byYear": [
           [
             2012,
-            21,
-            1303214.48
+            21
           ],
           [
             2013,
-            40,
-            1292684.45
+            40
           ],
           [
             2014,
-            78,
-            2328935.93
+            78
           ],
           [
             2015,
-            69,
-            3617068.18
+            69
           ],
           [
             2016,
-            57,
-            639401.29
+            57
           ],
           [
             2017,
-            90,
-            1284409.76
+            90
           ],
           [
             2018,
-            103,
-            1885419.11
+            103
           ],
           [
             2019,
-            118,
-            3054562.04
+            118
           ],
           [
             2020,
-            124,
-            1776753.04
+            124
           ],
           [
             2021,
-            185,
-            1812852.81
+            185
           ],
           [
             2022,
-            153,
-            3250991.67
+            153
           ],
           [
             2023,
-            136,
-            1244075.4
+            136
           ],
           [
             2024,
-            161,
-            1895751.15
+            161
           ],
           [
             2025,
-            107,
-            1249744.03
+            107
           ],
           [
             2026,
-            54,
-            950893.35
+            54
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501738916",
+      "displayName": "Nippon gases Portugal - Unipessoal Lda.",
+      "canonicalName": "NIPPON GASES PORTUGAL - UNIPESSOAL, LDA",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 14518,
+          "ongoing": false,
+          "declaredRole": "Inscrição e despesas de viagem no ESRS Congress 20",
+          "declaredStartDate": "2022-09-27T16:05:00Z",
+          "declaredEndDate": "2022-09-27T16:06:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 205,
+          "ongoing": false,
+          "declaredRole": "Inscrição e despesas de viagem no ESRS Congress 20",
+          "declaredStartDate": "2022-09-27T16:05:00Z",
+          "declaredEndDate": "2022-09-27T16:06:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 883,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2012,
+            25
+          ],
+          [
+            2013,
+            51
+          ],
+          [
+            2014,
+            85
+          ],
+          [
+            2015,
+            107
+          ],
+          [
+            2016,
+            70
+          ],
+          [
+            2017,
+            44
+          ],
+          [
+            2018,
+            31
+          ],
+          [
+            2019,
+            34
+          ],
+          [
+            2020,
+            66
+          ],
+          [
+            2021,
+            102
+          ],
+          [
+            2022,
+            41
+          ],
+          [
+            2023,
+            51
+          ],
+          [
+            2024,
+            53
+          ],
+          [
+            2025,
+            61
+          ],
+          [
+            2026,
+            62
           ]
         ]
       }
@@ -273,64 +231,48 @@
       "tier": "B",
       "exposure": {
         "contractCount": 59,
-        "totalValueEUR": 2474837.68,
-        "ajusteDiretoCount": 29,
-        "ajusteDiretoValueEUR": 199936.54,
-        "distinctBuyers": 14,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 22,
-        "duringLinkValueEUR": 1752899.7,
         "byYear": [
           [
             2012,
-            2,
-            7020.81
+            2
           ],
           [
             2013,
-            1,
-            719.8
+            1
           ],
           [
             2015,
-            1,
-            112.07
+            1
           ],
           [
             2018,
-            2,
-            29631.24
+            2
           ],
           [
             2021,
-            10,
-            105960.51
+            10
           ],
           [
             2022,
-            2,
-            10193.35
+            2
           ],
           [
             2023,
-            5,
-            26934.9
+            5
           ],
           [
             2024,
-            3,
-            20390.52
+            3
           ],
           [
             2025,
-            20,
-            1652449.7
+            20
           ],
           [
             2026,
-            13,
-            621424.78
+            13
           ]
         ]
       }
@@ -362,64 +304,48 @@
       "tier": "C",
       "exposure": {
         "contractCount": 57,
-        "totalValueEUR": 1259297.56,
-        "ajusteDiretoCount": 21,
-        "ajusteDiretoValueEUR": 289739.89,
-        "distinctBuyers": 28,
         "firstYear": 2017,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2017,
-            1,
-            11311.2
+            1
           ],
           [
             2018,
-            2,
-            38600
+            2
           ],
           [
             2019,
-            1,
-            73000
+            1
           ],
           [
             2020,
-            7,
-            133604
+            7
           ],
           [
             2021,
-            12,
-            128962.57
+            12
           ],
           [
             2022,
-            9,
-            45017.5
+            9
           ],
           [
             2023,
-            2,
-            21530
+            2
           ],
           [
             2024,
-            6,
-            144178
+            6
           ],
           [
             2025,
-            9,
-            549680.5
+            9
           ],
           [
             2026,
-            8,
-            113413.79
+            8
           ]
         ]
       }
@@ -434,7 +360,6 @@
           "declarationId": 14518,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 25000,
           "declarationYear": 2026
         },
         {
@@ -442,35 +367,25 @@
           "declarationId": 205,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 25000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 8000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 8000,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2019,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 8000,
         "byYear": [
           [
             2019,
-            1,
-            8000
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 5,
-    "totalExposureEUR": 69278710.16
+    "companiesWithContracts": 5
   }
 }

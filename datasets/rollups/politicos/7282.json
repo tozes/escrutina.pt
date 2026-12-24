@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7282,
   "name": "Luiz Rodolfo Simões Alves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7282/declaracoes",
@@ -52,71 +52,35 @@
       "tier": "C",
       "exposure": {
         "contractCount": 10,
-        "totalValueEUR": 216875.39,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 63924.39,
-        "distinctBuyers": 4,
         "firstYear": 2017,
         "lastYear": 2025,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 158704.66,
         "byYear": [
           [
             2017,
-            2,
-            24495.12
+            2
           ],
           [
             2018,
-            1,
-            10975.61
+            1
           ],
           [
             2019,
-            2,
-            22700
+            2
           ],
           [
             2021,
-            1,
-            5863.66
+            1
           ],
           [
             2022,
-            1,
-            6500
+            1
           ],
           [
             2025,
-            3,
-            146341
+            3
           ]
         ]
       }
-    },
-    {
-      "nif": "240007018",
-      "displayName": "Trabalhador Independente",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13565,
-          "ongoing": true,
-          "declaredRole": "Trabalhador Independente",
-          "declaredStartDate": "2022-06-30T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 3062,
-          "ongoing": true,
-          "declaredRole": "Trabalhador Independente",
-          "declaredStartDate": "2022-06-30T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "517223880",
@@ -141,12 +105,34 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "240007018",
+      "displayName": "Trabalhador Independente",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13565,
+          "ongoing": true,
+          "declaredRole": "Trabalhador Independente",
+          "declaredStartDate": "2022-06-30T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 3062,
+          "ongoing": true,
+          "declaredRole": "Trabalhador Independente",
+          "declaredStartDate": "2022-06-30T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 216875.39
+    "companiesWithContracts": 1
   }
 }

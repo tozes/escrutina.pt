@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6059,
   "name": "Carlos Silva Santiago",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6059/declaracoes",
@@ -67,103 +67,39 @@
       "tier": "C",
       "exposure": {
         "contractCount": 9,
-        "totalValueEUR": 316497.99,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 67797.74,
-        "distinctBuyers": 9,
         "firstYear": 2012,
         "lastYear": 2024,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 210300,
         "byYear": [
           [
             2012,
-            1,
-            3600
+            1
           ],
           [
             2013,
-            1,
-            13800
+            1
           ],
           [
             2017,
-            1,
-            9007.5
+            1
           ],
           [
             2019,
-            1,
-            24390.24
+            1
           ],
           [
             2021,
-            1,
-            55400.25
+            1
           ],
           [
             2023,
-            3,
-            205300
+            3
           ],
           [
             2024,
-            1,
-            5000
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "502022370",
-      "displayName": "fundação Aquilino Ribeiro",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6612,
-          "ongoing": false,
-          "declaredRole": "vogal de administração",
-          "declaredStartDate": "2021-10-09T13:24:00Z",
-          "declaredEndDate": "2024-04-01T13:25:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 388,
-          "ongoing": false,
-          "declaredRole": "vogal de administração",
-          "declaredStartDate": "2021-10-09T13:24:00Z",
-          "declaredEndDate": "2024-04-01T13:25:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "502487755",
-      "displayName": "centro social e paroquial do carregal",
-      "canonicalName": "Centro Social Paroquial de Carregal",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6612,
-          "ongoing": true,
-          "declaredRole": "vice presidente",
-          "declaredStartDate": "2003-03-10T14:19:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 388,
-          "ongoing": true,
-          "declaredRole": "vice presidente",
-          "declaredStartDate": "2003-03-10T14:19:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "503427870",
@@ -220,6 +156,31 @@
       "exposure": null
     },
     {
+      "nif": "502487755",
+      "displayName": "centro social e paroquial do carregal",
+      "canonicalName": "Centro Social Paroquial de Carregal",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6612,
+          "ongoing": true,
+          "declaredRole": "vice presidente",
+          "declaredStartDate": "2003-03-10T14:19:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 388,
+          "ongoing": true,
+          "declaredRole": "vice presidente",
+          "declaredStartDate": "2003-03-10T14:19:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "508779200",
       "displayName": "CIMDOURO",
       "canonicalName": "Comunidade Intermunicipal do Douro",
@@ -245,12 +206,36 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "502022370",
+      "displayName": "fundação Aquilino Ribeiro",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6612,
+          "ongoing": false,
+          "declaredRole": "vogal de administração",
+          "declaredStartDate": "2021-10-09T13:24:00Z",
+          "declaredEndDate": "2024-04-01T13:25:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 388,
+          "ongoing": false,
+          "declaredRole": "vogal de administração",
+          "declaredStartDate": "2021-10-09T13:24:00Z",
+          "declaredEndDate": "2024-04-01T13:25:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 316497.99
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508960231",
   "name": "Instituto de Emprego da Madeira, IP-RAM",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 220293.79
       },
@@ -74,12 +68,6 @@
         "nif": "501469460",
         "name": "MDS - Corretor de Seguros, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 164494.72
       },
@@ -87,12 +75,6 @@
         "nif": "504963783",
         "name": "TDGI - Tecnologia de Gestão de Imóveis, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6591,
-            "name": "Luís de Melo Mascarenhas Nunes Cardoso"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 121943.74
       },
@@ -100,12 +82,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 93148.33
       },
@@ -113,12 +89,6 @@
         "nif": "511027605",
         "name": "DTIM",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 28306.52
       },
@@ -126,12 +96,6 @@
         "nif": "503009482",
         "name": "Abreu & Associados – Sociedade de Advogados, SP, RL",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5645,
-            "name": "Manuel Castro de Almeida"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19750
       },
@@ -139,12 +103,6 @@
         "nif": "511254725",
         "name": "Gest Líder II - Contabilidade, Informática e Gestão, Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5432,
-            "name": "Maria Cristina Andrade Pedra Costa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 9990
       },
@@ -152,12 +110,6 @@
         "nif": "507963202",
         "name": "KEY – Centro de Formação, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10355,
-            "name": "Maria Gabriela Escobar Rodrigues Marques"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 4880
       },
@@ -165,12 +117,6 @@
         "nif": "511000235",
         "name": "Diário de Noticias",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5862,
-            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 4470.66
       },
@@ -178,7 +124,86 @@
         "nif": "511109741",
         "name": "EMACOM - Telecomunicações da Madeira, Unipessoal, Lda.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 2520
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
+      },
+      {
+        "nif": "503009482",
+        "holders": [
+          {
+            "holderId": 5645,
+            "name": "Manuel Castro de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504963783",
+        "holders": [
+          {
+            "holderId": 6591,
+            "name": "Luís de Melo Mascarenhas Nunes Cardoso"
+          }
+        ]
+      },
+      {
+        "nif": "507963202",
+        "holders": [
+          {
+            "holderId": 10355,
+            "name": "Maria Gabriela Escobar Rodrigues Marques"
+          }
+        ]
+      },
+      {
+        "nif": "511000235",
+        "holders": [
+          {
+            "holderId": 5862,
+            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "511027605",
+        "holders": [
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
+      },
+      {
+        "nif": "511109741",
+        "holders": [
           {
             "holderId": 607,
             "name": "Ana Cristina Dantas Andrade"
@@ -195,9 +220,16 @@
             "holderId": 6866,
             "name": "José Manuel de Sousa Cotrim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2520
+        ]
+      },
+      {
+        "nif": "511254725",
+        "holders": [
+          {
+            "holderId": 5432,
+            "name": "Maria Cristina Andrade Pedra Costa"
+          }
+        ]
       }
     ]
   }

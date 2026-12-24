@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9800,
   "name": "José Miguel Ramos Ferreira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9800/declaracoes",
@@ -34,6 +34,38 @@
   },
   "companies": [
     {
+      "nif": "510212913",
+      "displayName": "HSL",
+      "canonicalName": "HSL - Hotel Serra da Lousã, Unipessoal Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11285,
+          "ongoing": false,
+          "declaredRole": "Advogado",
+          "declaredStartDate": "2022-03-31T23:00:00Z",
+          "declaredEndDate": "2024-04-09T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2019,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2019,
+            1
+          ],
+          [
+            2026,
+            2
+          ]
+        ]
+      }
+    },
+    {
       "nif": "515441295",
       "displayName": "Rascunho Diligente",
       "canonicalName": "Rascunho Diligente, Lda",
@@ -60,64 +92,16 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 44397,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
         "firstYear": 2021,
         "lastYear": 2022,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 44397,
         "byYear": [
           [
             2021,
-            1,
-            33400
+            1
           ],
           [
             2022,
-            1,
-            10997
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "510212913",
-      "displayName": "HSL",
-      "canonicalName": "HSL - Hotel Serra da Lousã, Unipessoal Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11285,
-          "ongoing": false,
-          "declaredRole": "Advogado",
-          "declaredStartDate": "2022-03-31T23:00:00Z",
-          "declaredEndDate": "2024-04-09T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 19630.82,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 19506.67,
-        "distinctBuyers": 3,
-        "firstYear": 2019,
-        "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2019,
-            1,
-            1800
-          ],
-          [
-            2026,
-            2,
-            17830.82
+            1
           ]
         ]
       }
@@ -140,28 +124,19 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 5019.67,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 5019.67,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 5019.67,
         "byYear": [
           [
             2025,
-            1,
-            5019.67
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 69047.49
+    "companiesWithContracts": 3
   }
 }

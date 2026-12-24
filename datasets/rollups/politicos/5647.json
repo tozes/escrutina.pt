@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5647,
   "name": "João Nuno Lacerda Teixeira de Melo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5647/declaracoes",
@@ -223,27 +223,212 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 94183.14,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 13821.14,
-        "distinctBuyers": 4,
         "firstYear": 2012,
         "lastYear": 2024,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 94183.14,
         "byYear": [
           [
             2012,
-            1,
-            13821.14
+            1
           ],
           [
             2024,
-            3,
-            80362
+            3
           ]
         ]
       }
+    },
+    {
+      "nif": "508041511",
+      "displayName": "Ana Carriço Cardiologia Pediátrica, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14197,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14197,
+          "ongoing": true,
+          "declaredSharePercent": 0.75,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14196,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14196,
+          "ongoing": true,
+          "declaredSharePercent": 0.75,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 7857,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 7857,
+          "ongoing": true,
+          "declaredSharePercent": 0.75,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 7147,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 7147,
+          "ongoing": true,
+          "declaredSharePercent": 0.75,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6965,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6965,
+          "ongoing": true,
+          "declaredSharePercent": 0.75,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6734,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6734,
+          "ongoing": true,
+          "declaredSharePercent": 0.75,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6635,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6631,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6631,
+          "ongoing": true,
+          "declaredSharePercent": 0.75,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6635,
+          "ongoing": false,
+          "declaredRole": "Deputado à Assembleia da República",
+          "declaredStartDate": "2024-03-26T17:38:00Z",
+          "declaredEndDate": "2024-04-01T16:39:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "600014380",
+      "displayName": "Governo",
+      "canonicalName": "Ministério da Defesa Nacional - Gabinete do Ministro",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14197,
+          "ongoing": false,
+          "declaredRole": "Ministro da Defesa Nacional",
+          "declaredStartDate": "2024-04-01T23:00:00Z",
+          "declaredEndDate": "2025-06-05T18:34:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14196,
+          "ongoing": false,
+          "declaredRole": "Ministro da Defesa Nacional",
+          "declaredStartDate": "2024-04-01T23:00:00Z",
+          "declaredEndDate": "2025-06-05T18:34:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14196,
+          "ongoing": true,
+          "declaredRole": "Ministro da Defesa Nacional",
+          "declaredStartDate": "2025-06-04T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7857,
+          "ongoing": false,
+          "declaredRole": "Ministro da Defesa Nacional",
+          "declaredStartDate": "2024-04-01T23:00:00Z",
+          "declaredEndDate": "2025-06-05T18:34:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7147,
+          "ongoing": false,
+          "declaredRole": "Ministro da Defesa Nacional",
+          "declaredStartDate": "2024-04-01T23:00:00Z",
+          "declaredEndDate": "2025-06-05T18:34:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6965,
+          "ongoing": false,
+          "declaredRole": "Ministro da Defesa Nacional",
+          "declaredStartDate": "2024-04-01T23:00:00Z",
+          "declaredEndDate": "2025-06-05T18:34:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "208388214",
@@ -549,220 +734,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "508041511",
-      "displayName": "Ana Carriço Cardiologia Pediátrica, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14197,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 130000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 14197,
-          "ongoing": true,
-          "declaredSharePercent": 0.75,
-          "declaredSocialValueEUR": 370000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 14196,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 130000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 14196,
-          "ongoing": true,
-          "declaredSharePercent": 0.75,
-          "declaredSocialValueEUR": 370000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 7857,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 130000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 7857,
-          "ongoing": true,
-          "declaredSharePercent": 0.75,
-          "declaredSocialValueEUR": 370000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 7147,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 130000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 7147,
-          "ongoing": true,
-          "declaredSharePercent": 0.75,
-          "declaredSocialValueEUR": 370000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6965,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 130000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6965,
-          "ongoing": true,
-          "declaredSharePercent": 0.75,
-          "declaredSocialValueEUR": 370000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6734,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 130000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6734,
-          "ongoing": true,
-          "declaredSharePercent": 0.75,
-          "declaredSocialValueEUR": 370000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6635,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 125000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6631,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 130000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6631,
-          "ongoing": true,
-          "declaredSharePercent": 0.75,
-          "declaredSocialValueEUR": 370000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "600014380",
-      "displayName": "Governo",
-      "canonicalName": "Ministério da Defesa Nacional - Gabinete do Ministro",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14197,
-          "ongoing": false,
-          "declaredRole": "Ministro da Defesa Nacional",
-          "declaredStartDate": "2024-04-01T23:00:00Z",
-          "declaredEndDate": "2025-06-05T18:34:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14196,
-          "ongoing": false,
-          "declaredRole": "Ministro da Defesa Nacional",
-          "declaredStartDate": "2024-04-01T23:00:00Z",
-          "declaredEndDate": "2025-06-05T18:34:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14196,
-          "ongoing": true,
-          "declaredRole": "Ministro da Defesa Nacional",
-          "declaredStartDate": "2025-06-04T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7857,
-          "ongoing": false,
-          "declaredRole": "Ministro da Defesa Nacional",
-          "declaredStartDate": "2024-04-01T23:00:00Z",
-          "declaredEndDate": "2025-06-05T18:34:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7147,
-          "ongoing": false,
-          "declaredRole": "Ministro da Defesa Nacional",
-          "declaredStartDate": "2024-04-01T23:00:00Z",
-          "declaredEndDate": "2025-06-05T18:34:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6965,
-          "ongoing": false,
-          "declaredRole": "Ministro da Defesa Nacional",
-          "declaredStartDate": "2024-04-01T23:00:00Z",
-          "declaredEndDate": "2025-06-05T18:34:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6635,
-          "ongoing": false,
-          "declaredRole": "Deputado à Assembleia da República",
-          "declaredStartDate": "2024-03-26T17:38:00Z",
-          "declaredEndDate": "2024-04-01T16:39:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 94183.14
+    "companiesWithContracts": 1
   }
 }

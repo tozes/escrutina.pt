@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 282,
   "name": "Dany Francisco de Freitas de Barros",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-282/declaracoes",
@@ -18,23 +18,6 @@
   "mostRecentDeclarationId": 8407,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "511103204",
-      "displayName": "Clube Desportivo Garachico",
-      "canonicalName": "Clube Desportivo do Garachico",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8407,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2017-04-23T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "513328769",
       "displayName": "Associação Náutica de Câmara de Lobos",
@@ -67,12 +50,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "511103204",
+      "displayName": "Clube Desportivo Garachico",
+      "canonicalName": "Clube Desportivo do Garachico",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8407,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2017-04-23T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

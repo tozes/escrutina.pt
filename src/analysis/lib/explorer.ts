@@ -164,15 +164,15 @@ export function shareRows(
       { key: "parte", label: measure === "valor" ? "Parte do valor" : "Parte dos contratos", type: "share" },
     ],
     rows,
-    legend: shareLegend(rows, measure),
+    legend: shareLegend(rows, measure, unlisted),
   };
 }
 
 /** Only what these rows draw. */
-function shareLegend(rows: readonly ShareRow[], measure: Measure): { mark: Mark; label: string }[] {
+function shareLegend(rows: readonly ShareRow[], measure: Measure, others: number): { mark: Mark; label: string }[] {
   const legend: { mark: Mark; label: string }[] = [];
   if (rows.some((r) => !r.rest && r.value > 0)) legend.push({ mark: "serie", label: measure === "valor" ? "parte do valor" : "parte dos contratos" });
-  if (rows.some((r) => r.rest)) legend.push({ mark: "segundo", label: "restantes, em conjunto" });
+  if (rows.some((r) => r.rest)) legend.push({ mark: "segundo", label: others === 1 ? "o restante" : "restantes, em conjunto" });
   if (rows.some((r) => r.value <= 0)) legend.push({ mark: "vazia", label: "sem barra: zero ou menos" });
   return legend;
 }
@@ -186,6 +186,13 @@ export type Mark = (typeof MARKS)[number];
 interface ViewText {
   /** Absent when the chart answers a single question. */
   measure?: Measure;
+  /**
+   * Name of this part of the rows in the address, when the reader can ask for
+   * more. The rows of each view are the first ones of the last view.
+   */
+  portion?: string;
+  /** Replaces the chart's own extent while this view is on screen. */
+  extent?: string;
   /** Whose figures these are, and their unit. */
   sentence: string;
   /** What the rows include and leave out, said before the download. */
@@ -218,7 +225,7 @@ const blank = (text: unknown) => typeof text !== "string" || !text.trim();
 const repeated = (values: readonly unknown[]) => new Set(values).size !== values.length;
 
 function viewProblem(view: ChartView): string | null {
-  if ([view.sentence, view.filter, view.order].some(blank)) return "texto em falta";
+  if ([view.sentence, view.filter, view.order, view.extent ?? "x"].some(blank)) return "texto em falta";
   if (!view.legend?.length || view.legend.some((l) => blank(l.label) || !MARKS.includes(l.mark))) return "legenda inválida";
   if (!view.columns?.length || repeated(view.columns.map((c) => c.key))) return "colunas inválidas";
   if (!view.rows?.length) return "sem linhas";
@@ -230,7 +237,7 @@ function protectedProblem(chart: ChartProps): string | null {
   const texts = [chart.title, chart.extent, chart.subject, chart.unit];
   for (const view of chart.views) {
     if (view.measure) return "medida num gráfico com pessoas";
-    texts.push(view.sentence, view.filter, view.order, ...view.legend.map((l) => l.label));
+    texts.push(view.sentence, view.filter, view.order, ...view.legend.map((l) => l.label), ...(view.extent === undefined ? [] : [view.extent]));
     const rows = view.rows.map(({ cells, hrefs }) => ({ cells, ...(hrefs && { hrefs }) }));
     const problem = tableProblem({ caption: chart.title, empty: chart.title, columns: view.columns, rows });
     if (problem) return problem;
@@ -239,18 +246,33 @@ function protectedProblem(chart: ChartProps): string | null {
   return texts.map((t) => (/^\d{4}–\d{4}$/.test(t) ? null : textProblem(t))).find(Boolean) ?? null;
 }
 
+const isMeasure = (name: string | undefined) => name !== undefined && Object.hasOwn(MEASURES, name);
+
+/** Several views are either measures or growing parts of the same rows. */
+function viewsProblem(views: readonly ChartView[]): string | null {
+  if (views.some((v) => v.portion !== undefined)) {
+    const all = views.at(-1)!.rows.map((r) => r.key);
+    const valid = views.every((v, i) =>
+      /^[a-z0-9]+$/.test(v.portion ?? "") && !v.measure && v.rows.length > (views[i - 1]?.rows.length ?? 0) &&
+      v.rows.every((r, at) => r.key === all[at]));
+    return valid && !repeated(views.map((v) => v.portion)) ? null : "partes inválidas";
+  }
+  const measures = views.map((v) => v.measure);
+  return repeated(measures) || (measures.length > 1 && !measures.every(isMeasure)) ? "medidas inválidas" : null;
+}
+
 export function chartProblem(chart: ChartProps): string | null {
   const stamp = stampProblem(chart.stamp);
   if (stamp) return stamp;
   if ([chart.title, chart.extent, chart.subject, chart.unit].some(blank)) return "texto em falta";
   if (![chart.id, chart.file, chart.group ?? "x"].every((name) => /^[a-z0-9]+(-[a-z0-9]+)*$/.test(name))) return "nome inválido";
   if (!chart.views?.length) return "sem linhas";
-  const measures = chart.views.map((v) => v.measure);
-  if (repeated(measures) || (measures.length > 1 && !measures.every((m) => m && Object.hasOwn(MEASURES, m)))) return "medidas inválidas";
   for (const view of chart.views) {
     const problem = viewProblem(view);
     if (problem) return problem;
   }
+  const views = viewsProblem(chart.views);
+  if (views) return views;
   return isProtected(chart.scope) ? protectedProblem(chart) : null;
 }
 
@@ -270,13 +292,15 @@ function csvField(value: unknown): string {
   return /[",\r\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
 }
 
-/** The rows drawn, in their order; each one carries its source and dates. */
-export function chartCsv(view: ChartView, stamp: Stamp): string {
+/** The header, then the rows drawn in their order; each one carries its source and dates. */
+export function chartCsvLines(view: ChartView, stamp: Stamp): string[] {
   const keys = view.columns.map((c) => c.key);
   const origin = [stamp.sources.map((s) => SOURCES[s]).join(" · "), stamp.date, stamp.until];
   const lines = [
     [...keys, "fonte", "data_dos_dados", "contratos_ate"],
     ...view.rows.map((r) => [...keys.map((k) => (r.cells as Record<string, unknown>)[k]), ...origin]),
   ];
-  return lines.map((line) => line.map(csvField).join(",") + "\r\n").join("");
+  return lines.map((line) => line.map(csvField).join(",") + "\r\n");
 }
+
+export const chartCsv = (view: ChartView, stamp: Stamp): string => chartCsvLines(view, stamp).join("");

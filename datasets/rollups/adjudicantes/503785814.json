@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503785814",
   "name": "Consultâmega - Consultoria e Formação, Lda.",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "506318958",
         "name": "Weblog, Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 3178,
-            "name": "José Luís Gaspar Jorge"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 76625
       },
@@ -44,12 +38,6 @@
         "nif": "508449367",
         "name": "Rui Pena & Associados - Gabinete de Consultoria, Estudos e Formação, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10355,
-            "name": "Maria Gabriela Escobar Rodrigues Marques"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 20000
       },
@@ -57,14 +45,37 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 5293.72
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503640549",
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5293.72
+        ]
+      },
+      {
+        "nif": "506318958",
+        "holders": [
+          {
+            "holderId": 3178,
+            "name": "José Luís Gaspar Jorge"
+          }
+        ]
+      },
+      {
+        "nif": "508449367",
+        "holders": [
+          {
+            "holderId": 10355,
+            "name": "Maria Gabriela Escobar Rodrigues Marques"
+          }
+        ]
       }
     ]
   }

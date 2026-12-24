@@ -27,31 +27,6 @@ export function shortProcedure(procedureType: string | null | undefined): string
   return t.length > 28 ? t.slice(0, 26) + "…" : t;
 }
 
-export function tierVariant(tier: string | null | undefined): BadgeVariant {
-  if (tier === "A") return "danger";
-  if (tier === "B") return "warn";
-  return "neutral";
-}
-
-/** Sort key: strongest declared link first; entities without contracts last. */
-export function tierRank(tier: string | null | undefined): number {
-  if (tier === "A") return 0;
-  if (tier === "B") return 1;
-  if (tier === "C") return 2;
-  return 3;
-}
-
-const LINK_KIND_LABELS: Record<string, string> = {
-  shareholding: "participação social",
-  activity: "atividade/cargo",
-  support: "apoio/benefício",
-  other_activity: "outra atividade",
-};
-
-export function linkKindLabel(kind: string): string {
-  return LINK_KIND_LABELS[kind] ?? kind;
-}
-
 /** "€30,1 M" style for tight cells. Full values keep data.ts formatEUR. */
 export function formatCompactEUR(n: number | null | undefined): string {
   if (n == null) return "—";

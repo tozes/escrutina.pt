@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5332,
   "name": "Isabel Cristina Andrez Guerreiro Bica",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5332/declaracoes",
@@ -19,45 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "502971096",
-      "displayName": "Comunidade Intermunicipal do Algarve",
-      "canonicalName": "CI-AMAL-Comunidade Intermunicipal do Algarve",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 349,
-          "ongoing": true,
-          "declaredRole": "Membro da Assembleia Intermunicipal",
-          "declaredStartDate": "2021-11-07T12:38:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 78137.28,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2025,
-        "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 78137.28,
-        "byYear": [
-          [
-            2025,
-            1,
-            61308
-          ],
-          [
-            2026,
-            1,
-            16829.28
-          ]
-        ]
-      }
-    },
-    {
       "nif": "505309939",
       "displayName": "Municipio de Portimão",
       "canonicalName": "Município de Portimão",
@@ -74,43 +35,62 @@
       "tier": "B",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 7954.3,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 7954.3,
-        "distinctBuyers": 2,
         "firstYear": 2016,
         "lastYear": 2024,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 7245.5,
         "byYear": [
           [
             2016,
-            1,
-            708.8
+            1
           ],
           [
             2022,
-            2,
-            734.2
+            2
           ],
           [
             2023,
-            2,
-            3199.3
+            2
           ],
           [
             2024,
-            1,
-            3312
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "502971096",
+      "displayName": "Comunidade Intermunicipal do Algarve",
+      "canonicalName": "CI-AMAL-Comunidade Intermunicipal do Algarve",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 349,
+          "ongoing": true,
+          "declaredRole": "Membro da Assembleia Intermunicipal",
+          "declaredStartDate": "2021-11-07T12:38:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2025,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2025,
+            1
+          ],
+          [
+            2026,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 86091.58
+    "companiesWithContracts": 2
   }
 }

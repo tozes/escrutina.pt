@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511240112",
   "name": "Município de São Vicente",
   "lifetime": {
@@ -56,7 +56,84 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 118704.68
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 107786.36
+      },
+      {
+        "nif": "500221103",
+        "name": "Porto Editora, Lda",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 30231.7
+      },
+      {
+        "nif": "511254334",
+        "name": "GestLíder Lda",
+        "tier": "A",
+        "contractCount": 3,
+        "totalValueEUR": 27513.03
+      },
+      {
+        "nif": "508371309",
+        "name": "Leya, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10173.1
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
+          {
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500221103",
+        "holders": [
+          {
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
+          },
+          {
+            "holderId": 8923,
+            "name": "João Maria Sousa Alvim Jonet"
+          }
+        ]
+      },
+      {
+        "nif": "500960046",
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -85,78 +162,11 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 118704.68
-      },
-      {
-        "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
-          },
-          {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
-          },
-          {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
-          },
-          {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 107786.36
-      },
-      {
-        "nif": "500221103",
-        "name": "Porto Editora, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
-          },
-          {
-            "holderId": 8923,
-            "name": "João Maria Sousa Alvim Jonet"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 30231.7
-      },
-      {
-        "nif": "511254334",
-        "name": "GestLíder Lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5432,
-            "name": "Maria Cristina Andrade Pedra Costa"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 27513.03
+        ]
       },
       {
         "nif": "508371309",
-        "name": "Leya, S.A",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5915,
             "name": "José António Ribeiro de Carvalho"
@@ -165,9 +175,16 @@
             "holderId": 6791,
             "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10173.1
+        ]
+      },
+      {
+        "nif": "511254334",
+        "holders": [
+          {
+            "holderId": 5432,
+            "name": "Maria Cristina Andrade Pedra Costa"
+          }
+        ]
       }
     ]
   }

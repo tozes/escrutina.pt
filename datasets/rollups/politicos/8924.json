@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8924,
   "name": "António Manuel Pereira Caldas de Castro Henriques",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8924/declaracoes",
@@ -36,96 +36,74 @@
           "declarationId": 10473,
           "ongoing": true,
           "declaredSharePercent": 0.9003,
-          "declaredSocialValueEUR": 22597400,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 218,
-        "totalValueEUR": 4845224.08,
-        "ajusteDiretoCount": 143,
-        "ajusteDiretoValueEUR": 2655773.67,
-        "distinctBuyers": 78,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 211,
-        "duringLinkValueEUR": 4802429.73,
         "byYear": [
           [
             2012,
-            10,
-            206331
+            10
           ],
           [
             2013,
-            8,
-            215844
+            8
           ],
           [
             2014,
-            15,
-            505923.08
+            15
           ],
           [
             2015,
-            6,
-            137986.58
+            6
           ],
           [
             2016,
-            14,
-            290484.41
+            14
           ],
           [
             2017,
-            18,
-            359556.11
+            18
           ],
           [
             2018,
-            14,
-            344443.54
+            14
           ],
           [
             2019,
-            9,
-            126267.49
+            9
           ],
           [
             2020,
-            17,
-            244377.7
+            17
           ],
           [
             2021,
-            16,
-            434072.89
+            16
           ],
           [
             2022,
-            16,
-            181117.95
+            16
           ],
           [
             2023,
-            19,
-            626085.81
+            19
           ],
           [
             2024,
-            26,
-            487961.47
+            26
           ],
           [
             2025,
-            13,
-            382274.05
+            13
           ],
           [
             2026,
-            17,
-            302498
+            17
           ]
         ]
       }
@@ -147,29 +125,20 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 45195,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 45195,
-        "distinctBuyers": 3,
         "firstYear": 2021,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 25335,
         "byYear": [
           [
             2021,
-            1,
-            19860
+            1
           ],
           [
             2025,
-            1,
-            7175
+            1
           ],
           [
             2026,
-            2,
-            18160
+            2
           ]
         ]
       }
@@ -207,27 +176,19 @@
       "exposure": null
     },
     {
-      "nif": "513752358",
-      "displayName": "Segmento Primordial Lda.",
+      "nif": "514671572",
+      "displayName": "Decimal Agreement",
       "links": [
         {
           "kind": "activity",
           "declarationId": 10473,
           "ongoing": true,
           "declaredRole": "Gerente",
-          "declaredStartDate": "2015-12-01T19:31:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 10473,
-          "ongoing": true,
-          "declaredSharePercent": 0.68,
-          "declaredSocialValueEUR": 170000,
+          "declaredStartDate": "2022-01-01T19:27:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "A",
+      "tier": "B",
       "exposure": null
     },
     {
@@ -247,7 +208,6 @@
           "declarationId": 10473,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 207100,
           "declarationYear": 2025
         }
       ],
@@ -255,26 +215,31 @@
       "exposure": null
     },
     {
-      "nif": "514671572",
-      "displayName": "Decimal Agreement",
+      "nif": "513752358",
+      "displayName": "Segmento Primordial Lda.",
       "links": [
         {
           "kind": "activity",
           "declarationId": 10473,
           "ongoing": true,
           "declaredRole": "Gerente",
-          "declaredStartDate": "2022-01-01T19:27:00Z",
+          "declaredStartDate": "2015-12-01T19:31:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 10473,
+          "ongoing": true,
+          "declaredSharePercent": 0.68,
           "declarationYear": 2025
         }
       ],
-      "tier": "B",
+      "tier": "A",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 7,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 4890419.08
+    "companiesWithContracts": 2
   }
 }

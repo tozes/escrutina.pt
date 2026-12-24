@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501510052",
   "name": "Abimota - Laboratório de ensaios",
   "lifetime": {
@@ -26,7 +26,37 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 305756.25
+      },
+      {
+        "nif": "500833982",
+        "name": "F.Fonseca,S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 68841.1
+      },
+      {
+        "nif": "507488954",
+        "name": "Carlos Raleiras PGM - Projectos Globais de Média, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 16849
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500833982",
+        "holders": [
+          {
+            "holderId": 5989,
+            "name": "Tiago Lopes Maia"
+          }
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -39,35 +69,16 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 305756.25
-      },
-      {
-        "nif": "500833982",
-        "name": "F.Fonseca,S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5989,
-            "name": "Tiago Lopes Maia"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 68841.1
+        ]
       },
       {
         "nif": "507488954",
-        "name": "Carlos Raleiras PGM - Projectos Globais de Média, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11934,
             "name": "José Luís da Costa Mendes Ribeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16849
+        ]
       }
     ]
   }

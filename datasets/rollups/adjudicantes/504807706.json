@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504807706",
   "name": "IB - Agência para a Dinamização Económica, EM",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 110520.76
       },
@@ -74,7 +68,115 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 88575.01
+      },
+      {
+        "nif": "508296129",
+        "name": "First Five Consulting Sa",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 65952
+      },
+      {
+        "nif": "501469460",
+        "name": "MDS - Corretor de Seguros, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 49343.59
+      },
+      {
+        "nif": "503984701",
+        "name": "Fundação Bracara Augusta",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 36000
+      },
+      {
+        "nif": "510914713",
+        "name": "Observador On Time SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19999.99
+      },
+      {
+        "nif": "503888460",
+        "name": "Tabique - Engenharia, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 19900
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 13635.14
+      },
+      {
+        "nif": "502801034",
+        "name": "Medialivre SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10500
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3944
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
+          {
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -87,84 +189,11 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 88575.01
-      },
-      {
-        "nif": "508296129",
-        "name": "First Five Consulting Sa",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5605,
-            "name": "Vítor Manuel Alvares Escária"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 65952
-      },
-      {
-        "nif": "501469460",
-        "name": "MDS - Corretor de Seguros, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 49343.59
-      },
-      {
-        "nif": "503984701",
-        "name": "Fundação Bracara Augusta",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9585,
-            "name": "Carlos Alberto da Fonte Videira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 36000
-      },
-      {
-        "nif": "510914713",
-        "name": "Observador On Time SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5657,
-            "name": "Inês Carmelo Rosa Calado Lopes Domingos"
-          },
-          {
-            "holderId": 5673,
-            "name": "Manuel Alexandre Mateus Homem Cristo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19999.99
-      },
-      {
-        "nif": "503888460",
-        "name": "Tabique - Engenharia, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12072,
-            "name": "Fernando Manuel de Almeida Santos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19900
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -197,15 +226,20 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13635.14
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
       },
       {
         "nif": "502801034",
-        "name": "Medialivre SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1799,
             "name": "Carlos Manuel Félix Moedas"
@@ -246,55 +280,56 @@
             "holderId": 11608,
             "name": "Paulo Alexandre Baptista Teixeira de Morais"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10500
+        ]
       },
       {
-        "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
+        "nif": "503888460",
+        "holders": [
           {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
-          },
-          {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
-          },
-          {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
-          },
-          {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
+            "holderId": 12072,
+            "name": "Fernando Manuel de Almeida Santos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
+        ]
       },
       {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "503984701",
+        "holders": [
           {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
+            "holderId": 9585,
+            "name": "Carlos Alberto da Fonte Videira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3944
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508296129",
+        "holders": [
+          {
+            "holderId": 5605,
+            "name": "Vítor Manuel Alvares Escária"
+          }
+        ]
+      },
+      {
+        "nif": "510914713",
+        "holders": [
+          {
+            "holderId": 5657,
+            "name": "Inês Carmelo Rosa Calado Lopes Domingos"
+          },
+          {
+            "holderId": 5673,
+            "name": "Manuel Alexandre Mateus Homem Cristo"
+          }
+        ]
       }
     ]
   }

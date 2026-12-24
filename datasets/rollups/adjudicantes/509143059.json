@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509143059",
   "name": "RESINORTE - Valorização e Tratamento de Resíduos Sólidos, SA",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "501489126",
         "name": "Domingos da Silva teixeira, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5371,
-            "name": "João Diogo da Silva Semedo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 5146076.67
       },
@@ -54,12 +48,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 339469.97
       },
@@ -67,12 +55,6 @@
         "nif": "501993339",
         "name": "SOPSEC - Sociedade de Prestação de Serviços de Engenharia Civil, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11771,
-            "name": "Hugo Miguel da Cunha Vieira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 68100
       },
@@ -80,14 +62,46 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 42732
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "501489126",
+        "holders": [
+          {
+            "holderId": 5371,
+            "name": "João Diogo da Silva Semedo"
+          }
+        ]
+      },
+      {
+        "nif": "501993339",
+        "holders": [
+          {
+            "holderId": 11771,
+            "name": "Hugo Miguel da Cunha Vieira"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 42732
+        ]
       }
     ]
   }

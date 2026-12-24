@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3960,
   "name": "Heitor Carvalho da Conceição",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3960/declaracoes",
@@ -19,6 +19,22 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "510087736",
+      "displayName": "Heitor Carvalho da Conceição Unipessoal, Lda.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7975,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2011-11-30T22:10:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "507513738",
       "displayName": "Junta de Freguesia",
       "canonicalName": "Freguesia de A dos Negros",
@@ -35,28 +51,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "510087736",
-      "displayName": "Heitor Carvalho da Conceição Unipessoal, Lda.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7975,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2011-11-30T22:10:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

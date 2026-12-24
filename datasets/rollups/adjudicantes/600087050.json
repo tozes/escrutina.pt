@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087050",
   "name": "Direção Regional da Educação",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 456997.89
       },
@@ -44,12 +38,6 @@
         "nif": "509295967",
         "name": "Edubox, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11823,
-            "name": "Sérgio Bruno da Graça Quintaneiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 206132
       },
@@ -57,12 +45,6 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 29381.16
       },
@@ -70,7 +52,32 @@
         "nif": "512017050",
         "name": "Universidade dos Açores",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 23361
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "509295967",
+        "holders": [
+          {
+            "holderId": 11823,
+            "name": "Sérgio Bruno da Graça Quintaneiro"
+          }
+        ]
+      },
+      {
+        "nif": "512017050",
+        "holders": [
           {
             "holderId": 7646,
             "name": "Rute Isabel Rodrigues Dias Gregório"
@@ -87,9 +94,16 @@
             "holderId": 12392,
             "name": "Artur José Freire Gil"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 23361
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
       }
     ]
   }

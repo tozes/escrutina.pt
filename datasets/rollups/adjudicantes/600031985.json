@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600031985",
   "name": "Direção Regional de Cultura do Alentejo",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "504813480",
         "name": "Wavecom - Soluções Rádio, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5973,
-            "name": "Paulo César Lima Cavaleiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 325929.93
       },
@@ -74,12 +68,6 @@
         "nif": "500987076",
         "name": "STAP, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1604,
-            "name": "Cláudio André Serrano Horta Salema"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 129084.11
       },
@@ -87,12 +75,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 83472
       },
@@ -100,12 +82,6 @@
         "nif": "501283269",
         "name": "Associação para o Estudo e Defesa do Património Natural e Cultural do Concelho de Mértola",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7871,
-            "name": "Alberto Fernando da Silva Santos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74500
       },
@@ -113,12 +89,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 54994.5
       },
@@ -126,7 +96,95 @@
         "nif": "501510184",
         "name": "ISCTE - Instituto Universitário de Lisboa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 18840
+      },
+      {
+        "nif": "501201920",
+        "name": "Universidade de Évora",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8396.25
+      },
+      {
+        "nif": "503888460",
+        "name": "Tabique - Engenharia, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 5400
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2457.4
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500987076",
+        "holders": [
+          {
+            "holderId": 1604,
+            "name": "Cláudio André Serrano Horta Salema"
+          }
+        ]
+      },
+      {
+        "nif": "501201920",
+        "holders": [
+          {
+            "holderId": 2115,
+            "name": "António João Coelho de Sousa"
+          },
+          {
+            "holderId": 2592,
+            "name": "António Henriques Martins Guerreiro"
+          },
+          {
+            "holderId": 6335,
+            "name": "Gabriel Cupertino Osório de Barros"
+          },
+          {
+            "holderId": 6696,
+            "name": "José Manuel Godinho Calado"
+          },
+          {
+            "holderId": 10931,
+            "name": "Joaquim José dos Santos Lopes Godinho"
+          },
+          {
+            "holderId": 12215,
+            "name": "Maria Teresa Amado Pinto Correia"
+          },
+          {
+            "holderId": 12416,
+            "name": "Tiago Fernandes Teotónio Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "501283269",
+        "holders": [
+          {
+            "holderId": 7871,
+            "name": "Alberto Fernando da Silva Santos"
+          }
+        ]
+      },
+      {
+        "nif": "501510184",
+        "holders": [
           {
             "holderId": 2154,
             "name": "Rui Pedro Soares Ferreira"
@@ -211,65 +269,11 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18840
-      },
-      {
-        "nif": "501201920",
-        "name": "Universidade de Évora",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2115,
-            "name": "António João Coelho de Sousa"
-          },
-          {
-            "holderId": 2592,
-            "name": "António Henriques Martins Guerreiro"
-          },
-          {
-            "holderId": 6335,
-            "name": "Gabriel Cupertino Osório de Barros"
-          },
-          {
-            "holderId": 6696,
-            "name": "José Manuel Godinho Calado"
-          },
-          {
-            "holderId": 10931,
-            "name": "Joaquim José dos Santos Lopes Godinho"
-          },
-          {
-            "holderId": 12215,
-            "name": "Maria Teresa Amado Pinto Correia"
-          },
-          {
-            "holderId": 12416,
-            "name": "Tiago Fernandes Teotónio Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8396.25
-      },
-      {
-        "nif": "503888460",
-        "name": "Tabique - Engenharia, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12072,
-            "name": "Fernando Manuel de Almeida Santos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5400
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -282,9 +286,34 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2457.4
+        ]
+      },
+      {
+        "nif": "503888460",
+        "holders": [
+          {
+            "holderId": 12072,
+            "name": "Fernando Manuel de Almeida Santos"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504813480",
+        "holders": [
+          {
+            "holderId": 5973,
+            "name": "Paulo César Lima Cavaleiro"
+          }
+        ]
       }
     ]
   }

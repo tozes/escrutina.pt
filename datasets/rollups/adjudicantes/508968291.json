@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508968291",
   "name": "Ordem dos Psicólogos Portugueses",
   "lifetime": {
@@ -66,20 +66,6 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 263297.55
       },
@@ -87,12 +73,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 259852.63
       },
@@ -100,7 +80,65 @@
         "nif": "500792887",
         "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 9,
+        "totalValueEUR": 139067
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 133174.42
+      },
+      {
+        "nif": "502857145",
+        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 102915
+      },
+      {
+        "nif": "503606251",
+        "name": "Universidade Técnica do Porto",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19990
+      },
+      {
+        "nif": "501679529",
+        "name": "COFAC - Cooperativa de Formação e Animação Cultural, Crl.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      },
+      {
+        "nif": "500674205",
+        "name": "Rádio Popular - Electrodomésticos, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10949.97
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500674205",
+        "holders": [
+          {
+            "holderId": 5630,
+            "name": "Luís Filipe Montenegro Cardoso de Morais Esteves"
+          }
+        ]
+      },
+      {
+        "nif": "500792887",
+        "holders": [
           {
             "holderId": 7864,
             "name": "Vítor Hugo Miranda Faria"
@@ -113,86 +151,20 @@
             "holderId": 12350,
             "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 139067
+        ]
       },
       {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "500906181",
+        "holders": [
           {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 133174.42
-      },
-      {
-        "nif": "502857145",
-        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4905,
-            "name": "Nuno Filipe Morais Pimentel Gomes"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 7963,
-            "name": "Bernardo Xavier Alabaça"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 102915
-      },
-      {
-        "nif": "503606251",
-        "name": "Universidade Técnica do Porto",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4151,
-            "name": "Francisco José Pereira de Assis Miranda"
-          },
-          {
-            "holderId": 4795,
-            "name": "Pedro Daniel Machado Gomes"
-          },
-          {
-            "holderId": 4968,
-            "name": "José Luís Pereira Carneiro"
-          },
-          {
-            "holderId": 5762,
-            "name": "Emídio Guerreiro"
-          },
-          {
-            "holderId": 5984,
-            "name": "Pedro Miguel Neves de Sousa"
-          },
-          {
-            "holderId": 6029,
-            "name": "José Luís Pereira Carneiro"
-          },
-          {
-            "holderId": 6560,
-            "name": "Gabriela Maria Azevedo Pinheiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19990
+        ]
       },
       {
         "nif": "501679529",
-        "name": "COFAC - Cooperativa de Formação e Animação Cultural, Crl.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4408,
             "name": "Carlos Manuel dos Reis Alves Pereira"
@@ -261,35 +233,92 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
       },
       {
-        "nif": "500674205",
-        "name": "Rádio Popular - Electrodomésticos, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "502857145",
+        "holders": [
           {
-            "holderId": 5630,
-            "name": "Luís Filipe Montenegro Cardoso de Morais Esteves"
+            "holderId": 4905,
+            "name": "Nuno Filipe Morais Pimentel Gomes"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 7963,
+            "name": "Bernardo Xavier Alabaça"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10949.97
+        ]
       },
       {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "503454109",
+        "holders": [
           {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
+      },
+      {
+        "nif": "503606251",
+        "holders": [
+          {
+            "holderId": 4151,
+            "name": "Francisco José Pereira de Assis Miranda"
+          },
+          {
+            "holderId": 4795,
+            "name": "Pedro Daniel Machado Gomes"
+          },
+          {
+            "holderId": 4968,
+            "name": "José Luís Pereira Carneiro"
+          },
+          {
+            "holderId": 5762,
+            "name": "Emídio Guerreiro"
+          },
+          {
+            "holderId": 5984,
+            "name": "Pedro Miguel Neves de Sousa"
+          },
+          {
+            "holderId": 6029,
+            "name": "José Luís Pereira Carneiro"
+          },
+          {
+            "holderId": 6560,
+            "name": "Gabriela Maria Azevedo Pinheiro"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

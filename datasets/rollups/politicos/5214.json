@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5214,
   "name": "Porfírio Simões de Carvalho e Silva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5214/declaracoes",
@@ -60,83 +60,70 @@
       "tier": "C",
       "exposure": {
         "contractCount": 28,
-        "totalValueEUR": 795023.83,
-        "ajusteDiretoCount": 26,
-        "ajusteDiretoValueEUR": 749863.06,
-        "distinctBuyers": 19,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 67256.4,
         "byYear": [
           [
             2015,
-            2,
-            108805.74
+            2
           ],
           [
             2018,
-            1,
-            12941.01
+            1
           ],
           [
             2019,
-            4,
-            74793.67
+            4
           ],
           [
             2020,
-            12,
-            432578.55
+            12
           ],
           [
             2022,
-            1,
-            19990
+            1
           ],
           [
             2023,
-            4,
-            67256.4
+            4
           ],
           [
             2024,
-            2,
-            28659.46
+            2
           ],
           [
             2025,
-            1,
-            25000
+            1
           ],
           [
             2026,
-            1,
-            24999
+            1
           ]
         ]
       }
     },
     {
-      "nif": "501312188",
-      "displayName": "Partido Socialista",
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
       "links": [
         {
           "kind": "activity",
           "declarationId": 6704,
           "ongoing": false,
-          "declaredRole": "Secretário Nacional",
-          "declaredStartDate": "2014-11-30T13:11:00Z",
-          "declaredEndDate": "2025-07-04T23:00:00Z",
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2019-10-24T23:00:00Z",
+          "declaredEndDate": "2022-03-27T23:00:00Z",
           "declarationYear": 2025
         },
         {
           "kind": "activity",
-          "declarationId": 540,
-          "ongoing": true,
-          "declaredRole": "Secretário Nacional",
-          "declaredStartDate": "2014-11-30T13:11:00Z",
-          "declarationYear": 2024
+          "declarationId": 6704,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2025
         }
       ],
       "tier": "C",
@@ -170,37 +157,33 @@
       "exposure": null
     },
     {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
+      "nif": "501312188",
+      "displayName": "Partido Socialista",
       "links": [
         {
           "kind": "activity",
           "declarationId": 6704,
           "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2019-10-24T23:00:00Z",
-          "declaredEndDate": "2022-03-27T23:00:00Z",
+          "declaredRole": "Secretário Nacional",
+          "declaredStartDate": "2014-11-30T13:11:00Z",
+          "declaredEndDate": "2025-07-04T23:00:00Z",
           "declarationYear": 2025
         },
         {
           "kind": "activity",
-          "declarationId": 6704,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2025
+          "declarationId": 540,
+          "ongoing": true,
+          "declaredRole": "Secretário Nacional",
+          "declaredStartDate": "2014-11-30T13:11:00Z",
+          "declarationYear": 2024
         }
       ],
       "tier": "C",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 795023.83
+    "companiesWithContracts": 1
   }
 }

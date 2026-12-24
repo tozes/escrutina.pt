@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3627,
   "name": "José Pedro Oliveira Caldeira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3627/declaracoes",
@@ -19,70 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "500110387",
-      "displayName": "Federação Portuguesa de Futebol",
-      "canonicalName": "Federação Portuguesa de Futebol",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8346,
-          "ongoing": true,
-          "declaredRole": "Observador de árbitros",
-          "declaredStartDate": "2024-07-01T22:35:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 11,
-        "totalValueEUR": 2965984.52,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 140496.71,
-        "distinctBuyers": 8,
-        "firstYear": 2016,
-        "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 2852445.96,
-        "byYear": [
-          [
-            2016,
-            1,
-            6303.36
-          ],
-          [
-            2018,
-            1,
-            16000
-          ],
-          [
-            2022,
-            1,
-            35000
-          ],
-          [
-            2023,
-            1,
-            15975.2
-          ],
-          [
-            2024,
-            2,
-            51043.26
-          ],
-          [
-            2025,
-            2,
-            1391174.89
-          ],
-          [
-            2026,
-            3,
-            1450487.81
-          ]
-        ]
-      }
-    },
-    {
       "nif": "600084779",
       "displayName": "Autoridade Tributária e Aduaneira",
       "canonicalName": "AUTORIDADE TRIBUTARIA ADUANEIRA",
@@ -99,73 +35,106 @@
       "tier": "C",
       "exposure": {
         "contractCount": 20,
-        "totalValueEUR": 143387.63,
-        "ajusteDiretoCount": 20,
-        "ajusteDiretoValueEUR": 143387.63,
-        "distinctBuyers": 4,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 140715.66,
         "byYear": [
           [
             2014,
-            3,
-            535.79
+            3
           ],
           [
             2015,
-            4,
-            530.04
+            4
           ],
           [
             2016,
-            3,
-            511.55
+            3
           ],
           [
             2017,
-            3,
-            544.59
+            3
           ],
           [
             2018,
-            2,
-            550
+            2
           ],
           [
             2019,
-            1,
-            37.74
+            1
           ],
           [
             2023,
-            1,
-            264
+            1
           ],
           [
             2024,
-            1,
-            45885.72
+            1
           ],
           [
             2025,
-            1,
-            45888.33
+            1
           ],
           [
             2026,
-            1,
-            48639.87
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "500110387",
+      "displayName": "Federação Portuguesa de Futebol",
+      "canonicalName": "Federação Portuguesa de Futebol",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8346,
+          "ongoing": true,
+          "declaredRole": "Observador de árbitros",
+          "declaredStartDate": "2024-07-01T22:35:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 11,
+        "firstYear": 2016,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2016,
+            1
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2022,
+            1
+          ],
+          [
+            2023,
+            1
+          ],
+          [
+            2024,
+            2
+          ],
+          [
+            2025,
+            2
+          ],
+          [
+            2026,
+            3
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 3109372.15
+    "companiesWithContracts": 2
   }
 }

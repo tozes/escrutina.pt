@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8207,
   "name": "Paulo Sérgio Ferreira Nunes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8207/declaracoes",
@@ -72,27 +72,45 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 18380.66,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 18000,
-        "distinctBuyers": 2,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 18380.66,
         "byYear": [
           [
             2025,
-            1,
-            10000
+            1
           ],
           [
             2026,
-            3,
-            8380.66
+            3
           ]
         ]
       }
+    },
+    {
+      "nif": "591001780",
+      "displayName": "Associação Mar de Alegria",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9445,
+          "ongoing": false,
+          "declaredRole": "Membro Direção",
+          "declaredStartDate": "2022-05-09T23:00:00Z",
+          "declaredEndDate": "2023-01-23T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6725,
+          "ongoing": false,
+          "declaredRole": "Membro Direção",
+          "declaredStartDate": "2022-05-09T23:00:00Z",
+          "declaredEndDate": "2023-01-23T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "500876789",
@@ -120,38 +138,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "591001780",
-      "displayName": "Associação Mar de Alegria",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9445,
-          "ongoing": false,
-          "declaredRole": "Membro Direção",
-          "declaredStartDate": "2022-05-09T23:00:00Z",
-          "declaredEndDate": "2023-01-23T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6725,
-          "ongoing": false,
-          "declaredRole": "Membro Direção",
-          "declaredStartDate": "2022-05-09T23:00:00Z",
-          "declaredEndDate": "2023-01-23T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 18380.66
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600082997",
   "name": "Agrupamento de Escolas de Santo António, Barreiro",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 1038962.53
       },
@@ -49,12 +43,6 @@
         "nif": "501144781",
         "name": "Associação Humanitária de Bombeiros Voluntários do Sul e Sueste",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1347,
-            "name": "Nuno Miguel Soares Banza"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 75510.8
       },
@@ -62,14 +50,37 @@
         "nif": "506925579",
         "name": "EDUGEP - CONCEPÇÃO, DESENVOLVIMENTO E GESTÃO DE PROJECTOS DE NATUREZA EDUCACIONAL, SOCIAL E CULTURAL, LDA.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 22415
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501144781",
+        "holders": [
+          {
+            "holderId": 1347,
+            "name": "Nuno Miguel Soares Banza"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506925579",
+        "holders": [
           {
             "holderId": 1942,
             "name": "Manuel Augusto Peixoto Bandarra"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22415
+        ]
       }
     ]
   }

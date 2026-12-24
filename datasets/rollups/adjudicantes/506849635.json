@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506849635",
   "name": "Município de Celorico da Beira",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 312461.3
       },
@@ -69,12 +63,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 173345.23
       },
@@ -82,7 +70,143 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 143417.5
+      },
+      {
+        "nif": "504813480",
+        "name": "Wavecom - Soluções Rádio, SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 51945.56
+      },
+      {
+        "nif": "501461108",
+        "name": "Universidade de Aveiro",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 38400
+      },
+      {
+        "nif": "509641601",
+        "name": "Fundação FEFAL - Fundação Estudos e Formação Autarquias Locais",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 34392.75
+      },
+      {
+        "nif": "500960046",
+        "name": "Caixa Geral de Depósitos",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 27410.55
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 21684.9
+      },
+      {
+        "nif": "501516646",
+        "name": "Estores do Mileu, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13906
+      },
+      {
+        "nif": "504756117",
+        "name": "ADSI - Agência para o Desenvolvimento da Sociedade de Informação e do Conhecimento",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      },
+      {
+        "nif": "507827414",
+        "name": "EPIS",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 8928.62
+      },
+      {
+        "nif": "503195758",
+        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8580
+      },
+      {
+        "nif": "513010661",
+        "name": "NOVA.ID.FCT - Associação para a Inovação e Desenvolvimento da FCT",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "500960046",
+        "holders": [
+          {
+            "holderId": 2744,
+            "name": "José Fernando Mendes Martins"
+          },
+          {
+            "holderId": 4362,
+            "name": "Francisco Ravara Cary"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
+          },
+          {
+            "holderId": 7060,
+            "name": "Martinho Manuel Casaca Azinheira"
+          },
+          {
+            "holderId": 8224,
+            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
+          },
+          {
+            "holderId": 9141,
+            "name": "Paulo Manuel Maia da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -95,28 +219,11 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 143417.5
-      },
-      {
-        "nif": "504813480",
-        "name": "Wavecom - Soluções Rádio, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5973,
-            "name": "Paulo César Lima Cavaleiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 51945.56
+        ]
       },
       {
         "nif": "501461108",
-        "name": "Universidade de Aveiro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -153,99 +260,38 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 38400
-      },
-      {
-        "nif": "509641601",
-        "name": "Fundação FEFAL - Fundação Estudos e Formação Autarquias Locais",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5525,
-            "name": "Ana Raquel Gonçalves Moniz"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 34392.75
-      },
-      {
-        "nif": "500960046",
-        "name": "Caixa Geral de Depósitos",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2744,
-            "name": "José Fernando Mendes Martins"
-          },
-          {
-            "holderId": 4362,
-            "name": "Francisco Ravara Cary"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          },
-          {
-            "holderId": 7060,
-            "name": "Martinho Manuel Casaca Azinheira"
-          },
-          {
-            "holderId": 8224,
-            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
-          },
-          {
-            "holderId": 9141,
-            "name": "Paulo Manuel Maia da Silva"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 27410.55
-      },
-      {
-        "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 21684.9
+        ]
       },
       {
         "nif": "501516646",
-        "name": "Estores do Mileu, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11269,
             "name": "Manuel José Fernandes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13906
+        ]
+      },
+      {
+        "nif": "503195758",
+        "holders": [
+          {
+            "holderId": 4669,
+            "name": "André Miguel Ferreira Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "504756117",
-        "name": "ADSI - Agência para o Desenvolvimento da Sociedade de Informação e do Conhecimento",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6394,
             "name": "Eduardo António Rebelo Pinto"
@@ -254,15 +300,20 @@
             "holderId": 11093,
             "name": "Ana Carolina Cunha Videira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
+        ]
+      },
+      {
+        "nif": "504813480",
+        "holders": [
+          {
+            "holderId": 5973,
+            "name": "Paulo César Lima Cavaleiro"
+          }
+        ]
       },
       {
         "nif": "507827414",
-        "name": "EPIS",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2065,
             "name": "Paulo José de Ribeiro Moita de Macedo"
@@ -271,35 +322,25 @@
             "holderId": 7292,
             "name": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 8928.62
+        ]
       },
       {
-        "nif": "503195758",
-        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
-        "tier": "C",
-        "politicians": [
+        "nif": "509641601",
+        "holders": [
           {
-            "holderId": 4669,
-            "name": "André Miguel Ferreira Ribeiro"
+            "holderId": 5525,
+            "name": "Ana Raquel Gonçalves Moniz"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8580
+        ]
       },
       {
         "nif": "513010661",
-        "name": "NOVA.ID.FCT - Associação para a Inovação e Desenvolvimento da FCT",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4973,
             "name": "Pedro Luís Ferrão Tavares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5500
+        ]
       }
     ]
   }

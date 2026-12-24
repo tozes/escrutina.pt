@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600020541",
   "name": "Gabinete do Secretário de Estado do Ensino Básico e Secundário",
   "lifetime": {
@@ -36,14 +36,19 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 85387.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
           {
             "holderId": 9839,
             "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 85387.25
+        ]
       }
     ]
   }

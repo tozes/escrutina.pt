@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7267,
   "name": "Rogério Duarte Cassona",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7267/declaracoes",
@@ -35,53 +35,27 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 403821.86,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
         "firstYear": 2015,
         "lastYear": 2025,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 277626.02,
         "byYear": [
           [
             2015,
-            1,
-            126195.84
+            1
           ],
           [
             2022,
-            3,
-            178000
+            3
           ],
           [
             2023,
-            1,
-            90000
+            1
           ],
           [
             2025,
-            1,
-            9626.02
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "502138734",
-      "displayName": "Partido Ecologista Os Verdes",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4307,
-          "ongoing": true,
-          "declaredRole": "Membro do Conselho Nacional",
-          "declaredStartDate": "2024-11-17T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "510834230",
@@ -99,12 +73,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "502138734",
+      "displayName": "Partido Ecologista Os Verdes",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4307,
+          "ongoing": true,
+          "declaredRole": "Membro do Conselho Nacional",
+          "declaredStartDate": "2024-11-17T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 403821.86
+    "companiesWithContracts": 1
   }
 }

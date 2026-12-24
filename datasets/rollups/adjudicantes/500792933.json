@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500792933",
   "name": "ENATUR - Empresa Nacional de Turismo, SA",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "503009482",
         "name": "Abreu & Associados – Sociedade de Advogados, SP, RL",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5645,
-            "name": "Manuel Castro de Almeida"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 233251
       },
@@ -89,12 +83,6 @@
         "nif": "503095303",
         "name": "Morais Leitão, Galvão Teles, Soares da Silva",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 159340
       },
@@ -102,12 +90,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 99955.09
       },
@@ -115,12 +97,6 @@
         "nif": "508602289",
         "name": "Wonderlevel Partners, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6216,
-            "name": "João Manuel Varandas Fernandes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 64500
       },
@@ -128,7 +104,39 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 45000
+      },
+      {
+        "nif": "509221351",
+        "name": "CS' Associados - Sociedade de Advogados, SP,RL",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 40000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503009482",
+        "holders": [
+          {
+            "holderId": 5645,
+            "name": "Manuel Castro de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "503095303",
+        "holders": [
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
           {
             "holderId": 5806,
             "name": "Tiago Meneses Moutinho Macieirinha"
@@ -137,22 +145,34 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 45000
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508602289",
+        "holders": [
+          {
+            "holderId": 6216,
+            "name": "João Manuel Varandas Fernandes"
+          }
+        ]
       },
       {
         "nif": "509221351",
-        "name": "CS' Associados - Sociedade de Advogados, SP,RL",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5631,
             "name": "Rita Fragoso de Rhodes Alarcão Júdice de Abreu e Mota"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 40000
+        ]
       }
     ]
   }

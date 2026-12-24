@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509394043",
   "name": "Hospital Curry Cabral, E. P. E.",
   "lifetime": {
@@ -21,7 +21,46 @@
         "nif": "503604704",
         "name": "GILEAD SCIENCES LDA.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 1685248.48
+      },
+      {
+        "nif": "500191360",
+        "name": "MERCK SHARP DOHME",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 1485899.7
+      },
+      {
+        "nif": "500233810",
+        "name": "ROCHE FARMACÊUTICA QUIMICA, LDA.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 218793.85
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500191360",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
+      },
+      {
+        "nif": "500233810",
+        "holders": [
+          {
+            "holderId": 5676,
+            "name": "Ana Margarida Pinheiro Povo"
+          }
+        ]
+      },
+      {
+        "nif": "503604704",
+        "holders": [
           {
             "holderId": 4829,
             "name": "Ana Paula Mecheiro de Almeida Martins Silvestre Correia"
@@ -34,35 +73,7 @@
             "holderId": 10804,
             "name": "Cristiana Margarida Fernandes Batouxas"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 1685248.48
-      },
-      {
-        "nif": "500191360",
-        "name": "MERCK SHARP DOHME",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 1485899.7
-      },
-      {
-        "nif": "500233810",
-        "name": "ROCHE FARMACÊUTICA QUIMICA, LDA.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5676,
-            "name": "Ana Margarida Pinheiro Povo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 218793.85
+        ]
       }
     ]
   }

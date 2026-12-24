@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10683,
   "name": "Florbela da Conceição Loureiro Morais",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10683/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "500236380",
-      "displayName": "Roudolph Arié",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9961,
-          "ongoing": true,
-          "declaredRole": "National Account Manager",
-          "declaredStartDate": "2023-02-21T18:45:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "510878393",
       "displayName": "Junta Freguesia Parque das Nações",
       "canonicalName": "Freguesia de Parque das Nações",
@@ -51,12 +35,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "500236380",
+      "displayName": "Roudolph Arié",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9961,
+          "ongoing": true,
+          "declaredRole": "National Account Manager",
+          "declaredStartDate": "2023-02-21T18:45:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

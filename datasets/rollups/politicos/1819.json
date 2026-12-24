@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1819,
   "name": "Rui Fernando Anastácio Henriques",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1819/declaracoes",
@@ -36,30 +36,6 @@
       "exposure": null
     },
     {
-      "nif": "506311899",
-      "displayName": "POLJE GESTÃO EM ECOTURISMO LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14442,
-          "ongoing": true,
-          "declaredRole": "GERENTE",
-          "declaredStartDate": "2003-02-26T11:09:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 14442,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 1247000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "508905311",
       "displayName": "LETRAS E BORBOLETAS ECOTURISMO, LDA",
       "links": [
@@ -76,7 +52,29 @@
           "declarationId": 14442,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "506311899",
+      "displayName": "POLJE GESTÃO EM ECOTURISMO LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14442,
+          "ongoing": true,
+          "declaredRole": "GERENTE",
+          "declaredStartDate": "2003-02-26T11:09:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14442,
+          "ongoing": true,
+          "declaredSharePercent": 1,
           "declarationYear": 2026
         }
       ],
@@ -84,10 +82,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

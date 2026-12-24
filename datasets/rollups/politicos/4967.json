@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4967,
   "name": "Carlos Alberto Raheb Lopes Pires",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4967/declaracoes",
@@ -53,6 +53,23 @@
       "exposure": null
     },
     {
+      "nif": "600053903",
+      "displayName": "Serviço de Informações Estratégicas de Defesa - SIED",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 3001,
+          "ongoing": false,
+          "declaredRole": "Diretor-Geral",
+          "declaredStartDate": "2019-12-05T13:46:00Z",
+          "declaredEndDate": "2023-07-19T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "600014380",
       "displayName": "XXIII Governo Constitucional",
       "canonicalName": "Ministério da Defesa Nacional - Gabinete do Ministro",
@@ -69,29 +86,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600053903",
-      "displayName": "Serviço de Informações Estratégicas de Defesa - SIED",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 3001,
-          "ongoing": false,
-          "declaredRole": "Diretor-Geral",
-          "declaredStartDate": "2019-12-05T13:46:00Z",
-          "declaredEndDate": "2023-07-19T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

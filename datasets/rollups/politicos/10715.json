@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10715,
   "name": "Carla dos Anjos Ferreira Jorge Galrão",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10715/declaracoes",
@@ -36,54 +36,40 @@
       "tier": "B",
       "exposure": {
         "contractCount": 47,
-        "totalValueEUR": 643269.21,
-        "ajusteDiretoCount": 17,
-        "ajusteDiretoValueEUR": 118935.54,
-        "distinctBuyers": 8,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 15,
-        "duringLinkValueEUR": 112078.34,
         "byYear": [
           [
             2014,
-            1,
-            120.53
+            1
           ],
           [
             2020,
-            1,
-            5696
+            1
           ],
           [
             2021,
-            2,
-            9031.41
+            2
           ],
           [
             2022,
-            2,
-            10880
+            2
           ],
           [
             2023,
-            6,
-            48554
+            6
           ],
           [
             2024,
-            4,
-            27263.6
+            4
           ],
           [
             2025,
-            18,
-            387569.61
+            18
           ],
           [
             2026,
-            13,
-            154154.06
+            13
           ]
         ]
       }
@@ -106,85 +92,51 @@
       "tier": "C",
       "exposure": {
         "contractCount": 19,
-        "totalValueEUR": 342324.18,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 186376,
-        "distinctBuyers": 15,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 49472,
         "byYear": [
           [
             2014,
-            1,
-            16390
+            1
           ],
           [
             2017,
-            2,
-            19500
+            2
           ],
           [
             2018,
-            4,
-            27952
+            4
           ],
           [
             2020,
-            2,
-            28982
+            2
           ],
           [
             2021,
-            1,
-            9524
+            1
           ],
           [
             2022,
-            1,
-            3600
+            1
           ],
           [
             2023,
-            2,
-            106983.58
+            2
           ],
           [
             2024,
-            2,
-            52801.5
+            2
           ],
           [
             2025,
-            2,
-            64472
+            2
           ],
           [
             2026,
-            2,
-            12119.1
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "500886172",
-      "displayName": "Posto de Assistencia Social da Malveira",
-      "canonicalName": "Posto de Assistência Social da Malveira",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10652,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2018-12-30T00:00:00Z",
-          "declaredEndDate": "2026-12-30T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "502299525",
@@ -203,12 +155,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "500886172",
+      "displayName": "Posto de Assistencia Social da Malveira",
+      "canonicalName": "Posto de Assistência Social da Malveira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10652,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2018-12-30T00:00:00Z",
+          "declaredEndDate": "2026-12-30T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 985593.39
+    "companiesWithContracts": 2
   }
 }

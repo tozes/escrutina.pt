@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509871070",
   "name": "Unidade de Saúde da Ilha Graciosa",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "507925173",
         "name": "Siemens Healthcare, Unipessoal Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 828171.5
       },
@@ -49,12 +43,6 @@
         "nif": "512016410",
         "name": "Associação Humanitária de Bombeiros Voluntários da Ilha Graciosa",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5434,
-            "name": "Tiago Miguel dos Anjos Correia"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 154105
       },
@@ -62,12 +50,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 30540.26
       },
@@ -75,7 +57,14 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 4799
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -104,9 +93,34 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4799
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507925173",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "512016410",
+        "holders": [
+          {
+            "holderId": 5434,
+            "name": "Tiago Miguel dos Anjos Correia"
+          }
+        ]
       }
     ]
   }

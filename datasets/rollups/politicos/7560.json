@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7560,
   "name": "Gonçalo Santos Pires Bento",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7560/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501955151",
-      "displayName": "CENTRO DE ESTUDOS DE FÁTIMA",
-      "canonicalName": "Centro de estudos de Fátima",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8219,
-          "ongoing": true,
-          "declaredRole": "Membro Direção",
-          "declaredStartDate": "2024-01-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "516306464",
       "displayName": "B Finance, Lda",
       "links": [
@@ -52,7 +35,6 @@
           "declarationId": 8219,
           "ongoing": true,
           "declaredSharePercent": 0.6,
-          "declaredSocialValueEUR": 60000,
           "declarationYear": 2025
         }
       ],
@@ -76,18 +58,32 @@
           "declarationId": 8219,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 25000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "501955151",
+      "displayName": "CENTRO DE ESTUDOS DE FÁTIMA",
+      "canonicalName": "Centro de estudos de Fátima",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8219,
+          "ongoing": true,
+          "declaredRole": "Membro Direção",
+          "declaredStartDate": "2024-01-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

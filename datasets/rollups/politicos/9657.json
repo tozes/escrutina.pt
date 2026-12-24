@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9657,
   "name": "Luís Manuel dos Santos Correia",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9657/declaracoes",
@@ -36,74 +36,103 @@
           "declarationId": 10797,
           "ongoing": true,
           "declaredSharePercent": 0.12,
-          "declaredSocialValueEUR": 90000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 11,
-        "totalValueEUR": 173675.3,
-        "ajusteDiretoCount": 9,
-        "ajusteDiretoValueEUR": 140766.3,
-        "distinctBuyers": 3,
         "firstYear": 2012,
         "lastYear": 2025,
-        "duringLinkCount": 11,
-        "duringLinkValueEUR": 173675.3,
         "byYear": [
           [
             2012,
-            1,
-            15642
+            1
           ],
           [
             2014,
-            2,
-            18642.3
+            2
           ],
           [
             2015,
-            1,
-            15435
+            1
           ],
           [
             2016,
-            1,
-            17790
+            1
           ],
           [
             2018,
-            1,
-            15765
+            1
           ],
           [
             2019,
-            1,
-            17790
+            1
           ],
           [
             2021,
-            1,
-            17144
+            1
           ],
           [
             2022,
-            1,
-            18180
+            1
           ],
           [
             2024,
-            1,
-            18957
+            1
           ],
           [
             2025,
-            1,
-            18330
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "514218479",
+      "displayName": "Burgo de sonho Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10797,
+          "ongoing": true,
+          "declaredRole": "Tecnico",
+          "declaredStartDate": "2023-01-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "505756862",
+      "displayName": "Martinurbe",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10797,
+          "ongoing": true,
+          "declaredSharePercent": 0.24,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "506505510",
+      "displayName": "Rodoenergia Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10797,
+          "ongoing": true,
+          "declaredSharePercent": 0.1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "502255090",
@@ -121,60 +150,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "505756862",
-      "displayName": "Martinurbe",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 10797,
-          "ongoing": true,
-          "declaredSharePercent": 0.24,
-          "declaredSocialValueEUR": 4800000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "506505510",
-      "displayName": "Rodoenergia Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 10797,
-          "ongoing": true,
-          "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 2000000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "514218479",
-      "displayName": "Burgo de sonho Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10797,
-          "ongoing": true,
-          "declaredRole": "Tecnico",
-          "declaredStartDate": "2023-01-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 173675.3
+    "companiesWithContracts": 1
   }
 }

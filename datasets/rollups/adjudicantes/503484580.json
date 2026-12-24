@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503484580",
   "name": "Assoc. de Desenvolvimento Dão Lafões e Alto Paiva",
   "lifetime": {
@@ -41,7 +41,42 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 14098.12
+      },
+      {
+        "nif": "502227281",
+        "name": "M.A.R.KAYAKS, LDA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8424
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5867.64
+      },
+      {
+        "nif": "508626285",
+        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 2031.25
+      },
+      {
+        "nif": "502379707",
+        "name": "SOSEL - CORRETORES DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1822.37
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -74,61 +109,43 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 14098.12
+        ]
       },
       {
         "nif": "502227281",
-        "name": "M.A.R.KAYAKS, LDA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8843,
             "name": "João Luís Pinheiro Trocado da Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8424
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5867.64
-      },
-      {
-        "nif": "508626285",
-        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 9124,
-            "name": "Paulo Jorge Leitão Marcelo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2031.25
+        ]
       },
       {
         "nif": "502379707",
-        "name": "SOSEL - CORRETORES DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1822.37
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508626285",
+        "holders": [
+          {
+            "holderId": 9124,
+            "name": "Paulo Jorge Leitão Marcelo"
+          }
+        ]
       }
     ]
   }

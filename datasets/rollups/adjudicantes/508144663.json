@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508144663",
   "name": "Proença Martins - Consultoria e Gestão de Projetos, Unipessoal",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "502503661",
         "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 172085
       },
@@ -44,16 +38,6 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 100000
       },
@@ -61,12 +45,6 @@
         "nif": "510342191",
         "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 25000
       },
@@ -74,7 +52,101 @@
         "nif": "502857145",
         "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 24618.5
+      },
+      {
+        "nif": "507131827",
+        "name": "Fundação D. Anna de Sommer Champalimaud e Dr. Carlos Montez Champalimaud",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 14104.8
+      },
+      {
+        "nif": "501984046",
+        "name": "IMPRESA PUBLISHING, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9000
+      },
+      {
+        "nif": "502829257",
+        "name": "Capgemini  Portugal - Serviços de Consultoria e Informático, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7500.01
+      },
+      {
+        "nif": "501549110",
+        "name": "Associação Portuguesa de Bancos/Instituto de Formação Bancária",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7300
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 120
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501549110",
+        "holders": [
+          {
+            "holderId": 2065,
+            "name": "Paulo José de Ribeiro Moita de Macedo"
+          },
+          {
+            "holderId": 8254,
+            "name": "Luís Maria França de Castro Pereira Coutinho"
+          },
+          {
+            "holderId": 10484,
+            "name": "Alberto Miguel Rosales Ledo"
+          }
+        ]
+      },
+      {
+        "nif": "501984046",
+        "holders": [
+          {
+            "holderId": 5115,
+            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 5334,
+            "name": "Isabel de Lima Mayer Alves Moreira"
+          }
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
+      },
+      {
+        "nif": "502829257",
+        "holders": [
+          {
+            "holderId": 12568,
+            "name": "José Miguel Guedes Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "502857145",
+        "holders": [
           {
             "holderId": 4905,
             "name": "Nuno Filipe Morais Pimentel Gomes"
@@ -87,15 +159,33 @@
             "holderId": 7963,
             "name": "Bernardo Xavier Alabaça"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 24618.5
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
       },
       {
         "nif": "507131827",
-        "name": "Fundação D. Anna de Sommer Champalimaud e Dr. Carlos Montez Champalimaud",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5196,
             "name": "Paulo Cardoso Correia da Mota Pinto"
@@ -112,77 +202,16 @@
             "holderId": 7292,
             "name": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14104.8
+        ]
       },
       {
-        "nif": "501984046",
-        "name": "IMPRESA PUBLISHING, S.A",
-        "tier": "C",
-        "politicians": [
+        "nif": "510342191",
+        "holders": [
           {
-            "holderId": 5115,
-            "name": "Alexandra Ludomila Ribeiro Fernandes Leitão"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 5334,
-            "name": "Isabel de Lima Mayer Alves Moreira"
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9000
-      },
-      {
-        "nif": "502829257",
-        "name": "Capgemini  Portugal - Serviços de Consultoria e Informático, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12568,
-            "name": "José Miguel Guedes Ribeiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7500.01
-      },
-      {
-        "nif": "501549110",
-        "name": "Associação Portuguesa de Bancos/Instituto de Formação Bancária",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2065,
-            "name": "Paulo José de Ribeiro Moita de Macedo"
-          },
-          {
-            "holderId": 8254,
-            "name": "Luís Maria França de Castro Pereira Coutinho"
-          },
-          {
-            "holderId": 10484,
-            "name": "Alberto Miguel Rosales Ledo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7300
-      },
-      {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 120
+        ]
       }
     ]
   }

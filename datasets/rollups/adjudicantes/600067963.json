@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600067963",
   "name": "Escola Profissional de Agricultura e Desenvolvimento Rural de Cister, Alcobaça",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 26036.16
       },
@@ -59,12 +53,6 @@
         "nif": "500922292",
         "name": "Cooagrical - Cooperativa Agricola das Caldas da Rainha, CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9283,
-            "name": "Tânia Margarida Camacho Formiga"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 11174.96
       },
@@ -72,12 +60,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 1149.2
       },
@@ -85,14 +67,46 @@
         "nif": "502010401",
         "name": "Jorlis, Edições e Publicações, Lda.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 850
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500922292",
+        "holders": [
+          {
+            "holderId": 9283,
+            "name": "Tânia Margarida Camacho Formiga"
+          }
+        ]
+      },
+      {
+        "nif": "502010401",
+        "holders": [
           {
             "holderId": 6043,
             "name": "Rui Alípio Fernandes Brites Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 850
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

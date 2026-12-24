@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 970,
   "name": "Luísa Maria Neves Salgueiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-970/declaracoes",
@@ -52,49 +52,36 @@
       "tier": "B",
       "exposure": {
         "contractCount": 26,
-        "totalValueEUR": 4036704.98,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 58374.4,
-        "distinctBuyers": 4,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 1062278.09,
         "byYear": [
           [
             2015,
-            1,
-            35772.36
+            1
           ],
           [
             2016,
-            1,
-            4136.56
+            1
           ],
           [
             2018,
-            6,
-            905.48
+            6
           ],
           [
             2020,
-            2,
-            17560
+            2
           ],
           [
             2024,
-            7,
-            1785680.19
+            7
           ],
           [
             2025,
-            4,
-            1130372.3
+            4
           ],
           [
             2026,
-            5,
-            1062278.09
+            5
           ]
         ]
       }
@@ -124,29 +111,20 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 40000,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 40000,
-        "distinctBuyers": 2,
         "firstYear": 2024,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 40000,
         "byYear": [
           [
             2024,
-            1,
-            15000
+            1
           ],
           [
             2025,
-            1,
-            19000
+            1
           ],
           [
             2026,
-            1,
-            6000
+            1
           ]
         ]
       }
@@ -176,38 +154,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 7723.18,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 7723.18,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            7723.18
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "501312188",
-      "displayName": "Partido Socialista",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14271,
-          "ongoing": true,
-          "declaredRole": "Membro do Secretariado Nacional",
-          "declaredStartDate": "2026-04-19T14:50:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "502823305",
@@ -233,12 +188,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501312188",
+      "displayName": "Partido Socialista",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14271,
+          "ongoing": true,
+          "declaredRole": "Membro do Secretariado Nacional",
+          "declaredStartDate": "2026-04-19T14:50:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 4084428.16
+    "companiesWithContracts": 3
   }
 }

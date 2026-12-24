@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3703,
   "name": "Salvador Malheiro Ferreira da Silva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3703/declaracoes",
@@ -213,82 +213,87 @@
       "tier": "B",
       "exposure": {
         "contractCount": 19,
-        "totalValueEUR": 1420486.64,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 128579.8,
-        "distinctBuyers": 8,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 31555.86,
         "byYear": [
           [
             2012,
-            1,
-            21226.42
+            1
           ],
           [
             2013,
-            3,
-            75797.52
+            3
           ],
           [
             2014,
-            1,
-            15095.09
+            1
           ],
           [
             2019,
-            1,
-            12000
+            1
           ],
           [
             2021,
-            3,
-            960.77
+            3
           ],
           [
             2024,
-            3,
-            314221.46
+            3
           ],
           [
             2025,
-            3,
-            158474.73
+            3
           ],
           [
             2026,
-            4,
-            822710.65
+            4
           ]
         ]
       }
     },
     {
-      "nif": "500835012",
-      "displayName": "Partido Social Democrata",
+      "nif": "600054128",
+      "displayName": "Assembleia da República XVI Legislatura",
+      "canonicalName": "Assembleia da República",
       "links": [
         {
           "kind": "activity",
-          "declarationId": 3003,
+          "declarationId": 13832,
           "ongoing": false,
-          "declaredRole": "vice presidente",
-          "declaredStartDate": "2018-02-01T00:00:00Z",
-          "declaredEndDate": "2022-05-31T23:00:00Z",
-          "declarationYear": 2024
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T17:28:00Z",
+          "declaredEndDate": "2025-06-03T16:29:00Z",
+          "declarationYear": 2026
         },
         {
           "kind": "activity",
-          "declarationId": 168,
+          "declarationId": 9954,
           "ongoing": false,
-          "declaredRole": "vice presidente",
-          "declaredStartDate": "2018-02-01T00:00:00Z",
-          "declaredEndDate": "2022-05-31T23:00:00Z",
-          "declarationYear": 2024
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T17:28:00Z",
+          "declaredEndDate": "2025-06-03T16:29:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5393,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T17:28:00Z",
+          "declaredEndDate": "2025-06-03T16:29:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5389,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T15:22:00Z",
+          "declaredEndDate": "2025-06-03T14:22:00Z",
+          "declarationYear": 2025
         }
       ],
-      "tier": "B",
+      "tier": "C",
       "exposure": null
     },
     {
@@ -398,55 +403,34 @@
       "exposure": null
     },
     {
-      "nif": "600054128",
-      "displayName": "Assembleia da República XVI Legislatura",
-      "canonicalName": "Assembleia da República",
+      "nif": "500835012",
+      "displayName": "Partido Social Democrata",
       "links": [
         {
           "kind": "activity",
-          "declarationId": 13832,
+          "declarationId": 3003,
           "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T17:28:00Z",
-          "declaredEndDate": "2025-06-03T16:29:00Z",
-          "declarationYear": 2026
+          "declaredRole": "vice presidente",
+          "declaredStartDate": "2018-02-01T00:00:00Z",
+          "declaredEndDate": "2022-05-31T23:00:00Z",
+          "declarationYear": 2024
         },
         {
           "kind": "activity",
-          "declarationId": 9954,
+          "declarationId": 168,
           "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T17:28:00Z",
-          "declaredEndDate": "2025-06-03T16:29:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5393,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T17:28:00Z",
-          "declaredEndDate": "2025-06-03T16:29:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5389,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T15:22:00Z",
-          "declaredEndDate": "2025-06-03T14:22:00Z",
-          "declarationYear": 2025
+          "declaredRole": "vice presidente",
+          "declaredStartDate": "2018-02-01T00:00:00Z",
+          "declaredEndDate": "2022-05-31T23:00:00Z",
+          "declarationYear": 2024
         }
       ],
-      "tier": "C",
+      "tier": "B",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 1420486.64
+    "companiesWithContracts": 1
   }
 }

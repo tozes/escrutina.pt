@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8282,
   "name": "António César Valente Figueiredo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8282/declaracoes",
@@ -35,6 +35,22 @@
       "exposure": null
     },
     {
+      "nif": "513046216",
+      "displayName": "Agrupamento de Produtores da Raça Ovina Churra Mondegueira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11706,
+          "ongoing": true,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2014-06-03T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "509389635",
       "displayName": "ANTÓNIO CESAR VALENTE FIGUEIREDO, SOCIEDADE UNIPESSOAL LDA",
       "links": [
@@ -51,34 +67,15 @@
           "declarationId": 11706,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "513046216",
-      "displayName": "Agrupamento de Produtores da Raça Ovina Churra Mondegueira",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11706,
-          "ongoing": true,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "2014-06-03T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

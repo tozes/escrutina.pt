@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5237,
   "name": "Rui Pedro da Silva Afonso",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5237/declaracoes",
@@ -61,123 +61,6 @@
   },
   "companies": [
     {
-      "nif": "501306099",
-      "displayName": "ASSEMBLEIA MUNICIPAL DO PORTO",
-      "canonicalName": "Município do Porto",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9608,
-          "ongoing": false,
-          "declaredRole": "DEPUTADO MUNICIPAL",
-          "declaredStartDate": "2021-10-19T23:00:00Z",
-          "declaredEndDate": "2025-10-19T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 8026,
-          "ongoing": false,
-          "declaredRole": "DEPUTADO MUNICIPAL",
-          "declaredStartDate": "2021-10-19T23:00:00Z",
-          "declaredEndDate": "2025-10-19T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5295,
-          "ongoing": false,
-          "declaredRole": "DEPUTADO MUNICIPAL",
-          "declaredStartDate": "2021-10-19T23:00:00Z",
-          "declaredEndDate": "2025-10-19T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2294,
-          "ongoing": false,
-          "declaredRole": "DEPUTADO MUNICIPAL",
-          "declaredStartDate": "2021-10-19T23:00:00Z",
-          "declaredEndDate": "2025-10-19T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 19,
-        "totalValueEUR": 1582319.42,
-        "ajusteDiretoCount": 9,
-        "ajusteDiretoValueEUR": 76400.76,
-        "distinctBuyers": 10,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 13770.64,
-        "byYear": [
-          [
-            2012,
-            1,
-            45000
-          ],
-          [
-            2013,
-            1,
-            530.16
-          ],
-          [
-            2016,
-            1,
-            232.15
-          ],
-          [
-            2017,
-            2,
-            10409.4
-          ],
-          [
-            2018,
-            1,
-            262.3
-          ],
-          [
-            2019,
-            1,
-            466.75
-          ],
-          [
-            2021,
-            2,
-            1549.72
-          ],
-          [
-            2022,
-            2,
-            10294.72
-          ],
-          [
-            2023,
-            1,
-            2190.48
-          ],
-          [
-            2024,
-            4,
-            1210.16
-          ],
-          [
-            2025,
-            1,
-            620
-          ],
-          [
-            2026,
-            2,
-            1509553.58
-          ]
-        ]
-      }
-    },
-    {
       "nif": "503159093",
       "displayName": "BANCO BIC PORTUGUÊS S.A.",
       "canonicalName": "Abanca Portugal, S.A.",
@@ -222,57 +105,159 @@
       "tier": "C",
       "exposure": {
         "contractCount": 25,
-        "totalValueEUR": 1368360.54,
-        "ajusteDiretoCount": 25,
-        "ajusteDiretoValueEUR": 1368360.54,
-        "distinctBuyers": 5,
         "firstYear": 2012,
         "lastYear": 2025,
-        "duringLinkCount": 23,
-        "duringLinkValueEUR": 1339354.21,
         "byYear": [
           [
             2012,
-            2,
-            100123.36
+            2
           ],
           [
             2014,
-            6,
-            639323.8
+            6
           ],
           [
             2015,
-            9,
-            375552.76
+            9
           ],
           [
             2016,
-            1,
-            119921
+            1
           ],
           [
             2017,
-            3,
-            89741.29
+            3
           ],
           [
             2020,
-            1,
-            5192
+            1
           ],
           [
             2021,
-            1,
-            9500
+            1
           ],
           [
             2025,
-            2,
-            29006.33
+            2
           ]
         ]
       }
+    },
+    {
+      "nif": "501306099",
+      "displayName": "ASSEMBLEIA MUNICIPAL DO PORTO",
+      "canonicalName": "Município do Porto",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9608,
+          "ongoing": false,
+          "declaredRole": "DEPUTADO MUNICIPAL",
+          "declaredStartDate": "2021-10-19T23:00:00Z",
+          "declaredEndDate": "2025-10-19T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 8026,
+          "ongoing": false,
+          "declaredRole": "DEPUTADO MUNICIPAL",
+          "declaredStartDate": "2021-10-19T23:00:00Z",
+          "declaredEndDate": "2025-10-19T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5295,
+          "ongoing": false,
+          "declaredRole": "DEPUTADO MUNICIPAL",
+          "declaredStartDate": "2021-10-19T23:00:00Z",
+          "declaredEndDate": "2025-10-19T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2294,
+          "ongoing": false,
+          "declaredRole": "DEPUTADO MUNICIPAL",
+          "declaredStartDate": "2021-10-19T23:00:00Z",
+          "declaredEndDate": "2025-10-19T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 19,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2012,
+            1
+          ],
+          [
+            2013,
+            1
+          ],
+          [
+            2016,
+            1
+          ],
+          [
+            2017,
+            2
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2019,
+            1
+          ],
+          [
+            2021,
+            2
+          ],
+          [
+            2022,
+            2
+          ],
+          [
+            2023,
+            1
+          ],
+          [
+            2024,
+            4
+          ],
+          [
+            2025,
+            1
+          ],
+          [
+            2026,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "ASSEMBLEIA DA REPUBLICA PORTUGUESA",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9608,
+          "ongoing": true,
+          "declaredRole": "DEPUTADO NACIONAL",
+          "declaredStartDate": "2025-06-02T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "506848957",
@@ -306,29 +291,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "ASSEMBLEIA DA REPUBLICA PORTUGUESA",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9608,
-          "ongoing": true,
-          "declaredRole": "DEPUTADO NACIONAL",
-          "declaredStartDate": "2025-06-02T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 2950679.96
+    "companiesWithContracts": 2
   }
 }

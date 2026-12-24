@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504575848",
   "name": "E. P. F. - Ensino Profissional de Felgueiras, EM, Unipessoal, Lda",
   "lifetime": {
@@ -81,12 +81,6 @@
         "nif": "500095914",
         "name": "Rodonorte Transportes Portugueses, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11045,
-            "name": "José António Barros Monteiro"
-          }
-        ],
         "contractCount": 12,
         "totalValueEUR": 387832.44
       },
@@ -94,12 +88,6 @@
         "nif": "514724650",
         "name": "RVB CATERING, UNIPESSOAL LDA",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 1587,
-            "name": "Ricardo Xavier Gomes Vilas Boas"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 150959.07
       },
@@ -107,12 +95,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 32600.64
       },
@@ -120,12 +102,6 @@
         "nif": "504822047",
         "name": "Ensigaia - Educação e Formação, Soc. Unip., Lda.  ISLA Vila Nova de Gaia",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9003,
-            "name": "António Fernando da Silva Rodrigues Machado"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 4990
       },
@@ -133,12 +109,6 @@
         "nif": "505253739",
         "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6113,
-            "name": "Márcia Isabel Duarte Passos Resende"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 3900
       },
@@ -146,7 +116,39 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 2333.33
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 753.04
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500095914",
+        "holders": [
+          {
+            "holderId": 11045,
+            "name": "José António Barros Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -159,22 +161,43 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2333.33
+        ]
       },
       {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 753.04
+        ]
+      },
+      {
+        "nif": "504822047",
+        "holders": [
+          {
+            "holderId": 9003,
+            "name": "António Fernando da Silva Rodrigues Machado"
+          }
+        ]
+      },
+      {
+        "nif": "505253739",
+        "holders": [
+          {
+            "holderId": 6113,
+            "name": "Márcia Isabel Duarte Passos Resende"
+          }
+        ]
+      },
+      {
+        "nif": "514724650",
+        "holders": [
+          {
+            "holderId": 1587,
+            "name": "Ricardo Xavier Gomes Vilas Boas"
+          }
+        ]
       }
     ]
   }

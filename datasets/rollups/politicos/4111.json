@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4111,
   "name": "Basílio Adolfo de Mendonça Horta da Franca",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4111/declaracoes",
@@ -19,46 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "514387130",
-      "displayName": "Águas do Tejo Atlântico, S.A.",
-      "canonicalName": "Águas do Tejo Atlântico, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8003,
-          "ongoing": false,
-          "declaredRole": "Presidente Assembleia-Geral",
-          "declaredStartDate": "2023-04-18T23:00:00Z",
-          "declaredEndDate": "2025-11-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 3644626.41,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2024,
-        "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 3644626.41,
-        "byYear": [
-          [
-            2024,
-            1,
-            53128.3
-          ],
-          [
-            2025,
-            1,
-            3591498.11
-          ]
-        ]
-      }
-    },
-    {
       "nif": "680000054",
       "displayName": "Serviços Municipalizados Água e Saneamento de Sintra",
       "canonicalName": "Serviços Municipalizados de Sintra (SMAS)",
@@ -76,69 +36,52 @@
       "tier": "B",
       "exposure": {
         "contractCount": 22,
-        "totalValueEUR": 606299.74,
-        "ajusteDiretoCount": 19,
-        "ajusteDiretoValueEUR": 587620.5,
-        "distinctBuyers": 7,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 24007.72,
         "byYear": [
           [
             2013,
-            6,
-            145507.51
+            6
           ],
           [
             2014,
-            2,
-            151489.83
+            2
           ],
           [
             2015,
-            2,
-            101531.09
+            2
           ],
           [
             2016,
-            2,
-            127004.81
+            2
           ],
           [
             2017,
-            4,
-            47136.14
+            4
           ],
           [
             2018,
-            1,
-            3000
+            1
           ],
           [
             2021,
-            1,
-            2000
+            1
           ],
           [
             2023,
-            1,
-            9951.12
+            1
           ],
           [
             2024,
-            1,
-            9433.96
+            1
           ],
           [
             2025,
-            1,
-            4622.64
+            1
           ],
           [
             2026,
-            1,
-            4622.64
+            1
           ]
         ]
       }
@@ -161,37 +104,76 @@
       "tier": "B",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 403821.86,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
         "firstYear": 2015,
         "lastYear": 2025,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 277626.02,
         "byYear": [
           [
             2015,
-            1,
-            126195.84
+            1
           ],
           [
             2022,
-            3,
-            178000
+            3
           ],
           [
             2023,
-            1,
-            90000
+            1
           ],
           [
             2025,
-            1,
-            9626.02
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "514387130",
+      "displayName": "Águas do Tejo Atlântico, S.A.",
+      "canonicalName": "Águas do Tejo Atlântico, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8003,
+          "ongoing": false,
+          "declaredRole": "Presidente Assembleia-Geral",
+          "declaredStartDate": "2023-04-18T23:00:00Z",
+          "declaredEndDate": "2025-11-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2024,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2024,
+            1
+          ],
+          [
+            2025,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "900230568",
+      "displayName": "Comité das Regiões Europeu",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 8003,
+          "ongoing": false,
+          "declaredRole": "Ajudas de Custo",
+          "declaredStartDate": "2021-10-17T23:00:00Z",
+          "declaredEndDate": "2025-11-01T13:51:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "503888729",
@@ -210,29 +192,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "900230568",
-      "displayName": "Comité das Regiões Europeu",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 8003,
-          "ongoing": false,
-          "declaredRole": "Ajudas de Custo",
-          "declaredStartDate": "2021-10-17T23:00:00Z",
-          "declaredEndDate": "2025-11-01T13:51:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 4654748.01
+    "companiesWithContracts": 3
   }
 }

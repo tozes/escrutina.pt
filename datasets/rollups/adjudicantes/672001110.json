@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "672001110",
   "name": "Escola Básica e Secundária da Graciosa",
   "lifetime": {
@@ -36,7 +36,21 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 375489.1
+      },
+      {
+        "nif": "512016410",
+        "name": "Associação Humanitária de Bombeiros Voluntários da Ilha Graciosa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8500.8
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -45,22 +59,16 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 375489.1
+        ]
       },
       {
         "nif": "512016410",
-        "name": "Associação Humanitária de Bombeiros Voluntários da Ilha Graciosa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5434,
             "name": "Tiago Miguel dos Anjos Correia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8500.8
+        ]
       }
     ]
   }

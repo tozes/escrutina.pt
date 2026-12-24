@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11459,
   "name": "Marco António Andrade Cardoso",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11459/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "174913958",
-      "displayName": "José Luciano Lopes Cardoso",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11645,
-          "ongoing": true,
-          "declaredRole": "Ajudante",
-          "declaredStartDate": "2021-03-01T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "506809307",
       "displayName": "Câmara Municipal de Aguiar da Beira",
       "canonicalName": "Município de Aguiar da Beira",
@@ -51,12 +35,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "174913958",
+      "displayName": "José Luciano Lopes Cardoso",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11645,
+          "ongoing": true,
+          "declaredRole": "Ajudante",
+          "declaredStartDate": "2021-03-01T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5243,
   "name": "Sérgio Humberto Rocha de Ávila",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5243/declaracoes",
@@ -60,22 +60,6 @@
     "committeeCount": 7
   },
   "companies": [
-    {
-      "nif": "501312188",
-      "displayName": "Partido Socialista",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14732,
-          "ongoing": true,
-          "declaredRole": "Assessor",
-          "declaredStartDate": "2025-08-31T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
     {
       "nif": "600054128",
       "displayName": "Assembleia da Republica",
@@ -198,12 +182,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501312188",
+      "displayName": "Partido Socialista",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14732,
+          "ongoing": true,
+          "declaredRole": "Assessor",
+          "declaredStartDate": "2025-08-31T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

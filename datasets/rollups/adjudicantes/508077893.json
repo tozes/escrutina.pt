@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508077893",
   "name": "Centro Hospitalar de Coimbra, EPE",
   "lifetime": {
@@ -21,12 +21,6 @@
         "nif": "507925173",
         "name": "Siemens Healthcare, Unipessoal Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 191198.42
       },
@@ -34,14 +28,28 @@
         "nif": "500399670",
         "name": "Quilaban, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 16382
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500399670",
+        "holders": [
           {
             "holderId": 12291,
             "name": "Ana Rita Baião Matos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16382
+        ]
+      },
+      {
+        "nif": "507925173",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
       }
     ]
   }

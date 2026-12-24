@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "514187808",
   "name": "FCiências.ID - Associação para a Investigação e Desenvolvimento de Ciências",
   "lifetime": {
@@ -31,7 +31,49 @@
         "nif": "501201920",
         "name": "Universidade de Évora",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 306700
+      },
+      {
+        "nif": "501345361",
+        "name": "Universidade de Trás-os-Montes e Alto Douro",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 236700
+      },
+      {
+        "nif": "600013758",
+        "name": "Universidade Politécnica de Bragança",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 133800
+      },
+      {
+        "nif": "502857145",
+        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 85865.01
+      },
+      {
+        "nif": "501461108",
+        "name": "Universidade de Aveiro",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 70385
+      },
+      {
+        "nif": "501313672",
+        "name": "ISPA, Crl.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19950
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501201920",
+        "holders": [
           {
             "holderId": 2115,
             "name": "António João Coelho de Sousa"
@@ -60,15 +102,20 @@
             "holderId": 12416,
             "name": "Tiago Fernandes Teotónio Pereira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 306700
+        ]
+      },
+      {
+        "nif": "501313672",
+        "holders": [
+          {
+            "holderId": 5674,
+            "name": "Pedro Tiago Dantas Machado da Cunha"
+          }
+        ]
       },
       {
         "nif": "501345361",
-        "name": "Universidade de Trás-os-Montes e Alto Douro",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3707,
             "name": "Emídio Ferreira dos Santos Gomes"
@@ -105,61 +152,11 @@
             "holderId": 12517,
             "name": "João Manuel Pereira Barroso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 236700
-      },
-      {
-        "nif": "600013758",
-        "name": "Universidade Politécnica de Bragança",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1328,
-            "name": "Aida Maria Oliveira Carvalho"
-          },
-          {
-            "holderId": 5014,
-            "name": "Isabel Cristina Fernandes Rodrigues Ferreira"
-          },
-          {
-            "holderId": 5292,
-            "name": "Fátima Liliana Fontes Correia Pinto"
-          },
-          {
-            "holderId": 8832,
-            "name": "Márcio Manuel Rebelo Félix"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 133800
-      },
-      {
-        "nif": "502857145",
-        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4905,
-            "name": "Nuno Filipe Morais Pimentel Gomes"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 7963,
-            "name": "Bernardo Xavier Alabaça"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 85865.01
+        ]
       },
       {
         "nif": "501461108",
-        "name": "Universidade de Aveiro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -196,22 +193,45 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 70385
+        ]
       },
       {
-        "nif": "501313672",
-        "name": "ISPA, Crl.",
-        "tier": "C",
-        "politicians": [
+        "nif": "502857145",
+        "holders": [
           {
-            "holderId": 5674,
-            "name": "Pedro Tiago Dantas Machado da Cunha"
+            "holderId": 4905,
+            "name": "Nuno Filipe Morais Pimentel Gomes"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 7963,
+            "name": "Bernardo Xavier Alabaça"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19950
+        ]
+      },
+      {
+        "nif": "600013758",
+        "holders": [
+          {
+            "holderId": 1328,
+            "name": "Aida Maria Oliveira Carvalho"
+          },
+          {
+            "holderId": 5014,
+            "name": "Isabel Cristina Fernandes Rodrigues Ferreira"
+          },
+          {
+            "holderId": 5292,
+            "name": "Fátima Liliana Fontes Correia Pinto"
+          },
+          {
+            "holderId": 8832,
+            "name": "Márcio Manuel Rebelo Félix"
+          }
+        ]
       }
     ]
   }

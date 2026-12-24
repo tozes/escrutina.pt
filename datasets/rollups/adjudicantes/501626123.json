@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501626123",
   "name": "Hospital do Arcebispo João Crisóstomo - Cantanhede",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "500900469",
         "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 826328.71
       },
@@ -74,12 +68,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 737331.01
       },
@@ -87,16 +75,6 @@
         "nif": "510103448",
         "name": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1391,
-            "name": "Alexandre José Lourenço Carvalho"
-          },
-          {
-            "holderId": 3724,
-            "name": "Licínio Oliveira de Carvalho"
-          }
-        ],
         "contractCount": 15,
         "totalValueEUR": 154769.34
       },
@@ -104,12 +82,6 @@
         "nif": "507925173",
         "name": "Siemens Healthcare, Unipessoal Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 82598.93
       },
@@ -117,12 +89,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 26591.16
       },
@@ -130,12 +96,6 @@
         "nif": "514436867",
         "name": "RVA - Sociedade de Advogados SPRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 11832,
-            "name": "João Luís Oliveira Figueiredo Ramalhete de Carvalho"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 23715
       },
@@ -143,7 +103,119 @@
         "nif": "500134960",
         "name": "SANOFI- PRODUTOS FARMACÊUTICOS,LDA.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 15444.26
+      },
+      {
+        "nif": "510123210",
+        "name": "Unidade Local de Saúde da Região de Aveiro, EPE",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 15303.5
+      },
+      {
+        "nif": "503122165",
+        "name": "Administração Regional de Saúde do Centro, IP",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 13386
+      },
+      {
+        "nif": "500399670",
+        "name": "Quilaban, S.A",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 7331.31
+      },
+      {
+        "nif": "500191360",
+        "name": "MERCK SHARP DOHME",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 6353.8
+      },
+      {
+        "nif": "508142156",
+        "name": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5833.94
+      },
+      {
+        "nif": "500233810",
+        "name": "ROCHE FARMACÊUTICA QUIMICA, LDA.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5221.37
+      },
+      {
+        "nif": "501485210",
+        "name": "Novo Nordisk Portugal, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1896.04
+      },
+      {
+        "nif": "501559094",
+        "name": "Universidade Nova de Lisboa - Reitoria",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1315
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 741.34
+      },
+      {
+        "nif": "516677586",
+        "name": "VIFOR PHARMA PORTUGAL, SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 493.56
+      },
+      {
+        "nif": "500139962",
+        "name": "GLAXOSMITHKLINE-PROD. FARMACÊUTICOS, LDA.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 317.6
+      },
+      {
+        "nif": "502942240",
+        "name": "ASTRAZENECA-PRODUTOS FARMACÊUTICOS,LDA.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 243.14
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 20
+      },
+      {
+        "nif": "502248793",
+        "name": "MYLAN, LDA.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5.94
+      },
+      {
+        "nif": "500626413",
+        "name": "TECNIMEDE- SOCIEDADE TECNICO MEDICINAL S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500134960",
+        "holders": [
           {
             "holderId": 8099,
             "name": "Francisco Nuno Rocha Gonçalves"
@@ -152,134 +224,100 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 15444.26
+        ]
       },
       {
-        "nif": "510123210",
-        "name": "Unidade Local de Saúde da Região de Aveiro, EPE",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1056,
-            "name": "Maria de Lurdes Pereira Moreira Correia de Castro"
-          },
-          {
-            "holderId": 5195,
-            "name": "Alcino Jorge Marcos de Sousa Santos"
-          },
-          {
-            "holderId": 9007,
-            "name": "Hélder José Monteiro Costa"
-          },
-          {
-            "holderId": 10992,
-            "name": "Luís Miguel de Almeida Pereira"
-          },
-          {
-            "holderId": 12280,
-            "name": "Andreia Pereira dos Santos Marques"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 15303.5
-      },
-      {
-        "nif": "503122165",
-        "name": "Administração Regional de Saúde do Centro, IP",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5195,
-            "name": "Alcino Jorge Marcos de Sousa Santos"
-          },
-          {
-            "holderId": 6764,
-            "name": "António José Costa Sequeira"
-          },
-          {
-            "holderId": 7973,
-            "name": "Maria Isabel Esteves Campos Cruz"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13386
-      },
-      {
-        "nif": "500399670",
-        "name": "Quilaban, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 7331.31
-      },
-      {
-        "nif": "500191360",
-        "name": "MERCK SHARP DOHME",
-        "tier": "C",
-        "politicians": [
+        "nif": "500139962",
+        "holders": [
           {
             "holderId": 5047,
             "name": "Luís Andrés Amorim Alves"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 6353.8
+        ]
       },
       {
-        "nif": "508142156",
-        "name": "Unidade Local de Saúde de Gaia/Espinho, EPE",
-        "tier": "C",
-        "politicians": [
+        "nif": "500191360",
+        "holders": [
           {
-            "holderId": 6222,
-            "name": "Graciete Manuela Alves Lourenço"
-          },
-          {
-            "holderId": 11695,
-            "name": "Gustavo Leite Gama"
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5833.94
+        ]
       },
       {
         "nif": "500233810",
-        "name": "ROCHE FARMACÊUTICA QUIMICA, LDA.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5676,
             "name": "Ana Margarida Pinheiro Povo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5221.37
+        ]
+      },
+      {
+        "nif": "500399670",
+        "holders": [
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          }
+        ]
+      },
+      {
+        "nif": "500626413",
+        "holders": [
+          {
+            "holderId": 7801,
+            "name": "João Jorge Arêde Correia Neves"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500792887",
+        "holders": [
+          {
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
+          },
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          },
+          {
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
+          }
+        ]
+      },
+      {
+        "nif": "500900469",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
       },
       {
         "nif": "501485210",
-        "name": "Novo Nordisk Portugal, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7312,
             "name": "David Nuno Pato Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1896.04
+        ]
       },
       {
         "nif": "501559094",
-        "name": "Universidade Nova de Lisboa - Reitoria",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -400,15 +438,46 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1315
+        ]
+      },
+      {
+        "nif": "502248793",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
+      },
+      {
+        "nif": "502942240",
+        "holders": [
+          {
+            "holderId": 5047,
+            "name": "Luís Andrés Amorim Alves"
+          }
+        ]
+      },
+      {
+        "nif": "503122165",
+        "holders": [
+          {
+            "holderId": 5195,
+            "name": "Alcino Jorge Marcos de Sousa Santos"
+          },
+          {
+            "holderId": 6764,
+            "name": "António José Costa Sequeira"
+          },
+          {
+            "holderId": 7973,
+            "name": "Maria Isabel Esteves Campos Cruz"
+          }
+        ]
       },
       {
         "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -421,95 +490,94 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 741.34
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507925173",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "508142156",
+        "holders": [
+          {
+            "holderId": 6222,
+            "name": "Graciete Manuela Alves Lourenço"
+          },
+          {
+            "holderId": 11695,
+            "name": "Gustavo Leite Gama"
+          }
+        ]
+      },
+      {
+        "nif": "510103448",
+        "holders": [
+          {
+            "holderId": 1391,
+            "name": "Alexandre José Lourenço Carvalho"
+          },
+          {
+            "holderId": 3724,
+            "name": "Licínio Oliveira de Carvalho"
+          }
+        ]
+      },
+      {
+        "nif": "510123210",
+        "holders": [
+          {
+            "holderId": 1056,
+            "name": "Maria de Lurdes Pereira Moreira Correia de Castro"
+          },
+          {
+            "holderId": 5195,
+            "name": "Alcino Jorge Marcos de Sousa Santos"
+          },
+          {
+            "holderId": 9007,
+            "name": "Hélder José Monteiro Costa"
+          },
+          {
+            "holderId": 10992,
+            "name": "Luís Miguel de Almeida Pereira"
+          },
+          {
+            "holderId": 12280,
+            "name": "Andreia Pereira dos Santos Marques"
+          }
+        ]
+      },
+      {
+        "nif": "514436867",
+        "holders": [
+          {
+            "holderId": 11832,
+            "name": "João Luís Oliveira Figueiredo Ramalhete de Carvalho"
+          }
+        ]
       },
       {
         "nif": "516677586",
-        "name": "VIFOR PHARMA PORTUGAL, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 493.56
-      },
-      {
-        "nif": "500139962",
-        "name": "GLAXOSMITHKLINE-PROD. FARMACÊUTICOS, LDA.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 317.6
-      },
-      {
-        "nif": "502942240",
-        "name": "ASTRAZENECA-PRODUTOS FARMACÊUTICOS,LDA.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 243.14
-      },
-      {
-        "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          },
-          {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20
-      },
-      {
-        "nif": "502248793",
-        "name": "MYLAN, LDA.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5047,
-            "name": "Luís Andrés Amorim Alves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5.94
-      },
-      {
-        "nif": "500626413",
-        "name": "TECNIMEDE- SOCIEDADE TECNICO MEDICINAL S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7801,
-            "name": "João Jorge Arêde Correia Neves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7797,
   "name": "Graça Maria da Fonseca Caetano Gonçalves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7797/declaracoes",
@@ -19,6 +19,80 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "501282599",
+      "displayName": "Joule, Lda",
+      "canonicalName": "JOULE, Projetos, Estudos e Coordenação, Ld.ª",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 4871,
+          "ongoing": true,
+          "declaredSharePercent": 0.18,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 18,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2012,
+            1
+          ],
+          [
+            2013,
+            1
+          ],
+          [
+            2014,
+            1
+          ],
+          [
+            2015,
+            1
+          ],
+          [
+            2017,
+            1
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2019,
+            1
+          ],
+          [
+            2020,
+            3
+          ],
+          [
+            2021,
+            2
+          ],
+          [
+            2022,
+            2
+          ],
+          [
+            2023,
+            1
+          ],
+          [
+            2024,
+            1
+          ],
+          [
+            2026,
+            2
+          ]
+        ]
+      }
+    },
+    {
       "nif": "506030636",
       "displayName": "Universidade Nova Lisboa",
       "canonicalName": "Faculdade de Economia da Universidade Nova de Lisboa",
@@ -35,133 +109,28 @@
       "tier": "C",
       "exposure": {
         "contractCount": 16,
-        "totalValueEUR": 877508,
-        "ajusteDiretoCount": 14,
-        "ajusteDiretoValueEUR": 616698,
-        "distinctBuyers": 11,
         "firstYear": 2013,
         "lastYear": 2020,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            4,
-            218363
+            4
           ],
           [
             2015,
-            7,
-            313960
+            7
           ],
           [
             2016,
-            3,
-            239920
+            3
           ],
           [
             2017,
-            1,
-            44375
+            1
           ],
           [
             2020,
-            1,
-            60890
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "501282599",
-      "displayName": "Joule, Lda",
-      "canonicalName": "JOULE, Projetos, Estudos e Coordenação, Ld.ª",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 4871,
-          "ongoing": true,
-          "declaredSharePercent": 0.18,
-          "declaredSocialValueEUR": 900000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": {
-        "contractCount": 18,
-        "totalValueEUR": 423437.7,
-        "ajusteDiretoCount": 14,
-        "ajusteDiretoValueEUR": 213437.7,
-        "distinctBuyers": 9,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 18,
-        "duringLinkValueEUR": 423437.7,
-        "byYear": [
-          [
-            2012,
-            1,
-            9072
-          ],
-          [
-            2013,
-            1,
-            9200.7
-          ],
-          [
-            2014,
-            1,
-            3300
-          ],
-          [
-            2015,
-            1,
-            72700
-          ],
-          [
-            2017,
-            1,
-            29500
-          ],
-          [
-            2018,
-            1,
-            2800
-          ],
-          [
-            2019,
-            1,
-            19900
-          ],
-          [
-            2020,
-            3,
-            52065
-          ],
-          [
-            2021,
-            2,
-            62400
-          ],
-          [
-            2022,
-            2,
-            11100
-          ],
-          [
-            2023,
-            1,
-            5100
-          ],
-          [
-            2024,
-            1,
-            58000
-          ],
-          [
-            2026,
-            2,
-            88300
+            1
           ]
         ]
       }
@@ -183,7 +152,6 @@
           "declarationId": 4871,
           "ongoing": true,
           "declaredSharePercent": 0.95,
-          "declaredSocialValueEUR": 28500,
           "declarationYear": 2025
         }
       ],
@@ -191,10 +159,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1300945.7
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501174192",
   "name": "Freguesia de Almancil",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "515140384",
         "name": "GESTPUB – GESTÃO PÚBLICA E CONSULTORIA AUTÁRQUICA, LIMITADA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6231,
-            "name": "Alexandra Santos Domingos Carvalho"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 44900
       },
@@ -39,14 +33,28 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 21188.52
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21188.52
+        ]
+      },
+      {
+        "nif": "515140384",
+        "holders": [
+          {
+            "holderId": 6231,
+            "name": "Alexandra Santos Domingos Carvalho"
+          }
+        ]
       }
     ]
   }

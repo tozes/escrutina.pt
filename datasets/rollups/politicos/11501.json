@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11501,
   "name": "Pedro Morins Leigo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11501/declaracoes",
@@ -36,19 +36,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 16128,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 16128,
-        "distinctBuyers": 1,
         "firstYear": 2023,
         "lastYear": 2023,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2023,
-            1,
-            16128
+            1
           ]
         ]
       }
@@ -62,7 +55,6 @@
           "declarationId": 11860,
           "ongoing": true,
           "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 425000,
           "declarationYear": 2026
         }
       ],
@@ -70,10 +62,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 16128
+    "companiesWithContracts": 1
   }
 }

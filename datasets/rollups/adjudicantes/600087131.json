@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087131",
   "name": "Direção Regional de Qualificação Profissional e Emprego",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 155748.24
       },
@@ -44,7 +38,23 @@
         "nif": "512017050",
         "name": "Universidade dos Açores",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 33954.55
+      }
+    ],
+    "holders": [
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "512017050",
+        "holders": [
           {
             "holderId": 7646,
             "name": "Rute Isabel Rodrigues Dias Gregório"
@@ -61,9 +71,7 @@
             "holderId": 12392,
             "name": "Artur José Freire Gil"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 33954.55
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5263,
   "name": "António Hermínio Carvalho Monteirinho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5263/declaracoes",
@@ -72,69 +72,52 @@
       "tier": "C",
       "exposure": {
         "contractCount": 27,
-        "totalValueEUR": 1945384.6,
-        "ajusteDiretoCount": 15,
-        "ajusteDiretoValueEUR": 68020,
-        "distinctBuyers": 14,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 9,
-        "duringLinkValueEUR": 381820,
         "byYear": [
           [
             2013,
-            2,
-            9250
+            2
           ],
           [
             2016,
-            3,
-            373250
+            3
           ],
           [
             2018,
-            2,
-            1650
+            2
           ],
           [
             2019,
-            1,
-            2920
+            1
           ],
           [
             2020,
-            3,
-            4000
+            3
           ],
           [
             2021,
-            3,
-            295357.93
+            3
           ],
           [
             2022,
-            2,
-            7439.84
+            2
           ],
           [
             2023,
-            2,
-            897050
+            2
           ],
           [
             2024,
-            2,
-            254846.83
+            2
           ],
           [
             2025,
-            4,
-            93870
+            4
           ],
           [
             2026,
-            3,
-            5750
+            3
           ]
         ]
       }
@@ -175,77 +158,76 @@
       "tier": "B",
       "exposure": {
         "contractCount": 17,
-        "totalValueEUR": 111318.95,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 84137,
-        "distinctBuyers": 7,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 6180,
         "byYear": [
           [
             2012,
-            1,
-            5980
+            1
           ],
           [
             2013,
-            1,
-            60
+            1
           ],
           [
             2015,
-            1,
-            8361
+            1
           ],
           [
             2016,
-            1,
-            6363
+            1
           ],
           [
             2017,
-            1,
-            9300
+            1
           ],
           [
             2018,
-            1,
-            5601
+            1
           ],
           [
             2019,
-            3,
-            15600
+            3
           ],
           [
             2020,
-            1,
-            87.95
+            1
           ],
           [
             2021,
-            2,
-            585
+            2
           ],
           [
             2022,
-            2,
-            15115
+            2
           ],
           [
             2025,
-            1,
-            6180
+            1
           ],
           [
             2026,
-            2,
-            38086
+            2
           ]
         ]
       }
+    },
+    {
+      "nif": "510107532",
+      "displayName": "Avaconsult",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4410,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2018-10-15T11:02:00Z",
+          "declaredEndDate": "2020-10-24T11:02:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "501131140",
@@ -318,29 +300,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "510107532",
-      "displayName": "Avaconsult",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4410,
-          "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2018-10-15T11:02:00Z",
-          "declaredEndDate": "2020-10-24T11:02:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 2056703.55
+    "companiesWithContracts": 2
   }
 }

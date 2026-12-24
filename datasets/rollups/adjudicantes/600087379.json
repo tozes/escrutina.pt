@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087379",
   "name": "Secretaria Regional de Economia, Mar e Pescas",
   "lifetime": {
@@ -41,7 +41,49 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 372744.01
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 105900
+      },
+      {
+        "nif": "509221351",
+        "name": "CS' Associados - Sociedade de Advogados, SP,RL",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 99250
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 40039.48
+      },
+      {
+        "nif": "500912645",
+        "name": "Ernst & Young, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 28890
+      },
+      {
+        "nif": "504441361",
+        "name": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19990
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -66,58 +108,11 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 372744.01
-      },
-      {
-        "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 105900
-      },
-      {
-        "nif": "509221351",
-        "name": "CS' Associados - Sociedade de Advogados, SP,RL",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5631,
-            "name": "Rita Fragoso de Rhodes Alarcão Júdice de Abreu e Mota"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 99250
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 40039.48
+        ]
       },
       {
         "nif": "500912645",
-        "name": "Ernst & Young, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -130,22 +125,47 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 28890
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
       },
       {
         "nif": "504441361",
-        "name": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6717,
             "name": "Ana Paula de Sousa Freitas Madureira Serra"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19990
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "509221351",
+        "holders": [
+          {
+            "holderId": 5631,
+            "name": "Rita Fragoso de Rhodes Alarcão Júdice de Abreu e Mota"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5965,
   "name": "Patrícia Alexandra Martins de Carvalho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5965/declaracoes",
@@ -97,6 +97,51 @@
   },
   "companies": [
     {
+      "nif": "600054128",
+      "displayName": "Assembleia da Republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13358,
+          "ongoing": false,
+          "declaredRole": "Assessora Parlamentar",
+          "declaredStartDate": "2019-12-02T15:53:00Z",
+          "declaredEndDate": "2024-03-26T15:54:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13325,
+          "ongoing": false,
+          "declaredRole": "Assessora Parlamentar",
+          "declaredStartDate": "2019-12-02T00:00:00Z",
+          "declaredEndDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13027,
+          "ongoing": false,
+          "declaredRole": "Assessora parlamentar",
+          "declaredStartDate": "2019-12-02T00:00:00Z",
+          "declaredEndDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7340,
+          "ongoing": false,
+          "declaredRole": "Assessora Parlamentar",
+          "declaredStartDate": "2019-12-02T15:53:00Z",
+          "declaredEndDate": "2024-03-26T15:54:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "515540420",
       "displayName": "Partido CHEGA",
       "links": [
@@ -148,57 +193,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da Republica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13358,
-          "ongoing": false,
-          "declaredRole": "Assessora Parlamentar",
-          "declaredStartDate": "2019-12-02T15:53:00Z",
-          "declaredEndDate": "2024-03-26T15:54:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13325,
-          "ongoing": false,
-          "declaredRole": "Assessora Parlamentar",
-          "declaredStartDate": "2019-12-02T00:00:00Z",
-          "declaredEndDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13027,
-          "ongoing": false,
-          "declaredRole": "Assessora parlamentar",
-          "declaredStartDate": "2019-12-02T00:00:00Z",
-          "declaredEndDate": "2024-03-26T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7340,
-          "ongoing": false,
-          "declaredRole": "Assessora Parlamentar",
-          "declaredStartDate": "2019-12-02T15:53:00Z",
-          "declaredEndDate": "2024-03-26T15:54:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

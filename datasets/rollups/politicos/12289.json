@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12289,
   "name": "Rui Manuel Lobo Gomes da Silva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12289/declaracoes",
@@ -36,96 +36,74 @@
           "declarationId": 14249,
           "ongoing": true,
           "declaredSharePercent": 0.45,
-          "declaredSocialValueEUR": 675000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 46,
-        "totalValueEUR": 1142954.69,
-        "ajusteDiretoCount": 44,
-        "ajusteDiretoValueEUR": 1008829.69,
-        "distinctBuyers": 15,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 46,
-        "duringLinkValueEUR": 1142954.69,
         "byYear": [
           [
             2012,
-            4,
-            88179.69
+            4
           ],
           [
             2013,
-            3,
-            123750
+            3
           ],
           [
             2014,
-            3,
-            42800
+            3
           ],
           [
             2015,
-            1,
-            12500
+            1
           ],
           [
             2016,
-            1,
-            14100
+            1
           ],
           [
             2017,
-            5,
-            69600
+            5
           ],
           [
             2018,
-            1,
-            14100
+            1
           ],
           [
             2019,
-            1,
-            14100
+            1
           ],
           [
             2020,
-            2,
-            33100
+            2
           ],
           [
             2021,
-            2,
-            33600
+            2
           ],
           [
             2022,
-            3,
-            77100
+            3
           ],
           [
             2023,
-            2,
-            38100
+            2
           ],
           [
             2024,
-            5,
-            204650
+            5
           ],
           [
             2025,
-            6,
-            130690
+            6
           ],
           [
             2026,
-            7,
-            246585
+            7
           ]
         ]
       }
@@ -148,44 +126,32 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 901075.2,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 201075.2,
-        "distinctBuyers": 3,
         "firstYear": 2013,
         "lastYear": 2021,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 721200,
         "byYear": [
           [
             2013,
-            2,
-            61949
+            2
           ],
           [
             2014,
-            1,
-            45208.2
+            1
           ],
           [
             2016,
-            1,
-            55241
+            1
           ],
           [
             2017,
-            1,
-            17477
+            1
           ],
           [
             2020,
-            1,
-            700000
+            1
           ],
           [
             2021,
-            1,
-            21200
+            1
           ]
         ]
       }
@@ -208,34 +174,24 @@
       "tier": "C",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 272299.82,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 187299.82,
-        "distinctBuyers": 5,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 37299.82,
         "byYear": [
           [
             2014,
-            1,
-            7500
+            1
           ],
           [
             2016,
-            1,
-            10000
+            1
           ],
           [
             2018,
-            1,
-            19799.82
+            1
           ],
           [
             2026,
-            2,
-            235000
+            2
           ]
         ]
       }
@@ -258,22 +214,30 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 14770,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 14770,
-        "distinctBuyers": 1,
         "firstYear": 2024,
         "lastYear": 2024,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 14770,
         "byYear": [
           [
             2024,
-            1,
-            14770
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "508332338",
+      "displayName": "City Square",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14249,
+          "ongoing": true,
+          "declaredSharePercent": 0.125,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "500140448",
@@ -293,22 +257,6 @@
       "exposure": null
     },
     {
-      "nif": "508332338",
-      "displayName": "City Square",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14249,
-          "ongoing": true,
-          "declaredSharePercent": 0.125,
-          "declaredSocialValueEUR": 62500,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "508731372",
       "displayName": "Mil",
       "links": [
@@ -317,7 +265,6 @@
           "declarationId": 14249,
           "ongoing": true,
           "declaredSharePercent": 0.45,
-          "declaredSocialValueEUR": 225000,
           "declarationYear": 2026
         }
       ],
@@ -359,10 +306,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 9,
-    "companiesWithContracts": 4,
-    "totalExposureEUR": 2331099.71
+    "companiesWithContracts": 4
   }
 }

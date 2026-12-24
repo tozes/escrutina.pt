@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1754,
   "name": "Eduardo Vítor de Almeida Rodrigues",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1754/declaracoes",
@@ -36,31 +36,6 @@
   "mostRecentDeclarationId": 5425,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "501312188",
-      "displayName": "Partido Socialista - Porto",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 307,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2022-06-01T15:43:00Z",
-          "declaredEndDate": "2024-09-25T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 96,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2022-06-01T15:43:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "502823305",
       "displayName": "Área Metropolitana do Porto",
@@ -120,12 +95,35 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501312188",
+      "displayName": "Partido Socialista - Porto",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 307,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2022-06-01T15:43:00Z",
+          "declaredEndDate": "2024-09-25T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 96,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2022-06-01T15:43:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

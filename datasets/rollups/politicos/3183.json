@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3183,
   "name": "Inês de Saint-Maurice Esteves de Medeiros Victorino de Almeida",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3183/declaracoes",
@@ -36,59 +36,44 @@
       "tier": "B",
       "exposure": {
         "contractCount": 21,
-        "totalValueEUR": 1200649.66,
-        "ajusteDiretoCount": 14,
-        "ajusteDiretoValueEUR": 180677.78,
-        "distinctBuyers": 4,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 260657.39,
         "byYear": [
           [
             2013,
-            4,
-            45016.58
+            4
           ],
           [
             2014,
-            1,
-            45016.58
+            1
           ],
           [
             2015,
-            1,
-            45016.58
+            1
           ],
           [
             2016,
-            1,
-            45016.58
+            1
           ],
           [
             2019,
-            5,
-            381.25
+            5
           ],
           [
             2021,
-            2,
-            230.21
+            2
           ],
           [
             2024,
-            1,
-            361189.05
+            1
           ],
           [
             2025,
-            3,
-            398125.44
+            3
           ],
           [
             2026,
-            3,
-            260657.39
+            3
           ]
         ]
       }
@@ -111,44 +96,19 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 231113.02,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 231113.02,
-        "distinctBuyers": 1,
         "firstYear": 2022,
         "lastYear": 2025,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 231113.02,
         "byYear": [
           [
             2022,
-            1,
-            195283.02
+            1
           ],
           [
             2025,
-            2,
-            35830
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "502126701",
-      "displayName": "TSF - Radio jornal Lisboa",
-      "canonicalName": "TSF - Rádio Jornal Lisboa",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11310,
-          "ongoing": true,
-          "declaredRole": "Comentário- Cafe Duplo",
-          "declaredStartDate": "2023-11-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "504974688",
@@ -166,12 +126,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "502126701",
+      "displayName": "TSF - Radio jornal Lisboa",
+      "canonicalName": "TSF - Rádio Jornal Lisboa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11310,
+          "ongoing": true,
+          "declaredRole": "Comentário- Cafe Duplo",
+          "declaredStartDate": "2023-11-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1431762.68
+    "companiesWithContracts": 2
   }
 }

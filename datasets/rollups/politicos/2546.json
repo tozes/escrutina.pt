@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2546,
   "name": "Armando Silva Mourisco",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2546/declaracoes",
@@ -87,71 +87,35 @@
       "tier": "B",
       "exposure": {
         "contractCount": 15,
-        "totalValueEUR": 506435.52,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 88294.51,
-        "distinctBuyers": 7,
         "firstYear": 2014,
         "lastYear": 2023,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 21124.2,
         "byYear": [
           [
             2014,
-            8,
-            398952
+            8
           ],
           [
             2018,
-            1,
-            49870
+            1
           ],
           [
             2020,
-            2,
-            28028.91
+            2
           ],
           [
             2021,
-            1,
-            57.01
+            1
           ],
           [
             2022,
-            2,
-            10395.6
+            2
           ],
           [
             2023,
-            1,
-            19132
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "504249550",
-      "displayName": "Clinica Cinfanense, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 6557,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 625000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6551,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 625000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "506693651",
@@ -188,12 +152,32 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "504249550",
+      "displayName": "Clinica Cinfanense, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 6557,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6551,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 506435.52
+    "companiesWithContracts": 1
   }
 }

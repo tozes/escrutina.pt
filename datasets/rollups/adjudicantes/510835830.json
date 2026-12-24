@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510835830",
   "name": "União das Freguesias de Castanheira do Ribatejo e Cachoeiras",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "509393284",
         "name": "Astel Comércio de Equipamentos Industriais, Lda",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8066,
-            "name": "José Frederico Abecassis Dotti"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 51200
       },
@@ -54,14 +48,28 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 31085.28
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 31085.28
+        ]
+      },
+      {
+        "nif": "509393284",
+        "holders": [
+          {
+            "holderId": 8066,
+            "name": "José Frederico Abecassis Dotti"
+          }
+        ]
       }
     ]
   }

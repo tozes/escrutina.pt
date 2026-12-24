@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506579794",
   "name": "Prazilândia - Turismo e Ambiente, E.M.",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "502046511",
         "name": "António Ezequiel Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11370,
-            "name": "Alexandra Gonçalves Morais"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74000
       },
@@ -39,7 +33,39 @@
         "nif": "600027350",
         "name": "Universidade Politécnica de Coimbra",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      },
+      {
+        "nif": "501517227",
+        "name": "Odraude - Construção Civil e Obras Públicas, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 6600
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501517227",
+        "holders": [
+          {
+            "holderId": 7073,
+            "name": "Célia Margarida Gomes Marques"
+          }
+        ]
+      },
+      {
+        "nif": "502046511",
+        "holders": [
+          {
+            "holderId": 11370,
+            "name": "Alexandra Gonçalves Morais"
+          }
+        ]
+      },
+      {
+        "nif": "600027350",
+        "holders": [
           {
             "holderId": 5005,
             "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
@@ -92,22 +118,7 @@
             "holderId": 11726,
             "name": "Sérgio Roberto Leite da Costa Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
-      },
-      {
-        "nif": "501517227",
-        "name": "Odraude - Construção Civil e Obras Públicas, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 7073,
-            "name": "Célia Margarida Gomes Marques"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6600
+        ]
       }
     ]
   }

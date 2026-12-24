@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500841489",
   "name": "Santa Casa da Misericórdia de Viana do Castelo",
   "lifetime": {
@@ -21,14 +21,19 @@
         "nif": "500987076",
         "name": "STAP, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 304395.36
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500987076",
+        "holders": [
           {
             "holderId": 1604,
             "name": "Cláudio André Serrano Horta Salema"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 304395.36
+        ]
       }
     ]
   }

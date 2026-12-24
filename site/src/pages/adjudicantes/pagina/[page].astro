@@ -4,7 +4,7 @@ import AdjudicantesTable from "../../../components/AdjudicantesTable.astro";
 import { getSearchIndex } from "../../../lib/data";
 
 export async function getStaticPaths({ paginate }: { paginate: any }) {
-  const all = (getSearchIndex()?.b ?? [])
+  const all = getSearchIndex().b
     .slice()
     .sort((a, b) => (b[2] || 0) - (a[2] || 0) || a[1].localeCompare(b[1], "pt"));
   // Page 1 lives at /adjudicantes.

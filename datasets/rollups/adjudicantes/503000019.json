@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503000019",
   "name": "Parque EXPO 98, S.A.",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 318000
       },
@@ -49,32 +43,6 @@
         "nif": "501214534",
         "name": "BPI",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5206,
-            "name": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
-          },
-          {
-            "holderId": 8238,
-            "name": "Bárbara Miranda Dinis Costa Pinto"
-          },
-          {
-            "holderId": 9072,
-            "name": "Cristina Maria Nunes da Veiga Casalinho"
-          },
-          {
-            "holderId": 9790,
-            "name": "Octávio Manuel Matias Correia"
-          },
-          {
-            "holderId": 10699,
-            "name": "Mónica Cristina Lopes Piedade"
-          },
-          {
-            "holderId": 12334,
-            "name": "Francisco Maria Rosa Fialho Camacho"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 190000
       },
@@ -82,12 +50,6 @@
         "nif": "509221351",
         "name": "CS' Associados - Sociedade de Advogados, SP,RL",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5631,
-            "name": "Rita Fragoso de Rhodes Alarcão Júdice de Abreu e Mota"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 93500
       },
@@ -95,12 +57,6 @@
         "nif": "500197814",
         "name": "MOTA-ENGIL - ENGENHARIA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 50099.99
       },
@@ -108,12 +64,6 @@
         "nif": "502829257",
         "name": "Capgemini  Portugal - Serviços de Consultoria e Informático, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12568,
-            "name": "José Miguel Guedes Ribeiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 35520
       },
@@ -121,7 +71,67 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 33487.68
+      },
+      {
+        "nif": "502245816",
+        "name": "Companhia de Seguros Mapfre",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 21952.33
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 21226
+      },
+      {
+        "nif": "502586745",
+        "name": "MSFT, Software para Microcomputadores, Lda.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19950
+      },
+      {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 19000
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7665
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -154,79 +164,40 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 33487.68
+        ]
       },
       {
-        "nif": "502245816",
-        "name": "Companhia de Seguros Mapfre",
-        "tier": "C",
-        "politicians": [
+        "nif": "501214534",
+        "holders": [
           {
-            "holderId": 9350,
-            "name": "Pedro Miguel Segura Gonçalves de Jesus"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21952.33
-      },
-      {
-        "nif": "503454109",
-        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
+            "holderId": 5206,
+            "name": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
           },
           {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
+            "holderId": 8238,
+            "name": "Bárbara Miranda Dinis Costa Pinto"
           },
           {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21226
-      },
-      {
-        "nif": "502586745",
-        "name": "MSFT, Software para Microcomputadores, Lda.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5646,
-            "name": "Pedro Miguel de Azeredo Duarte"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19950
-      },
-      {
-        "nif": "504193279",
-        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
+            "holderId": 9072,
+            "name": "Cristina Maria Nunes da Veiga Casalinho"
           },
           {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
+            "holderId": 9790,
+            "name": "Octávio Manuel Matias Correia"
+          },
+          {
+            "holderId": 10699,
+            "name": "Mónica Cristina Lopes Piedade"
+          },
+          {
+            "holderId": 12334,
+            "name": "Francisco Maria Rosa Fialho Camacho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19000
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -239,9 +210,73 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7665
+        ]
+      },
+      {
+        "nif": "502245816",
+        "holders": [
+          {
+            "holderId": 9350,
+            "name": "Pedro Miguel Segura Gonçalves de Jesus"
+          }
+        ]
+      },
+      {
+        "nif": "502586745",
+        "holders": [
+          {
+            "holderId": 5646,
+            "name": "Pedro Miguel de Azeredo Duarte"
+          }
+        ]
+      },
+      {
+        "nif": "502829257",
+        "holders": [
+          {
+            "holderId": 12568,
+            "name": "José Miguel Guedes Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "509221351",
+        "holders": [
+          {
+            "holderId": 5631,
+            "name": "Rita Fragoso de Rhodes Alarcão Júdice de Abreu e Mota"
+          }
+        ]
       }
     ]
   }

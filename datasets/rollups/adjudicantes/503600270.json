@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503600270",
   "name": "Algar - Valorização e Tratamentos de Resíduos Sólidos, SA",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "501489126",
         "name": "Domingos da Silva teixeira, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5371,
-            "name": "João Diogo da Silva Semedo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 208000
       },
@@ -44,12 +38,6 @@
         "nif": "508912741",
         "name": "Pneupro - Pneus técnicos, Unipessoal, Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 4971,
-            "name": "Catarina Teresa Rola Sarmento e Castro"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 181111.88
       },
@@ -57,12 +45,6 @@
         "nif": "502877472",
         "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 139215
       },
@@ -70,14 +52,46 @@
         "nif": "502310685",
         "name": "Adecco",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 95524.2
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501489126",
+        "holders": [
+          {
+            "holderId": 5371,
+            "name": "João Diogo da Silva Semedo"
+          }
+        ]
+      },
+      {
+        "nif": "502310685",
+        "holders": [
           {
             "holderId": 9963,
             "name": "Stephen Paul da Rocha"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 95524.2
+        ]
+      },
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "508912741",
+        "holders": [
+          {
+            "holderId": 4971,
+            "name": "Catarina Teresa Rola Sarmento e Castro"
+          }
+        ]
       }
     ]
   }

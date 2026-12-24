@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087280",
   "name": "Estrutura de Missão para a Presidência Portuguesa do Conselho da União Europeia em 2021 (PPUE2021)",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 659278.44
       },
@@ -39,7 +33,117 @@
         "nif": "500745684",
         "name": "Fundação Calouste Gulbenkian",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 622630
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 118792.88
+      },
+      {
+        "nif": "503935107",
+        "name": "LUSA - Agência de Notícias de Portugal S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 98800
+      },
+      {
+        "nif": "508180457",
+        "name": "OPART - Organismo de Produção Artística, EPE",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 81996.37
+      },
+      {
+        "nif": "510041477",
+        "name": "Nova Forum Executivos",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 36700
+      },
+      {
+        "nif": "500068054",
+        "name": "Companhia das Lezírias, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 33870
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 25930
+      },
+      {
+        "nif": "502457210",
+        "name": "Hotel Quinta das Lágrimas Sociedade Imobiliária e de Construção S.A.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 21962.36
+      },
+      {
+        "nif": "502812974",
+        "name": "Carlton Palácio - Sociedade de Construção e exploração Hoteleira, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 20617.2
+      },
+      {
+        "nif": "508947804",
+        "name": "Pestana Cidadela - Investimentos Turisticos SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 18919.2
+      },
+      {
+        "nif": "503393517",
+        "name": "ASSOCIAÇÃO DE TURISMO DO PORTO E NORTE DE PORTUGAL-ATPN",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 16079.39
+      },
+      {
+        "nif": "503025798",
+        "name": "The Navigator Company, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500068054",
+        "holders": [
+          {
+            "holderId": 951,
+            "name": "Fernando Paulo Ferreira"
+          },
+          {
+            "holderId": 6562,
+            "name": "Sónia Patrícia da Silva Ferreira Quintino"
+          },
+          {
+            "holderId": 12537,
+            "name": "Tiago Manuel Rodrigues Estevinho"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500745684",
+        "holders": [
           {
             "holderId": 1050,
             "name": "Mário Manuel Leal Monteiro"
@@ -84,96 +188,11 @@
             "holderId": 12508,
             "name": "João Carlos Simões Gonçalves Loureiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 622630
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 118792.88
-      },
-      {
-        "nif": "503935107",
-        "name": "LUSA - Agência de Notícias de Portugal S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 98800
-      },
-      {
-        "nif": "508180457",
-        "name": "OPART - Organismo de Produção Artística, EPE",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5607,
-            "name": "Joana Maria Amaro da Costa Luz Carneiro"
-          },
-          {
-            "holderId": 7484,
-            "name": "Jorge Manuel Bonito Santos"
-          },
-          {
-            "holderId": 7798,
-            "name": "Sara Alexandra Gonçalves Gil Perestrello de Vasconcellos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 81996.37
-      },
-      {
-        "nif": "510041477",
-        "name": "Nova Forum Executivos",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5974,
-            "name": "Paulo de Faria Lince Núncio"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 36700
-      },
-      {
-        "nif": "500068054",
-        "name": "Companhia das Lezírias, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 951,
-            "name": "Fernando Paulo Ferreira"
-          },
-          {
-            "holderId": 6562,
-            "name": "Sónia Patrícia da Silva Ferreira Quintino"
-          },
-          {
-            "holderId": 12537,
-            "name": "Tiago Manuel Rodrigues Estevinho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 33870
+        ]
       },
       {
         "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7864,
             "name": "Vítor Hugo Miranda Faria"
@@ -186,75 +205,29 @@
             "holderId": 12350,
             "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25930
+        ]
       },
       {
         "nif": "502457210",
-        "name": "Hotel Quinta das Lágrimas Sociedade Imobiliária e de Construção S.A.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5631,
             "name": "Rita Fragoso de Rhodes Alarcão Júdice de Abreu e Mota"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21962.36
+        ]
       },
       {
         "nif": "502812974",
-        "name": "Carlton Palácio - Sociedade de Construção e exploração Hoteleira, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7321,
             "name": "Luís Alberto Castanheira Lopes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20617.2
-      },
-      {
-        "nif": "508947804",
-        "name": "Pestana Cidadela - Investimentos Turisticos SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7178,
-            "name": "Miguel Tomás Cabral Gonçalves"
-          },
-          {
-            "holderId": 7321,
-            "name": "Luís Alberto Castanheira Lopes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18919.2
-      },
-      {
-        "nif": "503393517",
-        "name": "ASSOCIAÇÃO DE TURISMO DO PORTO E NORTE DE PORTUGAL-ATPN",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9081,
-            "name": "Hugo Jorge Beirão Rodrigues"
-          },
-          {
-            "holderId": 11945,
-            "name": "Rui Manuel Oliveira Costa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16079.39
+        ]
       },
       {
         "nif": "503025798",
-        "name": "The Navigator Company, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5677,
             "name": "Cristina Alexandra Rodrigues da Cruz Vaz Tomé"
@@ -263,9 +236,77 @@
             "holderId": 6721,
             "name": "Pedro Manuel Tavares Lopes de Andrade Saraiva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
+      },
+      {
+        "nif": "503393517",
+        "holders": [
+          {
+            "holderId": 9081,
+            "name": "Hugo Jorge Beirão Rodrigues"
+          },
+          {
+            "holderId": 11945,
+            "name": "Rui Manuel Oliveira Costa"
+          }
+        ]
+      },
+      {
+        "nif": "503935107",
+        "holders": [
+          {
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508180457",
+        "holders": [
+          {
+            "holderId": 5607,
+            "name": "Joana Maria Amaro da Costa Luz Carneiro"
+          },
+          {
+            "holderId": 7484,
+            "name": "Jorge Manuel Bonito Santos"
+          },
+          {
+            "holderId": 7798,
+            "name": "Sara Alexandra Gonçalves Gil Perestrello de Vasconcellos"
+          }
+        ]
+      },
+      {
+        "nif": "508947804",
+        "holders": [
+          {
+            "holderId": 7178,
+            "name": "Miguel Tomás Cabral Gonçalves"
+          },
+          {
+            "holderId": 7321,
+            "name": "Luís Alberto Castanheira Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "510041477",
+        "holders": [
+          {
+            "holderId": 5974,
+            "name": "Paulo de Faria Lince Núncio"
+          }
+        ]
       }
     ]
   }

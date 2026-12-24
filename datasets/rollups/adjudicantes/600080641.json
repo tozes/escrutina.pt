@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600080641",
   "name": "Agrupamento de Escolas de Oliveira do Bairro",
   "lifetime": {
@@ -31,7 +31,21 @@
         "nif": "501461108",
         "name": "Universidade de Aveiro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      },
+      {
+        "nif": "502046511",
+        "name": "António Ezequiel Lda.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 9127.52
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501461108",
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -68,22 +82,16 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
       },
       {
         "nif": "502046511",
-        "name": "António Ezequiel Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11370,
             "name": "Alexandra Gonçalves Morais"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 9127.52
+        ]
       }
     ]
   }

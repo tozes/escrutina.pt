@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2226,
   "name": "Pedro Miguel da Silva Melo",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2226/declaracoes",
@@ -44,100 +44,63 @@
       "tier": "C",
       "exposure": {
         "contractCount": 37,
-        "totalValueEUR": 866944.76,
-        "ajusteDiretoCount": 28,
-        "ajusteDiretoValueEUR": 769193.96,
-        "distinctBuyers": 17,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 37,
-        "duringLinkValueEUR": 866944.76,
         "byYear": [
           [
             2012,
-            6,
-            268820
+            6
           ],
           [
             2013,
-            5,
-            119014.96
+            5
           ],
           [
             2015,
-            1,
-            24260
+            1
           ],
           [
             2016,
-            1,
-            6280
+            1
           ],
           [
             2017,
-            2,
-            49750
+            2
           ],
           [
             2018,
-            5,
-            16520.8
+            5
           ],
           [
             2019,
-            5,
-            88365
+            5
           ],
           [
             2020,
-            1,
-            1320
+            1
           ],
           [
             2022,
-            2,
-            21920
+            2
           ],
           [
             2023,
-            2,
-            71945
+            2
           ],
           [
             2024,
-            1,
-            26560
+            1
           ],
           [
             2025,
-            3,
-            85945
+            3
           ],
           [
             2026,
-            3,
-            86244
+            3
           ]
         ]
       }
-    },
-    {
-      "nif": "512012814",
-      "displayName": "Município de Ponta Delgada",
-      "canonicalName": "Município de Ponta Delgada",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12836,
-          "ongoing": false,
-          "declaredRole": "Deputado Municipal",
-          "declaredStartDate": "2013-10-24T15:49:00Z",
-          "declaredEndDate": "2025-11-03T16:59:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "512027811",
@@ -156,12 +119,28 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "512012814",
+      "displayName": "Município de Ponta Delgada",
+      "canonicalName": "Município de Ponta Delgada",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12836,
+          "ongoing": false,
+          "declaredRole": "Deputado Municipal",
+          "declaredStartDate": "2013-10-24T15:49:00Z",
+          "declaredEndDate": "2025-11-03T16:59:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 866944.76
+    "companiesWithContracts": 1
   }
 }

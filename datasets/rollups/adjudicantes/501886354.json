@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501886354",
   "name": "Centro de Formação Profissional para a Indústria de Cerâmica - Cencal",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "501632174",
         "name": "Centro Tecnológico da Cerãmica e do Vidro",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3325,
-            "name": "Maria Lídia Martins Francisco de Paula Jacob"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 189621.44
       },
@@ -79,12 +73,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 11,
         "totalValueEUR": 21720.79
       },
@@ -92,7 +80,63 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 10275.62
+      },
+      {
+        "nif": "506424863",
+        "name": "Pedro Pombo Extintores Unipessoal, Lda",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 3191.05
+      },
+      {
+        "nif": "507031059",
+        "name": "IPAC - Instituto Português de Acreditação, IP",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1932
+      },
+      {
+        "nif": "502370467",
+        "name": "CÉREBRO FORMAÇÃO E CONSULTADORIA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 402.5
+      },
+      {
+        "nif": "502593822",
+        "name": "CENTIMFE - Centro Tecnológico da Indústria de Moldes, Ferramentas Especiais e Plásticos",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 140
+      },
+      {
+        "nif": "502578874",
+        "name": "RELACRE-ASSOC. LAB. ACREDITADOS",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 113.82
+      },
+      {
+        "nif": "500833982",
+        "name": "F.Fonseca,S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 89.2
+      },
+      {
+        "nif": "505276712",
+        "name": "Rainhadis  Sociedade de Distribuição, S.A.",
+        "tier": "B",
+        "contractCount": 6,
+        "totalValueEUR": 51.69
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -117,93 +161,65 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 10275.62
-      },
-      {
-        "nif": "506424863",
-        "name": "Pedro Pombo Extintores Unipessoal, Lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 4589,
-            "name": "Pedro Pombo da Silva Domingos"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 3191.05
-      },
-      {
-        "nif": "507031059",
-        "name": "IPAC - Instituto Português de Acreditação, IP",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5536,
-            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1932
-      },
-      {
-        "nif": "502370467",
-        "name": "CÉREBRO FORMAÇÃO E CONSULTADORIA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7070,
-            "name": "José Miguel Pires d'Almeida"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 402.5
-      },
-      {
-        "nif": "502593822",
-        "name": "CENTIMFE - Centro Tecnológico da Indústria de Moldes, Ferramentas Especiais e Plásticos",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2523,
-            "name": "Gonçalo Nuno Bertolo Gordalina Lopes"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 140
-      },
-      {
-        "nif": "502578874",
-        "name": "RELACRE-ASSOC. LAB. ACREDITADOS",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5536,
-            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 113.82
+        ]
       },
       {
         "nif": "500833982",
-        "name": "F.Fonseca,S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5989,
             "name": "Tiago Lopes Maia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 89.2
+        ]
+      },
+      {
+        "nif": "501632174",
+        "holders": [
+          {
+            "holderId": 3325,
+            "name": "Maria Lídia Martins Francisco de Paula Jacob"
+          }
+        ]
+      },
+      {
+        "nif": "502370467",
+        "holders": [
+          {
+            "holderId": 7070,
+            "name": "José Miguel Pires d'Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "502578874",
+        "holders": [
+          {
+            "holderId": 5536,
+            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
+          }
+        ]
+      },
+      {
+        "nif": "502593822",
+        "holders": [
+          {
+            "holderId": 2523,
+            "name": "Gonçalo Nuno Bertolo Gordalina Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "505276712",
-        "name": "Rainhadis  Sociedade de Distribuição, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5923,
             "name": "José Pedro Correia de Aguiar Branco"
@@ -212,9 +228,25 @@
             "holderId": 9079,
             "name": "Gabriela Loureiro Queiroz"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 51.69
+        ]
+      },
+      {
+        "nif": "506424863",
+        "holders": [
+          {
+            "holderId": 4589,
+            "name": "Pedro Pombo da Silva Domingos"
+          }
+        ]
+      },
+      {
+        "nif": "507031059",
+        "holders": [
+          {
+            "holderId": 5536,
+            "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
+          }
+        ]
       }
     ]
   }

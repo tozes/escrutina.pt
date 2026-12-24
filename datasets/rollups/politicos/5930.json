@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5930,
   "name": "Luísa Maria Lobo da Costa Macedo Areosa Ribeiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5930/declaracoes",
@@ -72,22 +72,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 1056.1,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2021,
         "lastYear": 2021,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 1056.1,
         "byYear": [
           [
             2021,
-            1,
-            1056.1
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600079791",
+      "displayName": "Agrupamento de Escolas Marcelino Mesquita",
+      "canonicalName": "Agrupamento de Escolas Marcelino Mesquita do Cartaxo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14989,
+          "ongoing": true,
+          "declaredRole": "Professora",
+          "declaredStartDate": "1986-08-31T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14958,
+          "ongoing": false,
+          "declaredRole": "Professora",
+          "declaredStartDate": "1986-08-31T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "AR",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14989,
+          "ongoing": false,
+          "declaredRole": "DEPUTADA",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14958,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "506780902",
@@ -123,65 +169,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "AR",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14989,
-          "ongoing": false,
-          "declaredRole": "DEPUTADA",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declaredEndDate": "2025-06-01T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14958,
-          "ongoing": false,
-          "declaredRole": "Deputada",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declaredEndDate": "2025-06-01T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "600079791",
-      "displayName": "Agrupamento de Escolas Marcelino Mesquita",
-      "canonicalName": "Agrupamento de Escolas Marcelino Mesquita do Cartaxo",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14989,
-          "ongoing": true,
-          "declaredRole": "Professora",
-          "declaredStartDate": "1986-08-31T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 14958,
-          "ongoing": false,
-          "declaredRole": "Professora",
-          "declaredStartDate": "1986-08-31T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 1056.1
+    "companiesWithContracts": 1
   }
 }

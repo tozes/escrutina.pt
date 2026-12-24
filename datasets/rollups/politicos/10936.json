@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10936,
   "name": "Carlos Manuel Albuquerque de Oliveira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10936/declaracoes",
@@ -19,24 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501223533",
-      "displayName": "Junta de Freguesia de Alcafache",
-      "canonicalName": "Freguesia de Alcafache",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10091,
-          "ongoing": false,
-          "declaredRole": "Tesoureiro",
-          "declaredStartDate": "2013-10-13T08:56:00Z",
-          "declaredEndDate": "2025-10-24T08:57:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "504839578",
       "displayName": "Centro Paroquial de Alcafache",
       "canonicalName": "Centro Paroquial de Alcafache",
@@ -53,12 +35,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501223533",
+      "displayName": "Junta de Freguesia de Alcafache",
+      "canonicalName": "Freguesia de Alcafache",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10091,
+          "ongoing": false,
+          "declaredRole": "Tesoureiro",
+          "declaredStartDate": "2013-10-13T08:56:00Z",
+          "declaredEndDate": "2025-10-24T08:57:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

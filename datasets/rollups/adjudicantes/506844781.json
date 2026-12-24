@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506844781",
   "name": "Freguesia de São Domingos de Rana",
   "lifetime": {
@@ -36,7 +36,21 @@
         "nif": "504853635",
         "name": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 129648.99
+      },
+      {
+        "nif": "509214460",
+        "name": "INTERIORUNICO, LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 22541.19
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504853635",
+        "holders": [
           {
             "holderId": 6251,
             "name": "António Ribeiro Amado"
@@ -49,22 +63,16 @@
             "holderId": 8922,
             "name": "Ana Rita Freire Coimbra"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 129648.99
+        ]
       },
       {
         "nif": "509214460",
-        "name": "INTERIORUNICO, LDA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2727,
             "name": "Ana Cristina Paula Pires"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22541.19
+        ]
       }
     ]
   }

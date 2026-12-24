@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6054,
   "name": "Regina Maria Pinto da Fonseca Ramos Bastos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6054/declaracoes",
@@ -84,24 +84,16 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 454581.43,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 454581.43,
         "byYear": [
           [
             2025,
-            2,
-            306072.69
+            2
           ],
           [
             2026,
-            5,
-            148508.74
+            5
           ]
         ]
       }
@@ -163,42 +155,57 @@
       "tier": "B",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 23641.5,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 23641.5,
-        "distinctBuyers": 2,
         "firstYear": 2017,
         "lastYear": 2023,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 9116.5,
         "byYear": [
           [
             2017,
-            1,
-            1500
+            1
           ],
           [
             2020,
-            1,
-            8750
+            1
           ],
           [
             2021,
-            1,
-            4275
+            1
           ],
           [
             2022,
-            1,
-            3536.5
+            1
           ],
           [
             2023,
-            1,
-            5580
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "514345250",
+      "displayName": "LIVEWORKS LDA",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 1035,
+          "ongoing": false,
+          "declaredRole": "Consultoria",
+          "declaredStartDate": "2022-11-17T14:29:00Z",
+          "declaredEndDate": "2022-12-27T14:29:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "other_activity",
+          "declarationId": 693,
+          "ongoing": false,
+          "declaredRole": "Consultoria",
+          "declaredStartDate": "2022-11-17T14:29:00Z",
+          "declaredEndDate": "2022-12-27T14:29:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "500835012",
@@ -231,38 +238,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "514345250",
-      "displayName": "LIVEWORKS LDA",
-      "links": [
-        {
-          "kind": "other_activity",
-          "declarationId": 1035,
-          "ongoing": false,
-          "declaredRole": "Consultoria",
-          "declaredStartDate": "2022-11-17T14:29:00Z",
-          "declaredEndDate": "2022-12-27T14:29:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "other_activity",
-          "declarationId": 693,
-          "ongoing": false,
-          "declaredRole": "Consultoria",
-          "declaredStartDate": "2022-11-17T14:29:00Z",
-          "declaredEndDate": "2022-12-27T14:29:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 478222.93
+    "companiesWithContracts": 2
   }
 }

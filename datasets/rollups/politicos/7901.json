@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7901,
   "name": "Maria de Albuquerque Rodrigues da Silva Lopes Duarte",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7901/declaracoes",
@@ -46,6 +46,74 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "501597395",
+      "displayName": "Carristur, Inovação em Transportes Urbanos e Regionais, Soci",
+      "canonicalName": "Carristur - Inovação em Transportes Urbanos e Regionais, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13106,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2025-02-20T00:00:00Z",
+          "declaredEndDate": "2025-12-31T12:28:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 28,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2012,
+            4
+          ],
+          [
+            2013,
+            3
+          ],
+          [
+            2016,
+            1
+          ],
+          [
+            2017,
+            2
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2019,
+            1
+          ],
+          [
+            2021,
+            3
+          ],
+          [
+            2023,
+            2
+          ],
+          [
+            2024,
+            5
+          ],
+          [
+            2025,
+            2
+          ],
+          [
+            2026,
+            4
+          ]
+        ]
+      }
+    },
+    {
       "nif": "500595313",
       "displayName": "Companhia Carris de Ferro de Lisboa, E.M.S.A.",
       "canonicalName": "Companhia Carris de Ferro de Lisboa, EM, SA",
@@ -80,124 +148,28 @@
       "tier": "B",
       "exposure": {
         "contractCount": 9,
-        "totalValueEUR": 1690343.95,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 1141650,
-        "distinctBuyers": 5,
         "firstYear": 2013,
         "lastYear": 2024,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 548693.95,
         "byYear": [
           [
             2013,
-            3,
-            604275
+            3
           ],
           [
             2014,
-            2,
-            454575
+            2
           ],
           [
             2015,
-            1,
-            72000
+            1
           ],
           [
             2018,
-            1,
-            10800
+            1
           ],
           [
             2024,
-            2,
-            548693.95
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "501597395",
-      "displayName": "Carristur, Inovação em Transportes Urbanos e Regionais, Soci",
-      "canonicalName": "Carristur - Inovação em Transportes Urbanos e Regionais, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13106,
-          "ongoing": false,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2025-02-20T00:00:00Z",
-          "declaredEndDate": "2025-12-31T12:28:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 28,
-        "totalValueEUR": 1089859.98,
-        "ajusteDiretoCount": 19,
-        "ajusteDiretoValueEUR": 160214.98,
-        "distinctBuyers": 15,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 8224.65,
-        "byYear": [
-          [
-            2012,
-            4,
-            25908
-          ],
-          [
-            2013,
-            3,
-            13808
-          ],
-          [
-            2016,
-            1,
-            11880
-          ],
-          [
-            2017,
-            2,
-            1360
-          ],
-          [
-            2018,
-            1,
-            220
-          ],
-          [
-            2019,
-            1,
-            655
-          ],
-          [
-            2021,
-            3,
-            91868
-          ],
-          [
-            2023,
-            2,
-            62840
-          ],
-          [
-            2024,
-            5,
-            230053.23
-          ],
-          [
-            2025,
-            2,
-            277406.65
-          ],
-          [
-            2026,
-            4,
-            373861.1
+            2
           ]
         ]
       }
@@ -246,28 +218,19 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 896.5,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 896.5,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2012,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            2,
-            896.5
+            2
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 2781100.43
+    "companiesWithContracts": 3
   }
 }

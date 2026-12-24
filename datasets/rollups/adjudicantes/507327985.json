@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507327985",
   "name": "Teatro Aveirense",
   "lifetime": {
@@ -26,7 +26,41 @@
         "nif": "508180457",
         "name": "OPART - Organismo de Produção Artística, EPE",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      },
+      {
+        "nif": "511275226",
+        "name": "ASSOCIAÇÃO DOS AMIGOS DA ARTE",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6800
+      },
+      {
+        "nif": "503578126",
+        "name": "Associação Musical das Beiras",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503578126",
+        "holders": [
+          {
+            "holderId": 7442,
+            "name": "Anabela Fernandes da Graça"
+          },
+          {
+            "holderId": 8265,
+            "name": "Delfim dos Santos Bismarck Álvares Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "508180457",
+        "holders": [
           {
             "holderId": 5607,
             "name": "Joana Maria Amaro da Costa Luz Carneiro"
@@ -39,39 +73,16 @@
             "holderId": 7798,
             "name": "Sara Alexandra Gonçalves Gil Perestrello de Vasconcellos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
+        ]
       },
       {
         "nif": "511275226",
-        "name": "ASSOCIAÇÃO DOS AMIGOS DA ARTE",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2600,
             "name": "Rui André Catarino Fernandes Rodrigues Gonçalves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6800
-      },
-      {
-        "nif": "503578126",
-        "name": "Associação Musical das Beiras",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7442,
-            "name": "Anabela Fernandes da Graça"
-          },
-          {
-            "holderId": 8265,
-            "name": "Delfim dos Santos Bismarck Álvares Ferreira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6000
+        ]
       }
     ]
   }

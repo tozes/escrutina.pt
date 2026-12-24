@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5744,
   "name": "Ânia Filipa Moura Vasconcelos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5744/declaracoes",
@@ -37,32 +37,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501312188",
-      "displayName": "Partido Socialista",
-      "links": [
-        {
-          "kind": "other_activity",
-          "declarationId": 7568,
-          "ongoing": false,
-          "declaredRole": "Gestão Financeira e Contabilística Autarquicas 2021",
-          "declaredStartDate": "2021-09-01T00:00:00Z",
-          "declaredEndDate": "2021-09-30T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "other_activity",
-          "declarationId": 225,
-          "ongoing": false,
-          "declaredRole": "Gestão Financeira e Contabilística Autarquicas 2021",
-          "declaredStartDate": "2021-09-01T00:00:00Z",
-          "declaredEndDate": "2021-09-30T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "672002728",
       "displayName": "Governo Regional dos Açores",
       "canonicalName": "Secretaria Regional das Finanças, Planeamento e Administração Pública",
@@ -88,12 +62,36 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501312188",
+      "displayName": "Partido Socialista",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 7568,
+          "ongoing": false,
+          "declaredRole": "Gestão Financeira e Contabilística Autarquicas 2021",
+          "declaredStartDate": "2021-09-01T00:00:00Z",
+          "declaredEndDate": "2021-09-30T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "other_activity",
+          "declarationId": 225,
+          "ongoing": false,
+          "declaredRole": "Gestão Financeira e Contabilística Autarquicas 2021",
+          "declaredStartDate": "2021-09-01T00:00:00Z",
+          "declaredEndDate": "2021-09-30T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

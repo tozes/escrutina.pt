@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10137,
   "name": "António José de Matos Pereira da Escada",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10137/declaracoes",
@@ -28,33 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "500730725",
-      "displayName": "Santa Casa da Misericórdia de Santa Comba Dão",
-      "canonicalName": "Santa Casa da Misericórdia de Santa Comba Dão",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12727,
-          "ongoing": false,
-          "declaredRole": "Mesário",
-          "declaredStartDate": "2023-12-14T18:06:00Z",
-          "declaredEndDate": "2025-10-13T17:06:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 11604,
-          "ongoing": false,
-          "declaredRole": "Mesário",
-          "declaredStartDate": "2023-12-14T18:06:00Z",
-          "declaredEndDate": "2025-10-13T17:06:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "500971307",
       "displayName": "ASS HUMANITÁRIA DOS BOMBEIROS VOLUNTÁRIOS DE SANTA COMBA DÃO",
       "canonicalName": "Associação Humanitária dos Bombeiros Voluntários de Santa Comba Dão",
@@ -82,32 +55,6 @@
       "exposure": null
     },
     {
-      "nif": "504659448",
-      "displayName": "INDOB, SOCIEDADE GESTORA DE PARTICIPAÇÕES SOCIAIS, S.A.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12727,
-          "ongoing": false,
-          "declaredRole": "Vogal do Conselho Fiscal",
-          "declaredStartDate": "2023-03-24T17:50:00Z",
-          "declaredEndDate": "2025-10-22T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 11604,
-          "ongoing": false,
-          "declaredRole": "Vogal do Conselho Fiscal",
-          "declaredStartDate": "2023-03-24T17:50:00Z",
-          "declaredEndDate": "2025-10-22T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "508973341",
       "displayName": "Critical Ventures – Sociedade de Capital de Risco, S.A",
       "links": [
@@ -127,6 +74,32 @@
           "declaredRole": "Vogal do Conselho Fiscal",
           "declaredStartDate": "2018-07-12T16:37:00Z",
           "declaredEndDate": "2025-10-20T16:45:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "504659448",
+      "displayName": "INDOB, SOCIEDADE GESTORA DE PARTICIPAÇÕES SOCIAIS, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12727,
+          "ongoing": false,
+          "declaredRole": "Vogal do Conselho Fiscal",
+          "declaredStartDate": "2023-03-24T17:50:00Z",
+          "declaredEndDate": "2025-10-22T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 11604,
+          "ongoing": false,
+          "declaredRole": "Vogal do Conselho Fiscal",
+          "declaredStartDate": "2023-03-24T17:50:00Z",
+          "declaredEndDate": "2025-10-22T23:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -158,12 +131,37 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "500730725",
+      "displayName": "Santa Casa da Misericórdia de Santa Comba Dão",
+      "canonicalName": "Santa Casa da Misericórdia de Santa Comba Dão",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12727,
+          "ongoing": false,
+          "declaredRole": "Mesário",
+          "declaredStartDate": "2023-12-14T18:06:00Z",
+          "declaredEndDate": "2025-10-13T17:06:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 11604,
+          "ongoing": false,
+          "declaredRole": "Mesário",
+          "declaredStartDate": "2023-12-14T18:06:00Z",
+          "declaredEndDate": "2025-10-13T17:06:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11743,
   "name": "Luís Eduardo Guiance de Bettencourt",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11743/declaracoes",
@@ -19,6 +19,21 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "516623567",
+      "displayName": "Algarismoprudente unip lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13284,
+          "ongoing": true,
+          "declaredSharePercent": 0.1,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "511236425",
       "displayName": "município porto santo",
       "canonicalName": "Município do Porto Santo",
@@ -35,28 +50,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "516623567",
-      "displayName": "Algarismoprudente unip lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13284,
-          "ongoing": true,
-          "declaredSharePercent": 0.1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

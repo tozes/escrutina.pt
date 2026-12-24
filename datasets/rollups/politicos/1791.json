@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1791,
   "name": "Bruno Miguel de Moura Ferreira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1791/declaracoes",
@@ -35,22 +35,47 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 56940,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 56940,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2012,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            56940
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "506967107",
+      "displayName": "Comissão de Cogestão do Parque Natural do Alvão",
+      "canonicalName": "Município de Mondim de Basto",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9348,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-10-15T17:18:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "514448407",
+      "displayName": "Comuniteia, Unipessoal",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 9348,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "502833092",
@@ -85,45 +110,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "506967107",
-      "displayName": "Comissão de Cogestão do Parque Natural do Alvão",
-      "canonicalName": "Município de Mondim de Basto",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9348,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2021-10-15T17:18:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "514448407",
-      "displayName": "Comuniteia, Unipessoal",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 9348,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 56940
+    "companiesWithContracts": 1
   }
 }

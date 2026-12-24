@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "671001280",
   "name": "Conservatório - Escola das Artes da Madeira, Engenheiro Luíz Peter Clode",
   "lifetime": {
@@ -36,7 +36,28 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 141315.7
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 21774
+      },
+      {
+        "nif": "508371309",
+        "name": "Leya, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 4970.8
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -45,28 +66,20 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 141315.7
+        ]
       },
       {
         "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9674,
             "name": "Ana Catarina Martins da Cunha Monteiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21774
+        ]
       },
       {
         "nif": "508371309",
-        "name": "Leya, S.A",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5915,
             "name": "José António Ribeiro de Carvalho"
@@ -75,9 +88,7 @@
             "holderId": 6791,
             "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4970.8
+        ]
       }
     ]
   }

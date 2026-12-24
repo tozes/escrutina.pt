@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "513966927",
   "name": "Associação de Municípios Parque das Serras do Porto",
   "lifetime": {
@@ -41,7 +41,28 @@
         "nif": "501413197",
         "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 47044.45
+      },
+      {
+        "nif": "501461108",
+        "name": "Universidade de Aveiro",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 13299.5
+      },
+      {
+        "nif": "600027350",
+        "name": "Universidade Politécnica de Coimbra",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5600
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501413197",
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -198,15 +219,11 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 47044.45
+        ]
       },
       {
         "nif": "501461108",
-        "name": "Universidade de Aveiro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -243,15 +260,11 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 13299.5
+        ]
       },
       {
         "nif": "600027350",
-        "name": "Universidade Politécnica de Coimbra",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5005,
             "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
@@ -304,9 +317,7 @@
             "holderId": 11726,
             "name": "Sérgio Roberto Leite da Costa Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5600
+        ]
       }
     ]
   }

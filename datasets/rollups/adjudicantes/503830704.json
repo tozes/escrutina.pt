@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503830704",
   "name": "Infraquinta - Empresa de Infraestruturas da Quinta do Lago, EM",
   "lifetime": {
@@ -86,12 +86,6 @@
         "nif": "501469460",
         "name": "MDS - Corretor de Seguros, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 1165739.63
       },
@@ -99,20 +93,6 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 416577.76
       },
@@ -120,28 +100,6 @@
         "nif": "501525882",
         "name": "Banco Comercial Português S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4592,
-            "name": "Francisco Alves Laranjeira"
-          },
-          {
-            "holderId": 5652,
-            "name": "Pedro Trigo de Morais de Albuquerque Reis"
-          },
-          {
-            "holderId": 5658,
-            "name": "José Maria Gonçalves Pereira Brandão de Brito"
-          },
-          {
-            "holderId": 5818,
-            "name": "Alberto Jorge Torres da Silva Fonseca"
-          },
-          {
-            "holderId": 8672,
-            "name": "Rui Manuel Estrela da Silva"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 264558.56
       },
@@ -149,12 +107,6 @@
         "nif": "501209174",
         "name": "SISGARBE,LDA.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7059,
-            "name": "Ana Luisa Bárbara dos Santos Reis"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 202432.05
       },
@@ -162,12 +114,6 @@
         "nif": "503075736",
         "name": "A2O - Água, Ambiente e Organização, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12222,
-            "name": "Joana da Costa Baptista Gomes Barrocas"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 181003.06
       },
@@ -175,12 +121,6 @@
         "nif": "505253739",
         "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6113,
-            "name": "Márcia Isabel Duarte Passos Resende"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 89540
       },
@@ -188,16 +128,6 @@
         "nif": "504475606",
         "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 111,
-            "name": "Maria Madalena Pereira da Silva Castro"
-          },
-          {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 53811
       },
@@ -205,7 +135,58 @@
         "nif": "500844321",
         "name": "BANCO SANTANDER TOTTA, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 34190.51
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 34130.16
+      },
+      {
+        "nif": "501507930",
+        "name": "Instituto Superior Técnico",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 25875
+      },
+      {
+        "nif": "500833982",
+        "name": "F.Fonseca,S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12797.1
+      },
+      {
+        "nif": "504995650",
+        "name": "AREAL - Agência Regional de Energia e Ambiente do Algarve",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12000
+      },
+      {
+        "nif": "505387271",
+        "name": "Universidade do Algarve",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 9750
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500833982",
+        "holders": [
+          {
+            "holderId": 5989,
+            "name": "Tiago Lopes Maia"
+          }
+        ]
+      },
+      {
+        "nif": "500844321",
+        "holders": [
           {
             "holderId": 4140,
             "name": "Bruno Alexandre Ornelas de Freitas"
@@ -230,28 +211,29 @@
             "holderId": 11462,
             "name": "Gregória Fátima de Sousa Pereira Pita"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 34190.51
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "501209174",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 7059,
+            "name": "Ana Luisa Bárbara dos Santos Reis"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 34130.16
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
       },
       {
         "nif": "501507930",
-        "name": "Instituto Superior Técnico",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -296,28 +278,84 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 25875
+        ]
       },
       {
-        "nif": "500833982",
-        "name": "F.Fonseca,S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "501525882",
+        "holders": [
           {
-            "holderId": 5989,
-            "name": "Tiago Lopes Maia"
+            "holderId": 4592,
+            "name": "Francisco Alves Laranjeira"
+          },
+          {
+            "holderId": 5652,
+            "name": "Pedro Trigo de Morais de Albuquerque Reis"
+          },
+          {
+            "holderId": 5658,
+            "name": "José Maria Gonçalves Pereira Brandão de Brito"
+          },
+          {
+            "holderId": 5818,
+            "name": "Alberto Jorge Torres da Silva Fonseca"
+          },
+          {
+            "holderId": 8672,
+            "name": "Rui Manuel Estrela da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12797.1
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
+      },
+      {
+        "nif": "503075736",
+        "holders": [
+          {
+            "holderId": 12222,
+            "name": "Joana da Costa Baptista Gomes Barrocas"
+          }
+        ]
+      },
+      {
+        "nif": "504475606",
+        "holders": [
+          {
+            "holderId": 111,
+            "name": "Maria Madalena Pereira da Silva Castro"
+          },
+          {
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "504995650",
-        "name": "AREAL - Agência Regional de Energia e Ambiente do Algarve",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6519,
             "name": "José Pedro Henrique Cardoso"
@@ -326,15 +364,20 @@
             "holderId": 10311,
             "name": "Paulo Viegas Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000
+        ]
+      },
+      {
+        "nif": "505253739",
+        "holders": [
+          {
+            "holderId": 6113,
+            "name": "Márcia Isabel Duarte Passos Resende"
+          }
+        ]
       },
       {
         "nif": "505387271",
-        "name": "Universidade do Algarve",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 227,
             "name": "José Carlos Capucho Queimado"
@@ -379,9 +422,7 @@
             "holderId": 12336,
             "name": "Joel David Valente Guerreiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9750
+        ]
       }
     ]
   }

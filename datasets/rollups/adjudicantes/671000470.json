@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "671000470",
   "name": "Secretaria Regional do Equipamento Social",
   "lifetime": {
@@ -21,7 +21,28 @@
         "nif": "501507930",
         "name": "Instituto Superior Técnico",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 395000
+      },
+      {
+        "nif": "501804625",
+        "name": "Associação para o Desenvolvimento do Instituto Superior Técnico",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 395000
+      },
+      {
+        "nif": "680041982",
+        "name": "Universidade da Madeira",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 395000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501507930",
+        "holders": [
           {
             "holderId": 1021,
             "name": "Francisco Miguel Garcia Gonçalves de Lima"
@@ -66,15 +87,11 @@
             "holderId": 10892,
             "name": "Eduardo Polena Pacheco Araújo Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 395000
+        ]
       },
       {
         "nif": "501804625",
-        "name": "Associação para o Desenvolvimento do Instituto Superior Técnico",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7220,
             "name": "Sara Maria Pinto Carrasqueiro Sequeira"
@@ -83,15 +100,11 @@
             "holderId": 9071,
             "name": "Manuel Inácio Veladas Dias"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 395000
+        ]
       },
       {
         "nif": "680041982",
-        "name": "Universidade da Madeira",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4951,
             "name": "Jorge Afonso Correia Pinto Pereira Freitas"
@@ -116,9 +129,7 @@
             "holderId": 8019,
             "name": "Eduardo Miguel Dias Marques"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 395000
+        ]
       }
     ]
   }

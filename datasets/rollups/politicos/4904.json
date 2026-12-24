@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4904,
   "name": "Dália Maria Saraiva dos Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4904/declaracoes",
@@ -37,40 +37,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "500116377",
-      "displayName": "Esporão",
-      "canonicalName": "Esporão S.A.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7245,
-          "ongoing": true,
-          "declaredRole": "Técnica de Auditorias e Certificações",
-          "declaredStartDate": "2024-09-02T09:04:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 3772900,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2019,
-            1,
-            3772900
-          ]
-        ]
-      }
-    },
-    {
       "nif": "500912629",
       "displayName": "CARMIM",
       "canonicalName": "Carmim - Cooperativa Agrícola de Reguengos de Monsaraz CRL",
@@ -96,29 +62,47 @@
       "tier": "C",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 51694.7,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 9700,
-        "distinctBuyers": 2,
         "firstYear": 2015,
         "lastYear": 2020,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 51694.7,
         "byYear": [
           [
             2015,
-            1,
-            9700
+            1
           ],
           [
             2018,
-            1,
-            21550
+            1
           ],
           [
             2020,
-            3,
-            20444.7
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "500116377",
+      "displayName": "Esporão",
+      "canonicalName": "Esporão S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7245,
+          "ongoing": true,
+          "declaredRole": "Técnica de Auditorias e Certificações",
+          "declaredStartDate": "2024-09-02T09:04:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2019,
+        "lastYear": 2019,
+        "byYear": [
+          [
+            2019,
+            1
           ]
         ]
       }
@@ -148,10 +132,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 3824594.7
+    "companiesWithContracts": 2
   }
 }

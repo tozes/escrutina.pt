@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2784,
   "name": "Fernando Adelino Pina Fernandes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2784/declaracoes",
@@ -36,40 +36,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 64.32,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": null,
         "lastYear": null,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2020,
-            1,
-            64.32
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "501294163",
-      "displayName": "MUNICIPIO DE ANADIA",
-      "canonicalName": "Município de Anadia",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12179,
-          "ongoing": false,
-          "declaredRole": "MEMBRO ASSEMBLEIA MUNICIPAL",
-          "declaredStartDate": "2021-09-30T23:00:00Z",
-          "declaredEndDate": "2025-10-30T18:10:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "510834566",
@@ -88,12 +63,28 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "501294163",
+      "displayName": "MUNICIPIO DE ANADIA",
+      "canonicalName": "Município de Anadia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12179,
+          "ongoing": false,
+          "declaredRole": "MEMBRO ASSEMBLEIA MUNICIPAL",
+          "declaredStartDate": "2021-09-30T23:00:00Z",
+          "declaredEndDate": "2025-10-30T18:10:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 64.32
+    "companiesWithContracts": 1
   }
 }

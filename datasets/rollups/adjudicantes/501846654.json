@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501846654",
   "name": "Centro Tecnológico do Calçado de Portugal",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "501630473",
         "name": "CATIM",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5776,
-            "name": "Ana Catarina da Rocha Araújo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 96810
       },
@@ -44,12 +38,6 @@
         "nif": "508449367",
         "name": "Rui Pena & Associados - Gabinete de Consultoria, Estudos e Formação, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10355,
-            "name": "Maria Gabriela Escobar Rodrigues Marques"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 76500
       },
@@ -57,12 +45,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 30600
       },
@@ -70,14 +52,46 @@
         "nif": "507031059",
         "name": "IPAC - Instituto Português de Acreditação, IP",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 30000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501630473",
+        "holders": [
+          {
+            "holderId": 5776,
+            "name": "Ana Catarina da Rocha Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507031059",
+        "holders": [
           {
             "holderId": 5536,
             "name": "Maria de Fátima Teixeira Simões Antunes Marinheiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 30000
+        ]
+      },
+      {
+        "nif": "508449367",
+        "holders": [
+          {
+            "holderId": 10355,
+            "name": "Maria Gabriela Escobar Rodrigues Marques"
+          }
+        ]
       }
     ]
   }

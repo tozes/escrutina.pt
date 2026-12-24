@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600086321",
   "name": "Agência Nacional para a Gestão do Programa Erasmus + Juventude/Desporto e Corpo Europeu de Solidariedade",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "506825469",
         "name": "Runporto.com",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6100,
-            "name": "Hermano Jorge Oliveira Ferreira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 161450
       },
@@ -69,7 +63,70 @@
         "nif": "502530863",
         "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 115453.12
+      },
+      {
+        "nif": "508951917",
+        "name": "- SGEHR – sociedade gestora e exploradora de hotéis e resorts SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 74495.58
+      },
+      {
+        "nif": "512005770",
+        "name": "HOTEL PESTANA BAHIA PRAIA - I.A.T.H.-INDUST.AÇOR.TURIST.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 34267.81
+      },
+      {
+        "nif": "502812974",
+        "name": "Carlton Palácio - Sociedade de Construção e exploração Hoteleira, SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 29780.24
+      },
+      {
+        "nif": "511008740",
+        "name": "ITI - Sociedade de Investimento Turístico na Ilha da Madeira, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 21290
+      },
+      {
+        "nif": "507488954",
+        "name": "Carlos Raleiras PGM - Projectos Globais de Média, Lda",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 16346.25
+      },
+      {
+        "nif": "502723157",
+        "name": "Associação para o Museu dos Transportes e Comunicações",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 15660
+      },
+      {
+        "nif": "508947804",
+        "name": "Pestana Cidadela - Investimentos Turisticos SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12023.08
+      },
+      {
+        "nif": "504807706",
+        "name": "IB - Agência para a Dinamização Económica, EM",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8428.48
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502530863",
+        "holders": [
           {
             "holderId": 628,
             "name": "Pedro Pinto de Jesus"
@@ -94,114 +151,29 @@
             "holderId": 7602,
             "name": "Inês de Drummond Ludovice Mendes Gomes"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 115453.12
-      },
-      {
-        "nif": "508951917",
-        "name": "- SGEHR – sociedade gestora e exploradora de hotéis e resorts SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 10987,
-            "name": "Emília de Noronha Galvão Franco Frazão"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74495.58
-      },
-      {
-        "nif": "512005770",
-        "name": "HOTEL PESTANA BAHIA PRAIA - I.A.T.H.-INDUST.AÇOR.TURIST.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7321,
-            "name": "Luís Alberto Castanheira Lopes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 34267.81
-      },
-      {
-        "nif": "502812974",
-        "name": "Carlton Palácio - Sociedade de Construção e exploração Hoteleira, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7321,
-            "name": "Luís Alberto Castanheira Lopes"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 29780.24
-      },
-      {
-        "nif": "511008740",
-        "name": "ITI - Sociedade de Investimento Turístico na Ilha da Madeira, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5724,
-            "name": "Micaela Gomes Camacho"
-          },
-          {
-            "holderId": 7321,
-            "name": "Luís Alberto Castanheira Lopes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21290
-      },
-      {
-        "nif": "507488954",
-        "name": "Carlos Raleiras PGM - Projectos Globais de Média, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11934,
-            "name": "José Luís da Costa Mendes Ribeiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 16346.25
+        ]
       },
       {
         "nif": "502723157",
-        "name": "Associação para o Museu dos Transportes e Comunicações",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5776,
             "name": "Ana Catarina da Rocha Araújo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 15660
+        ]
       },
       {
-        "nif": "508947804",
-        "name": "Pestana Cidadela - Investimentos Turisticos SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7178,
-            "name": "Miguel Tomás Cabral Gonçalves"
-          },
+        "nif": "502812974",
+        "holders": [
           {
             "holderId": 7321,
             "name": "Luís Alberto Castanheira Lopes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12023.08
+        ]
       },
       {
         "nif": "504807706",
-        "name": "IB - Agência para a Dinamização Económica, EM",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 986,
             "name": "Ricardo Bruno Antunes Machado Rio"
@@ -210,9 +182,69 @@
             "holderId": 7705,
             "name": "João Vasconcelos Barros Rodrigues"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8428.48
+        ]
+      },
+      {
+        "nif": "506825469",
+        "holders": [
+          {
+            "holderId": 6100,
+            "name": "Hermano Jorge Oliveira Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "507488954",
+        "holders": [
+          {
+            "holderId": 11934,
+            "name": "José Luís da Costa Mendes Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "508947804",
+        "holders": [
+          {
+            "holderId": 7178,
+            "name": "Miguel Tomás Cabral Gonçalves"
+          },
+          {
+            "holderId": 7321,
+            "name": "Luís Alberto Castanheira Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "508951917",
+        "holders": [
+          {
+            "holderId": 10987,
+            "name": "Emília de Noronha Galvão Franco Frazão"
+          }
+        ]
+      },
+      {
+        "nif": "511008740",
+        "holders": [
+          {
+            "holderId": 5724,
+            "name": "Micaela Gomes Camacho"
+          },
+          {
+            "holderId": 7321,
+            "name": "Luís Alberto Castanheira Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "512005770",
+        "holders": [
+          {
+            "holderId": 7321,
+            "name": "Luís Alberto Castanheira Lopes"
+          }
+        ]
       }
     ]
   }

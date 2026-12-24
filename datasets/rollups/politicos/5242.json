@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5242,
   "name": "Sérgio Alexandrino Monteiro do Monte",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5242/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501093882",
-      "displayName": "UGT - União Geral de Trabalhadores",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 1138,
-          "ongoing": true,
-          "declaredRole": "Secretário Geral Adjunto",
-          "declaredStartDate": "2022-04-21T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "501312188",
       "displayName": "Partido Socialista",
       "links": [
@@ -50,12 +34,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "501093882",
+      "displayName": "UGT - União Geral de Trabalhadores",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 1138,
+          "ongoing": true,
+          "declaredRole": "Secretário Geral Adjunto",
+          "declaredStartDate": "2022-04-21T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

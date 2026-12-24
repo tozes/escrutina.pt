@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5921,
   "name": "José Manuel Barão Pinheiro Janeirinho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5921/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "228654912",
-      "displayName": "Maria Margarida Cordeiro Segurado",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10678,
-          "ongoing": false,
-          "declaredRole": "Administrativo",
-          "declaredStartDate": "2025-04-05T23:00:00Z",
-          "declaredEndDate": "2025-06-29T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "509766404",
       "displayName": "Instituto Cultural de Évora",
       "links": [
@@ -50,6 +33,23 @@
         }
       ],
       "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "228654912",
+      "displayName": "Maria Margarida Cordeiro Segurado",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10678,
+          "ongoing": false,
+          "declaredRole": "Administrativo",
+          "declaredStartDate": "2025-04-05T23:00:00Z",
+          "declaredEndDate": "2025-06-29T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
       "exposure": null
     },
     {
@@ -70,10 +70,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

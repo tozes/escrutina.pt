@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3931,
   "name": "António Eduardo Cruz Izeda",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3931/declaracoes",
@@ -35,45 +35,19 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 99438.14,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 35475.54,
-        "distinctBuyers": 2,
         "firstYear": 2022,
         "lastYear": 2023,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 99438.14,
         "byYear": [
           [
             2022,
-            2,
-            63962.6
+            2
           ],
           [
             2023,
-            2,
-            35475.54
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "506627888",
-      "displayName": "Município de Vimioso",
-      "canonicalName": "Município de Vimioso",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12187,
-          "ongoing": false,
-          "declaredRole": "Membro da assembleia Municipal",
-          "declaredStartDate": "2020-09-26T23:00:00Z",
-          "declaredEndDate": "2025-10-31T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "506976246",
@@ -110,12 +84,28 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "506627888",
+      "displayName": "Município de Vimioso",
+      "canonicalName": "Município de Vimioso",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12187,
+          "ongoing": false,
+          "declaredRole": "Membro da assembleia Municipal",
+          "declaredStartDate": "2020-09-26T23:00:00Z",
+          "declaredEndDate": "2025-10-31T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 99438.14
+    "companiesWithContracts": 1
   }
 }

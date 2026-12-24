@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502297115",
   "name": "Associação Comercial de Águeda",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "503201871",
         "name": "Turisforma - Formação Consultoria, LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3878,
-            "name": "Ana Carolina Pimenta de Jesus"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 302765
       },
@@ -39,14 +33,28 @@
         "nif": "501632085",
         "name": "Profiforma - Gabinete de Consultadoria e Formação Profissional, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 56777
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501632085",
+        "holders": [
           {
             "holderId": 2559,
             "name": "Fernando Eirão Queiroga"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 56777
+        ]
+      },
+      {
+        "nif": "503201871",
+        "holders": [
+          {
+            "holderId": 3878,
+            "name": "Ana Carolina Pimenta de Jesus"
+          }
+        ]
       }
     ]
   }

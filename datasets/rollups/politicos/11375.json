@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11375,
   "name": "André Texugo Lopes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11375/declaracoes",
@@ -35,19 +35,12 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 10225,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 10225,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 10225,
         "byYear": [
           [
             2025,
-            1,
-            10225
+            1
           ]
         ]
       }
@@ -186,10 +179,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 10225
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504487620",
   "name": "FRATERNA - Centro Comunitário de Solidariedade e Integração Social, CIPRL",
   "lifetime": {
@@ -36,7 +36,14 @@
         "nif": "500122237",
         "name": "Fundação INATEL",
         "tier": "B",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 115763.66
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500122237",
+        "holders": [
           {
             "holderId": 866,
             "name": "Armindo Manuel Costa Vilas Boas"
@@ -49,9 +56,7 @@
             "holderId": 9859,
             "name": "Paulo Alexandre Ribeiro Sabino"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 115763.66
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8540,
   "name": "Sérgio Miguel Duarte Salvado",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8540/declaracoes",
@@ -18,39 +18,6 @@
   "mostRecentDeclarationId": 8589,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "500867909",
-      "displayName": "Centro Paroquial Assistência de Donas",
-      "canonicalName": "Centro Paroquial de Assistência",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8589,
-          "ongoing": true,
-          "declaredRole": "Presidente Conselho Fiscal",
-          "declaredStartDate": "2021-01-02T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "502207892",
-      "displayName": "Grupo de Convivio e Amizade nas Donas",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8589,
-          "ongoing": true,
-          "declaredRole": "Presidente Direção",
-          "declaredStartDate": "2024-09-21T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "507925297",
       "displayName": "Agência de Desenvolvimento Gardunha 21",
@@ -84,12 +51,43 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "500867909",
+      "displayName": "Centro Paroquial Assistência de Donas",
+      "canonicalName": "Centro Paroquial de Assistência",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8589,
+          "ongoing": true,
+          "declaredRole": "Presidente Conselho Fiscal",
+          "declaredStartDate": "2021-01-02T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "502207892",
+      "displayName": "Grupo de Convivio e Amizade nas Donas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8589,
+          "ongoing": true,
+          "declaredRole": "Presidente Direção",
+          "declaredStartDate": "2024-09-21T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

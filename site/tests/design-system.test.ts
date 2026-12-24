@@ -10,6 +10,7 @@ import { transform } from "@astrojs/compiler";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import corrected from "../../datasets/rollups/empresas/504134353.json";
 import { shareRows, yearRows, type Part } from "../../src/analysis/lib/explorer";
+import { overlapEntities } from "../../src/analysis/lib/overlap";
 import { field } from "../../src/analysis/lib/person-guard";
 import { formatExactEUR, formatShare, ofContracts } from "../src/lib/ui";
 
@@ -237,6 +238,38 @@ describe("design system: charts", () => {
 
   test("a share below the decimal shown is said to be small, not zero", () => {
     expect([0, 0.0004, 0.0005, 1 / 364, null].map(formatShare)).toEqual(["0%", "<\u00a00,1%", "0,1%", "0,3%", "—"]);
+  });
+
+  test("overlap: a line per row, undated links in words, every part from one table and one file", async () => {
+    const link = { kind: "activity", declarationId: 9, ongoing: true, declaredRole: "Vogal" };
+    const companies = Array.from({ length: 5 }, (_, i) => ({
+      nif: `50000000${i}`, displayName: `Empresa ${i}`, tier: "B" as const,
+      links: [link, { ...link, declaredStartDate: "2024-01-01" }, { ...link, declaredStartDate: "2024-01-01", declaredEndDate: "2025-12-31" }],
+      exposure: { contractCount: 10 - i, firstYear: 2026, lastYear: 2026, byYear: [[2026, 10 - i]] as [number, number][] },
+    }));
+    const props = {
+      subject: "Ana (EpT 7)", stamp, file: "titular-7", axis: [2012, 2026], eptUrl: "https://entidadetransparencia.pt/x",
+      entities: overlapEntities({ companies, offices: [], eptUrl: "" }, [2012, 2026], "2026-12-05"),
+    };
+    const html = await render("OverlapChart", props);
+    expect(html.match(/data-marca=/g)).toHaveLength(5 * 4);
+    expect(html.match(/<tr role="row">/g)).toHaveLength(5 * 4 + 1);
+    expect(html.match(/class="g-periodo"/g)).toHaveLength(5 * 2);
+    expect([html.match(/data-lado="inicio"/g), html.match(/data-lado="fim"/g)].map((m) => m!.length)).toEqual([10, 5]);
+    expect(html.match(/· sem datas\s*<\/text>|sem datas declaradas<\/text>/g)).toHaveLength(5);
+    expect(html).toContain("não mede influência nem causa");
+    expect(html).toContain("Mostrar 5 entidades com contratos");
+    const files = JSON.parse(html.split("data-ficheiros>")[1]!.split("</script>")[0]!);
+    expect(Object.entries(files).map(([part, f]: any) => [part, f.rows, f.lines?.length])).toEqual([["2", 8, undefined], ["4", 16, undefined], ["todas", 20, 21]]);
+    await expect(render("OverlapChart", { ...props, stamp: { ...stamp, date: "" } })).rejects.toThrow("data dos dados inválida");
+    await expect(render("OverlapChart", { ...props, subject: "Ana, 5 €" })).rejects.toThrow("marca de moeda");
+  });
+
+  test("sparkline: a total and a peak in words, and no bar for a zero", async () => {
+    const html = await render("Sparkline", { from: 2024, to: 2026, counts: [3, 0, 1] });
+    expect(html).toContain('aria-label="2024–2026: 4 contratos, máximo de 3 em 2024"');
+    expect(html.match(/data-ano-contado/g)).toHaveLength(2);
+    expect(await render("Sparkline", { from: 2024, to: 2025, counts: [0, 0] })).toContain('aria-label="2024–2025: 0 contratos"');
   });
 
   test("ids belong to one example", async () => {

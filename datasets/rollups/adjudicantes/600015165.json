@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600015165",
   "name": "Escola Secundária Professor Doutor Flávio F. Pinto Resende, Cinfães",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 860393.21
       },
@@ -49,12 +43,6 @@
         "nif": "510536760",
         "name": "Amazingdetail – Consultoria em Informática, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9790,
-            "name": "Octávio Manuel Matias Correia"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 6996
       },
@@ -62,7 +50,14 @@
         "nif": "501082522",
         "name": "Universidade Católica Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 2290
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501082522",
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -247,9 +242,25 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2290
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "510536760",
+        "holders": [
+          {
+            "holderId": 9790,
+            "name": "Octávio Manuel Matias Correia"
+          }
+        ]
       }
     ]
   }

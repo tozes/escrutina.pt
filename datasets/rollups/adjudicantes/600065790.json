@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600065790",
   "name": "Direção-Geral de Política de Defesa Nacional",
   "lifetime": {
@@ -41,7 +41,37 @@
         "nif": "600010686",
         "name": "Estado Maior da Força Aérea",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 165845.25
+      },
+      {
+        "nif": "600012662",
+        "name": "Superintendência do Material - Direção de Infraestruturas",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 40572.19
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7300
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "600010686",
+        "holders": [
           {
             "holderId": 11726,
             "name": "Sérgio Roberto Leite da Costa Pereira"
@@ -50,15 +80,11 @@
             "holderId": 11958,
             "name": "João Guilherme Rosado Cartaxo Alves"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 165845.25
+        ]
       },
       {
         "nif": "600012662",
-        "name": "Superintendência do Material - Direção de Infraestruturas",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3485,
             "name": "Carlos Manuel da Costa Ventura Soares"
@@ -79,22 +105,7 @@
             "holderId": 12449,
             "name": "José Diogo Pessoa Arroteia"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 40572.19
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7300
+        ]
       }
     ]
   }

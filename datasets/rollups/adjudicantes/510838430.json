@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510838430",
   "name": "União das Freguesias de Ovar, São João, Arada e São Vicente Pereira Jusã",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "502877472",
         "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 74400
       },
@@ -69,12 +63,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 61383.12
       },
@@ -82,7 +70,32 @@
         "nif": "515733733",
         "name": "QUINTA DE RESELA, LDA",
         "tier": "A",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 10584
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "515733733",
+        "holders": [
           {
             "holderId": 5588,
             "name": "Michele Alves"
@@ -91,9 +104,7 @@
             "holderId": 11277,
             "name": "Filipe António Fernandes Faria"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10584
+        ]
       }
     ]
   }

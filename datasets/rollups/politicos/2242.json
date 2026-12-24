@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2242,
   "name": "Nélio Pestana Gouveia",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2242/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "511103646",
-      "displayName": "Clube Desportivo do Arco de São Jorge",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11072,
-          "ongoing": true,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "2014-01-31T13:06:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "511207360",
       "displayName": "Associação Santana Cidade Solidária",
       "canonicalName": "Associação Santana Cidade Solidária",
@@ -50,12 +34,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "511103646",
+      "displayName": "Clube Desportivo do Arco de São Jorge",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11072,
+          "ongoing": true,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2014-01-31T13:06:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

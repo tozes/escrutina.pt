@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12169,
   "name": "Nuno Ricardo Gonçalves Martins",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12169/declaracoes",
@@ -28,46 +28,34 @@
           "declarationId": 14079,
           "ongoing": true,
           "declaredSharePercent": 0.09,
-          "declaredSocialValueEUR": 900,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 13,
-        "totalValueEUR": 371850,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 338610,
-        "distinctBuyers": 6,
         "firstYear": 2020,
         "lastYear": 2026,
-        "duringLinkCount": 13,
-        "duringLinkValueEUR": 371850,
         "byYear": [
           [
             2020,
-            1,
-            10000
+            1
           ],
           [
             2021,
-            1,
-            4500
+            1
           ],
           [
             2023,
-            4,
-            83110
+            4
           ],
           [
             2025,
-            6,
-            202240
+            6
           ],
           [
             2026,
-            1,
-            72000
+            1
           ]
         ]
       }
@@ -90,40 +78,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 40000,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 40000,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2025,
-            5,
-            40000
+            5
           ]
         ]
       }
-    },
-    {
-      "nif": "517091178",
-      "displayName": "MENAC",
-      "canonicalName": "Mecanismo Nacional Anticorrupção",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14079,
-          "ongoing": false,
-          "declaredRole": "Vogal Conselho Consultivo",
-          "declaredStartDate": "2023-06-01T08:41:00Z",
-          "declaredEndDate": "2025-05-08T08:41:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "600083616",
@@ -142,12 +105,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "517091178",
+      "displayName": "MENAC",
+      "canonicalName": "Mecanismo Nacional Anticorrupção",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14079,
+          "ongoing": false,
+          "declaredRole": "Vogal Conselho Consultivo",
+          "declaredStartDate": "2023-06-01T08:41:00Z",
+          "declaredEndDate": "2025-05-08T08:41:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 411850
+    "companiesWithContracts": 2
   }
 }

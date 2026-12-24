@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3693,
   "name": "Filipe Carlos Mendes de Sousa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3693/declaracoes",
@@ -28,6 +28,34 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "505091500",
+      "displayName": "Fundiestamo",
+      "canonicalName": "Fundiestamo - Sociedade Gestora de Organismos de Investimento Coletivo, S. A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15049,
+          "ongoing": false,
+          "declaredRole": "Vogal Executivo",
+          "declaredStartDate": "2025-06-22T23:00:00Z",
+          "declaredEndDate": "2026-09-15T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2012,
+        "lastYear": 2012,
+        "byYear": [
+          [
+            2012,
+            3
+          ]
+        ]
+      }
+    },
+    {
       "nif": "502085592",
       "displayName": "Banco Efisa",
       "canonicalName": "BANCO EFISA SA",
@@ -54,57 +82,41 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 12500,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 12500,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2012,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            12500
+            1
           ]
         ]
       }
     },
     {
-      "nif": "505091500",
-      "displayName": "Fundiestamo",
-      "canonicalName": "Fundiestamo - Sociedade Gestora de Organismos de Investimento Coletivo, S. A.",
+      "nif": "505949083",
+      "displayName": "BPN Serviços",
       "links": [
         {
           "kind": "activity",
           "declarationId": 15049,
           "ongoing": false,
-          "declaredRole": "Vogal Executivo",
-          "declaredStartDate": "2025-06-22T23:00:00Z",
-          "declaredEndDate": "2026-09-15T23:00:00Z",
+          "declaredRole": "Administrador Executivo",
+          "declaredStartDate": "2019-11-30T00:00:00Z",
+          "declaredEndDate": "2024-11-30T00:00:00Z",
           "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6566,
+          "ongoing": false,
+          "declaredRole": "Administrador Executivo",
+          "declaredStartDate": "2019-11-30T00:00:00Z",
+          "declaredEndDate": "2024-11-30T00:00:00Z",
+          "declarationYear": 2025
         }
       ],
       "tier": "B",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 5435.52,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 5435.52,
-        "distinctBuyers": 1,
-        "firstYear": 2012,
-        "lastYear": 2012,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2012,
-            3,
-            5435.52
-          ]
-        ]
-      }
+      "exposure": null
     },
     {
       "nif": "504801856",
@@ -133,25 +145,25 @@
       "exposure": null
     },
     {
-      "nif": "505949083",
-      "displayName": "BPN Serviços",
+      "nif": "509526250",
+      "displayName": "Parparticipadas",
       "links": [
         {
           "kind": "activity",
           "declarationId": 15049,
           "ongoing": false,
-          "declaredRole": "Administrador Executivo",
-          "declaredStartDate": "2019-11-30T00:00:00Z",
-          "declaredEndDate": "2024-11-30T00:00:00Z",
+          "declaredRole": "Presidente Conselho Administração",
+          "declaredStartDate": "2019-07-30T23:00:00Z",
+          "declaredEndDate": "2024-05-30T23:00:00Z",
           "declarationYear": 2026
         },
         {
           "kind": "activity",
           "declarationId": 6566,
           "ongoing": false,
-          "declaredRole": "Administrador Executivo",
-          "declaredStartDate": "2019-11-30T00:00:00Z",
-          "declaredEndDate": "2024-11-30T00:00:00Z",
+          "declaredRole": "Presidente Conselho Administração",
+          "declaredStartDate": "2019-07-30T23:00:00Z",
+          "declaredEndDate": "2024-05-30T23:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -209,38 +221,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "509526250",
-      "displayName": "Parparticipadas",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 15049,
-          "ongoing": false,
-          "declaredRole": "Presidente Conselho Administração",
-          "declaredStartDate": "2019-07-30T23:00:00Z",
-          "declaredEndDate": "2024-05-30T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6566,
-          "ongoing": false,
-          "declaredRole": "Presidente Conselho Administração",
-          "declaredStartDate": "2019-07-30T23:00:00Z",
-          "declaredEndDate": "2024-05-30T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 7,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 17935.52
+    "companiesWithContracts": 2
   }
 }

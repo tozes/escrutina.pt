@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5322,
   "name": "Gilberto António Sousa dos Anjos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5322/declaracoes",
@@ -79,31 +79,6 @@
   },
   "companies": [
     {
-      "nif": "506632920",
-      "displayName": "Câmara Municipal da Póvoa de Lanhoso",
-      "canonicalName": "Município da Póvoa de Lanhoso",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14120,
-          "ongoing": true,
-          "declaredRole": "Vereador",
-          "declaredStartDate": "2025-11-02T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13596,
-          "ongoing": true,
-          "declaredRole": "Vereador",
-          "declaredStartDate": "2025-11-02T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "507913000",
       "displayName": "Acrescentar S.A.",
       "links": [
@@ -160,6 +135,89 @@
         }
       ],
       "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14120,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2025-03-25T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13596,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2025-03-25T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13526,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2025-03-25T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "506632920",
+      "displayName": "Câmara Municipal da Póvoa de Lanhoso",
+      "canonicalName": "Município da Póvoa de Lanhoso",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14120,
+          "ongoing": true,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2025-11-02T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13596,
+          "ongoing": true,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2025-11-02T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "519079388",
+      "displayName": "EI Group LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14120,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 13596,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
       "exposure": null
     },
     {
@@ -221,72 +279,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "519079388",
-      "displayName": "EI Group LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14120,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 300000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 13596,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 300000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14120,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2025-03-25T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13596,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2025-03-25T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13526,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2025-03-25T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

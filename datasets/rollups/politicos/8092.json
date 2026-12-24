@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8092,
   "name": "Sónia Margarida da Silva Fernandes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8092/declaracoes",
@@ -51,38 +51,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 56940,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 56940,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2012,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            56940
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "232198616",
-      "displayName": "Ordem dos Advogados",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6773,
-          "ongoing": true,
-          "declaredRole": "Advogada",
-          "declaredStartDate": "2003-06-29T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "506632920",
@@ -118,12 +95,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "232198616",
+      "displayName": "Ordem dos Advogados",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6773,
+          "ongoing": true,
+          "declaredRole": "Advogada",
+          "declaredStartDate": "2003-06-29T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 56940
+    "companiesWithContracts": 1
   }
 }

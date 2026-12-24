@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512042659",
   "name": "Câmara Municipal de Nordeste",
   "lifetime": {
@@ -91,12 +91,6 @@
         "nif": "512022798",
         "name": "José de Simas Moniz & Filhos, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2235,
-            "name": "António José Pacheco Dutra"
-          }
-        ],
         "contractCount": 78,
         "totalValueEUR": 9399724.47
       },
@@ -104,20 +98,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 481304.15
       },
@@ -125,12 +105,6 @@
         "nif": "512034788",
         "name": "ANTÓNIO M. FERNANDES & FILHOS, LDA.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 6778,
-            "name": "Luís Jorge Borges Fernandes"
-          }
-        ],
         "contractCount": 36,
         "totalValueEUR": 349929.83
       },
@@ -138,12 +112,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 302125
       },
@@ -151,12 +119,6 @@
         "nif": "512036845",
         "name": "ACCIONAL AÇÕES PROMOÇÕES REPRESENTAÇÕES Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 13,
         "totalValueEUR": 274213.16
       },
@@ -164,20 +126,6 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 1806,
-            "name": "Nuno Miguel Martins Rondão Moita da Costa"
-          },
-          {
-            "holderId": 5498,
-            "name": "Paulo Martins de Almeida"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 249223
       },
@@ -185,12 +133,6 @@
         "nif": "512046468",
         "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 143812.38
       },
@@ -198,12 +140,6 @@
         "nif": "502503661",
         "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 70000
       },
@@ -211,12 +147,6 @@
         "nif": "512103380",
         "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3629,
-            "name": "Miguel Ângelo Couto Bernardo"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 66736
       },
@@ -224,20 +154,6 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 37870.29
       },
@@ -245,12 +161,6 @@
         "nif": "512013632",
         "name": "Nova Gráfica - Artes Gráficas",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2226,
-            "name": "Pedro Miguel da Silva Melo"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 33300
       },
@@ -258,7 +168,21 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 21369.67
+      },
+      {
+        "nif": "501993339",
+        "name": "SOPSEC - Sociedade de Prestação de Serviços de Engenharia Civil, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13900
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -291,22 +215,139 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21369.67
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
+          {
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 1806,
+            "name": "Nuno Miguel Martins Rondão Moita da Costa"
+          },
+          {
+            "holderId": 5498,
+            "name": "Paulo Martins de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
       },
       {
         "nif": "501993339",
-        "name": "SOPSEC - Sociedade de Prestação de Serviços de Engenharia Civil, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11771,
             "name": "Hugo Miguel da Cunha Vieira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13900
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "512013632",
+        "holders": [
+          {
+            "holderId": 2226,
+            "name": "Pedro Miguel da Silva Melo"
+          }
+        ]
+      },
+      {
+        "nif": "512022798",
+        "holders": [
+          {
+            "holderId": 2235,
+            "name": "António José Pacheco Dutra"
+          }
+        ]
+      },
+      {
+        "nif": "512034788",
+        "holders": [
+          {
+            "holderId": 6778,
+            "name": "Luís Jorge Borges Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "512036845",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
+      },
+      {
+        "nif": "512046468",
+        "holders": [
+          {
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+          }
+        ]
+      },
+      {
+        "nif": "512103380",
+        "holders": [
+          {
+            "holderId": 3629,
+            "name": "Miguel Ângelo Couto Bernardo"
+          }
+        ]
       }
     ]
   }

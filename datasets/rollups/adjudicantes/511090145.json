@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511090145",
   "name": "Startup Madeira - More than ideias, Lda",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "510041477",
         "name": "Nova Forum Executivos",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5974,
-            "name": "Paulo de Faria Lince Núncio"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 112500
       },
@@ -49,12 +43,6 @@
         "nif": "511000235",
         "name": "Diário de Noticias",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5862,
-            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 27000
       },
@@ -62,7 +50,105 @@
         "nif": "501559094",
         "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 22500
+      },
+      {
+        "nif": "505253739",
+        "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 22000
+      },
+      {
+        "nif": "511027605",
+        "name": "DTIM",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 20600
+      },
+      {
+        "nif": "680041982",
+        "name": "Universidade da Madeira",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 9016.4
+      },
+      {
+        "nif": "500278725",
+        "name": "TAP AIR PORTUGAL",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 3947.91
+      },
+      {
+        "nif": "511269420",
+        "name": "Vidamar Resort Madeira",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1410
+      },
+      {
+        "nif": "511010435",
+        "name": "EEM - Empresa de Electricidade da Madeira, SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 414
+      },
+      {
+        "nif": "500069514",
+        "name": "Companhia de Seguros Allianz Portugal, S.A",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 409.31
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          },
+          {
+            "holderId": 2425,
+            "name": "Manuel Lima Soares"
+          },
+          {
+            "holderId": 10478,
+            "name": "Luís Miguel Gonçalves da Paixão"
+          }
+        ]
+      },
+      {
+        "nif": "500278725",
+        "holders": [
+          {
+            "holderId": 7602,
+            "name": "Inês de Drummond Ludovice Mendes Gomes"
+          },
+          {
+            "holderId": 11776,
+            "name": "Renato Teobaldo Rodrigues Inácio"
+          },
+          {
+            "holderId": 12582,
+            "name": "José Eduardo Russo Moreira"
+          }
+        ]
+      },
+      {
+        "nif": "501559094",
+        "holders": [
           {
             "holderId": 7,
             "name": "Helena Cristina de Matos Canhão"
@@ -183,41 +269,65 @@
             "holderId": 12149,
             "name": "António Luís Lowndes Marques de Araújo Vicente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22500
+        ]
       },
       {
         "nif": "505253739",
-        "name": "PRA- Raposo Miranda & Associados Sociedade de Advogados",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6113,
             "name": "Márcia Isabel Duarte Passos Resende"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22000
+        ]
+      },
+      {
+        "nif": "510041477",
+        "holders": [
+          {
+            "holderId": 5974,
+            "name": "Paulo de Faria Lince Núncio"
+          }
+        ]
+      },
+      {
+        "nif": "511000235",
+        "holders": [
+          {
+            "holderId": 5862,
+            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "511010435",
+        "holders": [
+          {
+            "holderId": 5722,
+            "name": "Rúben Dinarte Silva Abreu"
+          }
+        ]
       },
       {
         "nif": "511027605",
-        "name": "DTIM",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20600
+        ]
+      },
+      {
+        "nif": "511269420",
+        "holders": [
+          {
+            "holderId": 4265,
+            "name": "Ana Margarida Magalhães Vasques"
+          }
+        ]
       },
       {
         "nif": "680041982",
-        "name": "Universidade da Madeira",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4951,
             "name": "Jorge Afonso Correia Pinto Pereira Freitas"
@@ -242,85 +352,7 @@
             "holderId": 8019,
             "name": "Eduardo Miguel Dias Marques"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 9016.4
-      },
-      {
-        "nif": "500278725",
-        "name": "TAP AIR PORTUGAL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7602,
-            "name": "Inês de Drummond Ludovice Mendes Gomes"
-          },
-          {
-            "holderId": 11776,
-            "name": "Renato Teobaldo Rodrigues Inácio"
-          },
-          {
-            "holderId": 12582,
-            "name": "José Eduardo Russo Moreira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3947.91
-      },
-      {
-        "nif": "511269420",
-        "name": "Vidamar Resort Madeira",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4265,
-            "name": "Ana Margarida Magalhães Vasques"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1410
-      },
-      {
-        "nif": "511010435",
-        "name": "EEM - Empresa de Electricidade da Madeira, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5722,
-            "name": "Rúben Dinarte Silva Abreu"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 414
-      },
-      {
-        "nif": "500069514",
-        "name": "Companhia de Seguros Allianz Portugal, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          },
-          {
-            "holderId": 2425,
-            "name": "Manuel Lima Soares"
-          },
-          {
-            "holderId": 10478,
-            "name": "Luís Miguel Gonçalves da Paixão"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 409.31
+        ]
       }
     ]
   }

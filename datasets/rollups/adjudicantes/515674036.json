@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "515674036",
   "name": "Associação BUILT CoLAB - Collaborative Laboratory for the Future Built Environment",
   "lifetime": {
@@ -36,20 +36,6 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8784,
-            "name": "Mariana Campos Carvalho Coelho"
-          },
-          {
-            "holderId": 9270,
-            "name": "Bruno Manuel Curto Marques"
-          },
-          {
-            "holderId": 12184,
-            "name": "Carla Cristina Martins de Sá Pereira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 70000
       },
@@ -57,7 +43,28 @@
         "nif": "500839166",
         "name": "Ordem Dos Engenheiros",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 40800
+      },
+      {
+        "nif": "515943703",
+        "name": "Deloitte Business Consulting, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 30000
+      },
+      {
+        "nif": "502857145",
+        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6212.5
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500839166",
+        "holders": [
           {
             "holderId": 5012,
             "name": "Maria Fernanda da Silva Rodrigues"
@@ -78,36 +85,28 @@
             "holderId": 12090,
             "name": "Margarida Isabel Mano Tavares Simões Lopes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 40800
+        ]
       },
       {
-        "nif": "515943703",
-        "name": "Deloitte Business Consulting, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500912645",
+        "holders": [
           {
-            "holderId": 5654,
-            "name": "Ana Margarida Balseiro de Sousa Lopes"
+            "holderId": 8784,
+            "name": "Mariana Campos Carvalho Coelho"
           },
           {
-            "holderId": 6665,
-            "name": "Carolina Marques da Silva Leite"
+            "holderId": 9270,
+            "name": "Bruno Manuel Curto Marques"
           },
           {
-            "holderId": 12293,
-            "name": "Maria Margarida Soares Pisco"
+            "holderId": 12184,
+            "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 30000
+        ]
       },
       {
         "nif": "502857145",
-        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4905,
             "name": "Nuno Filipe Morais Pimentel Gomes"
@@ -120,9 +119,24 @@
             "holderId": 7963,
             "name": "Bernardo Xavier Alabaça"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6212.5
+        ]
+      },
+      {
+        "nif": "515943703",
+        "holders": [
+          {
+            "holderId": 5654,
+            "name": "Ana Margarida Balseiro de Sousa Lopes"
+          },
+          {
+            "holderId": 6665,
+            "name": "Carolina Marques da Silva Leite"
+          },
+          {
+            "holderId": 12293,
+            "name": "Maria Margarida Soares Pisco"
+          }
+        ]
       }
     ]
   }

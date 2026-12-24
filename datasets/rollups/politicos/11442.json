@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11442,
   "name": "Sílvia Gonçalves Nabais",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11442/declaracoes",
@@ -28,55 +28,29 @@
           "declarationId": 11617,
           "ongoing": true,
           "declaredSharePercent": 0.125,
-          "declaredSocialValueEUR": 4999900,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 8293.12,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 7033.42,
-        "distinctBuyers": 2,
         "firstYear": 2014,
         "lastYear": 2014,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 7033.42,
         "byYear": [
           [
             2014,
-            1,
-            7033.42
+            1
           ],
           [
             2020,
-            1,
-            251.63
+            1
           ],
           [
             2021,
-            1,
-            1008.07
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "503389803",
-      "displayName": "Resicôa",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 11617,
-          "ongoing": true,
-          "declaredSharePercent": 0.125,
-          "declaredSocialValueEUR": 2500000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "600075117",
@@ -95,12 +69,25 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "503389803",
+      "displayName": "Resicôa",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 11617,
+          "ongoing": true,
+          "declaredSharePercent": 0.125,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 8293.12
+    "companiesWithContracts": 1
   }
 }

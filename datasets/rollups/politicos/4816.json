@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4816,
   "name": "Paula Luísa Jardim Duarte",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4816/declaracoes",
@@ -45,56 +45,41 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 2400,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 2400,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2019,
-            1,
-            2400
+            1
           ]
         ]
       }
     },
     {
-      "nif": "505297213",
-      "displayName": "Santander Totta",
+      "nif": "511270305",
+      "displayName": "Instituto do Vinho Bordado e Artesanato",
+      "canonicalName": "Instituto do Vinho, do Bordado e do Artesanato da Madeira, IP-RAM",
       "links": [
         {
-          "kind": "support",
+          "kind": "activity",
           "declarationId": 10212,
           "ongoing": false,
-          "declaredRole": "Plano Individual Poupança Reforma",
-          "declaredStartDate": "2022-01-01T14:05:00Z",
-          "declaredEndDate": "2022-12-31T14:05:00Z",
+          "declaredRole": "Presidente do Concelho Diretivo",
+          "declaredStartDate": "2022-01-01T13:53:00Z",
+          "declaredEndDate": "2022-12-31T13:54:00Z",
           "declarationYear": 2025
         },
         {
-          "kind": "support",
+          "kind": "activity",
           "declarationId": 10212,
           "ongoing": false,
-          "declaredRole": "Plano Individual de Poupança Reforma",
-          "declaredStartDate": "2023-01-01T14:16:00Z",
-          "declaredEndDate": "2023-12-31T14:16:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "support",
-          "declarationId": 10212,
-          "ongoing": false,
-          "declaredRole": "Plano Individual de Poupança Reforma",
-          "declaredStartDate": "2024-01-01T14:27:00Z",
-          "declaredEndDate": "2024-12-31T14:27:00Z",
+          "declaredRole": "Presidente Concelho Diretivo",
+          "declaredStartDate": "2023-01-01T00:00:00Z",
+          "declaredEndDate": "2023-12-31T00:00:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "C",
+      "tier": "B",
       "exposure": null
     },
     {
@@ -134,30 +119,38 @@
       "exposure": null
     },
     {
-      "nif": "511270305",
-      "displayName": "Instituto do Vinho Bordado e Artesanato",
-      "canonicalName": "Instituto do Vinho, do Bordado e do Artesanato da Madeira, IP-RAM",
+      "nif": "505297213",
+      "displayName": "Santander Totta",
       "links": [
         {
-          "kind": "activity",
+          "kind": "support",
           "declarationId": 10212,
           "ongoing": false,
-          "declaredRole": "Presidente do Concelho Diretivo",
-          "declaredStartDate": "2022-01-01T13:53:00Z",
-          "declaredEndDate": "2022-12-31T13:54:00Z",
+          "declaredRole": "Plano Individual Poupança Reforma",
+          "declaredStartDate": "2022-01-01T14:05:00Z",
+          "declaredEndDate": "2022-12-31T14:05:00Z",
           "declarationYear": 2025
         },
         {
-          "kind": "activity",
+          "kind": "support",
           "declarationId": 10212,
           "ongoing": false,
-          "declaredRole": "Presidente Concelho Diretivo",
-          "declaredStartDate": "2023-01-01T00:00:00Z",
-          "declaredEndDate": "2023-12-31T00:00:00Z",
+          "declaredRole": "Plano Individual de Poupança Reforma",
+          "declaredStartDate": "2023-01-01T14:16:00Z",
+          "declaredEndDate": "2023-12-31T14:16:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "support",
+          "declarationId": 10212,
+          "ongoing": false,
+          "declaredRole": "Plano Individual de Poupança Reforma",
+          "declaredStartDate": "2024-01-01T14:27:00Z",
+          "declaredEndDate": "2024-12-31T14:27:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "B",
+      "tier": "C",
       "exposure": null
     },
     {
@@ -179,10 +172,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 2400
+    "companiesWithContracts": 1
   }
 }

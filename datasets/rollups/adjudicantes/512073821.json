@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512073821",
   "name": "Município da Horta",
   "lifetime": {
@@ -81,12 +81,6 @@
         "nif": "512097585",
         "name": "Resiaçores - Gestão de Resíduos dos Açores, Lda.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12297,
-            "name": "Sara Maria Grácio Cerdeira"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 840800
       },
@@ -94,7 +88,42 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 459644.9
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 8,
+        "totalValueEUR": 239819.1
+      },
+      {
+        "nif": "512103380",
+        "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 68840
+      },
+      {
+        "nif": "512047707",
+        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 67996.5
+      },
+      {
+        "nif": "504474170",
+        "name": "FNWAY CONSULTING, LDA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 60700
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501378669",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -107,41 +136,29 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 459644.9
+        ]
+      },
+      {
+        "nif": "504474170",
+        "holders": [
+          {
+            "holderId": 7801,
+            "name": "João Jorge Arêde Correia Neves"
+          }
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 239819.1
-      },
-      {
-        "nif": "512103380",
-        "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3629,
-            "name": "Miguel Ângelo Couto Bernardo"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 68840
+        ]
       },
       {
         "nif": "512047707",
-        "name": "SERVIÇOS DE ENGENHARIA GESTÃO E MANUTENÇÃO LDA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4342,
             "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
@@ -154,22 +171,25 @@
             "holderId": 6965,
             "name": "João Carlos Santos Correia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 67996.5
+        ]
       },
       {
-        "nif": "504474170",
-        "name": "FNWAY CONSULTING, LDA",
-        "tier": "C",
-        "politicians": [
+        "nif": "512097585",
+        "holders": [
           {
-            "holderId": 7801,
-            "name": "João Jorge Arêde Correia Neves"
+            "holderId": 12297,
+            "name": "Sara Maria Grácio Cerdeira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 60700
+        ]
+      },
+      {
+        "nif": "512103380",
+        "holders": [
+          {
+            "holderId": 3629,
+            "name": "Miguel Ângelo Couto Bernardo"
+          }
+        ]
       }
     ]
   }

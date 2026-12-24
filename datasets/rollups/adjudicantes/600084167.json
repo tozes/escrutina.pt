@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600084167",
   "name": "Agrupamento de Escolas José Belchior Viegas, São Brás de Alportel",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 42000
       },
@@ -49,7 +43,30 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 11966.4
+      },
+      {
+        "nif": "503199699",
+        "name": "Panicongelados - Massas Congeladas S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9105.95
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -78,22 +95,16 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 11966.4
+        ]
       },
       {
         "nif": "503199699",
-        "name": "Panicongelados - Massas Congeladas S.A",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11323,
             "name": "Sílvio Manuel Pedrosa Cabecinhas"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9105.95
+        ]
       }
     ]
   }

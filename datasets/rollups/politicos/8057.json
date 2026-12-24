@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8057,
   "name": "Gonçalo Dinis Quaresma Sousa Capitão",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8057/declaracoes",
@@ -51,6 +51,23 @@
     "committeeCount": 6
   },
   "companies": [
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14888,
+          "ongoing": true,
+          "declaredRole": "Deputado à Assembleia da República",
+          "declaredStartDate": "2025-06-03T12:59:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "500065292",
       "displayName": "Associação Académica de Coimbra/O.A.F.",
@@ -207,29 +224,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14888,
-          "ongoing": true,
-          "declaredRole": "Deputado à Assembleia da República",
-          "declaredStartDate": "2025-06-03T12:59:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502358777",
   "name": "Associação de Solidariedade Social de Nespereira",
   "lifetime": {
@@ -31,16 +31,6 @@
         "nif": "505840464",
         "name": "LOUSADA SECULO XXI - ACTIVIDADES DESPORTIVAS E RECREATIVAS - E.M - SOCIEDADE UNIPESSOAL LDA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4795,
-            "name": "Pedro Daniel Machado Gomes"
-          },
-          {
-            "holderId": 8548,
-            "name": "António Augusto dos Reis Silva"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 58257
       },
@@ -48,7 +38,14 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 23045.36
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503454109",
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -61,9 +58,20 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 23045.36
+        ]
+      },
+      {
+        "nif": "505840464",
+        "holders": [
+          {
+            "holderId": 4795,
+            "name": "Pedro Daniel Machado Gomes"
+          },
+          {
+            "holderId": 8548,
+            "name": "António Augusto dos Reis Silva"
+          }
+        ]
       }
     ]
   }

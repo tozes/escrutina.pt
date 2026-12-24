@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6309,
   "name": "José Manuel de Sousa Rodrigues",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6309/declaracoes",
@@ -37,23 +37,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "600088154",
-      "displayName": "Governo Regional da Madeira",
-      "canonicalName": "Secretaria Regional de Economia",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14353,
-          "ongoing": true,
-          "declaredRole": "Secretário Regional da Economia",
-          "declaredStartDate": "2025-04-14T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "671000624",
       "displayName": "Assembleia Legislativa Madeira",
       "canonicalName": "Assembleia Legislativa da Região Autónoma da Madeira",
@@ -77,12 +60,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "600088154",
+      "displayName": "Governo Regional da Madeira",
+      "canonicalName": "Secretaria Regional de Economia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14353,
+          "ongoing": true,
+          "declaredRole": "Secretário Regional da Economia",
+          "declaredStartDate": "2025-04-14T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

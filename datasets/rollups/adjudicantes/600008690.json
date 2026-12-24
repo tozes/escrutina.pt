@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600008690",
   "name": "Tribunal da Relação de Coimbra",
   "lifetime": {
@@ -81,7 +81,77 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 12,
+        "totalValueEUR": 426541.45
+      },
+      {
+        "nif": "500498601",
+        "name": "CP - Comboios de Portugal, E.P.E.",
+        "tier": "B",
+        "contractCount": 14,
+        "totalValueEUR": 367192.51
+      },
+      {
+        "nif": "510342191",
+        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
+        "tier": "B",
+        "contractCount": 10,
+        "totalValueEUR": 188870
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 10,
+        "totalValueEUR": 66621.89
+      },
+      {
+        "nif": "508569974",
+        "name": "COPS - Companhia Operacional de Segurança, Lda.",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 44056.86
+      },
+      {
+        "nif": "505732980",
+        "name": "Orquestra Clássica do Centro",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 9400
+      },
+      {
+        "nif": "500825840",
+        "name": "Centro de Estudos Sociais",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6097.56
+      },
+      {
+        "nif": "500766703",
+        "name": "Casa de saúde \" Coimbra\"",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 3420
+      },
+      {
+        "nif": "512106088",
+        "name": "Blue Ocean Medical, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2449
+      },
+      {
+        "nif": "501263888",
+        "name": "Edições Almedina, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1409.43
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -106,15 +176,11 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 12,
-        "totalValueEUR": 426541.45
+        ]
       },
       {
         "nif": "500498601",
-        "name": "CP - Comboios de Portugal, E.P.E.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1304,
             "name": "Ana Maria dos Santos Malho"
@@ -127,67 +193,29 @@
             "holderId": 5614,
             "name": "Carlos António Cristino Alves"
           }
-        ],
-        "contractCount": 14,
-        "totalValueEUR": 367192.51
-      },
-      {
-        "nif": "510342191",
-        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
-        "contractCount": 10,
-        "totalValueEUR": 188870
+        ]
       },
       {
         "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9839,
             "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 10,
-        "totalValueEUR": 66621.89
+        ]
       },
       {
-        "nif": "508569974",
-        "name": "COPS - Companhia Operacional de Segurança, Lda.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500766703",
+        "holders": [
           {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
+            "holderId": 5202,
+            "name": "Pedro Artur Barreirinhas Sales Guedes Coimbra"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 44056.86
-      },
-      {
-        "nif": "505732980",
-        "name": "Orquestra Clássica do Centro",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 9400
+        ]
       },
       {
         "nif": "500825840",
-        "name": "Centro de Estudos Sociais",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6448,
             "name": "Paulo Jorge Nogueira da Costa"
@@ -200,41 +228,11 @@
             "holderId": 11913,
             "name": "Blandina Maria da Silva Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6097.56
-      },
-      {
-        "nif": "500766703",
-        "name": "Casa de saúde \" Coimbra\"",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5202,
-            "name": "Pedro Artur Barreirinhas Sales Guedes Coimbra"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 3420
-      },
-      {
-        "nif": "512106088",
-        "name": "Blue Ocean Medical, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8878,
-            "name": "Luís Mendes Cabral"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2449
+        ]
       },
       {
         "nif": "501263888",
-        "name": "Edições Almedina, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3716,
             "name": "Cátia Filipa Carreiro Sousa"
@@ -259,9 +257,43 @@
             "holderId": 11001,
             "name": "Ana Sofia Fadigas Barraca"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1409.43
+        ]
+      },
+      {
+        "nif": "505732980",
+        "holders": [
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
+      },
+      {
+        "nif": "512106088",
+        "holders": [
+          {
+            "holderId": 8878,
+            "name": "Luís Mendes Cabral"
+          }
+        ]
       }
     ]
   }

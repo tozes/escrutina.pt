@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9487,
   "name": "João Luís Aragão Garcia",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9487/declaracoes",
@@ -35,27 +35,49 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 18384.67,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 128.81,
-        "distinctBuyers": 2,
         "firstYear": 2024,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 18255.86,
         "byYear": [
           [
             2024,
-            1,
-            128.81
+            1
           ],
           [
             2025,
-            1,
-            18255.86
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "517764830",
+      "displayName": "Aragão Garcia Unipessoal Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 12257,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "502978805",
+      "displayName": "Casa Agricola Batalha Aragão Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 12257,
+          "ongoing": true,
+          "declaredSharePercent": 0.1666,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "501012551",
@@ -73,44 +95,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "502978805",
-      "displayName": "Casa Agricola Batalha Aragão Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 12257,
-          "ongoing": true,
-          "declaredSharePercent": 0.1666,
-          "declaredSocialValueEUR": 116666,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "517764830",
-      "displayName": "Aragão Garcia Unipessoal Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 12257,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 18384.67
+    "companiesWithContracts": 1
   }
 }

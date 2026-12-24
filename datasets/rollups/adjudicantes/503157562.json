@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503157562",
   "name": "MARL - Mercado Abastecedor da Região de Lisboa, SA",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "503195758",
         "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4669,
-            "name": "André Miguel Ferreira Ribeiro"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 1077443.63
       },
@@ -79,7 +73,63 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 10,
+        "totalValueEUR": 866624.26
+      },
+      {
+        "nif": "508569974",
+        "name": "COPS - Companhia Operacional de Segurança, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 855298.86
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 66678.38
+      },
+      {
+        "nif": "503431397",
+        "name": "Acciona Facilty Services S.A.",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 59872.46
+      },
+      {
+        "nif": "505128985",
+        "name": "NOESIS PORTUGAL - CONSULTADORIA EM SISTEMAS INFORMÁTICOS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 24000
+      },
+      {
+        "nif": "506584020",
+        "name": "JPAB - JOSÉ PEDRO AGUIAR-BRANCO ADVOGADOS, SOCIEDADE MULTIDISCIPLINAR, SP RL",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19900
+      },
+      {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 11999
+      },
+      {
+        "nif": "501105026",
+        "name": "AESE",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 11280
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -92,101 +142,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 10,
-        "totalValueEUR": 866624.26
-      },
-      {
-        "nif": "508569974",
-        "name": "COPS - Companhia Operacional de Segurança, Lda.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 855298.86
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 66678.38
-      },
-      {
-        "nif": "503431397",
-        "name": "Acciona Facilty Services S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9304,
-            "name": "Diogo Domingues Louro"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 59872.46
-      },
-      {
-        "nif": "505128985",
-        "name": "NOESIS PORTUGAL - CONSULTADORIA EM SISTEMAS INFORMÁTICOS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8921,
-            "name": "Miguel Filipe Nunes da Silva"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 24000
-      },
-      {
-        "nif": "506584020",
-        "name": "JPAB - JOSÉ PEDRO AGUIAR-BRANCO ADVOGADOS, SOCIEDADE MULTIDISCIPLINAR, SP RL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5923,
-            "name": "José Pedro Correia de Aguiar Branco"
-          },
-          {
-            "holderId": 9079,
-            "name": "Gabriela Loureiro Queiroz"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19900
-      },
-      {
-        "nif": "504193279",
-        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11999
+        ]
       },
       {
         "nif": "501105026",
-        "name": "AESE",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5005,
             "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
@@ -203,9 +163,78 @@
             "holderId": 12337,
             "name": "Jorge Gustavo Paupério Ribeirinho Machado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11280
+        ]
+      },
+      {
+        "nif": "503195758",
+        "holders": [
+          {
+            "holderId": 4669,
+            "name": "André Miguel Ferreira Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "503431397",
+        "holders": [
+          {
+            "holderId": 9304,
+            "name": "Diogo Domingues Louro"
+          }
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505128985",
+        "holders": [
+          {
+            "holderId": 8921,
+            "name": "Miguel Filipe Nunes da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "506584020",
+        "holders": [
+          {
+            "holderId": 5923,
+            "name": "José Pedro Correia de Aguiar Branco"
+          },
+          {
+            "holderId": 9079,
+            "name": "Gabriela Loureiro Queiroz"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
       }
     ]
   }

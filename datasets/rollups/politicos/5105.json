@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5105,
   "name": "Jorge Filipe Teixeira Seguro Sanches",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5105/declaracoes",
@@ -28,17 +28,18 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501312188",
-      "displayName": "Partido Socialista",
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
       "links": [
         {
           "kind": "activity",
-          "declarationId": 471,
+          "declarationId": 13647,
           "ongoing": false,
-          "declaredRole": "Membro da Comissão Política",
-          "declaredStartDate": "2012-01-01T00:00:00Z",
-          "declaredEndDate": "2024-01-01T00:00:00Z",
-          "declarationYear": 2024
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-31T20:02:00Z",
+          "declaredEndDate": "2024-03-31T20:02:00Z",
+          "declarationYear": 2026
         }
       ],
       "tier": "C",
@@ -69,28 +70,25 @@
       "exposure": null
     },
     {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
+      "nif": "501312188",
+      "displayName": "Partido Socialista",
       "links": [
         {
           "kind": "activity",
-          "declarationId": 13647,
+          "declarationId": 471,
           "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-31T20:02:00Z",
-          "declaredEndDate": "2024-03-31T20:02:00Z",
-          "declarationYear": 2026
+          "declaredRole": "Membro da Comissão Política",
+          "declaredStartDate": "2012-01-01T00:00:00Z",
+          "declaredEndDate": "2024-01-01T00:00:00Z",
+          "declarationYear": 2024
         }
       ],
       "tier": "C",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

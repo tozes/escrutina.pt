@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1401,
   "name": "Vânia de Fátima Machado Goulart",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1401/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "512070946",
-      "displayName": "Município da Madalena",
-      "canonicalName": "Município da Madalena",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 9216,
-          "ongoing": true,
-          "declaredRole": "Senha de Presença",
-          "declaredStartDate": "2021-10-11T13:53:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "512090068",
       "displayName": "Junta de Freguesia de São Mateus",
       "canonicalName": "Freguesia de São Mateus",
@@ -51,12 +34,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "512070946",
+      "displayName": "Município da Madalena",
+      "canonicalName": "Município da Madalena",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 9216,
+          "ongoing": true,
+          "declaredRole": "Senha de Presença",
+          "declaredStartDate": "2021-10-11T13:53:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

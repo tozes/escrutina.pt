@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507555384",
   "name": "Freguesia de Gemeses",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "505634350",
         "name": "Miranda Alves & C.ª Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 11684,
-            "name": "Rui Manuel Novais Miranda"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 205984.31
       },
@@ -39,14 +33,28 @@
         "nif": "507365640",
         "name": "Pedrivalões, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 147298.8
+      }
+    ],
+    "holders": [
+      {
+        "nif": "505634350",
+        "holders": [
+          {
+            "holderId": 11684,
+            "name": "Rui Manuel Novais Miranda"
+          }
+        ]
+      },
+      {
+        "nif": "507365640",
+        "holders": [
           {
             "holderId": 5295,
             "name": "Carlos Manuel de Brito Cação"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 147298.8
+        ]
       }
     ]
   }

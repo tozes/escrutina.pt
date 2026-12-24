@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8845,
   "name": "Tiago André Correia",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8845/declaracoes",
@@ -45,44 +45,19 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 13500,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 13500,
-        "distinctBuyers": 3,
         "firstYear": 2013,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            500
+            1
           ],
           [
             2014,
-            2,
-            13000
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "247738093",
-      "displayName": "Tiago Correia - Empresário em nome individual",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8946,
-          "ongoing": false,
-          "declaredRole": "Organização de feiras, congressos e similares",
-          "declaredStartDate": "2023-08-10T15:39:00Z",
-          "declaredEndDate": "2025-10-21T15:40:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "504004379",
@@ -117,12 +92,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "247738093",
+      "displayName": "Tiago Correia - Empresário em nome individual",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8946,
+          "ongoing": false,
+          "declaredRole": "Organização de feiras, congressos e similares",
+          "declaredStartDate": "2023-08-10T15:39:00Z",
+          "declaredEndDate": "2025-10-21T15:40:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 13500
+    "companiesWithContracts": 1
   }
 }

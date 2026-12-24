@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5235,
   "name": "Rui Nuno de Oliveira Garcia da Rocha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5235/declaracoes",
@@ -70,20 +70,46 @@
   },
   "companies": [
     {
-      "nif": "503931705",
-      "displayName": "Fashion Division SA",
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9873,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 8504,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6664,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2025
+        },
         {
           "kind": "activity",
           "declarationId": 4260,
           "ongoing": false,
-          "declaredRole": "Diretor Recursos Humanos",
-          "declaredStartDate": "2020-05-01T12:58:00Z",
-          "declaredEndDate": "2022-02-13T00:00:00Z",
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
           "declarationYear": 2025
         }
       ],
-      "tier": "B",
+      "tier": "C",
       "exposure": null
     },
     {
@@ -109,6 +135,23 @@
         }
       ],
       "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "503931705",
+      "displayName": "Fashion Division SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4260,
+          "ongoing": false,
+          "declaredRole": "Diretor Recursos Humanos",
+          "declaredStartDate": "2020-05-01T12:58:00Z",
+          "declaredEndDate": "2022-02-13T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
       "exposure": null
     },
     {
@@ -190,55 +233,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9873,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 8504,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6664,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4260,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-28T23:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

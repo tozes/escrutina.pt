@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600082628",
   "name": "Serviços Sociais da Administração Pública",
   "lifetime": {
@@ -91,12 +91,6 @@
         "nif": "510342191",
         "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
         "contractCount": 22,
         "totalValueEUR": 887333.99
       },
@@ -104,20 +98,6 @@
         "nif": "500122237",
         "name": "Fundação INATEL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 866,
-            "name": "Armindo Manuel Costa Vilas Boas"
-          },
-          {
-            "holderId": 1867,
-            "name": "Vasco Miguel Gomes Marques de Sousa Casimiro"
-          },
-          {
-            "holderId": 9859,
-            "name": "Paulo Alexandre Ribeiro Sabino"
-          }
-        ],
         "contractCount": 19,
         "totalValueEUR": 561839.66
       },
@@ -125,12 +105,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 134648.61
       },
@@ -138,20 +112,6 @@
         "nif": "500906840",
         "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 628,
-            "name": "Pedro Pinto de Jesus"
-          },
-          {
-            "holderId": 5443,
-            "name": "Marcos Sá Rodrigues"
-          },
-          {
-            "holderId": 7951,
-            "name": "Luísa Maria Branco dos Santos Mota Delgado"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 127954.92
       },
@@ -159,12 +119,6 @@
         "nif": "500096554",
         "name": "Empresa Hoteleira dp Geres, Lda",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 11169,
-            "name": "Paulo Jorge da Silva Fernandes"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 98068.5
       },
@@ -172,20 +126,6 @@
         "nif": "502857145",
         "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4905,
-            "name": "Nuno Filipe Morais Pimentel Gomes"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 7963,
-            "name": "Bernardo Xavier Alabaça"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 77510
       },
@@ -193,12 +133,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 43444.57
       },
@@ -206,12 +140,6 @@
         "nif": "502723157",
         "name": "Associação para o Museu dos Transportes e Comunicações",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5776,
-            "name": "Ana Catarina da Rocha Araújo"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 36000
       },
@@ -219,7 +147,49 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 29887.44
+      },
+      {
+        "nif": "508069645",
+        "name": "Construção Pública, EPE",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12240.48
+      },
+      {
+        "nif": "503152544",
+        "name": "ESTAMO - Participações Imobiliárias, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7902.99
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6035.2
+      },
+      {
+        "nif": "507606787",
+        "name": "Unidade Local de Saúde da Arrábida, EPE",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 1582.23
+      },
+      {
+        "nif": "502379707",
+        "name": "SOSEL - CORRETORES DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 1450.44
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -244,45 +214,63 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 29887.44
+        ]
       },
       {
-        "nif": "508069645",
-        "name": "Construção Pública, EPE",
-        "tier": "C",
-        "politicians": [
+        "nif": "500096554",
+        "holders": [
           {
-            "holderId": 7484,
-            "name": "Jorge Manuel Bonito Santos"
+            "holderId": 11169,
+            "name": "Paulo Jorge da Silva Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "500122237",
+        "holders": [
+          {
+            "holderId": 866,
+            "name": "Armindo Manuel Costa Vilas Boas"
           },
           {
-            "holderId": 10811,
-            "name": "Carla Maria Rodrigues Costa"
+            "holderId": 1867,
+            "name": "Vasco Miguel Gomes Marques de Sousa Casimiro"
+          },
+          {
+            "holderId": 9859,
+            "name": "Paulo Alexandre Ribeiro Sabino"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12240.48
+        ]
       },
       {
-        "nif": "503152544",
-        "name": "ESTAMO - Participações Imobiliárias, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "500697370",
+        "holders": [
           {
-            "holderId": 6878,
-            "name": "Ana Cristina de Lemos Cabral Gouveia de Carvalho"
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7902.99
+        ]
+      },
+      {
+        "nif": "500906840",
+        "holders": [
+          {
+            "holderId": 628,
+            "name": "Pedro Pinto de Jesus"
+          },
+          {
+            "holderId": 5443,
+            "name": "Marcos Sá Rodrigues"
+          },
+          {
+            "holderId": 7951,
+            "name": "Luísa Maria Branco dos Santos Mota Delgado"
+          }
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -315,15 +303,64 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6035.2
+        ]
+      },
+      {
+        "nif": "502379707",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "502723157",
+        "holders": [
+          {
+            "holderId": 5776,
+            "name": "Ana Catarina da Rocha Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "502857145",
+        "holders": [
+          {
+            "holderId": 4905,
+            "name": "Nuno Filipe Morais Pimentel Gomes"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 7963,
+            "name": "Bernardo Xavier Alabaça"
+          }
+        ]
+      },
+      {
+        "nif": "503152544",
+        "holders": [
+          {
+            "holderId": 6878,
+            "name": "Ana Cristina de Lemos Cabral Gouveia de Carvalho"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "507606787",
-        "name": "Unidade Local de Saúde da Arrábida, EPE",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2159,
             "name": "José Miguel Morais de Azevedo Rodrigues"
@@ -332,22 +369,29 @@
             "holderId": 8051,
             "name": "Cláudia Sofia Sebastião Estevão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1582.23
+        ]
       },
       {
-        "nif": "502379707",
-        "name": "SOSEL - CORRETORES DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "508069645",
+        "holders": [
           {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
+            "holderId": 7484,
+            "name": "Jorge Manuel Bonito Santos"
+          },
+          {
+            "holderId": 10811,
+            "name": "Carla Maria Rodrigues Costa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1450.44
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
       }
     ]
   }

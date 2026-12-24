@@ -2,18 +2,9 @@
 import Base from "../../layouts/Base.astro";
 import EmpresasTable from "../../components/EmpresasTable.astro";
 import { getSearchIndex } from "../../lib/data";
-import { tierRank } from "../../lib/ui";
 
 const PAGE_SIZE = 100;
-// Strongest declared link first, then magnitude — see /politicos rationale.
-const all = (getSearchIndex()?.e ?? [])
-  .slice()
-  .sort(
-    (a, b) =>
-      tierRank(a[4]) - tierRank(b[4]) ||
-      (b[2] || 0) - (a[2] || 0) ||
-      a[1].localeCompare(b[1], "pt"),
-  );
+const all = getSearchIndex().e;
 const rows = all.slice(0, PAGE_SIZE);
 const totalPages = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
 ---
@@ -26,10 +17,8 @@ const totalPages = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
   <h1>Empresas</h1>
   <p class="deck">
     {all.length.toLocaleString("pt-PT")} entidades com NIF declarado por
-    titulares de cargos políticos nas declarações EpT, ordenadas pela força
-    do vínculo declarado (tier A = participação social, B = cargo dirigente,
-    C = emprego ou apoio) e depois pelo valor como fornecedor do Estado.
-    Pesquise por nome ou NIF.
+    titulares de cargos políticos nas declarações EpT, ordenadas pelo valor dos
+    contratos em que são fornecedoras. Pesquise por nome ou NIF.
   </p>
 
   <EmpresasTable rows={rows} startRank={1} />

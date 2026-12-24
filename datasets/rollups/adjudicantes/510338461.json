@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510338461",
   "name": "Fundo de Resolução",
   "lifetime": {
@@ -41,7 +41,28 @@
         "nif": "504193279",
         "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
         "tier": "A",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 185740
+      },
+      {
+        "nif": "505988283",
+        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 60350
+      },
+      {
+        "nif": "514411686",
+        "name": "Pautas Constantes, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 40000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504193279",
+        "holders": [
           {
             "holderId": 5120,
             "name": "Alexandre Damasceno da Silva Poço"
@@ -50,35 +71,25 @@
             "holderId": 11630,
             "name": "Joana Cristina Veiga Carvalho Barbosa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 185740
+        ]
       },
       {
         "nif": "505988283",
-        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5249,
             "name": "Susana Isabel Quintal Barroso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 60350
+        ]
       },
       {
         "nif": "514411686",
-        "name": "Pautas Constantes, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5196,
             "name": "Paulo Cardoso Correia da Mota Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 40000
+        ]
       }
     ]
   }

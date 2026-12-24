@@ -28,6 +28,13 @@ html:not([data-js]) .g-medida { display: none; }
 .g-fundo { fill: var(--sup); }
 .g-risca { stroke: var(--g1); stroke-width: 1.25; }
 .g-ponto { fill: var(--g1); }
+.g-grelha { stroke: var(--regua); }
+.g-cargo .g-periodo { fill: var(--g3); }
+.g-cargo line { stroke: var(--gs); stroke-width: 1.25; }
+.g-ligacao line { stroke: var(--g1); stroke-width: 1.25; stroke-dasharray: 3 2; }
+.g-svg .g-faixa-nome { fill: var(--tinta); font-weight: 500; }
+/* Words over the year lines keep a clear edge. */
+.g-painel text { paint-order: stroke; stroke: var(--sup); stroke-width: 4px; stroke-linejoin: round; }
 @container (max-width: 460px) {
   .g-ano[data-alterno] { display: none; }
 }
@@ -44,6 +51,28 @@ html:not([data-js]) .g-medida { display: none; }
    hands the tap to the link just above and leaves the page. */
 .g-calha:hover { cursor: default; }
 .g-parte { text-align: right; font: var(--t-legenda) var(--mono); letter-spacing: -0.02em; white-space: nowrap; }
+
+/* One panel per entity. */
+.g-painel { margin-bottom: var(--e5); }
+.g-painel h4 { margin: 0; letter-spacing: 0; text-transform: none; font: 600 var(--t-corpo)/1.4 var(--sans); overflow-wrap: break-word; }
+.g-painel h4 a { display: inline-block; min-width: var(--alvo); padding: 12px 0; }
+.g-ficha { margin: 0 0 var(--e2); font-size: var(--t-legenda); color: var(--tinta2); }
+.g-mais { margin: 0 0 var(--e3); }
+.g > :is(.ds-nota, .ds-aviso) { margin: var(--e3) 0 0; }
+html:not([data-js]) .g-mais { display: none; }
+/* Until the script reads the address, the usual part of each width. */
+[data-js] [data-partes]:not([data-pronta]) .g-painel:nth-child(n + 5) { display: none; }
+@media (max-width: 760px) {
+  [data-js] [data-partes]:not([data-pronta]) .g-painel:nth-child(n + 3) { display: none; }
+}
+
+/* Inside a table cell. */
+.g-mini { display: inline-block; width: 100%; min-width: 92px; max-width: 160px; }
+.g-mini svg { display: block; }
+.g-mini-anos { display: none; font-size: var(--t-legenda); color: var(--tinta2); }
+@container (max-width: 640px) {
+  .g-mini-anos { display: block; }
+}
 
 /* ─── The value being read ─── */
 

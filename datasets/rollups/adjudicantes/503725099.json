@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503725099",
   "name": "ADAE - Associação de Desenvolvimento da Alta Estremadura",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "502503661",
         "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 2668,
-            "name": "Joana Taveira Almodovar"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19990
       },
@@ -44,12 +38,6 @@
         "nif": "505074737",
         "name": "ENERDURA-Agência Reg.Energia da Alta Estremadura",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 10023,
-            "name": "Eduardo Manuel Ferreira Amaral"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 16000
       },
@@ -57,7 +45,14 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 4111.22
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501689168",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -70,9 +65,25 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 4111.22
+        ]
+      },
+      {
+        "nif": "502503661",
+        "holders": [
+          {
+            "holderId": 2668,
+            "name": "Joana Taveira Almodovar"
+          }
+        ]
+      },
+      {
+        "nif": "505074737",
+        "holders": [
+          {
+            "holderId": 10023,
+            "name": "Eduardo Manuel Ferreira Amaral"
+          }
+        ]
       }
     ]
   }

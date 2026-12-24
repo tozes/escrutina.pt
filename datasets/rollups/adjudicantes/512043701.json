@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "512043701",
   "name": "Município de Vila Franca do Campo",
   "lifetime": {
@@ -61,7 +61,72 @@
         "nif": "501378669",
         "name": "AIRC - Associação de Informática da Região Centro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 239394
+      },
+      {
+        "nif": "512046468",
+        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 99176
+      },
+      {
+        "nif": "502503661",
+        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 72800
+      },
+      {
+        "nif": "514535466",
+        "name": "BIZFUTURE SERVICES LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 68900
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 44840
+      },
+      {
+        "nif": "501136827",
+        "name": "Movex S.A.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 23000
+      },
+      {
+        "nif": "512103380",
+        "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 21700
+      },
+      {
+        "nif": "501884955",
+        "name": "NRV - Consultores de Engenharia S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3840
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501136827",
+        "holders": [
+          {
+            "holderId": 8924,
+            "name": "António Manuel Pereira Caldas de Castro Henriques"
+          }
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -74,54 +139,29 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 239394
+        ]
       },
       {
-        "nif": "512046468",
-        "name": "Globaleda - Telecomunicações e Sistemas de Informação S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "501884955",
+        "holders": [
           {
-            "holderId": 4342,
-            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
+            "holderId": 5810,
+            "name": "Luís Manuel Madureira de Almeida"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 99176
+        ]
       },
       {
         "nif": "502503661",
-        "name": "Quaternaire Portugal - Consultoria para o desenvolvimento, S.A.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2668,
             "name": "Joana Taveira Almodovar"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 72800
-      },
-      {
-        "nif": "514535466",
-        "name": "BIZFUTURE SERVICES LDA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6090,
-            "name": "Hugo Manuel Ribeiro Teixeira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 68900
+        ]
       },
       {
         "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 111,
             "name": "Maria Madalena Pereira da Silva Castro"
@@ -130,48 +170,34 @@
             "holderId": 498,
             "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 44840
+        ]
       },
       {
-        "nif": "501136827",
-        "name": "Movex S.A.",
-        "tier": "A",
-        "politicians": [
+        "nif": "512046468",
+        "holders": [
           {
-            "holderId": 8924,
-            "name": "António Manuel Pereira Caldas de Castro Henriques"
+            "holderId": 4342,
+            "name": "Maria da Conceição da Costa Pimentel Viveiros Arruda"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 23000
+        ]
       },
       {
         "nif": "512103380",
-        "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3629,
             "name": "Miguel Ângelo Couto Bernardo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21700
+        ]
       },
       {
-        "nif": "501884955",
-        "name": "NRV - Consultores de Engenharia S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "514535466",
+        "holders": [
           {
-            "holderId": 5810,
-            "name": "Luís Manuel Madureira de Almeida"
+            "holderId": 6090,
+            "name": "Hugo Manuel Ribeiro Teixeira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3840
+        ]
       }
     ]
   }

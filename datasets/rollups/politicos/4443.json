@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4443,
   "name": "Rui Simas Santos",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4443/declaracoes",
@@ -35,88 +35,36 @@
       "tier": "B",
       "exposure": {
         "contractCount": 15,
-        "totalValueEUR": 72391.6,
-        "ajusteDiretoCount": 15,
-        "ajusteDiretoValueEUR": 72391.6,
-        "distinctBuyers": 2,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 9,
-        "duringLinkValueEUR": 55404.48,
         "byYear": [
           [
             2016,
-            1,
-            3729.6
+            1
           ],
           [
             2017,
-            1,
-            1642.8
+            1
           ],
           [
             2020,
-            2,
-            1130.72
+            2
           ],
           [
             2021,
-            3,
-            10974.62
+            3
           ],
           [
             2023,
-            3,
-            24175.04
+            3
           ],
           [
             2025,
-            1,
-            6032
+            1
           ],
           [
             2026,
-            4,
-            24706.82
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "512043701",
-      "displayName": "Câmara Municipal de Vila Franca do Campo",
-      "canonicalName": "Município de Vila Franca do Campo",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9268,
-          "ongoing": true,
-          "declaredRole": "Deputado Municipal",
-          "declaredStartDate": "2021-10-21T11:58:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 37843.4,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 37843.4,
-        "distinctBuyers": 1,
-        "firstYear": 2014,
-        "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2014,
-            1,
-            11904.76
-          ],
-          [
-            2015,
-            2,
-            25938.64
+            4
           ]
         ]
       }
@@ -138,63 +86,78 @@
       "tier": "B",
       "exposure": {
         "contractCount": 11,
-        "totalValueEUR": 26642.03,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 23922.03,
-        "distinctBuyers": 1,
         "firstYear": 2017,
         "lastYear": 2026,
-        "duringLinkCount": 11,
-        "duringLinkValueEUR": 26642.03,
         "byYear": [
           [
             2017,
-            2,
-            2920.61
+            2
           ],
           [
             2018,
-            1,
-            1875.9
+            1
           ],
           [
             2019,
-            1,
-            1276.5
+            1
           ],
           [
             2020,
-            1,
-            3108
+            1
           ],
           [
             2021,
-            1,
-            1702
+            1
           ],
           [
             2023,
-            2,
-            4788
+            2
           ],
           [
             2025,
-            1,
-            2720
+            1
           ],
           [
             2026,
-            2,
-            8251.02
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "512043701",
+      "displayName": "Câmara Municipal de Vila Franca do Campo",
+      "canonicalName": "Município de Vila Franca do Campo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9268,
+          "ongoing": true,
+          "declaredRole": "Deputado Municipal",
+          "declaredStartDate": "2021-10-21T11:58:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2014,
+        "lastYear": 2015,
+        "byYear": [
+          [
+            2014,
+            1
+          ],
+          [
+            2015,
+            2
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 136877.03
+    "companiesWithContracts": 3
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1494,
   "name": "Juliana Sofia Ribeiro Melo Pinto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1494/declaracoes",
@@ -19,6 +19,33 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "506829197",
+      "displayName": "Municipio de Vila Nova de Foz Côa",
+      "canonicalName": "Município de Vila Nova de Foz Côa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8577,
+          "ongoing": true,
+          "declaredRole": "Deputada Municipal",
+          "declaredStartDate": "2017-11-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2018,
+        "lastYear": 2018,
+        "byYear": [
+          [
+            2018,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "508293731",
       "displayName": "Serralheria Pinto e Melo, Lda",
       "canonicalName": "Serralharia Pinto e Melo",
@@ -36,7 +63,6 @@
           "declarationId": 8577,
           "ongoing": true,
           "declaredSharePercent": 0.6,
-          "declaredSocialValueEUR": 1500000,
           "declarationYear": 2025
         },
         {
@@ -44,60 +70,18 @@
           "declarationId": 8577,
           "ongoing": true,
           "declaredSharePercent": 0.4,
-          "declaredSocialValueEUR": 1000000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 27348,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 27348,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 27348,
         "byYear": [
           [
             2025,
-            1,
-            27348
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "506829197",
-      "displayName": "Municipio de Vila Nova de Foz Côa",
-      "canonicalName": "Município de Vila Nova de Foz Côa",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8577,
-          "ongoing": true,
-          "declaredRole": "Deputada Municipal",
-          "declaredStartDate": "2017-11-01T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 19871.25,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19871.25,
-        "distinctBuyers": 1,
-        "firstYear": 2018,
-        "lastYear": 2018,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 19871.25,
-        "byYear": [
-          [
-            2018,
-            1,
-            19871.25
+            1
           ]
         ]
       }
@@ -120,10 +104,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 47219.25
+    "companiesWithContracts": 2
   }
 }

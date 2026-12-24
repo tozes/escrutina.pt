@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5583,
   "name": "Francisco José Ferreira da Rocha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5583/declaracoes",
@@ -72,133 +72,20 @@
       "tier": "B",
       "exposure": {
         "contractCount": 13,
-        "totalValueEUR": 102960.67,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 11600,
-        "distinctBuyers": 4,
         "firstYear": 2019,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2019,
-            2,
-            11600
+            2
           ],
           [
             2020,
-            10,
-            4568.17
+            10
           ],
           [
             2026,
-            1,
-            86792.5
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "505305500",
-      "displayName": "Instituto da Segurança Social, I.P.",
-      "canonicalName": "Instituto da Segurança Social, IP",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13411,
-          "ongoing": true,
-          "declaredRole": "Técnico Superior",
-          "declaredStartDate": "2025-06-25T14:28:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7836,
-          "ongoing": true,
-          "declaredRole": "Técnico Superior",
-          "declaredStartDate": "2025-06-25T14:28:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 90214.54,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 90214.54,
-        "distinctBuyers": 1,
-        "firstYear": 2020,
-        "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2020,
-            1,
-            2200
-          ],
-          [
-            2021,
-            1,
-            27134.3
-          ],
-          [
-            2023,
-            1,
-            30880.24
-          ],
-          [
-            2024,
-            1,
-            30000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "502176482",
-      "displayName": "Associação Nacional de Freguesias",
-      "canonicalName": "Associação Nacional de Freguesias",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 13411,
-          "ongoing": true,
-          "declaredRole": "Senha de presença",
-          "declaredStartDate": "2025-06-27T10:30:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "support",
-          "declarationId": 7836,
-          "ongoing": true,
-          "declaredRole": "Senha de presença",
-          "declaredStartDate": "2025-06-27T10:30:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 10203.6,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 10203.6,
-        "distinctBuyers": 2,
-        "firstYear": 2014,
-        "lastYear": 2020,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2014,
-            1,
-            203.6
-          ],
-          [
-            2020,
-            1,
-            10000
+            1
           ]
         ]
       }
@@ -239,34 +126,110 @@
       "tier": "C",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 8660.85,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 4093.83,
-        "distinctBuyers": 5,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            3,
-            3891.03
+            3
           ],
           [
             2014,
-            1,
-            1029.58
+            1
           ],
           [
             2015,
-            1,
-            202.8
+            1
           ],
           [
             2026,
-            1,
-            3537.44
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "505305500",
+      "displayName": "Instituto da Segurança Social, I.P.",
+      "canonicalName": "Instituto da Segurança Social, IP",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13411,
+          "ongoing": true,
+          "declaredRole": "Técnico Superior",
+          "declaredStartDate": "2025-06-25T14:28:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7836,
+          "ongoing": true,
+          "declaredRole": "Técnico Superior",
+          "declaredStartDate": "2025-06-25T14:28:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 4,
+        "firstYear": 2020,
+        "lastYear": 2024,
+        "byYear": [
+          [
+            2020,
+            1
+          ],
+          [
+            2021,
+            1
+          ],
+          [
+            2023,
+            1
+          ],
+          [
+            2024,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "502176482",
+      "displayName": "Associação Nacional de Freguesias",
+      "canonicalName": "Associação Nacional de Freguesias",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 13411,
+          "ongoing": true,
+          "declaredRole": "Senha de presença",
+          "declaredStartDate": "2025-06-27T10:30:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 7836,
+          "ongoing": true,
+          "declaredRole": "Senha de presença",
+          "declaredStartDate": "2025-06-27T10:30:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2014,
+        "lastYear": 2020,
+        "byYear": [
+          [
+            2014,
+            1
+          ],
+          [
+            2020,
+            1
           ]
         ]
       }
@@ -394,10 +357,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 4,
-    "totalExposureEUR": 212039.66
+    "companiesWithContracts": 4
   }
 }

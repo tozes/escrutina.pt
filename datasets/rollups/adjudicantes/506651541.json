@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506651541",
   "name": "Município de Penedono",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "514072172",
         "name": "PBN Partners, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 3618,
-            "name": "Paulo Alexandre Ribeiro Bito"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 178150
       },
@@ -84,24 +78,6 @@
         "nif": "502883308",
         "name": "Cesab - Centro de Serviços do Ambiente",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
-          },
-          {
-            "holderId": 2509,
-            "name": "João Manuel Ventura Grilo de Melo Lobo"
-          },
-          {
-            "holderId": 2554,
-            "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
-          },
-          {
-            "holderId": 4122,
-            "name": "Marco Filipe Pessoa de Almeida"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 162415.5
       },
@@ -109,12 +85,6 @@
         "nif": "503195758",
         "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4669,
-            "name": "André Miguel Ferreira Ribeiro"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 138698
       },
@@ -122,12 +92,6 @@
         "nif": "504474170",
         "name": "FNWAY CONSULTING, LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7801,
-            "name": "João Jorge Arêde Correia Neves"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 85399.81
       },
@@ -135,12 +99,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 71008.13
       },
@@ -148,12 +106,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 70822
       },
@@ -161,12 +113,6 @@
         "nif": "502877472",
         "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 65137.5
       },
@@ -174,12 +120,6 @@
         "nif": "505732980",
         "name": "Orquestra Clássica do Centro",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5204,
-            "name": "Pedro Filipe Mota Delgado Simões Alves"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 48250
       },
@@ -187,12 +127,6 @@
         "nif": "515331040",
         "name": "SentirDouro - Centro Psicopedagógico e Terapêutico do Douro, Lda",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6384,
-            "name": "Paulo Jorge dos Santos Lopes Mendonça Tolda"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 36000
       },
@@ -200,12 +134,6 @@
         "nif": "509720382",
         "name": "Media 360, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1277,
-            "name": "Sofia Bernardo das Neves"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 17050
       },
@@ -213,7 +141,14 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 11200
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -238,9 +173,109 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11200
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "502883308",
+        "holders": [
+          {
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 2509,
+            "name": "João Manuel Ventura Grilo de Melo Lobo"
+          },
+          {
+            "holderId": 2554,
+            "name": "Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira"
+          },
+          {
+            "holderId": 4122,
+            "name": "Marco Filipe Pessoa de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "503195758",
+        "holders": [
+          {
+            "holderId": 4669,
+            "name": "André Miguel Ferreira Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "504474170",
+        "holders": [
+          {
+            "holderId": 7801,
+            "name": "João Jorge Arêde Correia Neves"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505732980",
+        "holders": [
+          {
+            "holderId": 5204,
+            "name": "Pedro Filipe Mota Delgado Simões Alves"
+          }
+        ]
+      },
+      {
+        "nif": "509720382",
+        "holders": [
+          {
+            "holderId": 1277,
+            "name": "Sofia Bernardo das Neves"
+          }
+        ]
+      },
+      {
+        "nif": "514072172",
+        "holders": [
+          {
+            "holderId": 3618,
+            "name": "Paulo Alexandre Ribeiro Bito"
+          }
+        ]
+      },
+      {
+        "nif": "515331040",
+        "holders": [
+          {
+            "holderId": 6384,
+            "name": "Paulo Jorge dos Santos Lopes Mendonça Tolda"
+          }
+        ]
       }
     ]
   }

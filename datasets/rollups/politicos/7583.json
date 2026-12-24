@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7583,
   "name": "Nuno André Oliveira Mangas Pereira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7583/declaracoes",
@@ -19,6 +19,69 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "503494933",
+      "displayName": "IPCA - Instituto Politécnico do Cávado e Ave",
+      "canonicalName": "Universidade Politécnica do Cávado e do Ave",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4442,
+          "ongoing": true,
+          "declaredRole": "Membro do Conselho Geral",
+          "declaredStartDate": "2018-03-01T16:54:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 12,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2012,
+            1
+          ],
+          [
+            2013,
+            1
+          ],
+          [
+            2014,
+            1
+          ],
+          [
+            2018,
+            1
+          ],
+          [
+            2019,
+            1
+          ],
+          [
+            2020,
+            1
+          ],
+          [
+            2021,
+            2
+          ],
+          [
+            2023,
+            1
+          ],
+          [
+            2025,
+            2
+          ],
+          [
+            2026,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "503024260",
       "displayName": "ANI - Agência Nacional de Inovação SA",
       "canonicalName": "Agência para a Investigação e Inovação - AI², EPE",
@@ -36,122 +99,31 @@
       "tier": "B",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 747150,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 89000,
-        "distinctBuyers": 3,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 75000,
         "byYear": [
           [
             2015,
-            2,
-            89000
+            2
           ],
           [
             2024,
-            1,
-            75000
+            1
           ],
           [
             2025,
-            1,
-            34900
+            1
           ],
           [
             2026,
-            1,
-            548250
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "503494933",
-      "displayName": "IPCA - Instituto Politécnico do Cávado e Ave",
-      "canonicalName": "Universidade Politécnica do Cávado e do Ave",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4442,
-          "ongoing": true,
-          "declaredRole": "Membro do Conselho Geral",
-          "declaredStartDate": "2018-03-01T16:54:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 408344.19,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 144594.19,
-        "distinctBuyers": 9,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 9,
-        "duringLinkValueEUR": 345149.19,
-        "byYear": [
-          [
-            2012,
-            1,
-            15000
-          ],
-          [
-            2013,
-            1,
-            9500
-          ],
-          [
-            2014,
-            1,
-            38695
-          ],
-          [
-            2018,
-            1,
-            27750
-          ],
-          [
-            2019,
-            1,
-            32000
-          ],
-          [
-            2020,
-            1,
-            18699.19
-          ],
-          [
-            2021,
-            2,
-            67100
-          ],
-          [
-            2023,
-            1,
-            154100
-          ],
-          [
-            2025,
-            2,
-            39500
-          ],
-          [
-            2026,
-            1,
-            6000
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1155494.19
+    "companiesWithContracts": 2
   }
 }

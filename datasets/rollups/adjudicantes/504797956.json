@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504797956",
   "name": "INNOVINTER  Centro de Formação e de Inovação Tecnológica",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "500726477",
         "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12762,
-            "name": "Ana Teresa Vicente Custódio de Sá"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 148684.28
       },
@@ -64,7 +58,42 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 95103.39
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 52080.84
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 23077.87
+      },
+      {
+        "nif": "501903623",
+        "name": "Citeforma-C.Form.P.T.E.C.Serviços",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6787
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 4412.61
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -85,54 +114,20 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 95103.39
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500726477",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 12762,
+            "name": "Ana Teresa Vicente Custódio de Sá"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 52080.84
-      },
-      {
-        "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 23077.87
-      },
-      {
-        "nif": "501903623",
-        "name": "Citeforma-C.Form.P.T.E.C.Serviços",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7962,
-            "name": "Pedro Manuel Martins dos Santos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6787
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -165,9 +160,34 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4412.61
+        ]
+      },
+      {
+        "nif": "501903623",
+        "holders": [
+          {
+            "holderId": 7962,
+            "name": "Pedro Manuel Martins dos Santos"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504272608",
   "name": "MARF - Mercado Abastecedor da Região de Faro, SA",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "502877472",
         "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
-          }
-        ],
         "contractCount": 9,
         "totalValueEUR": 1549754.96
       },
@@ -74,12 +68,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 555266.63
       },
@@ -87,7 +75,28 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 7,
+        "totalValueEUR": 99084.22
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 4,
+        "totalValueEUR": 18457.62
+      },
+      {
+        "nif": "503431397",
+        "name": "Acciona Facilty Services S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 3798.72
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -100,35 +109,43 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 99084.22
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "502877472",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 18457.62
+        ]
       },
       {
         "nif": "503431397",
-        "name": "Acciona Facilty Services S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9304,
             "name": "Diogo Domingues Louro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3798.72
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
       }
     ]
   }

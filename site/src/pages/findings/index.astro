@@ -1,56 +1,45 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Badge from "../../components/Badge.astro";
-import StatPanel from "../../components/StatPanel.astro";
-import { listFindings, formatEUR, contractPeriod } from "../../lib/data";
-import { formatCompactEUR, formatCount } from "../../lib/ui";
+import Disclaimer from "../../components/ds/Disclaimer.astro";
+import SourceStamp from "../../components/ds/SourceStamp.astro";
+import StatPanel from "../../components/ds/StatPanel.astro";
+import { field } from "../../../../src/analysis/lib/person-guard";
+import { listFindings } from "../../lib/data";
+import { formatCount, formatDataDate } from "../../lib/ui";
 
 const findings = listFindings();
+/** Each case has its own extraction; together they are as old as the oldest. */
+const extracted = findings.map((f) => f.extractedDate).sort()[0];
 
 const partyCounts = new Map<string, number>();
-for (const f of findings) {
-  for (const p of f.parliamentaryParties) {
-    partyCounts.set(p, (partyCounts.get(p) ?? 0) + 1);
-  }
-}
-const parties = [...partyCounts.entries()].sort((a, b) => b[1] - a[1]);
-
-const totalValue = findings.reduce((a, f) => a + f.supplierValueEUR, 0);
-const totalContracts = findings.reduce((a, f) => a + f.supplierCount, 0);
+for (const p of findings.flatMap((f) => f.parties)) partyCounts.set(p, (partyCounts.get(p) ?? 0) + 1);
+const parties = [...partyCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "pt"));
 ---
 
 <Base
   title="Casos"
-  description="Casos documentados de sobreposição entre interesses declarados e contratos públicos."
+  description="Casos publicados: ligações declaradas por titulares e contratos públicos das mesmas entidades."
 >
   <section data-reveal>
     <p class="eyebrow">Registo</p>
     <h1>Casos documentados</h1>
     <p class="lede">
-      {findings.length} cruzamentos entre interesses declarados por titulares
-      e contratos públicos. Cada caso é factual: a linguagem é descritiva,
-      as fontes são diretas.
+      {findings.length} casos com ligações declaradas por titulares e contratos
+      públicos das mesmas entidades. Cada um cita a sua extração dos dados e as
+      fontes.
     </p>
 
-    <StatPanel
-      items={[
-        {
-          label: "Valor agregado",
-          value: formatEUR(totalValue),
-          note: "contratos das empresas nos casos publicados",
-        },
-        {
-          label: "Contratos",
-          value: formatCount(totalContracts),
-          note: `lado fornecedor, ${contractPeriod()}`,
-        },
-        {
-          label: "Com atividade parlamentar",
-          value: formatCount(findings.filter((f) => f.hasParliamentary).length),
-          note: "titulares que também foram deputados",
-        },
-      ]}
-    />
+    {extracted && (
+      <StatPanel
+        scope="case"
+        stamp={{ sources: ["EpT", "BASE"], date: extracted }}
+        items={[
+          { ...field("holders"), value: new Set(findings.map((f) => f.holderId)).size },
+          { ...field("contracts"), value: findings.reduce((sum, f) => sum + f.contracts, 0), note: "das entidades, nas extrações citadas" },
+        ]}
+      />
+    )}
   </section>
 
   <section data-reveal>
@@ -60,18 +49,16 @@ const totalContracts = findings.reduce((a, f) => a + f.supplierCount, 0);
           type="text"
           id="findings-search"
           aria-label="Filtrar os casos desta página"
-          placeholder="Filtrar por titular, empresa, NIF ou manchete…"
+          placeholder="Filtrar por título, titular, entidade ou NIF…"
           class="search"
           autocomplete="off"
         />
         <label class="sort-label">
           <span class="sr-only">Ordenar</span>
           <select id="findings-sort">
-            <option value="value-desc">Maior valor</option>
-            <option value="value-asc">Menor valor</option>
+            <option value="name-asc">Titular A–Z</option>
             <option value="contracts-desc">Mais contratos</option>
             <option value="year-desc">Ano mais recente</option>
-            <option value="name-asc">Titular A–Z</option>
           </select>
         </label>
       </div>
@@ -107,59 +94,42 @@ const totalContracts = findings.reduce((a, f) => a + f.supplierCount, 0);
           <thead>
             <tr>
               <th>Caso</th>
-              <th>Empresa</th>
+              <th>Entidade</th>
               <th>Partido</th>
               <th class="num">Anos</th>
               <th class="num">Contratos</th>
-              <th class="num">Valor</th>
+              <th>Extração</th>
             </tr>
           </thead>
           <tbody id="findings-list">
             {findings.map((f) => {
-              const searchBlob = [
-                f.politicoName,
-                ...(f.companyNames ?? []),
-                f.companyNif,
-                f.headline ?? "",
-                f.politicoRole ?? "",
-              ]
-                .join(" ")
-                .toLowerCase();
+              const searchBlob = [f.title, f.holderName, f.entityName, f.entityNif, f.office ?? ""].join(" ").toLowerCase();
               return (
                 <tr
-                  data-value={f.supplierValueEUR}
-                  data-contracts={f.supplierCount}
-                  data-year={f.yearRange ? f.yearRange[1] : 0}
-                  data-name={f.politicoName}
-                  data-parties={f.parliamentaryParties.join(",")}
+                  data-contracts={f.contracts}
+                  data-year={f.years?.[1] ?? 0}
+                  data-name={f.holderName}
+                  data-parties={f.parties.join(",")}
                   data-search={searchBlob}
                 >
                   <td>
-                    <a class="cell-main" href={`/findings/${f.findingId}`}>
-                      {f.politicoName}
-                    </a>
-                    <span class="cell-sub">
-                      {f.headline ?? f.politicoRole ?? ""}
-                    </span>
+                    <a class="cell-main" href={`/findings/${f.findingId}`}>{f.title}</a>
+                    <span class="cell-sub">{f.holderName}</span>
                   </td>
                   <td>
-                    <a class="cell-main" style="max-width:26ch;" href={`/empresas/${f.companyNif}`}>
-                      {f.companyNames[0] ?? f.companyNif}
-                    </a>
-                    <span class="cell-sub mono">{f.companyNif}</span>
+                    <a class="cell-main" style="max-width:26ch;" href={`/empresas/${f.entityNif}`}>{f.entityName}</a>
+                    <span class="cell-sub mono">{f.entityNif}</span>
                   </td>
                   <td>
-                    {f.hasParliamentary ? (
-                      <Badge variant="info" label={f.parliamentaryParties.join("/")} />
+                    {f.parties.length > 0 ? (
+                      <Badge variant="info" label={f.parties.join("/")} />
                     ) : (
                       <span class="muted tiny">—</span>
                     )}
                   </td>
-                  <td class="num mono tiny">
-                    {f.yearRange ? `${f.yearRange[0]}–${f.yearRange[1]}` : "—"}
-                  </td>
-                  <td class="num">{formatCount(f.supplierCount)}</td>
-                  <td class="num">{formatEUR(f.supplierValueEUR)}</td>
+                  <td class="num mono tiny">{f.years ? `${f.years[0]}–${f.years[1]}` : "—"}</td>
+                  <td class="num">{formatCount(f.contracts)}</td>
+                  <td class="mono tiny">{formatDataDate(f.extractedDate)}</td>
                 </tr>
               );
             })}
@@ -168,20 +138,14 @@ const totalContracts = findings.reduce((a, f) => a + f.supplierCount, 0);
       </div>
     )}
 
+    {extracted && <SourceStamp sources={["EpT", "BASE"]} date={extracted} />}
+
     <p id="findings-empty" class="muted" hidden style="margin-top:2rem;">
       Nenhum caso corresponde aos filtros atuais.
     </p>
   </section>
 
-  <section data-reveal>
-    <blockquote class="disclaimer">
-      <p>
-        Cada caso é um documento factual baseado em dados públicos oficiais.
-        A existência de sobreposição entre factos declarados e contratos
-        celebrados não constitui uma acusação de ilegalidade.
-      </p>
-    </blockquote>
-  </section>
+  <Disclaimer />
 
   <script is:inline>
     (function () {
@@ -197,7 +161,7 @@ const totalContracts = findings.reduce((a, f) => a + f.supplierCount, 0);
       var rows = Array.prototype.slice.call(
         list.querySelectorAll("tr[data-search]"),
       );
-      var state = { q: "", party: "", sort: "value-desc" };
+      var state = { q: "", party: "", sort: "name-asc" };
 
       function apply() {
         var q = state.q.trim().toLowerCase();
@@ -221,19 +185,15 @@ const totalContracts = findings.reduce((a, f) => a + f.supplierCount, 0);
 
         var sorted = rows.slice().sort(function (a, b) {
           switch (state.sort) {
-            case "value-asc":
-              return num(a, "value") - num(b, "value");
             case "contracts-desc":
               return num(b, "contracts") - num(a, "contracts");
             case "year-desc":
               return num(b, "year") - num(a, "year");
-            case "name-asc":
+            default:
               return (a.getAttribute("data-name") || "").localeCompare(
                 b.getAttribute("data-name") || "",
                 "pt",
               );
-            default:
-              return num(b, "value") - num(a, "value");
           }
         });
         sorted.forEach(function (c) {
@@ -242,7 +202,7 @@ const totalContracts = findings.reduce((a, f) => a + f.supplierCount, 0);
 
         if (countEl) countEl.textContent = String(visible);
         if (emptyEl) emptyEl.hidden = visible !== 0;
-        var dirty = !!q || !!party || state.sort !== "value-desc";
+        var dirty = !!q || !!party || state.sort !== "name-asc";
         if (resetBtn) resetBtn.hidden = !dirty;
       }
 
@@ -257,7 +217,7 @@ const totalContracts = findings.reduce((a, f) => a + f.supplierCount, 0);
         });
       if (sort)
         sort.addEventListener("change", function (e) {
-          state.sort = e.target.value || "value-desc";
+          state.sort = e.target.value || "name-asc";
           apply();
         });
 
@@ -281,9 +241,9 @@ const totalContracts = findings.reduce((a, f) => a + f.supplierCount, 0);
         resetBtn.addEventListener("click", function () {
           state.q = "";
           state.party = "";
-          state.sort = "value-desc";
+          state.sort = "name-asc";
           if (search) search.value = "";
-          if (sort) sort.value = "value-desc";
+          if (sort) sort.value = "name-asc";
           if (toolbar) {
             toolbar.querySelectorAll(".chip").forEach(function (c) {
               c.classList.toggle(

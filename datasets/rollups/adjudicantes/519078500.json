@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "519078500",
   "name": "Instituto para o Ensino Superior, IP",
   "lifetime": {
@@ -31,16 +31,6 @@
         "nif": "507779835",
         "name": "CENTRO DE INVESTIGAÇÃO DE POLÍTICAS DO ENSINO SUPERIOR",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4996,
-            "name": "Pedro Nuno de Freitas Lopes Teixeira"
-          },
-          {
-            "holderId": 8098,
-            "name": "Cláudia Sofia Sarrico Ferreira da Silva"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 117500
       },
@@ -48,12 +38,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 38450
       },
@@ -61,7 +45,28 @@
         "nif": "501510184",
         "name": "ISCTE - Instituto Universitário de Lisboa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19740
+      },
+      {
+        "nif": "503882887",
+        "name": "Inetum Holding Business Solutions Portugal, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 13284.34
+      },
+      {
+        "nif": "510739024",
+        "name": "Universidade de Lisboa",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10116.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501510184",
+        "holders": [
           {
             "holderId": 2154,
             "name": "Rui Pedro Soares Ferreira"
@@ -146,35 +151,47 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19740
+        ]
       },
       {
         "nif": "503882887",
-        "name": "Inetum Holding Business Solutions Portugal, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11407,
             "name": "Rui Vítor Pires Bragança"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13284.34
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507779835",
+        "holders": [
+          {
+            "holderId": 4996,
+            "name": "Pedro Nuno de Freitas Lopes Teixeira"
+          },
+          {
+            "holderId": 8098,
+            "name": "Cláudia Sofia Sarrico Ferreira da Silva"
+          }
+        ]
       },
       {
         "nif": "510739024",
-        "name": "Universidade de Lisboa",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4974,
             "name": "Fernando Medina Maciel Almeida Correia"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10116.25
+        ]
       }
     ]
   }

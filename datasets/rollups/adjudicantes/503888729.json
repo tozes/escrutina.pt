@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503888729",
   "name": "Fundação CulturSintra FP",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 1534905.04
       },
@@ -74,12 +68,6 @@
         "nif": "508668050",
         "name": "Blueticket – Serviços de Bilhética, S.A",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7225,
-            "name": "Eugénio Alexandre Ratinho de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 226955
       },
@@ -87,12 +75,6 @@
         "nif": "513505512",
         "name": "Prosegur, Logistica e Tratamento de Valores Portugal, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3857,
-            "name": "Vítor Lourenço Alves"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 97767.89
       },
@@ -100,12 +82,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 80803.56
       },
@@ -113,7 +89,86 @@
         "nif": "502801034",
         "name": "Medialivre SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 23340.29
+      },
+      {
+        "nif": "518022145",
+        "name": "NOTÍCIAS ILIMITADAS, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 17900
+      },
+      {
+        "nif": "508371309",
+        "name": "Leya, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12195
+      },
+      {
+        "nif": "504939378",
+        "name": "Significado - Consultoria, Formação e Informática, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8070
+      },
+      {
+        "nif": "503024554",
+        "name": "Rádio Noticias, Produções e Publicidade, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5609.34
+      },
+      {
+        "nif": "500225680",
+        "name": "Rádio e Televisão de Portugal, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3908.95
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500225680",
+        "holders": [
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 5671,
+            "name": "Telmo Augusto Gomes de Noronha Correia"
+          },
+          {
+            "holderId": 5950,
+            "name": "Marisa Isabel dos Santos Matias"
+          },
+          {
+            "holderId": 6714,
+            "name": "Isabel Maria Estrada Carvalhais"
+          },
+          {
+            "holderId": 7292,
+            "name": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
+          },
+          {
+            "holderId": 10086,
+            "name": "André Filipe Serreira Agostinho"
+          },
+          {
+            "holderId": 10348,
+            "name": "Pedro Jorge Ribeiro Teichgräber"
+          },
+          {
+            "holderId": 11465,
+            "name": "Rita Sofia Vieira da Mota"
+          }
+        ]
+      },
+      {
+        "nif": "502801034",
+        "holders": [
           {
             "holderId": 1799,
             "name": "Carlos Manuel Félix Moedas"
@@ -154,62 +209,11 @@
             "holderId": 11608,
             "name": "Paulo Alexandre Baptista Teixeira de Morais"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 23340.29
-      },
-      {
-        "nif": "518022145",
-        "name": "NOTÍCIAS ILIMITADAS, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9010,
-            "name": "Delmino Albano Magalhães Pereira"
-          },
-          {
-            "holderId": 10754,
-            "name": "Miguel Pedro Pires Ribeiro Antunes Guimarães"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17900
-      },
-      {
-        "nif": "508371309",
-        "name": "Leya, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5915,
-            "name": "José António Ribeiro de Carvalho"
-          },
-          {
-            "holderId": 6791,
-            "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12195
-      },
-      {
-        "nif": "504939378",
-        "name": "Significado - Consultoria, Formação e Informática, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1342,
-            "name": "João Manuel Domingos da Silva Rolo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8070
+        ]
       },
       {
         "nif": "503024554",
-        "name": "Rádio Noticias, Produções e Publicidade, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4979,
             "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
@@ -226,50 +230,78 @@
             "holderId": 5646,
             "name": "Pedro Miguel de Azeredo Duarte"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5609.34
+        ]
       },
       {
-        "nif": "500225680",
-        "name": "Rádio e Televisão de Portugal, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 5671,
-            "name": "Telmo Augusto Gomes de Noronha Correia"
-          },
-          {
-            "holderId": 5950,
-            "name": "Marisa Isabel dos Santos Matias"
-          },
-          {
-            "holderId": 6714,
-            "name": "Isabel Maria Estrada Carvalhais"
-          },
-          {
-            "holderId": 7292,
-            "name": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
-          },
-          {
-            "holderId": 10086,
-            "name": "André Filipe Serreira Agostinho"
-          },
-          {
-            "holderId": 10348,
-            "name": "Pedro Jorge Ribeiro Teichgräber"
-          },
-          {
-            "holderId": 11465,
-            "name": "Rita Sofia Vieira da Mota"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3908.95
+        ]
+      },
+      {
+        "nif": "504939378",
+        "holders": [
+          {
+            "holderId": 1342,
+            "name": "João Manuel Domingos da Silva Rolo"
+          }
+        ]
+      },
+      {
+        "nif": "508371309",
+        "holders": [
+          {
+            "holderId": 5915,
+            "name": "José António Ribeiro de Carvalho"
+          },
+          {
+            "holderId": 6791,
+            "name": "Pedro Miguel Ribeiro de Almeida Fontes Falcão"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "508668050",
+        "holders": [
+          {
+            "holderId": 7225,
+            "name": "Eugénio Alexandre Ratinho de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "513505512",
+        "holders": [
+          {
+            "holderId": 3857,
+            "name": "Vítor Lourenço Alves"
+          }
+        ]
+      },
+      {
+        "nif": "518022145",
+        "holders": [
+          {
+            "holderId": 9010,
+            "name": "Delmino Albano Magalhães Pereira"
+          },
+          {
+            "holderId": 10754,
+            "name": "Miguel Pedro Pires Ribeiro Antunes Guimarães"
+          }
+        ]
       }
     ]
   }

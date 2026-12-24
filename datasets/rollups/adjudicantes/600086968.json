@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600086968",
   "name": "Instituto das Florestas e Conservação da natureza, IP-RAM",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "511010435",
         "name": "EEM - Empresa de Electricidade da Madeira, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5722,
-            "name": "Rúben Dinarte Silva Abreu"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 110340.65
       },
@@ -54,12 +48,6 @@
         "nif": "515946150",
         "name": "Deloitte Corporate Finance, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8107,
-            "name": "Miguel Laranjeira Leal de Faria"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 94500
       },
@@ -67,12 +55,6 @@
         "nif": "517252481",
         "name": "Agência de Inovação e Modernização da Região Autónoma da Madeira, IP-RAM",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1848,
-            "name": "Marcos João Pisco Pola Teixeira de Jesus"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 78000
       },
@@ -80,48 +62,6 @@
         "nif": "600006662",
         "name": "Comando Distrital Psp de Beja",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3287,
-            "name": "Rui Manuel dos Santos Ferreira"
-          },
-          {
-            "holderId": 6191,
-            "name": "Nuno Miguel Simões Venes"
-          },
-          {
-            "holderId": 6423,
-            "name": "João Carlos de Jesus Filipe Ribeiro"
-          },
-          {
-            "holderId": 6426,
-            "name": "Luís Miguel Fiães Fernandes"
-          },
-          {
-            "holderId": 7770,
-            "name": "Raquel Alexandra de Jesus Gil Martins Brízida Castro"
-          },
-          {
-            "holderId": 7783,
-            "name": "Pedro José Lopes Clemente"
-          },
-          {
-            "holderId": 8524,
-            "name": "Luís Miguel Teixeira Vieira"
-          },
-          {
-            "holderId": 10977,
-            "name": "Fernando João Magalhães dos Santos"
-          },
-          {
-            "holderId": 12354,
-            "name": "Pedro Nuno Resende Melo Coelho de Moura"
-          },
-          {
-            "holderId": 12703,
-            "name": "Nuno Caetano Lopes de Barros Poiares"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 62276.66
       },
@@ -129,12 +69,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 55882.6
       },
@@ -142,7 +76,49 @@
         "nif": "501689168",
         "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 52510.72
+      },
+      {
+        "nif": "511217315",
+        "name": "Município do Funchal",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 33128.41
+      },
+      {
+        "nif": "511060408",
+        "name": "ARDITI - Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação - Associação",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 15000
+      },
+      {
+        "nif": "511000235",
+        "name": "Diário de Noticias",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12500
+      },
+      {
+        "nif": "511239440",
+        "name": "Município de Machico",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12000
+      },
+      {
+        "nif": "506804917",
+        "name": "SIRESP - Gestão de Redes Digitais de Segurança e Emergência, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 9150
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501689168",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -155,15 +131,60 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 52510.72
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506804917",
+        "holders": [
+          {
+            "holderId": 2559,
+            "name": "Fernando Eirão Queiroga"
+          },
+          {
+            "holderId": 5149,
+            "name": "Manuel Mateus Costa da Silva Couto"
+          }
+        ]
+      },
+      {
+        "nif": "511000235",
+        "holders": [
+          {
+            "holderId": 5862,
+            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "511010435",
+        "holders": [
+          {
+            "holderId": 5722,
+            "name": "Rúben Dinarte Silva Abreu"
+          }
+        ]
+      },
+      {
+        "nif": "511060408",
+        "holders": [
+          {
+            "holderId": 8113,
+            "name": "José Sílvio Moreira Fernandes"
+          }
+        ]
       },
       {
         "nif": "511217315",
-        "name": "Município do Funchal",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 599,
             "name": "Ricardo Nuno Pestana Abreu"
@@ -212,41 +233,11 @@
             "holderId": 12343,
             "name": "Ana Maria Sousa de Freitas"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 33128.41
-      },
-      {
-        "nif": "511060408",
-        "name": "ARDITI - Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação - Associação",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8113,
-            "name": "José Sílvio Moreira Fernandes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15000
-      },
-      {
-        "nif": "511000235",
-        "name": "Diário de Noticias",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5862,
-            "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12500
+        ]
       },
       {
         "nif": "511239440",
-        "name": "Município de Machico",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5594,
             "name": "Aurélio Vieira de Gouveia"
@@ -255,26 +246,70 @@
             "holderId": 6004,
             "name": "Mónica Maria Veríssimo Vieira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000
+        ]
       },
       {
-        "nif": "506804917",
-        "name": "SIRESP - Gestão de Redes Digitais de Segurança e Emergência, SA",
-        "tier": "B",
-        "politicians": [
+        "nif": "515946150",
+        "holders": [
           {
-            "holderId": 2559,
-            "name": "Fernando Eirão Queiroga"
+            "holderId": 8107,
+            "name": "Miguel Laranjeira Leal de Faria"
+          }
+        ]
+      },
+      {
+        "nif": "517252481",
+        "holders": [
+          {
+            "holderId": 1848,
+            "name": "Marcos João Pisco Pola Teixeira de Jesus"
+          }
+        ]
+      },
+      {
+        "nif": "600006662",
+        "holders": [
+          {
+            "holderId": 3287,
+            "name": "Rui Manuel dos Santos Ferreira"
           },
           {
-            "holderId": 5149,
-            "name": "Manuel Mateus Costa da Silva Couto"
+            "holderId": 6191,
+            "name": "Nuno Miguel Simões Venes"
+          },
+          {
+            "holderId": 6423,
+            "name": "João Carlos de Jesus Filipe Ribeiro"
+          },
+          {
+            "holderId": 6426,
+            "name": "Luís Miguel Fiães Fernandes"
+          },
+          {
+            "holderId": 7770,
+            "name": "Raquel Alexandra de Jesus Gil Martins Brízida Castro"
+          },
+          {
+            "holderId": 7783,
+            "name": "Pedro José Lopes Clemente"
+          },
+          {
+            "holderId": 8524,
+            "name": "Luís Miguel Teixeira Vieira"
+          },
+          {
+            "holderId": 10977,
+            "name": "Fernando João Magalhães dos Santos"
+          },
+          {
+            "holderId": 12354,
+            "name": "Pedro Nuno Resende Melo Coelho de Moura"
+          },
+          {
+            "holderId": 12703,
+            "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9150
+        ]
       }
     ]
   }

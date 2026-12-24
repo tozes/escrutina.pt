@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5553,
   "name": "Nuno Miguel da Costa Gabriel",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5553/declaracoes",
@@ -120,59 +120,44 @@
       "tier": "C",
       "exposure": {
         "contractCount": 17,
-        "totalValueEUR": 537084.68,
-        "ajusteDiretoCount": 15,
-        "ajusteDiretoValueEUR": 54777.4,
-        "distinctBuyers": 3,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 248160.94,
         "byYear": [
           [
             2013,
-            4,
-            9154.64
+            4
           ],
           [
             2014,
-            1,
-            14405.45
+            1
           ],
           [
             2015,
-            1,
-            14405.45
+            1
           ],
           [
             2016,
-            1,
-            14405.45
+            1
           ],
           [
             2018,
-            1,
-            278.41
+            1
           ],
           [
             2019,
-            6,
-            2117.19
+            6
           ],
           [
             2021,
-            1,
-            10.81
+            1
           ],
           [
             2025,
-            1,
-            234146.34
+            1
           ],
           [
             2026,
-            1,
-            248160.94
+            1
           ]
         ]
       }
@@ -204,57 +189,73 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 79319.32,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 64094.31,
-        "distinctBuyers": 3,
         "firstYear": 2015,
         "lastYear": 2023,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 15225.01,
         "byYear": [
           [
             2015,
-            1,
-            32144.31
+            1
           ],
           [
             2016,
-            1,
-            12000
+            1
           ],
           [
             2018,
-            1,
-            19950
+            1
           ],
           [
             2023,
-            1,
-            15225.01
+            1
           ]
         ]
       }
     },
     {
-      "nif": "501294104",
-      "displayName": "Câmara Municipal de Setúbal",
-      "canonicalName": "Município de Setúbal",
+      "nif": "600054128",
+      "displayName": "Assembleia da Republica",
+      "canonicalName": "Assembleia da República",
       "links": [
         {
-          "kind": "support",
-          "declarationId": 7257,
-          "ongoing": true,
-          "declaredRole": "Senha de presença",
-          "declaredStartDate": "2021-10-20T23:00:00Z",
+          "kind": "activity",
+          "declarationId": 9225,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-03-26T00:00:00Z",
           "declarationYear": 2025
         },
         {
-          "kind": "support",
+          "kind": "activity",
+          "declarationId": 7692,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-03-26T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7257,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2025-06-02T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
           "declarationId": 6794,
           "ongoing": true,
-          "declaredRole": "Senha de presença",
-          "declaredStartDate": "2021-10-20T23:00:00Z",
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2025-06-02T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5320,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2025-06-02T23:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -282,6 +283,31 @@
           "declaredRole": "Deputado Municipal",
           "declaredStartDate": "2021-10-20T23:00:00Z",
           "declaredEndDate": "2025-10-28T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "501294104",
+      "displayName": "Câmara Municipal de Setúbal",
+      "canonicalName": "Município de Setúbal",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 7257,
+          "ongoing": true,
+          "declaredRole": "Senha de presença",
+          "declaredStartDate": "2021-10-20T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "support",
+          "declarationId": 6794,
+          "ongoing": true,
+          "declaredRole": "Senha de presença",
+          "declaredStartDate": "2021-10-20T23:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -362,63 +388,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da Republica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9225,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declaredEndDate": "2025-03-26T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7692,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declaredEndDate": "2025-03-26T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7257,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2025-06-02T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6794,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2025-06-02T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5320,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2025-06-02T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 8,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 616404
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 957,
   "name": "Luís Virgílio de Sousa da Silveira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-957/declaracoes",
@@ -19,55 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "512010609",
-      "displayName": "Casa de Repouso João Inácio de Sousa",
-      "canonicalName": "Casa de Repouso João Inácio de Sousa",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12172,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2019-10-01T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 129309.3,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 129309.3,
-        "distinctBuyers": 1,
-        "firstYear": 2012,
-        "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2012,
-            1,
-            32547.84
-          ],
-          [
-            2013,
-            1,
-            30366.9
-          ],
-          [
-            2014,
-            1,
-            26992.8
-          ],
-          [
-            2015,
-            1,
-            39401.76
-          ]
-        ]
-      }
-    },
-    {
       "nif": "512014086",
       "displayName": "Instituto de Santa Catarina",
       "canonicalName": "Instituto de Santa Catarina",
@@ -84,49 +35,75 @@
       "tier": "B",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 77264.24,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 77264.24,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2022,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 39828.6,
         "byYear": [
           [
             2012,
-            1,
-            15856.64
+            1
           ],
           [
             2013,
-            1,
-            11247
+            1
           ],
           [
             2018,
-            1,
-            10332
+            1
           ],
           [
             2019,
-            1,
-            14438.4
+            1
           ],
           [
             2020,
-            1,
-            11491.2
+            1
           ],
           [
             2021,
-            1,
-            6885
+            1
           ],
           [
             2022,
-            1,
-            7014
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "512010609",
+      "displayName": "Casa de Repouso João Inácio de Sousa",
+      "canonicalName": "Casa de Repouso João Inácio de Sousa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12172,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2019-10-01T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 4,
+        "firstYear": 2012,
+        "lastYear": 2015,
+        "byYear": [
+          [
+            2012,
+            1
+          ],
+          [
+            2013,
+            1
+          ],
+          [
+            2014,
+            1
+          ],
+          [
+            2015,
+            1
           ]
         ]
       }
@@ -141,22 +118,6 @@
           "declarationId": 12172,
           "ongoing": true,
           "declaredRole": "Vogal",
-          "declaredStartDate": "2021-10-17T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "512032777",
-      "displayName": "Associação Município do Triângulo",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12172,
-          "ongoing": true,
-          "declaredRole": "Presidente",
           "declaredStartDate": "2021-10-17T00:00:00Z",
           "declarationYear": 2026
         }
@@ -180,12 +141,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "512032777",
+      "displayName": "Associação Município do Triângulo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12172,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-10-17T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 206573.54
+    "companiesWithContracts": 2
   }
 }

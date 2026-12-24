@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505207117",
   "name": "Freguesia de Carnide (Lisboa)",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 177424.88
       },
@@ -89,7 +83,112 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 134994.98
+      },
+      {
+        "nif": "500122237",
+        "name": "Fundação INATEL",
+        "tier": "B",
+        "contractCount": 8,
+        "totalValueEUR": 127907.61
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 120900
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 106535.87
+      },
+      {
+        "nif": "506159540",
+        "name": "Viver Santarém - Desporto e Lazer, EM, SA",
+        "tier": "B",
+        "contractCount": 8,
+        "totalValueEUR": 87016.16
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 58400.02
+      },
+      {
+        "nif": "600006662",
+        "name": "Comando Distrital Psp de Beja",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 20953.65
+      },
+      {
+        "nif": "503275913",
+        "name": "PPE - Planeamento e Projetos de Engenharia, Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 10200
+      },
+      {
+        "nif": "500726477",
+        "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6050.98
+      },
+      {
+        "nif": "506609553",
+        "name": "Município de Montemor-o-Novo",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5700
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500122237",
+        "holders": [
+          {
+            "holderId": 866,
+            "name": "Armindo Manuel Costa Vilas Boas"
+          },
+          {
+            "holderId": 1867,
+            "name": "Vasco Miguel Gomes Marques de Sousa Casimiro"
+          },
+          {
+            "holderId": 9859,
+            "name": "Paulo Alexandre Ribeiro Sabino"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500726477",
+        "holders": [
+          {
+            "holderId": 12762,
+            "name": "Ana Teresa Vicente Custódio de Sá"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -122,49 +221,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 134994.98
-      },
-      {
-        "nif": "500122237",
-        "name": "Fundação INATEL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 866,
-            "name": "Armindo Manuel Costa Vilas Boas"
-          },
-          {
-            "holderId": 1867,
-            "name": "Vasco Miguel Gomes Marques de Sousa Casimiro"
-          },
-          {
-            "holderId": 9859,
-            "name": "Paulo Alexandre Ribeiro Sabino"
-          }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 127907.61
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 120900
+        ]
       },
       {
         "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -177,41 +238,68 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 106535.87
+        ]
       },
       {
-        "nif": "506159540",
-        "name": "Viver Santarém - Desporto e Lazer, EM, SA",
-        "tier": "B",
-        "politicians": [
+        "nif": "503275913",
+        "holders": [
           {
-            "holderId": 12278,
-            "name": "Carlos Augusto Pinhão Coutinho"
+            "holderId": 7078,
+            "name": "Alexandra Cristina Nabais Ribeiro Toscano"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 87016.16
+        ]
       },
       {
         "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 58400.02
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506159540",
+        "holders": [
+          {
+            "holderId": 12278,
+            "name": "Carlos Augusto Pinhão Coutinho"
+          }
+        ]
+      },
+      {
+        "nif": "506609553",
+        "holders": [
+          {
+            "holderId": 1609,
+            "name": "Paula Cristina Pinto Martins"
+          },
+          {
+            "holderId": 1790,
+            "name": "Olímpio Manuel Vidigal Galvão"
+          },
+          {
+            "holderId": 1999,
+            "name": "António Joaquim da Silva Danado"
+          },
+          {
+            "holderId": 5246,
+            "name": "Sónia Cristina Silva dos Ramos"
+          }
+        ]
       },
       {
         "nif": "600006662",
-        "name": "Comando Distrital Psp de Beja",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3287,
             "name": "Rui Manuel dos Santos Ferreira"
@@ -252,60 +340,7 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20953.65
-      },
-      {
-        "nif": "503275913",
-        "name": "PPE - Planeamento e Projetos de Engenharia, Lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 7078,
-            "name": "Alexandra Cristina Nabais Ribeiro Toscano"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10200
-      },
-      {
-        "nif": "500726477",
-        "name": "Mútua dos Pescadores – Mútua de Seguros, CRL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12762,
-            "name": "Ana Teresa Vicente Custódio de Sá"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6050.98
-      },
-      {
-        "nif": "506609553",
-        "name": "Município de Montemor-o-Novo",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1609,
-            "name": "Paula Cristina Pinto Martins"
-          },
-          {
-            "holderId": 1790,
-            "name": "Olímpio Manuel Vidigal Galvão"
-          },
-          {
-            "holderId": 1999,
-            "name": "António Joaquim da Silva Danado"
-          },
-          {
-            "holderId": 5246,
-            "name": "Sónia Cristina Silva dos Ramos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5700
+        ]
       }
     ]
   }

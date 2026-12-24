@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10834,
   "name": "Armando Jorge Rodrigues Carvalho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10834/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "508327741",
-      "displayName": "LISAMODEL ACESSORIOS TEXTEIS UNIP LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11297,
-          "ongoing": true,
-          "declaredRole": "SOCIO GERENTE",
-          "declaredStartDate": "2020-09-25T11:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "510835457",
       "displayName": "FREGUESIA VILA NOVA DO CAMPO",
       "canonicalName": "Freguesia de Vila Nova do Campo",
@@ -51,12 +35,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "508327741",
+      "displayName": "LISAMODEL ACESSORIOS TEXTEIS UNIP LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11297,
+          "ongoing": true,
+          "declaredRole": "SOCIO GERENTE",
+          "declaredStartDate": "2020-09-25T11:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

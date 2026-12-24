@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600085082",
   "name": "Agrupamento de Escolas Morgado de Mateus, Vila Real",
   "lifetime": {
@@ -46,14 +46,19 @@
         "nif": "500095914",
         "name": "Rodonorte Transportes Portugueses, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 27803.07
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500095914",
+        "holders": [
           {
             "holderId": 11045,
             "name": "José António Barros Monteiro"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 27803.07
+        ]
       }
     ]
   }

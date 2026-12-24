@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6168,
   "name": "António Joaquim de Medeiros",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6168/declaracoes",
@@ -69,49 +69,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 19990,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19990,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2019,
-            1,
-            19990
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "502227842",
-      "displayName": "EHATB",
-      "canonicalName": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7323,
-          "ongoing": false,
-          "declaredRole": "Administrador",
-          "declaredStartDate": "2025-01-01T14:09:00Z",
-          "declaredEndDate": "2025-12-31T14:09:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4606,
-          "ongoing": false,
-          "declaredRole": "Administrador",
-          "declaredStartDate": "2025-01-01T14:09:00Z",
-          "declaredEndDate": "2025-12-31T14:09:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "502924055",
@@ -134,6 +100,33 @@
           "declaredRole": "Presidente",
           "declaredStartDate": "2025-01-01T14:20:00Z",
           "declaredEndDate": "2025-12-31T14:20:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "502227842",
+      "displayName": "EHATB",
+      "canonicalName": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7323,
+          "ongoing": false,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2025-01-01T14:09:00Z",
+          "declaredEndDate": "2025-12-31T14:09:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4606,
+          "ongoing": false,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2025-01-01T14:09:00Z",
+          "declaredEndDate": "2025-12-31T14:09:00Z",
           "declarationYear": 2025
         }
       ],
@@ -216,10 +209,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 19990
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8353,
   "name": "Sérgio Manuel Antunes Freitas da Silva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8353/declaracoes",
@@ -18,6 +18,21 @@
   "mostRecentDeclarationId": 8432,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "510632300",
+      "displayName": "FreitasOvo Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 8432,
+          "ongoing": true,
+          "declaredSharePercent": 0.56,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
     {
       "nif": "507861027",
       "displayName": "Junta Freguesia de Barco",
@@ -44,28 +59,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "510632300",
-      "displayName": "FreitasOvo Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 8432,
-          "ongoing": true,
-          "declaredSharePercent": 0.56,
-          "declaredSocialValueEUR": 280000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

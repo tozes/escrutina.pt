@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600088154",
   "name": "Secretaria Regional de Economia",
   "lifetime": {
@@ -31,7 +31,21 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 71200
+      },
+      {
+        "nif": "511000235",
+        "name": "Diário de Noticias",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 13200
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -56,22 +70,16 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 71200
+        ]
       },
       {
         "nif": "511000235",
-        "name": "Diário de Noticias",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5862,
             "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 13200
+        ]
       }
     ]
   }

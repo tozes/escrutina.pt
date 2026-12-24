@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5247,
   "name": "Susana Alexandra Lopes Correia",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5247/declaracoes",
@@ -133,27 +133,60 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 15896.23,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 15896.23,
-        "distinctBuyers": 2,
         "firstYear": 2021,
         "lastYear": 2024,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 9396.23,
         "byYear": [
           [
             2021,
-            1,
-            6500
+            1
           ],
           [
             2024,
-            1,
-            9396.23
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6728,
+          "ongoing": true,
+          "declaredRole": "Deputada Assembleia da República",
+          "declaredStartDate": "2019-10-23T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 5319,
+          "ongoing": true,
+          "declaredRole": "Deputada Assembleia da República",
+          "declaredStartDate": "2019-10-23T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2585,
+          "ongoing": true,
+          "declaredRole": "Deputada Assembleia da República",
+          "declaredStartDate": "2019-10-23T23:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "activity",
+          "declarationId": 526,
+          "ongoing": true,
+          "declaredRole": "Deputada Assembleia da República",
+          "declaredStartDate": "2019-10-23T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "501312188",
@@ -226,53 +259,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6728,
-          "ongoing": true,
-          "declaredRole": "Deputada Assembleia da República",
-          "declaredStartDate": "2019-10-23T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 5319,
-          "ongoing": true,
-          "declaredRole": "Deputada Assembleia da República",
-          "declaredStartDate": "2019-10-23T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2585,
-          "ongoing": true,
-          "declaredRole": "Deputada Assembleia da República",
-          "declaredStartDate": "2019-10-23T23:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "activity",
-          "declarationId": 526,
-          "ongoing": true,
-          "declaredRole": "Deputada Assembleia da República",
-          "declaredStartDate": "2019-10-23T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 15896.23
+    "companiesWithContracts": 1
   }
 }

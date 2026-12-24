@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1175,
   "name": "Ana Izabel Carrilho Pitacas Antunes Merêces",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1175/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506659968",
-      "displayName": "Município do Crato",
-      "canonicalName": "Município do Crato",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8463,
-          "ongoing": true,
-          "declaredRole": "Técnico Superior Recursos Humanos",
-          "declaredStartDate": "2020-05-03T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "510836348",
       "displayName": "Junta de Freguesia de Crato e Mártires, Flor da Rosa e Vale",
       "canonicalName": "União das Freguesias de Crato e Mártires, Flor da Rosa e Vale do Peso",
@@ -51,12 +34,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "506659968",
+      "displayName": "Município do Crato",
+      "canonicalName": "Município do Crato",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8463,
+          "ongoing": true,
+          "declaredRole": "Técnico Superior Recursos Humanos",
+          "declaredStartDate": "2020-05-03T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

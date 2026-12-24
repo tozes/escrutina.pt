@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600087174",
   "name": "Direção Regional da Saúde",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "507925173",
         "name": "Siemens Healthcare, Unipessoal Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 6771000
       },
@@ -59,12 +53,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 1050840.26
       },
@@ -72,7 +60,135 @@
         "nif": "509540716",
         "name": "Serviços Partilhados do Ministério da Saúde, EPE",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 414742.56
+      },
+      {
+        "nif": "500885494",
+        "name": "Associação Nacional das Farmácias",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 115000
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 69120
+      },
+      {
+        "nif": "501105026",
+        "name": "AESE",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 66581.52
+      },
+      {
+        "nif": "518368459",
+        "name": "DIANA FIGUEIRÔA, PONCIANO OLIVEIRA & ASSOCIADOS - SOCIEDADE DE ADVOGADOS,SP, LDA",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 59904
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500792887",
+        "holders": [
+          {
+            "holderId": 7864,
+            "name": "Vítor Hugo Miranda Faria"
+          },
+          {
+            "holderId": 12291,
+            "name": "Ana Rita Baião Matos"
+          },
+          {
+            "holderId": 12350,
+            "name": "Afonso Reis Cabral"
+          }
+        ]
+      },
+      {
+        "nif": "500885494",
+        "holders": [
+          {
+            "holderId": 4829,
+            "name": "Ana Paula Mecheiro de Almeida Martins Silvestre Correia"
+          },
+          {
+            "holderId": 7895,
+            "name": "Humberto Alexandre Marçal Tomás Martins"
+          },
+          {
+            "holderId": 10771,
+            "name": "Paula Inês Moreira Dinis"
+          }
+        ]
+      },
+      {
+        "nif": "501105026",
+        "holders": [
+          {
+            "holderId": 5005,
+            "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
+          },
+          {
+            "holderId": 5775,
+            "name": "Francisco José Miranda Rodrigues"
+          },
+          {
+            "holderId": 6650,
+            "name": "Alexandra Margarida Vieira Reis"
+          },
+          {
+            "holderId": 12337,
+            "name": "Jorge Gustavo Paupério Ribeirinho Machado"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "507925173",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "509540716",
+        "holders": [
           {
             "holderId": 2710,
             "name": "Ponciano Manuel Castanheira de Oliveira"
@@ -97,106 +213,16 @@
             "holderId": 8335,
             "name": "Daniel Alexandre Teixeira Salgueiro da Silva"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 414742.56
-      },
-      {
-        "nif": "500885494",
-        "name": "Associação Nacional das Farmácias",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4829,
-            "name": "Ana Paula Mecheiro de Almeida Martins Silvestre Correia"
-          },
-          {
-            "holderId": 7895,
-            "name": "Humberto Alexandre Marçal Tomás Martins"
-          },
-          {
-            "holderId": 10771,
-            "name": "Paula Inês Moreira Dinis"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 115000
-      },
-      {
-        "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 69120
-      },
-      {
-        "nif": "501105026",
-        "name": "AESE",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5005,
-            "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
-          },
-          {
-            "holderId": 5775,
-            "name": "Francisco José Miranda Rodrigues"
-          },
-          {
-            "holderId": 6650,
-            "name": "Alexandra Margarida Vieira Reis"
-          },
-          {
-            "holderId": 12337,
-            "name": "Jorge Gustavo Paupério Ribeirinho Machado"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 66581.52
+        ]
       },
       {
         "nif": "518368459",
-        "name": "DIANA FIGUEIRÔA, PONCIANO OLIVEIRA & ASSOCIADOS - SOCIEDADE DE ADVOGADOS,SP, LDA",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2710,
             "name": "Ponciano Manuel Castanheira de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 59904
-      },
-      {
-        "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7864,
-            "name": "Vítor Hugo Miranda Faria"
-          },
-          {
-            "holderId": 12291,
-            "name": "Ana Rita Baião Matos"
-          },
-          {
-            "holderId": 12350,
-            "name": "Afonso Reis Cabral"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 0
+        ]
       }
     ]
   }

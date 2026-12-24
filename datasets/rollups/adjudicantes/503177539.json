@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503177539",
   "name": "ADD - Associação de Desenvolvimento do Dão",
   "lifetime": {
@@ -26,36 +26,6 @@
         "nif": "680033548",
         "name": "Universidade Politécnica de Viseu",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5802,
-            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
-          },
-          {
-            "holderId": 6059,
-            "name": "Carlos Silva Santiago"
-          },
-          {
-            "holderId": 7314,
-            "name": "Vítor Miguel do Amaral Figueiredo"
-          },
-          {
-            "holderId": 8040,
-            "name": "Adriana Helena da Silva Rodrigues"
-          },
-          {
-            "holderId": 8555,
-            "name": "Helena Isabel Lourenço Henriques Rodrigues"
-          },
-          {
-            "holderId": 10244,
-            "name": "Miguel Ângelo Sousa Dias Ferreira da Mota"
-          },
-          {
-            "holderId": 11563,
-            "name": "Luís Manuel Fernandes Simões"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 13800
       },
@@ -63,7 +33,21 @@
         "nif": "501082522",
         "name": "Universidade Católica Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 12550
+      },
+      {
+        "nif": "508626285",
+        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 2031.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501082522",
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -248,22 +232,49 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12550
+        ]
       },
       {
         "nif": "508626285",
-        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9124,
             "name": "Paulo Jorge Leitão Marcelo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2031.25
+        ]
+      },
+      {
+        "nif": "680033548",
+        "holders": [
+          {
+            "holderId": 5802,
+            "name": "Pedro Manuel Monteiro Machado\t\t\t\t\t\t\t"
+          },
+          {
+            "holderId": 6059,
+            "name": "Carlos Silva Santiago"
+          },
+          {
+            "holderId": 7314,
+            "name": "Vítor Miguel do Amaral Figueiredo"
+          },
+          {
+            "holderId": 8040,
+            "name": "Adriana Helena da Silva Rodrigues"
+          },
+          {
+            "holderId": 8555,
+            "name": "Helena Isabel Lourenço Henriques Rodrigues"
+          },
+          {
+            "holderId": 10244,
+            "name": "Miguel Ângelo Sousa Dias Ferreira da Mota"
+          },
+          {
+            "holderId": 11563,
+            "name": "Luís Manuel Fernandes Simões"
+          }
+        ]
       }
     ]
   }

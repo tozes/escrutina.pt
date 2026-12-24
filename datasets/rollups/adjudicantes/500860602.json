@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500860602",
   "name": "Cooperativa de Educação e Reabilitação de Crianças Inadaptadas de Fafe, CRL",
   "lifetime": {
@@ -81,12 +81,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 225823.3
       },
@@ -94,12 +88,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 158058.74
       },
@@ -107,12 +95,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 140963.82
       },
@@ -120,12 +102,6 @@
         "nif": "514724650",
         "name": "RVB CATERING, UNIPESSOAL LDA",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 1587,
-            "name": "Ricardo Xavier Gomes Vilas Boas"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 112640
       },
@@ -133,20 +109,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 110316.8
       },
@@ -154,12 +116,6 @@
         "nif": "500635609",
         "name": "CARDAN - Com. de Automóveis Representações, S.A",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12092,
-            "name": "Sandra Joana Aires Conraria Aguiar"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 65500
       },
@@ -167,7 +123,62 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 51178.6
+      },
+      {
+        "nif": "500713227",
+        "name": "FACONTA – Gabinete de Contabilidade e Informática, Lda.",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 51120
+      },
+      {
+        "nif": "507019792",
+        "name": "FAFEDIS - SOCIEDADE DE DISTRIBUIÇÃO, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 20800
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 14892.48
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500635609",
+        "holders": [
+          {
+            "holderId": 12092,
+            "name": "Sandra Joana Aires Conraria Aguiar"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500713227",
+        "holders": [
+          {
+            "holderId": 4733,
+            "name": "José Castro Novais"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -200,28 +211,46 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 51178.6
+        ]
       },
       {
-        "nif": "500713227",
-        "name": "FACONTA – Gabinete de Contabilidade e Informática, Lda.",
-        "tier": "A",
-        "politicians": [
+        "nif": "500940231",
+        "holders": [
           {
-            "holderId": 4733,
-            "name": "José Castro Novais"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 51120
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "507019792",
-        "name": "FAFEDIS - SOCIEDADE DE DISTRIBUIÇÃO, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5923,
             "name": "José Pedro Correia de Aguiar Branco"
@@ -230,22 +259,25 @@
             "holderId": 9079,
             "name": "Gabriela Loureiro Queiroz"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 20800
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "507857542",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14892.48
+        ]
+      },
+      {
+        "nif": "514724650",
+        "holders": [
+          {
+            "holderId": 1587,
+            "name": "Ricardo Xavier Gomes Vilas Boas"
+          }
+        ]
       }
     ]
   }

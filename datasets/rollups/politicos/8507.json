@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8507,
   "name": "Nuno André Monteiro Coelho Chaves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8507/declaracoes",
@@ -19,46 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "500920680",
-      "displayName": "Liga dos Bombeiros Portugueses",
-      "canonicalName": "Liga dos Bombeiros Portugueses",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8534,
-          "ongoing": false,
-          "declaredRole": "Vogal do Conselho Executivo",
-          "declaredStartDate": "2022-01-08T09:58:00Z",
-          "declaredEndDate": "2025-11-16T09:58:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 104267.5,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 104267.5,
-        "distinctBuyers": 2,
-        "firstYear": 2012,
-        "lastYear": 2018,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2012,
-            1,
-            1267.5
-          ],
-          [
-            2018,
-            1,
-            103000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "501506764",
       "displayName": "Associação Humanitária de Bombeiros Voluntários Flavienses",
       "canonicalName": "ASSOC. FLAVIENSE DE BOMBEIROS VOLUNTÁRIOS",
@@ -76,27 +36,86 @@
       "tier": "B",
       "exposure": {
         "contractCount": 15,
-        "totalValueEUR": 22766.14,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2025,
-            10,
-            7484.27
+            10
           ],
           [
             2026,
-            5,
-            15281.87
+            5
           ]
         ]
       }
+    },
+    {
+      "nif": "500920680",
+      "displayName": "Liga dos Bombeiros Portugueses",
+      "canonicalName": "Liga dos Bombeiros Portugueses",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8534,
+          "ongoing": false,
+          "declaredRole": "Vogal do Conselho Executivo",
+          "declaredStartDate": "2022-01-08T09:58:00Z",
+          "declaredEndDate": "2025-11-16T09:58:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2012,
+        "lastYear": 2018,
+        "byYear": [
+          [
+            2012,
+            1
+          ],
+          [
+            2018,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "600085600",
+      "displayName": "Agrupamento de Escolas Dr. António Granjo",
+      "canonicalName": "Agrupamento de Escolas Dr. António Granjo, Chaves",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8534,
+          "ongoing": false,
+          "declaredRole": "Representante do Município de Chaves",
+          "declaredStartDate": "2021-11-17T12:23:00Z",
+          "declaredEndDate": "2025-10-27T12:23:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "600085503",
+      "displayName": "Agrupamento de Escolas Fernão de Magalhães",
+      "canonicalName": "Agrupamento de Escolas Fernão de Magalhães, Chaves",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8534,
+          "ongoing": true,
+          "declaredRole": "Representante do Município de Chaves",
+          "declaredStartDate": "2025-11-06T17:34:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "502924055",
@@ -209,47 +228,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600085503",
-      "displayName": "Agrupamento de Escolas Fernão de Magalhães",
-      "canonicalName": "Agrupamento de Escolas Fernão de Magalhães, Chaves",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8534,
-          "ongoing": true,
-          "declaredRole": "Representante do Município de Chaves",
-          "declaredStartDate": "2025-11-06T17:34:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "600085600",
-      "displayName": "Agrupamento de Escolas Dr. António Granjo",
-      "canonicalName": "Agrupamento de Escolas Dr. António Granjo, Chaves",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8534,
-          "ongoing": false,
-          "declaredRole": "Representante do Município de Chaves",
-          "declaredStartDate": "2021-11-17T12:23:00Z",
-          "declaredEndDate": "2025-10-27T12:23:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 8,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 127033.64
+    "companiesWithContracts": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600080234",
   "name": "Agrupamento de Escolas da Lousã",
   "lifetime": {
@@ -26,14 +26,19 @@
         "nif": "502046511",
         "name": "António Ezequiel Lda.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 16859.46
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502046511",
+        "holders": [
           {
             "holderId": 11370,
             "name": "Alexandra Gonçalves Morais"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 16859.46
+        ]
       }
     ]
   }

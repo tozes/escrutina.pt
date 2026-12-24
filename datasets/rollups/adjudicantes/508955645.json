@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508955645",
   "name": "Instituto de Geografia e Ordenamento do Território",
   "lifetime": {
@@ -51,16 +51,6 @@
         "nif": "504475606",
         "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 111,
-            "name": "Maria Madalena Pereira da Silva Castro"
-          },
-          {
-            "holderId": 498,
-            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 20320
       },
@@ -68,12 +58,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 12587.28
       },
@@ -81,12 +65,6 @@
         "nif": "515383970",
         "name": "Carlos Moura Engenharia Unipessoal Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5189,
-            "name": "Paula Maria Fernandes Custódio Reis"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 5200
       },
@@ -94,7 +72,14 @@
         "nif": "502530863",
         "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 3844.2
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502530863",
+        "holders": [
           {
             "holderId": 628,
             "name": "Pedro Pinto de Jesus"
@@ -119,9 +104,38 @@
             "holderId": 7602,
             "name": "Inês de Drummond Ludovice Mendes Gomes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3844.2
+        ]
+      },
+      {
+        "nif": "504475606",
+        "holders": [
+          {
+            "holderId": 111,
+            "name": "Maria Madalena Pereira da Silva Castro"
+          },
+          {
+            "holderId": 498,
+            "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "515383970",
+        "holders": [
+          {
+            "holderId": 5189,
+            "name": "Paula Maria Fernandes Custódio Reis"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503061913",
   "name": "CEC - Conselho Empresarial do Centro / CCIC - Câmara de Comércio e Indústria do Centro",
   "lifetime": {
@@ -71,12 +71,6 @@
         "nif": "509720382",
         "name": "Media 360, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1277,
-            "name": "Sofia Bernardo das Neves"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 84414.1
       },
@@ -84,7 +78,56 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 69700
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 50000
+      },
+      {
+        "nif": "501632174",
+        "name": "Centro Tecnológico da Cerãmica e do Vidro",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 40500
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 6,
+        "totalValueEUR": 27741.44
+      },
+      {
+        "nif": "501668454",
+        "name": "AIDA Assoc Industrial Distrito de Aveiro",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 18400
+      },
+      {
+        "nif": "501339612",
+        "name": "Associação Empresarial da Região de Viseu",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 10587.7
+      },
+      {
+        "nif": "505132320",
+        "name": "Incurso - Consultoria e Formação Profissional, lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5979
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -105,15 +148,38 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 69700
+        ]
+      },
+      {
+        "nif": "501339612",
+        "holders": [
+          {
+            "holderId": 11560,
+            "name": "Nuno José do Nascimento Rodrigues Madeira de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "501632174",
+        "holders": [
+          {
+            "holderId": 3325,
+            "name": "Maria Lídia Martins Francisco de Paula Jacob"
+          }
+        ]
+      },
+      {
+        "nif": "501668454",
+        "holders": [
+          {
+            "holderId": 9394,
+            "name": "Lígia Maria de Sá Pode da Cruz Coelho"
+          }
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -126,67 +192,20 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 50000
-      },
-      {
-        "nif": "501632174",
-        "name": "Centro Tecnológico da Cerãmica e do Vidro",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3325,
-            "name": "Maria Lídia Martins Francisco de Paula Jacob"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 40500
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 27741.44
-      },
-      {
-        "nif": "501668454",
-        "name": "AIDA Assoc Industrial Distrito de Aveiro",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9394,
-            "name": "Lígia Maria de Sá Pode da Cruz Coelho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18400
-      },
-      {
-        "nif": "501339612",
-        "name": "Associação Empresarial da Região de Viseu",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 11560,
-            "name": "Nuno José do Nascimento Rodrigues Madeira de Almeida"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 10587.7
+        ]
       },
       {
         "nif": "505132320",
-        "name": "Incurso - Consultoria e Formação Profissional, lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4973,
             "name": "Pedro Luís Ferrão Tavares"
@@ -195,9 +214,16 @@
             "holderId": 6109,
             "name": "António Edmundo Freire Ribeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5979
+        ]
+      },
+      {
+        "nif": "509720382",
+        "holders": [
+          {
+            "holderId": 1277,
+            "name": "Sofia Bernardo das Neves"
+          }
+        ]
       }
     ]
   }

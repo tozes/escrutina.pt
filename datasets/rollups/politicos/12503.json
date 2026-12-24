@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12503,
   "name": "Ana Filipa Gomes de Almeida",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12503/declaracoes",
@@ -35,22 +35,31 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 1550,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 1550,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            1550
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "515173894",
+      "displayName": "ALTS DIGITAL, LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14793,
+          "ongoing": true,
+          "declaredRole": "Chefe de Produto",
+          "declaredStartDate": "2020-09-15T18:51:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "506848957",
@@ -68,28 +77,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "515173894",
-      "displayName": "ALTS DIGITAL, LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14793,
-          "ongoing": true,
-          "declaredRole": "Chefe de Produto",
-          "declaredStartDate": "2020-09-15T18:51:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 1550
+    "companiesWithContracts": 1
   }
 }

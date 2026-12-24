@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507837584",
   "name": "Freguesia de Paranhos",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 41848.26
       },
@@ -49,12 +43,6 @@
         "nif": "513862706",
         "name": "Perfect Reference - Consultoria Marketing e Eventso Lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5880,
-            "name": "Francisco Sérgio Covelinhas Lopes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 35330
       },
@@ -62,7 +50,14 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 14381.9
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -87,9 +82,25 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14381.9
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "513862706",
+        "holders": [
+          {
+            "holderId": 5880,
+            "name": "Francisco Sérgio Covelinhas Lopes"
+          }
+        ]
       }
     ]
   }

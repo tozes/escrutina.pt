@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504505890",
   "name": "Petroensino- Ensino e Formação Profissional, Lda",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "502046511",
         "name": "António Ezequiel Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11370,
-            "name": "Alexandra Gonçalves Morais"
-          }
-        ],
         "contractCount": 127,
         "totalValueEUR": 106439.87
       },
@@ -89,12 +83,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 71937.74
       },
@@ -102,12 +90,6 @@
         "nif": "503199699",
         "name": "Panicongelados - Massas Congeladas S.A",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11323,
-            "name": "Sílvio Manuel Pedrosa Cabecinhas"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 33986.2
       },
@@ -115,12 +97,6 @@
         "nif": "501464301",
         "name": "Caixa Central de Crédito Agrí­cola Mútuo, CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4976,
-            "name": "João Nuno Marques de Carvalho Mendes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 27001.3
       },
@@ -128,7 +104,21 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 11802.02
+      },
+      {
+        "nif": "501957855",
+        "name": "Frijobel Indústria e Comércio Alimentar, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3467.34
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -161,22 +151,52 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 11802.02
+        ]
+      },
+      {
+        "nif": "501464301",
+        "holders": [
+          {
+            "holderId": 4976,
+            "name": "João Nuno Marques de Carvalho Mendes"
+          }
+        ]
       },
       {
         "nif": "501957855",
-        "name": "Frijobel Indústria e Comércio Alimentar, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9320,
             "name": "Paulo Alexandre dos Santos Matias"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3467.34
+        ]
+      },
+      {
+        "nif": "502046511",
+        "holders": [
+          {
+            "holderId": 11370,
+            "name": "Alexandra Gonçalves Morais"
+          }
+        ]
+      },
+      {
+        "nif": "503199699",
+        "holders": [
+          {
+            "holderId": 11323,
+            "name": "Sílvio Manuel Pedrosa Cabecinhas"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

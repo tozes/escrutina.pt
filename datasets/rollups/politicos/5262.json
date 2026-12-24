@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5262,
   "name": "Dinis Manuel da Palma Faísca",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5262/declaracoes",
@@ -37,6 +37,42 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "506801969",
+      "displayName": "Câmara Municipal de Castro Marim",
+      "canonicalName": "Município de Castro Marim",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7081,
+          "ongoing": false,
+          "declaredRole": "Chefe de Gabinete",
+          "declaredStartDate": "2021-10-18T13:08:00Z",
+          "declaredEndDate": "2023-09-14T13:09:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7081,
+          "ongoing": true,
+          "declaredRole": "Chefe de Gabinete",
+          "declaredStartDate": "2025-06-03T13:19:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 31,
+        "firstYear": 2012,
+        "lastYear": 2012,
+        "byYear": [
+          [
+            2012,
+            31
+          ]
+        ]
+      }
+    },
+    {
       "nif": "501067191",
       "displayName": "Município de Tavira",
       "canonicalName": "Municipio de Tavira",
@@ -69,62 +105,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 125000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 125000,
         "byYear": [
           [
             2025,
-            1,
-            125000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "506801969",
-      "displayName": "Câmara Municipal de Castro Marim",
-      "canonicalName": "Município de Castro Marim",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7081,
-          "ongoing": false,
-          "declaredRole": "Chefe de Gabinete",
-          "declaredStartDate": "2021-10-18T13:08:00Z",
-          "declaredEndDate": "2023-09-14T13:09:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7081,
-          "ongoing": true,
-          "declaredRole": "Chefe de Gabinete",
-          "declaredStartDate": "2025-06-03T13:19:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 31,
-        "totalValueEUR": 7510.87,
-        "ajusteDiretoCount": 31,
-        "ajusteDiretoValueEUR": 7510.87,
-        "distinctBuyers": 1,
-        "firstYear": 2012,
-        "lastYear": 2012,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2012,
-            31,
-            7510.87
+            1
           ]
         ]
       }
@@ -146,10 +132,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 132510.87
+    "companiesWithContracts": 2
   }
 }

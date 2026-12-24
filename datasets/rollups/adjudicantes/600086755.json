@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600086755",
   "name": "Comissão Nacional para os Direitos das Crianças e Jovens",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 15,
         "totalValueEUR": 205690.85
       },
@@ -79,7 +73,134 @@
         "nif": "501617582",
         "name": "Universidade de Coimbra (OE)",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 150700
+      },
+      {
+        "nif": "510342191",
+        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 49860
+      },
+      {
+        "nif": "503152544",
+        "name": "ESTAMO - Participações Imobiliárias, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 46200
+      },
+      {
+        "nif": "500239894",
+        "name": "Santa Casa da Misericórdia do Porto",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 18861.78
+      },
+      {
+        "nif": "515939340",
+        "name": "CRIAP BUSINESS, LDA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 15045
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 6,
+        "totalValueEUR": 13246.7
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 12968.71
+      },
+      {
+        "nif": "515955701",
+        "name": "Essential Together, Lda",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 10125
+      },
+      {
+        "nif": "500498601",
+        "name": "CP - Comboios de Portugal, E.P.E.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
+          {
+            "holderId": 2081,
+            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
+          },
+          {
+            "holderId": 2141,
+            "name": "Ana Rita Aleman Ferreira Serrano"
+          },
+          {
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6471,
+            "name": "Maria Susete Cristina dos Anjos Cardoso"
+          },
+          {
+            "holderId": 8064,
+            "name": "João Pedro Vila Viçosa Louro"
+          },
+          {
+            "holderId": 10861,
+            "name": "Paulo Miguel Alves Laranjo Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500239894",
+        "holders": [
+          {
+            "holderId": 5152,
+            "name": "Maria do Rosário Gamboa Lopes de Carvalho"
+          }
+        ]
+      },
+      {
+        "nif": "500498601",
+        "holders": [
+          {
+            "holderId": 1304,
+            "name": "Ana Maria dos Santos Malho"
+          },
+          {
+            "holderId": 4916,
+            "name": "Maria João Ferreira da Silva Santos"
+          },
+          {
+            "holderId": 5614,
+            "name": "Carlos António Cristino Alves"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "501617582",
+        "holders": [
           {
             "holderId": 352,
             "name": "Alexandre Manuel de Oliveira Soares Tavares"
@@ -148,141 +269,52 @@
             "holderId": 11683,
             "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 150700
-      },
-      {
-        "nif": "510342191",
-        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 49860
+        ]
       },
       {
         "nif": "503152544",
-        "name": "ESTAMO - Participações Imobiliárias, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6878,
             "name": "Ana Cristina de Lemos Cabral Gouveia de Carvalho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 46200
-      },
-      {
-        "nif": "500239894",
-        "name": "Santa Casa da Misericórdia do Porto",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5152,
-            "name": "Maria do Rosário Gamboa Lopes de Carvalho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18861.78
-      },
-      {
-        "nif": "515939340",
-        "name": "CRIAP BUSINESS, LDA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 15045
-      },
-      {
-        "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2081,
-            "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
-          },
-          {
-            "holderId": 2141,
-            "name": "Ana Rita Aleman Ferreira Serrano"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6471,
-            "name": "Maria Susete Cristina dos Anjos Cardoso"
-          },
-          {
-            "holderId": 8064,
-            "name": "João Pedro Vila Viçosa Louro"
-          },
-          {
-            "holderId": 10861,
-            "name": "Paulo Miguel Alves Laranjo Ferreira"
-          }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 13246.7
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 12968.71
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
+      },
+      {
+        "nif": "515939340",
+        "holders": [
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
       },
       {
         "nif": "515955701",
-        "name": "Essential Together, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11324,
             "name": "João Luís Silva Andrade"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 10125
-      },
-      {
-        "nif": "500498601",
-        "name": "CP - Comboios de Portugal, E.P.E.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1304,
-            "name": "Ana Maria dos Santos Malho"
-          },
-          {
-            "holderId": 4916,
-            "name": "Maria João Ferreira da Silva Santos"
-          },
-          {
-            "holderId": 5614,
-            "name": "Carlos António Cristino Alves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6000
+        ]
       }
     ]
   }

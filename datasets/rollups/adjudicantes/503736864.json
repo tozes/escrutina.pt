@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503736864",
   "name": "ViniPortugal - Associação Interprofissional do Vinho",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "502265094",
         "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 688235.43
       },
@@ -39,7 +33,23 @@
         "nif": "505355108",
         "name": "Leadership Business Consulting, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 59530
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502265094",
+        "holders": [
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "505355108",
+        "holders": [
           {
             "holderId": 5662,
             "name": "Hélder Manuel Gomes dos Reis"
@@ -48,9 +58,7 @@
             "holderId": 12495,
             "name": "João Carlos Pires Mateus"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 59530
+        ]
       }
     ]
   }

@@ -22,6 +22,11 @@ export const FIELDS = {
   links: { kind: "count", label: "Ligações declaradas" },
   offices: { kind: "count", label: "Cargos" },
   records: { kind: "count", label: "Registos" },
+  buyers: { kind: "count", label: "Adjudicantes" },
+  initiatives: { kind: "count", label: "Iniciativas" },
+  interventions: { kind: "count", label: "Intervenções" },
+  committees: { kind: "count", label: "Comissões" },
+  yearly: { kind: "series", label: "Contratos por ano" },
   startDate: { kind: "date", label: "Início" },
   endDate: { kind: "date", label: "Fim" },
   year: { kind: "date", label: "Ano" },
@@ -39,6 +44,8 @@ export const FIELDS = {
   office: { kind: "office", label: "Cargo" },
   body: { kind: "office", label: "Organismo" },
   link: { kind: "link", label: "Tipo de ligação" },
+  lane: { kind: "lane", label: "Faixa" },
+  detail: { kind: "note", label: "O que foi declarado" },
   source: { kind: "source", label: "Fonte" },
   note: { kind: "note", label: "Nota" },
 } as const;
@@ -67,8 +74,23 @@ export function linkLabel(code: string | null | undefined): LinkLabel {
     : UNCLASSIFIED_LINK;
 }
 
+/** What a row of the overlap chart is. */
+export const LANE_LABELS = ["Cargo público", "Ligação declarada", "Contratos da entidade"] as const;
+export type LaneLabel = (typeof LANE_LABELS)[number];
+
+/** Counts of consecutive years, zeroes included. */
+export interface YearCounts {
+  from: number;
+  to: number;
+  counts: readonly number[];
+}
+
 type ValueOf<K extends Kind> = K extends "count"
   ? number
+  : K extends "series"
+    ? YearCounts
+  : K extends "lane"
+    ? LaneLabel
   : K extends "date" | "identifier"
     ? string
     : K extends "link"
@@ -122,15 +144,19 @@ const CODE = `(?:${ISO_4217.split(" ").join("|")})`;
 // «m€» and «mil €» are covered by the symbol. A code is a marker only beside a
 // number: alone it is a name («ARS Norte», «Bob»), and so is one inside a longer
 // token («All2BC»).
-const MARKER = new RegExp(
+const markerOf = (euros: string, codeThenNumber: string) => new RegExp(
   [
     String.raw`\p{Sc}`,
-    String.raw`(?<![\p{L}\p{M}])euros?(?![\p{L}\p{M}])`,
+    String.raw`(?<![\p{L}\p{M}])euros?(?![${euros}])`,
     String.raw`(?<![\p{L}\p{M}\p{N}])\p{N}+\s*${CODE}(?![\p{L}\p{M}\p{N}])`,
-    String.raw`(?<![\p{L}\p{M}\p{N}])${CODE}(?:(?:\s+[+-]?|[+-])\p{N}|\p{N}+(?![\p{L}\p{M}\p{N}]))`,
+    String.raw`(?<![\p{L}\p{M}\p{N}])${CODE}(?:${codeThenNumber}|\p{N}+(?![\p{L}\p{M}\p{N}]))`,
   ].join("|"),
   "u",
 );
+const MARKER = markerOf(String.raw`\p{L}\p{M}`, String.raw`(?:\s+[+-]?|[+-])\p{N}`);
+// Published names also have a code before a number, or the word joined to one:
+// «ALL 4 INTEGRITY», «Euro360».
+const MARKER_IN_NAME = markerOf(String.raw`\p{L}\p{M}\p{N}`, String.raw`\s*[+-]\p{N}`);
 
 export function normalizeText(text: string): string {
   return text
@@ -145,16 +171,16 @@ export function hasCurrencyMarker(text: string): boolean {
 }
 
 /** Why a text is refused, or null. Reasons never quote the text. */
-export function textProblem(text: unknown): string | null {
+export function textProblem(text: unknown, marker = MARKER): string | null {
   if (Array.isArray(text)) {
     if (text.length === 0) return "texto vazio";
-    return firstProblem(text, textProblem);
+    return firstProblem(text, (part) => textProblem(part, marker));
   }
   if (typeof text !== "string") return "não é texto";
   const t = normalizeText(text);
   if (!t.trim()) return "texto vazio";
   if (t.includes("\0")) return "carácter inválido";
-  if (MARKER.test(t)) return "marca de moeda";
+  if (marker.test(t)) return "marca de moeda";
   if (/\p{N}/u.test(t) && !/\p{L}/u.test(t)) return "algarismos sem tipo";
   return null;
 }
@@ -179,10 +205,23 @@ const IDENTIFIERS: Record<string, RegExp> = {
 
 const LINK_VALUES: readonly unknown[] = [...Object.values(LINK_LABELS), UNCLASSIFIED_LINK];
 
+const isCount = (value: unknown): boolean => Number.isSafeInteger(value) && (value as number) >= 0;
+
+function seriesProblem(value: unknown): string | null {
+  if (!isRecord(value) || !Array.isArray(value.counts) || !value.counts.every(isCount)) return "contagem inválida";
+  const { from, to, counts } = value;
+  return periodProblem({ from, to }) ??
+    (counts.length === (to as number) - (from as number) + 1 ? unknownKey(value, ["from", "to", "counts"]) : "período inválido");
+}
+
 function valueProblem(key: FieldKey, value: unknown): string | null {
   switch (FIELDS[key].kind) {
     case "count":
-      return Number.isSafeInteger(value) && (value as number) >= 0 ? null : "contagem inválida";
+      return isCount(value) ? null : "contagem inválida";
+    case "series":
+      return seriesProblem(value);
+    case "lane":
+      return (LANE_LABELS as readonly unknown[]).includes(value) ? null : "faixa desconhecida";
     case "date":
       return isDataDate(value) ? null : "data inválida";
     case "identifier":
@@ -191,6 +230,9 @@ function valueProblem(key: FieldKey, value: unknown): string | null {
         : "identificador inválido";
     case "link":
       return LINK_VALUES.includes(value) ? null : "tipo de ligação desconhecido";
+    case "name":
+    case "office":
+      return textProblem(value, MARKER_IN_NAME);
     default:
       return textProblem(value);
   }

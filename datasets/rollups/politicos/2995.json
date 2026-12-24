@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2995,
   "name": "Orlando Moreira Luís",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2995/declaracoes",
@@ -36,22 +36,38 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 14015,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 14015,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2013,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 14015,
         "byYear": [
           [
             2013,
-            1,
-            14015
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "514463694",
+      "displayName": "Conjuga Tendencias Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8792,
+          "ongoing": true,
+          "declaredRole": "Técnico Óptica",
+          "declaredStartDate": "2020-10-01T22:35:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 8792,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "507217454",
@@ -87,31 +103,6 @@
           "declarationId": 8792,
           "ongoing": true,
           "declaredSharePercent": 0.4,
-          "declaredSocialValueEUR": 200000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "514463694",
-      "displayName": "Conjuga Tendencias Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8792,
-          "ongoing": true,
-          "declaredRole": "Técnico Óptica",
-          "declaredStartDate": "2020-10-01T22:35:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 8792,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 1500000,
           "declarationYear": 2025
         }
       ],
@@ -127,7 +118,6 @@
           "declarationId": 8792,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 1000000,
           "declarationYear": 2025
         }
       ],
@@ -135,10 +125,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 14015
+    "companiesWithContracts": 1
   }
 }

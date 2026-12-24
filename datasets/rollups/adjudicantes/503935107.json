@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503935107",
   "name": "LUSA - Agência de Notícias de Portugal S.A.",
   "lifetime": {
@@ -81,12 +81,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 18,
         "totalValueEUR": 5973502.12
       },
@@ -94,20 +88,6 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 3117834.09
       },
@@ -115,16 +95,6 @@
         "nif": "504344285",
         "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 575527.5
       },
@@ -132,12 +102,6 @@
         "nif": "508569974",
         "name": "COPS - Companhia Operacional de Segurança, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 353278.32
       },
@@ -145,16 +109,6 @@
         "nif": "503794619",
         "name": "Vieira de Almeida & Associados, Sociedade de Advogados R. L.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4361,
-            "name": "Arlindo Manuel Limede de Oliveira"
-          },
-          {
-            "holderId": 12333,
-            "name": "José Maria de Eça de Queiroz Couceiro da Costa"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 44000
       },
@@ -162,32 +116,6 @@
         "nif": "503227382",
         "name": "IDEFE - INSTITUTO PARA O DESENVOLVIMENTO E ESTUDOS ECONÓMICOS, FINANCEIROS E EMPRESARIAIS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 227,
-            "name": "José Carlos Capucho Queimado"
-          },
-          {
-            "holderId": 2159,
-            "name": "José Miguel Morais de Azevedo Rodrigues"
-          },
-          {
-            "holderId": 3621,
-            "name": "João Pedro Pereira Nunes Madeira"
-          },
-          {
-            "holderId": 6294,
-            "name": "João Pedro Martins Santos"
-          },
-          {
-            "holderId": 7593,
-            "name": "Miguel Pedro Brito St. Aubyn"
-          },
-          {
-            "holderId": 12531,
-            "name": "Mário Fernando Maciel Caldeira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 32476.8
       },
@@ -195,12 +123,6 @@
         "nif": "504272179",
         "name": "Capgemini Portugal, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12505,
-            "name": "Luís Alexandre Botelheiro Moreno Amado da Silva"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 30000.01
       },
@@ -208,12 +130,6 @@
         "nif": "515946150",
         "name": "Deloitte Corporate Finance, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8107,
-            "name": "Miguel Laranjeira Leal de Faria"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 19000
       },
@@ -221,7 +137,59 @@
         "nif": "500278725",
         "name": "TAP AIR PORTUGAL",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 15619.52
+      },
+      {
+        "nif": "506601412",
+        "name": "DENTSU CREATIVE - Agência de Publicidade, S,A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9525
+      },
+      {
+        "nif": "502801034",
+        "name": "Medialivre SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8951.64
+      },
+      {
+        "nif": "502857145",
+        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7176.25
+      },
+      {
+        "nif": "500068054",
+        "name": "Companhia das Lezírias, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5621.14
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500068054",
+        "holders": [
+          {
+            "holderId": 951,
+            "name": "Fernando Paulo Ferreira"
+          },
+          {
+            "holderId": 6562,
+            "name": "Sónia Patrícia da Silva Ferreira Quintino"
+          },
+          {
+            "holderId": 12537,
+            "name": "Tiago Manuel Rodrigues Estevinho"
+          }
+        ]
+      },
+      {
+        "nif": "500278725",
+        "holders": [
           {
             "holderId": 7602,
             "name": "Inês de Drummond Ludovice Mendes Gomes"
@@ -234,28 +202,28 @@
             "holderId": 12582,
             "name": "José Eduardo Russo Moreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 15619.52
+        ]
       },
       {
-        "nif": "506601412",
-        "name": "DENTSU CREATIVE - Agência de Publicidade, S,A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "500940231",
+        "holders": [
           {
-            "holderId": 3439,
-            "name": "João David Barata Rodrigues"
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9525
+        ]
       },
       {
         "nif": "502801034",
-        "name": "Medialivre SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1799,
             "name": "Carlos Manuel Félix Moedas"
@@ -296,15 +264,11 @@
             "holderId": 11608,
             "name": "Paulo Alexandre Baptista Teixeira de Morais"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8951.64
+        ]
       },
       {
         "nif": "502857145",
-        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4905,
             "name": "Nuno Filipe Morais Pimentel Gomes"
@@ -317,30 +281,107 @@
             "holderId": 7963,
             "name": "Bernardo Xavier Alabaça"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7176.25
+        ]
       },
       {
-        "nif": "500068054",
-        "name": "Companhia das Lezírias, S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "503227382",
+        "holders": [
           {
-            "holderId": 951,
-            "name": "Fernando Paulo Ferreira"
+            "holderId": 227,
+            "name": "José Carlos Capucho Queimado"
           },
           {
-            "holderId": 6562,
-            "name": "Sónia Patrícia da Silva Ferreira Quintino"
+            "holderId": 2159,
+            "name": "José Miguel Morais de Azevedo Rodrigues"
           },
           {
-            "holderId": 12537,
-            "name": "Tiago Manuel Rodrigues Estevinho"
+            "holderId": 3621,
+            "name": "João Pedro Pereira Nunes Madeira"
+          },
+          {
+            "holderId": 6294,
+            "name": "João Pedro Martins Santos"
+          },
+          {
+            "holderId": 7593,
+            "name": "Miguel Pedro Brito St. Aubyn"
+          },
+          {
+            "holderId": 12531,
+            "name": "Mário Fernando Maciel Caldeira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5621.14
+        ]
+      },
+      {
+        "nif": "503794619",
+        "holders": [
+          {
+            "holderId": 4361,
+            "name": "Arlindo Manuel Limede de Oliveira"
+          },
+          {
+            "holderId": 12333,
+            "name": "José Maria de Eça de Queiroz Couceiro da Costa"
+          }
+        ]
+      },
+      {
+        "nif": "504272179",
+        "holders": [
+          {
+            "holderId": 12505,
+            "name": "Luís Alexandre Botelheiro Moreno Amado da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "506601412",
+        "holders": [
+          {
+            "holderId": 3439,
+            "name": "João David Barata Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "515946150",
+        "holders": [
+          {
+            "holderId": 8107,
+            "name": "Miguel Laranjeira Leal de Faria"
+          }
+        ]
       }
     ]
   }

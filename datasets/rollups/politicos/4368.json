@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4368,
   "name": "Madalena Rocheta de Carvalho Talone",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4368/declaracoes",
@@ -19,30 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "517732947",
-      "displayName": "Atão Vaz Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 7172,
-          "ongoing": true,
-          "declaredSharePercent": 0.11,
-          "declaredSocialValueEUR": 55000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 7172,
-          "ongoing": true,
-          "declaredSharePercent": 0.89,
-          "declaredSocialValueEUR": 445000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "518362841",
       "displayName": "Agrolandia 2, Lda",
       "links": [
@@ -51,7 +27,28 @@
           "declarationId": 7172,
           "ongoing": true,
           "declaredSharePercent": 0.2,
-          "declaredSocialValueEUR": 200000,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "517732947",
+      "displayName": "Atão Vaz Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 7172,
+          "ongoing": true,
+          "declaredSharePercent": 0.11,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 7172,
+          "ongoing": true,
+          "declaredSharePercent": 0.89,
           "declarationYear": 2025
         }
       ],
@@ -59,10 +56,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

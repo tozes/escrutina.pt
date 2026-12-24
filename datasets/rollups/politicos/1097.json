@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1097,
   "name": "Diogo Luís Batalha Soeiro Serras Lopes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1097/declaracoes",
@@ -19,6 +19,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "600000303",
+      "displayName": "ADSE, I.P.",
+      "canonicalName": "Direção-Geral de Proteção Social aos Trabalhadores em Funções Públicas (ADSE)",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5236,
+          "ongoing": true,
+          "declaredRole": "Vogal do Conselho Diretivo",
+          "declaredStartDate": "2023-06-05T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "502549254",
       "displayName": "CMVM",
       "canonicalName": "Comissão do Mercado de Valores Mobiliários",
@@ -35,29 +52,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600000303",
-      "displayName": "ADSE, I.P.",
-      "canonicalName": "Direção-Geral de Proteção Social aos Trabalhadores em Funções Públicas (ADSE)",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 5236,
-          "ongoing": true,
-          "declaredRole": "Vogal do Conselho Diretivo",
-          "declaredStartDate": "2023-06-05T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

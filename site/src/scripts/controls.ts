@@ -145,28 +145,60 @@ function mountDataTable(root: HTMLElement): void {
     (sort) => body.append(...sort(rows)),
   );
 
-  const chips = [...document.querySelectorAll<HTMLElement>(`[data-filtro][aria-controls="${root.id}"]`)];
+  const chips = [...document.querySelectorAll<HTMLElement>(`[data-filtro][aria-controls~="${root.id}"]`)];
+  const passes = (value: string, wanted: string) => (wanted === "+" ? Number(value) > 0 : value === wanted);
   function filter(): void {
     const on = chips.filter((c) => c.getAttribute("aria-pressed") === "true" && c.dataset.filtro);
     let shown = 0;
     for (const row of rows) {
-      row.hidden = !on.every((c) => read(row, c.dataset.filtroColuna!) === c.dataset.filtro);
+      row.hidden = !on.every((c) => passes(read(row, c.dataset.filtroColuna!), c.dataset.filtro!));
       if (!row.hidden) shown++;
     }
     empty.hidden = shown > 0;
     const total = `${nf.format(rows.length)} ${rows.length === 1 ? "linha" : "linhas"}`;
     count.textContent = shown === rows.length ? total : `${nf.format(shown)} de ${total}`;
   }
+  if (chips.length) document.addEventListener(FILTERED, filter);
+}
+
+/** Every filtered table reads the chips again. */
+const FILTERED = "filtrado";
+
+function mountFilters(): void {
+  const chips = [...document.querySelectorAll<HTMLElement>("[data-filtro]")];
+  if (!chips.length) return;
+  const rivals = (chip: HTMLElement) => chips.filter((c) =>
+    c.dataset.filtroColuna === chip.dataset.filtroColuna && c.getAttribute("aria-controls") === chip.getAttribute("aria-controls"));
+  const press = (chip: HTMLElement) => {
+    for (const other of rivals(chip)) other.setAttribute("aria-pressed", String(other === chip));
+  };
+
+  function restore(): void {
+    const { searchParams } = new URL(location.href);
+    // The chip without a code is the one that keeps every row.
+    for (const usual of chips.filter((c) => c.dataset.parametro && !c.dataset.codigo)) {
+      const code = searchParams.get(usual.dataset.parametro!);
+      press(rivals(usual).find((c) => code && c.dataset.codigo === code) ?? usual);
+    }
+    document.dispatchEvent(new Event(FILTERED));
+  }
+
   for (const chip of chips) {
     chip.addEventListener("click", () => {
-      for (const other of chips) {
-        if (other.dataset.filtroColuna === chip.dataset.filtroColuna) {
-          other.setAttribute("aria-pressed", String(other === chip));
-        }
+      if (chip.getAttribute("aria-pressed") === "true") return;
+      press(chip);
+      const { parametro, codigo } = chip.dataset;
+      if (parametro) {
+        const url = new URL(location.href);
+        if (codigo) url.searchParams.set(parametro, codigo);
+        else url.searchParams.delete(parametro);
+        history.pushState(null, "", url);
       }
-      filter();
+      document.dispatchEvent(new Event(FILTERED));
     });
   }
+  window.addEventListener("popstate", restore);
+  restore();
 }
 
 /** Hand-written tables of the bodies not yet on DataTable: sorting and pages. */
@@ -222,5 +254,6 @@ export function mountControls(): void {
   mountCopy();
   document.querySelectorAll<HTMLElement>("[data-tabs]").forEach(mountTabs);
   document.querySelectorAll<HTMLElement>("[data-tabela]").forEach(mountDataTable);
+  mountFilters();
   document.querySelectorAll<HTMLTableElement>("table[data-sortable]").forEach(mountLegacyTable);
 }

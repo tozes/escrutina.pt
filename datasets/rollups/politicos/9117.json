@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9117,
   "name": "Pedro Miguel Felizardo Antunes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9117/declaracoes",
@@ -37,72 +37,29 @@
           "declarationId": 10809,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 25000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 52731.7,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 17000,
-        "distinctBuyers": 1,
         "firstYear": 2016,
         "lastYear": 2025,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 52731.7,
         "byYear": [
           [
             2016,
-            1,
-            17000
+            1
           ],
           [
             2024,
-            2,
-            30447.15
+            2
           ],
           [
             2025,
-            1,
-            5284.55
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "513840575",
-      "displayName": "HOTELCRACY SOFTWARE, LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 10809,
-          "ongoing": true,
-          "declaredSharePercent": 0.15,
-          "declaredSocialValueEUR": 15000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "514680938",
-      "displayName": "Nest Collective Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10809,
-          "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2018-01-02T15:52:00Z",
-          "declaredEndDate": "2025-10-13T14:54:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "515568287",
@@ -113,7 +70,21 @@
           "declarationId": 10809,
           "ongoing": true,
           "declaredSharePercent": 0.1581,
-          "declaredSocialValueEUR": 20000,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "513840575",
+      "displayName": "HOTELCRACY SOFTWARE, LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10809,
+          "ongoing": true,
+          "declaredSharePercent": 0.15,
           "declarationYear": 2025
         }
       ],
@@ -138,6 +109,23 @@
       "exposure": null
     },
     {
+      "nif": "514680938",
+      "displayName": "Nest Collective Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10809,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2018-01-02T15:52:00Z",
+          "declaredEndDate": "2025-10-13T14:54:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "516350803",
       "displayName": "Redlight Enterprise Consulting Lda",
       "links": [
@@ -155,10 +143,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 52731.7
+    "companiesWithContracts": 1
   }
 }

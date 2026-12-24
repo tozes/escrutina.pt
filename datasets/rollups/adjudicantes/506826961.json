@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506826961",
   "name": "Município de Monchique",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "509723560",
         "name": "WIKIBUILD SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10564,
-            "name": "João Pedro Diniz Flor de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 2061817.93
       },
@@ -89,7 +83,79 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 861710
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 18,
+        "totalValueEUR": 241989.2
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 7,
+        "totalValueEUR": 128633.5
+      },
+      {
+        "nif": "504475606",
+        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 127345
+      },
+      {
+        "nif": "502877472",
+        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 105153.13
+      },
+      {
+        "nif": "503075736",
+        "name": "A2O - Água, Ambiente e Organização, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 66435
+      },
+      {
+        "nif": "504474170",
+        "name": "FNWAY CONSULTING, LDA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 49950
+      },
+      {
+        "nif": "514535466",
+        "name": "BIZFUTURE SERVICES LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 18750
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 12231
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500960046",
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -118,15 +184,11 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 861710
+        ]
       },
       {
         "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -139,28 +201,38 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 18,
-        "totalValueEUR": 241989.2
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "502877472",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 128633.5
+        ]
+      },
+      {
+        "nif": "503075736",
+        "holders": [
+          {
+            "holderId": 12222,
+            "name": "Joana da Costa Baptista Gomes Barrocas"
+          }
+        ]
+      },
+      {
+        "nif": "504474170",
+        "holders": [
+          {
+            "holderId": 7801,
+            "name": "João Jorge Arêde Correia Neves"
+          }
+        ]
       },
       {
         "nif": "504475606",
-        "name": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 111,
             "name": "Maria Madalena Pereira da Silva Castro"
@@ -169,74 +241,34 @@
             "holderId": 498,
             "name": "Luís Miguel Roque Tarouca Duarte Gavinhos"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 127345
+        ]
       },
       {
-        "nif": "502877472",
-        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 105153.13
+        ]
       },
       {
-        "nif": "503075736",
-        "name": "A2O - Água, Ambiente e Organização, Lda.",
-        "tier": "A",
-        "politicians": [
+        "nif": "509723560",
+        "holders": [
           {
-            "holderId": 12222,
-            "name": "Joana da Costa Baptista Gomes Barrocas"
+            "holderId": 10564,
+            "name": "João Pedro Diniz Flor de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 66435
-      },
-      {
-        "nif": "504474170",
-        "name": "FNWAY CONSULTING, LDA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7801,
-            "name": "João Jorge Arêde Correia Neves"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 49950
+        ]
       },
       {
         "nif": "514535466",
-        "name": "BIZFUTURE SERVICES LDA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 6090,
             "name": "Hugo Manuel Ribeiro Teixeira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18750
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12231
+        ]
       }
     ]
   }

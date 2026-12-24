@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9148,
   "name": "José Paulo Maia Matias",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9148/declaracoes",
@@ -35,33 +35,76 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 56940,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 56940,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2012,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            56940
+            1
           ]
         ]
       }
     },
     {
-      "nif": "500973130",
-      "displayName": "Núcleo Desportivo da Silva",
+      "nif": "504945874",
+      "displayName": "Associação de Futebol Popular de Barcelos",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11144,
+          "ongoing": true,
+          "declaredRole": "Presidente do Conselho Fiscal",
+          "declaredStartDate": "2025-06-30T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "502199164",
+      "displayName": "Associação de Patinagem do Minho",
       "links": [
         {
           "kind": "activity",
           "declarationId": 11144,
           "ongoing": true,
           "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2022-05-31T23:00:00Z",
+          "declaredStartDate": "2025-01-01T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "504302728",
+      "displayName": "Coisas do Algodão - Confecções, Unipessoal, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11144,
+          "ongoing": false,
+          "declaredRole": "Vogal do Conselho de Administração",
+          "declaredStartDate": "2012-01-05T00:00:00Z",
+          "declaredEndDate": "2023-05-14T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "508404576",
+      "displayName": "G.M., LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11144,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2008-12-31T00:00:00Z",
+          "declaredEndDate": "2024-05-23T23:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -86,15 +129,38 @@
       "exposure": null
     },
     {
-      "nif": "502199164",
-      "displayName": "Associação de Patinagem do Minho",
+      "nif": "504026623",
+      "displayName": "Mimaca - Sociedade Imobiliária, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11144,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "1997-11-26T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 11144,
+          "ongoing": true,
+          "declaredSharePercent": 0.6063,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "500973130",
+      "displayName": "Núcleo Desportivo da Silva",
       "links": [
         {
           "kind": "activity",
           "declarationId": 11144,
           "ongoing": true,
           "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2025-01-01T00:00:00Z",
+          "declaredStartDate": "2022-05-31T23:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -118,92 +184,15 @@
           "declarationId": 11144,
           "ongoing": true,
           "declaredSharePercent": 0.0833,
-          "declaredSocialValueEUR": 417000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "504026623",
-      "displayName": "Mimaca - Sociedade Imobiliária, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11144,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "1997-11-26T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 11144,
-          "ongoing": true,
-          "declaredSharePercent": 0.6063,
-          "declaredSocialValueEUR": 3031250,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "504302728",
-      "displayName": "Coisas do Algodão - Confecções, Unipessoal, Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11144,
-          "ongoing": false,
-          "declaredRole": "Vogal do Conselho de Administração",
-          "declaredStartDate": "2012-01-05T00:00:00Z",
-          "declaredEndDate": "2023-05-14T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "504945874",
-      "displayName": "Associação de Futebol Popular de Barcelos",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11144,
-          "ongoing": true,
-          "declaredRole": "Presidente do Conselho Fiscal",
-          "declaredStartDate": "2025-06-30T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "508404576",
-      "displayName": "G.M., LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11144,
-          "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2008-12-31T00:00:00Z",
-          "declaredEndDate": "2024-05-23T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 9,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 56940
+    "companiesWithContracts": 1
   }
 }

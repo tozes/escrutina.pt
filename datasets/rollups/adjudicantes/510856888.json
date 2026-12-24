@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510856888",
   "name": "Freguesia de Campo de Ourique",
   "lifetime": {
@@ -46,12 +46,6 @@
         "nif": "513814043",
         "name": "BIZWARE CMS Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3447,
-            "name": "Ricardo Alexandre da Silva Bastos"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 52900
       },
@@ -59,12 +53,6 @@
         "nif": "502900270",
         "name": "Albuquerque Advogados, SP, RL",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9368,
-            "name": "Sara Susana Gomes Marques Guerra"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 39600
       },
@@ -72,12 +60,6 @@
         "nif": "510767753",
         "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 1999,
-            "name": "António Joaquim da Silva Danado"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 18000
       },
@@ -85,12 +67,6 @@
         "nif": "506159540",
         "name": "Viver Santarém - Desporto e Lazer, EM, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12278,
-            "name": "Carlos Augusto Pinhão Coutinho"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 17638.7
       },
@@ -98,7 +74,28 @@
         "nif": "501641238",
         "name": "CEU-COOPERATIVA DE ENSINO UNIVERSITÁRIO, CRL",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 17500
+      },
+      {
+        "nif": "512106088",
+        "name": "Blue Ocean Medical, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 4998
+      },
+      {
+        "nif": "509295967",
+        "name": "Edubox, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 3131.15
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501641238",
+        "holders": [
           {
             "holderId": 4408,
             "name": "Carlos Manuel dos Reis Alves Pereira"
@@ -131,35 +128,61 @@
             "holderId": 8809,
             "name": "António José Martins Seguro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17500
+        ]
       },
       {
-        "nif": "512106088",
-        "name": "Blue Ocean Medical, Lda.",
-        "tier": "C",
-        "politicians": [
+        "nif": "502900270",
+        "holders": [
           {
-            "holderId": 8878,
-            "name": "Luís Mendes Cabral"
+            "holderId": 9368,
+            "name": "Sara Susana Gomes Marques Guerra"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4998
+        ]
+      },
+      {
+        "nif": "506159540",
+        "holders": [
+          {
+            "holderId": 12278,
+            "name": "Carlos Augusto Pinhão Coutinho"
+          }
+        ]
       },
       {
         "nif": "509295967",
-        "name": "Edubox, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11823,
             "name": "Sérgio Bruno da Graça Quintaneiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3131.15
+        ]
+      },
+      {
+        "nif": "510767753",
+        "holders": [
+          {
+            "holderId": 1999,
+            "name": "António Joaquim da Silva Danado"
+          }
+        ]
+      },
+      {
+        "nif": "512106088",
+        "holders": [
+          {
+            "holderId": 8878,
+            "name": "Luís Mendes Cabral"
+          }
+        ]
+      },
+      {
+        "nif": "513814043",
+        "holders": [
+          {
+            "holderId": 3447,
+            "name": "Ricardo Alexandre da Silva Bastos"
+          }
+        ]
       }
     ]
   }

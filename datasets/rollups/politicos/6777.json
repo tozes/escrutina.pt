@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6777,
   "name": "Hernâni Ricardo Costa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6777/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "205904920",
-      "displayName": "Hernâni Ricardo Costa",
-      "links": [
-        {
-          "kind": "other_activity",
-          "declarationId": 2723,
-          "ongoing": false,
-          "declaredRole": "Exploração de espaço de Restauração na Feira Quinhentista",
-          "declaredStartDate": "2024-07-10T11:01:00Z",
-          "declaredEndDate": "2024-07-14T11:01:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "517553813",
       "displayName": "CQA-IPRA",
       "canonicalName": "Centro de Qualificação dos Açores, IPRA",
@@ -52,12 +35,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "205904920",
+      "displayName": "Hernâni Ricardo Costa",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 2723,
+          "ongoing": false,
+          "declaredRole": "Exploração de espaço de Restauração na Feira Quinhentista",
+          "declaredStartDate": "2024-07-10T11:01:00Z",
+          "declaredEndDate": "2024-07-14T11:01:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

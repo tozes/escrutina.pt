@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9394,
   "name": "Lígia Maria de Sá Pode da Cruz Coelho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9394/declaracoes",
@@ -35,64 +35,48 @@
       "tier": "B",
       "exposure": {
         "contractCount": 19,
-        "totalValueEUR": 465448.66,
-        "ajusteDiretoCount": 14,
-        "ajusteDiretoValueEUR": 99424.83,
-        "distinctBuyers": 7,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 17,
-        "duringLinkValueEUR": 456287.28,
         "byYear": [
           [
             2015,
-            1,
-            8900
+            1
           ],
           [
             2017,
-            3,
-            54445
+            3
           ],
           [
             2018,
-            1,
-            324146.2
+            1
           ],
           [
             2019,
-            2,
-            12865.33
+            2
           ],
           [
             2020,
-            1,
-            5162.5
+            1
           ],
           [
             2021,
-            1,
-            18053.75
+            1
           ],
           [
             2022,
-            5,
-            15164.5
+            5
           ],
           [
             2023,
-            3,
-            8050
+            3
           ],
           [
             2025,
-            1,
-            261.38
+            1
           ],
           [
             2026,
-            1,
-            18400
+            1
           ]
         ]
       }
@@ -114,24 +98,16 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 20922.48,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 20922.48,
-        "distinctBuyers": 2,
         "firstYear": 2020,
         "lastYear": 2023,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 20922.48,
         "byYear": [
           [
             2020,
-            1,
-            6720
+            1
           ],
           [
             2023,
-            1,
-            14202.48
+            1
           ]
         ]
       }
@@ -146,6 +122,45 @@
           "ongoing": true,
           "declaredRole": "ADMINOISTRADORA",
           "declaredStartDate": "2018-03-01T15:42:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "513117997",
+      "displayName": "OHR SGPS, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9224,
+          "ongoing": true,
+          "declaredRole": "ADMINISTRADORA",
+          "declaredStartDate": "2018-05-01T14:41:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 9224,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "518049019",
+      "displayName": "OVARGADO LOJA, UNIP. LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9224,
+          "ongoing": true,
+          "declaredRole": "GERENTE",
+          "declaredStartDate": "2024-07-01T14:44:00Z",
           "declarationYear": 2025
         }
       ],
@@ -169,58 +184,15 @@
           "declarationId": 9224,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 3750000,
           "declarationYear": 2025
         }
       ],
       "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "513117997",
-      "displayName": "OHR SGPS, S.A.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9224,
-          "ongoing": true,
-          "declaredRole": "ADMINISTRADORA",
-          "declaredStartDate": "2018-05-01T14:41:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 9224,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 75000000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "518049019",
-      "displayName": "OVARGADO LOJA, UNIP. LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9224,
-          "ongoing": true,
-          "declaredRole": "GERENTE",
-          "declaredStartDate": "2024-07-01T14:44:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 486371.14
+    "companiesWithContracts": 2
   }
 }

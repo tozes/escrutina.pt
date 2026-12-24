@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5154,
   "name": "André Claro Amaral Ventura",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5154/declaracoes",
@@ -93,55 +93,15 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 8000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 8000,
-        "distinctBuyers": 1,
         "firstYear": 2016,
         "lastYear": 2016,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2016,
-            1,
-            8000
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "502174153",
-      "displayName": "Camara Municipal de Moura",
-      "canonicalName": "Município de Moura",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9364,
-          "ongoing": true,
-          "declaredRole": "Membro da Assembleia Municipal de Moura",
-          "declaredStartDate": "2021-10-16T08:36:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6927,
-          "ongoing": true,
-          "declaredRole": "Membro da Assembleia Municipal de Moura",
-          "declaredStartDate": "2021-10-16T08:36:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4435,
-          "ongoing": true,
-          "declaredRole": "Membro da Assembleia Municipal de Moura",
-          "declaredStartDate": "2021-10-16T08:36:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "600054128",
@@ -183,12 +143,43 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "502174153",
+      "displayName": "Camara Municipal de Moura",
+      "canonicalName": "Município de Moura",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9364,
+          "ongoing": true,
+          "declaredRole": "Membro da Assembleia Municipal de Moura",
+          "declaredStartDate": "2021-10-16T08:36:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6927,
+          "ongoing": true,
+          "declaredRole": "Membro da Assembleia Municipal de Moura",
+          "declaredStartDate": "2021-10-16T08:36:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4435,
+          "ongoing": true,
+          "declaredRole": "Membro da Assembleia Municipal de Moura",
+          "declaredStartDate": "2021-10-16T08:36:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 8000
+    "companiesWithContracts": 1
   }
 }

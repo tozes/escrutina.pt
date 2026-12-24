@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6371,
   "name": "Domingos Ribeiro Pereira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6371/declaracoes",
@@ -19,89 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "509543146",
-      "displayName": "Óquei Clube de Barcelos",
-      "canonicalName": "OQUEI CLUBE DE BARCELOS - HÓQUEI EM PATINS, S.A.D.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 1053,
-          "ongoing": true,
-          "declaredSharePercent": 0.02,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 100000,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 100000,
-        "distinctBuyers": 1,
-        "firstYear": 2024,
-        "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 100000,
-        "byYear": [
-          [
-            2024,
-            1,
-            50000
-          ],
-          [
-            2026,
-            1,
-            50000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "501106332",
-      "displayName": "Milho Rei, Cooperativa Popular",
-      "canonicalName": "Milho Rei,Cooper Popular Informação  e Cultura de Barcelos, CRL",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 1053,
-          "ongoing": true,
-          "declaredSharePercent": 0.025,
-          "declaredSocialValueEUR": 2500,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 6169.41,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 1291.36,
-        "distinctBuyers": 2,
-        "firstYear": 2016,
-        "lastYear": 2017,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 1291.36,
-        "byYear": [
-          [
-            2016,
-            2,
-            749.6
-          ],
-          [
-            2017,
-            2,
-            541.76
-          ],
-          [
-            2020,
-            1,
-            4878.05
-          ]
-        ]
-      }
-    },
-    {
       "nif": "505584760",
       "displayName": "Câmara Municipal de Barcelos",
       "canonicalName": "Município de Barcelos",
@@ -119,59 +36,83 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 81.69,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 81.69,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2018,
-            4,
-            46.68
+            4
           ],
           [
             2019,
-            3,
-            35.01
+            3
           ]
         ]
       }
     },
     {
-      "nif": "503720496",
-      "displayName": "Instituto Autodidata de Estudos Superiores do Minho",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 1053,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2018-01-08T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "506657566",
-      "displayName": "Farmácia Carvalho Serra, Lda",
+      "nif": "501106332",
+      "displayName": "Milho Rei, Cooperativa Popular",
+      "canonicalName": "Milho Rei,Cooper Popular Informação  e Cultura de Barcelos, CRL",
       "links": [
         {
           "kind": "shareholding",
           "declarationId": 1053,
           "ongoing": true,
-          "declaredSharePercent": 0.35,
-          "declaredSocialValueEUR": 1750000,
+          "declaredSharePercent": 0.025,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
-      "exposure": null
+      "exposure": {
+        "contractCount": 5,
+        "firstYear": 2016,
+        "lastYear": 2017,
+        "byYear": [
+          [
+            2016,
+            2
+          ],
+          [
+            2017,
+            2
+          ],
+          [
+            2020,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "509543146",
+      "displayName": "Óquei Clube de Barcelos",
+      "canonicalName": "OQUEI CLUBE DE BARCELOS - HÓQUEI EM PATINS, S.A.D.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 1053,
+          "ongoing": true,
+          "declaredSharePercent": 0.02,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2024,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2024,
+            1
+          ],
+          [
+            2026,
+            1
+          ]
+        ]
+      }
     },
     {
       "nif": "680010610",
@@ -189,12 +130,41 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "506657566",
+      "displayName": "Farmácia Carvalho Serra, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 1053,
+          "ongoing": true,
+          "declaredSharePercent": 0.35,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "503720496",
+      "displayName": "Instituto Autodidata de Estudos Superiores do Minho",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 1053,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2018-01-08T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 106251.1
+    "companiesWithContracts": 3
   }
 }

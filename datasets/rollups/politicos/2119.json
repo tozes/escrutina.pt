@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2119,
   "name": "Gonçalo Fernando da Rocha de Jesus",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2119/declaracoes",
@@ -55,6 +55,50 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "510344755",
+      "displayName": "Adega Verde de Castelo de Paiva",
+      "canonicalName": "Adega Verde de Castelo de Paiva, Cooperativa C. R. L.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 12867,
+          "ongoing": true,
+          "declaredSharePercent": 0.001,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 12866,
+          "ongoing": true,
+          "declaredSharePercent": 0.001,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 12864,
+          "ongoing": true,
+          "declaredSharePercent": 0.001,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 5093,
+          "ongoing": true,
+          "declaredSharePercent": 0.001,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2754,
+          "ongoing": true,
+          "declaredSharePercent": 0.001,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "504934198",
       "displayName": "EDMI - Empresa de Projectos Imobiliários SA",
       "canonicalName": "EDMI - Empresa de Projetos Imobiliários, SA",
@@ -89,61 +133,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "510344755",
-      "displayName": "Adega Verde de Castelo de Paiva",
-      "canonicalName": "Adega Verde de Castelo de Paiva, Cooperativa C. R. L.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 12867,
-          "ongoing": true,
-          "declaredSharePercent": 0.001,
-          "declaredSocialValueEUR": 22562,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 12866,
-          "ongoing": true,
-          "declaredSharePercent": 0.001,
-          "declaredSocialValueEUR": 22562,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 12864,
-          "ongoing": true,
-          "declaredSharePercent": 0.001,
-          "declaredSocialValueEUR": 22562,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 5093,
-          "ongoing": true,
-          "declaredSharePercent": 0.001,
-          "declaredSocialValueEUR": 22562,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2754,
-          "ongoing": true,
-          "declaredSharePercent": 0.001,
-          "declaredSocialValueEUR": 22762,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12182,
   "name": "Maria José Casimiro Vieira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12182/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "268994889",
-      "displayName": "Segurança Social",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 14092,
-          "ongoing": false,
-          "declaredRole": "Subsídio de Desemprego",
-          "declaredStartDate": "2024-10-10T14:25:00Z",
-          "declaredEndDate": "2025-01-27T15:25:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "501054901",
       "displayName": "Associação de Estudantes da FLUL",
       "links": [
@@ -51,12 +34,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "268994889",
+      "displayName": "Segurança Social",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 14092,
+          "ongoing": false,
+          "declaredRole": "Subsídio de Desemprego",
+          "declaredStartDate": "2024-10-10T14:25:00Z",
+          "declaredEndDate": "2025-01-27T15:25:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506084361",
   "name": "Entidade Nacional para o Setor Energético, EPE",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 22480425.63
       },
@@ -74,7 +68,161 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 12,
+        "totalValueEUR": 2440385.49
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 74990
+      },
+      {
+        "nif": "506512495",
+        "name": "Instituto de Ciências Juridico-Políticas",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 72000
+      },
+      {
+        "nif": "500912645",
+        "name": "Ernst & Young, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 70000
+      },
+      {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 65520
+      },
+      {
+        "nif": "502829257",
+        "name": "Capgemini  Portugal - Serviços de Consultoria e Informático, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 33500
+      },
+      {
+        "nif": "503715450",
+        "name": "ISPT Industrial Services, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 31420
+      },
+      {
+        "nif": "506567559",
+        "name": "Cunha Vaz & Associados-Consultores em Comunicação, S.A..",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 30000
+      },
+      {
+        "nif": "501105026",
+        "name": "AESE",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 29000
+      },
+      {
+        "nif": "505355108",
+        "name": "Leadership Business Consulting, S.A",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 28750
+      },
+      {
+        "nif": "514665823",
+        "name": "Deloitte Delivery Center, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19570
+      },
+      {
+        "nif": "502310685",
+        "name": "Adecco",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 19508
+      },
+      {
+        "nif": "503888460",
+        "name": "Tabique - Engenharia, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 19000
+      },
+      {
+        "nif": "600038106",
+        "name": "Serviços de Ação Social da Universidade de Coimbra",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8262.2
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5088.73
+      },
+      {
+        "nif": "507857542",
+        "name": "Goldenergy - Comercializadora de Energia SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 4247.34
+      },
+      {
+        "nif": "501469460",
+        "name": "MDS - Corretor de Seguros, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
+          {
+            "holderId": 8784,
+            "name": "Mariana Campos Carvalho Coelho"
+          },
+          {
+            "holderId": 9270,
+            "name": "Bruno Manuel Curto Marques"
+          },
+          {
+            "holderId": 12184,
+            "name": "Carla Cristina Martins de Sá Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -107,28 +255,120 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 12,
-        "totalValueEUR": 2440385.49
+        ]
       },
       {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "501105026",
+        "holders": [
           {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
+            "holderId": 5005,
+            "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
+          },
+          {
+            "holderId": 5775,
+            "name": "Francisco José Miranda Rodrigues"
+          },
+          {
+            "holderId": 6650,
+            "name": "Alexandra Margarida Vieira Reis"
+          },
+          {
+            "holderId": 12337,
+            "name": "Jorge Gustavo Paupério Ribeirinho Machado"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74990
+        ]
+      },
+      {
+        "nif": "501469460",
+        "holders": [
+          {
+            "holderId": 8787,
+            "name": "Liliana Matias Soares"
+          }
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
+      },
+      {
+        "nif": "502310685",
+        "holders": [
+          {
+            "holderId": 9963,
+            "name": "Stephen Paul da Rocha"
+          }
+        ]
+      },
+      {
+        "nif": "502829257",
+        "holders": [
+          {
+            "holderId": 12568,
+            "name": "José Miguel Guedes Ribeiro"
+          }
+        ]
+      },
+      {
+        "nif": "503715450",
+        "holders": [
+          {
+            "holderId": 7013,
+            "name": "Ricardo Jorge Lopes Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "503888460",
+        "holders": [
+          {
+            "holderId": 12072,
+            "name": "Fernando Manuel de Almeida Santos"
+          }
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "505355108",
+        "holders": [
+          {
+            "holderId": 5662,
+            "name": "Hélder Manuel Gomes dos Reis"
+          },
+          {
+            "holderId": 12495,
+            "name": "João Carlos Pires Mateus"
+          }
+        ]
       },
       {
         "nif": "506512495",
-        "name": "Instituto de Ciências Juridico-Políticas",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1355,
             "name": "Ana Cristina Raposo Freire Bordalo Ramos Preto"
@@ -149,227 +389,43 @@
             "holderId": 7276,
             "name": "Maria José Reis Rangel de Mesquita"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 72000
-      },
-      {
-        "nif": "500912645",
-        "name": "Ernst & Young, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8784,
-            "name": "Mariana Campos Carvalho Coelho"
-          },
-          {
-            "holderId": 9270,
-            "name": "Bruno Manuel Curto Marques"
-          },
-          {
-            "holderId": 12184,
-            "name": "Carla Cristina Martins de Sá Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 70000
-      },
-      {
-        "nif": "504193279",
-        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 65520
-      },
-      {
-        "nif": "502829257",
-        "name": "Capgemini  Portugal - Serviços de Consultoria e Informático, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12568,
-            "name": "José Miguel Guedes Ribeiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 33500
-      },
-      {
-        "nif": "503715450",
-        "name": "ISPT Industrial Services, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7013,
-            "name": "Ricardo Jorge Lopes Fernandes"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 31420
+        ]
       },
       {
         "nif": "506567559",
-        "name": "Cunha Vaz & Associados-Consultores em Comunicação, S.A..",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4965,
             "name": "Bernardo Forjaz Vieira Ivo Cruz"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 30000
-      },
-      {
-        "nif": "501105026",
-        "name": "AESE",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5005,
-            "name": "Ricardo Jorge Almeida Perdigão Seleiro Mestre"
-          },
-          {
-            "holderId": 5775,
-            "name": "Francisco José Miranda Rodrigues"
-          },
-          {
-            "holderId": 6650,
-            "name": "Alexandra Margarida Vieira Reis"
-          },
-          {
-            "holderId": 12337,
-            "name": "Jorge Gustavo Paupério Ribeirinho Machado"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 29000
-      },
-      {
-        "nif": "505355108",
-        "name": "Leadership Business Consulting, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5662,
-            "name": "Hélder Manuel Gomes dos Reis"
-          },
-          {
-            "holderId": 12495,
-            "name": "João Carlos Pires Mateus"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 28750
-      },
-      {
-        "nif": "514665823",
-        "name": "Deloitte Delivery Center, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8569,
-            "name": "Tiago Henrique Paiva Faria"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19570
-      },
-      {
-        "nif": "502310685",
-        "name": "Adecco",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9963,
-            "name": "Stephen Paul da Rocha"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19508
-      },
-      {
-        "nif": "503888460",
-        "name": "Tabique - Engenharia, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12072,
-            "name": "Fernando Manuel de Almeida Santos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19000
-      },
-      {
-        "nif": "600038106",
-        "name": "Serviços de Ação Social da Universidade de Coimbra",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5433,
-            "name": "Leonardo dos Santos Vicente"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8262.2
-      },
-      {
-        "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5088.73
+        ]
       },
       {
         "nif": "507857542",
-        "name": "Goldenergy - Comercializadora de Energia SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11644,
             "name": "Pedro Eduardo Carrola Farinha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4247.34
+        ]
       },
       {
-        "nif": "501469460",
-        "name": "MDS - Corretor de Seguros, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "514665823",
+        "holders": [
           {
-            "holderId": 8787,
-            "name": "Liliana Matias Soares"
+            "holderId": 8569,
+            "name": "Tiago Henrique Paiva Faria"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
+      },
+      {
+        "nif": "600038106",
+        "holders": [
+          {
+            "holderId": 5433,
+            "name": "Leonardo dos Santos Vicente"
+          }
+        ]
       }
     ]
   }

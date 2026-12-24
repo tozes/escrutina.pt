@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600084663",
   "name": "Escola Básica Integrada de Ponta Garça",
   "lifetime": {
@@ -51,7 +51,28 @@
         "nif": "500221103",
         "name": "Porto Editora, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 5,
+        "totalValueEUR": 237299.29
+      },
+      {
+        "nif": "512005982",
+        "name": "Sodril - Representações Insulares, Lda.",
+        "tier": "B",
+        "contractCount": 26,
+        "totalValueEUR": 27480.96
+      },
+      {
+        "nif": "512092931",
+        "name": "Freguesia de Ribeira Seca",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 6032
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500221103",
+        "holders": [
           {
             "holderId": 7871,
             "name": "Alberto Fernando da Silva Santos"
@@ -60,35 +81,25 @@
             "holderId": 8923,
             "name": "João Maria Sousa Alvim Jonet"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 237299.29
+        ]
       },
       {
         "nif": "512005982",
-        "name": "Sodril - Representações Insulares, Lda.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3756,
             "name": "Pedro Filipe Goulart Almeida"
           }
-        ],
-        "contractCount": 26,
-        "totalValueEUR": 27480.96
+        ]
       },
       {
         "nif": "512092931",
-        "name": "Freguesia de Ribeira Seca",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4443,
             "name": "Rui Simas Santos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6032
+        ]
       }
     ]
   }

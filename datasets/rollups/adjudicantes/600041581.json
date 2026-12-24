@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600041581",
   "name": "Serviços de Ação Social Escolar da Universidade de Leiria e Oeste",
   "lifetime": {
@@ -61,12 +61,6 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11644,
-            "name": "Pedro Eduardo Carrola Farinha"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 593593.16
       },
@@ -74,12 +68,6 @@
         "nif": "503199699",
         "name": "Panicongelados - Massas Congeladas S.A",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11323,
-            "name": "Sílvio Manuel Pedrosa Cabecinhas"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 218975
       },
@@ -87,12 +75,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 10029.58
       },
@@ -100,7 +82,32 @@
         "nif": "506334562",
         "name": "Município de Pombal",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7800
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "503199699",
+        "holders": [
+          {
+            "holderId": 11323,
+            "name": "Sílvio Manuel Pedrosa Cabecinhas"
+          }
+        ]
+      },
+      {
+        "nif": "506334562",
+        "holders": [
           {
             "holderId": 3014,
             "name": "Nelson da Silva Pereira"
@@ -117,9 +124,16 @@
             "holderId": 5907,
             "name": "João Paulo Antunes dos Santos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7800
+        ]
+      },
+      {
+        "nif": "507857542",
+        "holders": [
+          {
+            "holderId": 11644,
+            "name": "Pedro Eduardo Carrola Farinha"
+          }
+        ]
       }
     ]
   }

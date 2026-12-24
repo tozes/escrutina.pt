@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503904023",
   "name": "APICER - Associação Portuguesa das Indústrias de Cerâmica e de Cristalaria",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "514132353",
         "name": "Periodic Table of Events, lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 7294,
-            "name": "Ana Maria Esteves Fernandes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 443470
       },
@@ -44,12 +38,6 @@
         "nif": "501632174",
         "name": "Centro Tecnológico da Cerãmica e do Vidro",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 3325,
-            "name": "Maria Lídia Martins Francisco de Paula Jacob"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 231150
       },
@@ -57,16 +45,6 @@
         "nif": "504193279",
         "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 129000
       },
@@ -74,7 +52,21 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 72000
+      },
+      {
+        "nif": "502529750",
+        "name": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 16050
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -87,15 +79,20 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 72000
+        ]
+      },
+      {
+        "nif": "501632174",
+        "holders": [
+          {
+            "holderId": 3325,
+            "name": "Maria Lídia Martins Francisco de Paula Jacob"
+          }
+        ]
       },
       {
         "nif": "502529750",
-        "name": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1769,
             "name": "Rui de Carvalho de Araújo Moreira"
@@ -156,9 +153,29 @@
             "holderId": 7525,
             "name": "Bernardino José Torrão Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16050
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "514132353",
+        "holders": [
+          {
+            "holderId": 7294,
+            "name": "Ana Maria Esteves Fernandes"
+          }
+        ]
       }
     ]
   }

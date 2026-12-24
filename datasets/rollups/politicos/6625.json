@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6625,
   "name": "Marco Aurélio Pamplona Meneses",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6625/declaracoes",
@@ -35,43 +35,19 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 71046.3,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 71046.3,
-        "distinctBuyers": 2,
         "firstYear": 2012,
         "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            22413.79
+            1
           ],
           [
             2015,
-            2,
-            48632.51
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "512010285",
-      "displayName": "Sociedade Musical União das Fontinhas",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7641,
-          "ongoing": true,
-          "declaredRole": "Maestro",
-          "declaredStartDate": "2004-01-02T13:04:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "512044023",
@@ -98,12 +74,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "512010285",
+      "displayName": "Sociedade Musical União das Fontinhas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7641,
+          "ongoing": true,
+          "declaredRole": "Maestro",
+          "declaredStartDate": "2004-01-02T13:04:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 71046.3
+    "companiesWithContracts": 1
   }
 }

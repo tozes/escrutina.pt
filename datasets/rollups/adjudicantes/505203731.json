@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505203731",
   "name": "Freguesia de São Domingos de Benfica",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "502900270",
         "name": "Albuquerque Advogados, SP, RL",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9368,
-            "name": "Sara Susana Gomes Marques Guerra"
-          }
-        ],
         "contractCount": 5,
         "totalValueEUR": 265200
       },
@@ -69,7 +63,94 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 171231.45
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 66404.79
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 65834.21
+      },
+      {
+        "nif": "508569974",
+        "name": "COPS - Companhia Operacional de Segurança, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 65473.8
+      },
+      {
+        "nif": "500122237",
+        "name": "Fundação INATEL",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 29018.5
+      },
+      {
+        "nif": "510767753",
+        "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 19750
+      },
+      {
+        "nif": "509048382",
+        "name": "Ambigold, Lda",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 15736.08
+      },
+      {
+        "nif": "503715450",
+        "name": "ISPT Industrial Services, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 11352
+      },
+      {
+        "nif": "510776213",
+        "name": "Média Titulo Unipessoal Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 7500
+      },
+      {
+        "nif": "508457467",
+        "name": "Science4You, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6769
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500122237",
+        "holders": [
+          {
+            "holderId": 866,
+            "name": "Armindo Manuel Costa Vilas Boas"
+          },
+          {
+            "holderId": 1867,
+            "name": "Vasco Miguel Gomes Marques de Sousa Casimiro"
+          },
+          {
+            "holderId": 9859,
+            "name": "Paulo Alexandre Ribeiro Sabino"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -102,28 +183,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 171231.45
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 66404.79
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -136,88 +200,74 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 65834.21
+        ]
       },
       {
-        "nif": "508569974",
-        "name": "COPS - Companhia Operacional de Segurança, Lda.",
-        "tier": "C",
-        "politicians": [
+        "nif": "502900270",
+        "holders": [
           {
-            "holderId": 3915,
-            "name": "António Augusto de Vila Araújo"
+            "holderId": 9368,
+            "name": "Sara Susana Gomes Marques Guerra"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 65473.8
-      },
-      {
-        "nif": "500122237",
-        "name": "Fundação INATEL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 866,
-            "name": "Armindo Manuel Costa Vilas Boas"
-          },
-          {
-            "holderId": 1867,
-            "name": "Vasco Miguel Gomes Marques de Sousa Casimiro"
-          },
-          {
-            "holderId": 9859,
-            "name": "Paulo Alexandre Ribeiro Sabino"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 29018.5
-      },
-      {
-        "nif": "510767753",
-        "name": "António Danado, Rita Henriques & Associados – Sociedade de Advogados, R.L.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 1999,
-            "name": "António Joaquim da Silva Danado"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 19750
-      },
-      {
-        "nif": "509048382",
-        "name": "Ambigold, Lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5291,
-            "name": "Carlos Eduardo Vasconcelos Fernandes Ribeiro dos Reis"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 15736.08
+        ]
       },
       {
         "nif": "503715450",
-        "name": "ISPT Industrial Services, S.A",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7013,
             "name": "Ricardo Jorge Lopes Fernandes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11352
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508457467",
+        "holders": [
+          {
+            "holderId": 5338,
+            "name": "Ivan da Costa Gonçalves"
+          }
+        ]
+      },
+      {
+        "nif": "508569974",
+        "holders": [
+          {
+            "holderId": 3915,
+            "name": "António Augusto de Vila Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "509048382",
+        "holders": [
+          {
+            "holderId": 5291,
+            "name": "Carlos Eduardo Vasconcelos Fernandes Ribeiro dos Reis"
+          }
+        ]
+      },
+      {
+        "nif": "510767753",
+        "holders": [
+          {
+            "holderId": 1999,
+            "name": "António Joaquim da Silva Danado"
+          }
+        ]
       },
       {
         "nif": "510776213",
-        "name": "Média Titulo Unipessoal Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5333,
             "name": "Isabel Cristina Rua Pires"
@@ -226,22 +276,7 @@
             "holderId": 8598,
             "name": "Francisco Morais Esteves de Barros"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7500
-      },
-      {
-        "nif": "508457467",
-        "name": "Science4You, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5338,
-            "name": "Ivan da Costa Gonçalves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6769
+        ]
       }
     ]
   }

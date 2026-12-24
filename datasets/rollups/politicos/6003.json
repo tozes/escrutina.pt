@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6003,
   "name": "César Manuel Araújo da Costa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6003/declaracoes",
@@ -37,22 +37,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "510068413",
-      "displayName": "MorgadodaCosta - Artigos de Pesca, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14700,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "515028258",
       "displayName": "Escola Náutica Vasco da Gama",
       "links": [
@@ -61,7 +45,21 @@
           "declarationId": 14700,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 250000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "510068413",
+      "displayName": "MorgadodaCosta - Artigos de Pesca, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14700,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
           "declarationYear": 2026
         }
       ],
@@ -69,10 +67,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

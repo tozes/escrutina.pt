@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500881049",
   "name": "Instituto Português de Pedagogia Infantil",
   "lifetime": {
@@ -15,14 +15,19 @@
         "nif": "502095857",
         "name": "SPAST - Sociedade Portuguesa de Aluguer e Serviço de Têxteis, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 2795.14
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502095857",
+        "holders": [
           {
             "holderId": 11565,
             "name": "Ricardo Filipe Carvalho de Figueiredo"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 2795.14
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5952,
   "name": "Marta Sofia Martins da Silva Trindade",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5952/declaracoes",
@@ -27,6 +27,67 @@
   "mostRecentDeclarationId": 6710,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "506673626",
+      "displayName": "Assembleia Municipal do Barreiro",
+      "canonicalName": "Município do Barreiro",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6710,
+          "ongoing": false,
+          "declaredRole": "Membro de Comissão",
+          "declaredStartDate": "2023-02-08T00:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2385,
+          "ongoing": false,
+          "declaredRole": "Membro de Comissão",
+          "declaredStartDate": "2023-02-08T00:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 15,
+        "firstYear": 2013,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2013,
+            6
+          ],
+          [
+            2014,
+            1
+          ],
+          [
+            2015,
+            1
+          ],
+          [
+            2016,
+            1
+          ],
+          [
+            2021,
+            4
+          ],
+          [
+            2025,
+            1
+          ],
+          [
+            2026,
+            1
+          ]
+        ]
+      }
+    },
     {
       "nif": "503806730",
       "displayName": "AT-Serviços de Engenharia, Lda.",
@@ -63,113 +124,28 @@
       "tier": "C",
       "exposure": {
         "contractCount": 8,
-        "totalValueEUR": 191895,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 89425,
-        "distinctBuyers": 7,
         "firstYear": 2017,
         "lastYear": 2025,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 132895,
         "byYear": [
           [
             2017,
-            2,
-            81925
+            2
           ],
           [
             2018,
-            2,
-            50970
+            2
           ],
           [
             2020,
-            1,
-            3490
+            1
           ],
           [
             2022,
-            1,
-            13510
+            1
           ],
           [
             2025,
-            2,
-            42000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "506673626",
-      "displayName": "Assembleia Municipal do Barreiro",
-      "canonicalName": "Município do Barreiro",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6710,
-          "ongoing": false,
-          "declaredRole": "Membro de Comissão",
-          "declaredStartDate": "2023-02-08T00:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2385,
-          "ongoing": false,
-          "declaredRole": "Membro de Comissão",
-          "declaredStartDate": "2023-02-08T00:00:00Z",
-          "declaredEndDate": "2024-03-25T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 15,
-        "totalValueEUR": 185849.11,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 182868.18,
-        "distinctBuyers": 2,
-        "firstYear": 2013,
-        "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2013,
-            6,
-            42462.62
-          ],
-          [
-            2014,
-            1,
-            46684.69
-          ],
-          [
-            2015,
-            1,
-            46684.69
-          ],
-          [
-            2016,
-            1,
-            46684.69
-          ],
-          [
-            2021,
-            4,
-            351.49
-          ],
-          [
-            2025,
-            1,
-            1447.16
-          ],
-          [
-            2026,
-            1,
-            1533.77
+            2
           ]
         ]
       }
@@ -211,10 +187,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 377744.11
+    "companiesWithContracts": 2
   }
 }

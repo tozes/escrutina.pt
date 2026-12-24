@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11092,
   "name": "Jorge Manuel Garção Morais",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11092/declaracoes",
@@ -18,22 +18,6 @@
   "mostRecentDeclarationId": 9802,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "508562074",
-      "displayName": "Sociedade Agricola Quinta do Falcato , LDA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9802,
-          "ongoing": true,
-          "declaredRole": "Sócio",
-          "declaredStartDate": "2020-11-22T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
     {
       "nif": "510086683",
       "displayName": "Agropecuaria Sao Mamede, Lda.",
@@ -65,12 +49,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "508562074",
+      "displayName": "Sociedade Agricola Quinta do Falcato , LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9802,
+          "ongoing": true,
+          "declaredRole": "Sócio",
+          "declaredStartDate": "2020-11-22T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

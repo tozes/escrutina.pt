@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "504739506",
   "name": "Instituto dos Mercados Públicos, do Imobiliário e da Construção, IP",
   "lifetime": {
@@ -86,12 +86,6 @@
         "nif": "504272179",
         "name": "Capgemini Portugal, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12505,
-            "name": "Luís Alexandre Botelheiro Moreno Amado da Silva"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 461452.52
       },
@@ -99,12 +93,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 14,
         "totalValueEUR": 275523.65
       },
@@ -112,12 +100,6 @@
         "nif": "505002892",
         "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5684,
-            "name": "Alberto Manuel Rodrigues da Silva"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 195500
       },
@@ -125,12 +107,6 @@
         "nif": "506199150",
         "name": "Turitubuci - Agência de Viagens e Turismo, Lda.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10757,
-            "name": "João António Pinelas Rijo Marques Morgado"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 180000
       },
@@ -138,12 +114,6 @@
         "nif": "506694615",
         "name": "Devscope, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9886,
-            "name": "Carlos Nuno Alves de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 111340
       },
@@ -151,7 +121,101 @@
         "nif": "505065630",
         "name": "IP Telecom - Serviços de Telecomunicações, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 72092
+      },
+      {
+        "nif": "502586745",
+        "name": "MSFT, Software para Microcomputadores, Lda.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 37730
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 36500
+      },
+      {
+        "nif": "505355108",
+        "name": "Leadership Business Consulting, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 26850
+      },
+      {
+        "nif": "509744036",
+        "name": "IPPS-IUL - Instituto para as Políticas Públicas e Sociais",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 26250
+      },
+      {
+        "nif": "510780962",
+        "name": "EDUARDO PAZ FERREIRA & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, RL",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 25000
+      },
+      {
+        "nif": "515943703",
+        "name": "Deloitte Business Consulting, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 18900
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "502586745",
+        "holders": [
+          {
+            "holderId": 5646,
+            "name": "Pedro Miguel de Azeredo Duarte"
+          }
+        ]
+      },
+      {
+        "nif": "504272179",
+        "holders": [
+          {
+            "holderId": 12505,
+            "name": "Luís Alexandre Botelheiro Moreno Amado da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505002892",
+        "holders": [
+          {
+            "holderId": 5684,
+            "name": "Alberto Manuel Rodrigues da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "505065630",
+        "holders": [
           {
             "holderId": 2182,
             "name": "Gina Maria dos Santos Pimentel"
@@ -160,41 +224,11 @@
             "holderId": 12290,
             "name": "Rui Miguel Alves de Oliveira Coutinho"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 72092
-      },
-      {
-        "nif": "502586745",
-        "name": "MSFT, Software para Microcomputadores, Lda.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5646,
-            "name": "Pedro Miguel de Azeredo Duarte"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 37730
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 36500
+        ]
       },
       {
         "nif": "505355108",
-        "name": "Leadership Business Consulting, S.A",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5662,
             "name": "Hélder Manuel Gomes dos Reis"
@@ -203,15 +237,29 @@
             "holderId": 12495,
             "name": "João Carlos Pires Mateus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 26850
+        ]
+      },
+      {
+        "nif": "506199150",
+        "holders": [
+          {
+            "holderId": 10757,
+            "name": "João António Pinelas Rijo Marques Morgado"
+          }
+        ]
+      },
+      {
+        "nif": "506694615",
+        "holders": [
+          {
+            "holderId": 9886,
+            "name": "Carlos Nuno Alves de Oliveira"
+          }
+        ]
       },
       {
         "nif": "509744036",
-        "name": "IPPS-IUL - Instituto para as Políticas Públicas e Sociais",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1344,
             "name": "César Augusto Gundersen Rodrigues Pestana"
@@ -248,28 +296,20 @@
             "holderId": 8335,
             "name": "Daniel Alexandre Teixeira Salgueiro da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 26250
+        ]
       },
       {
         "nif": "510780962",
-        "name": "EDUARDO PAZ FERREIRA & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, RL",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7813,
             "name": "Francisca Eugénia da Silva Dias Van Dunem"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25000
+        ]
       },
       {
         "nif": "515943703",
-        "name": "Deloitte Business Consulting, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5654,
             "name": "Ana Margarida Balseiro de Sousa Lopes"
@@ -282,9 +322,7 @@
             "holderId": 12293,
             "name": "Maria Margarida Soares Pisco"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18900
+        ]
       }
     ]
   }

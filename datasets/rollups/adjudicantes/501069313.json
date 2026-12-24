@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501069313",
   "name": "Santa Casa da Misericórdia de Castelo de Vide",
   "lifetime": {
@@ -36,14 +36,19 @@
         "nif": "500340030",
         "name": "Damião & Belo, Lda",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 2194227.72
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500340030",
+        "holders": [
           {
             "holderId": 9601,
             "name": "Pedro Filipe Ruivo Fernandes"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 2194227.72
+        ]
       }
     ]
   }

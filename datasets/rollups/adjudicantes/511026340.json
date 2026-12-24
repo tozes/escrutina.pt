@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511026340",
   "name": "Horários do Funchal - Transportes Públicos, SA",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "504874128",
         "name": "Sendys-Tecnologias de informação Lda",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 10191,
-            "name": "Fernando Manuel Farinha Amaral"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 189983.48
       },
@@ -79,12 +73,6 @@
         "nif": "504527380",
         "name": "TIS PT - CONSULTORES EM TRANSPORTES, INOVAÇÃO E SISTEMAS, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4956,
-            "name": "Frederico André Branco dos Reis Francisco"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 149500
       },
@@ -92,12 +80,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 135068.18
       },
@@ -105,7 +87,135 @@
         "nif": "511007116",
         "name": "TIIM - TRANSPORTES INTEGRADOS E INTERMODAIS DA MADEIRA, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 44000
+      },
+      {
+        "nif": "516150359",
+        "name": "TML - Transportes Metropolitanos de Lisboa, EMT, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 39000
+      },
+      {
+        "nif": "510041477",
+        "name": "Nova Forum Executivos",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 36500
+      },
+      {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 22000
+      },
+      {
+        "nif": "501597395",
+        "name": "Carristur - Inovação em Transportes Urbanos e Regionais, Lda",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 21440
+      },
+      {
+        "nif": "500912645",
+        "name": "Ernst & Young, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 19000
+      },
+      {
+        "nif": "671001329",
+        "name": "Secretaria Regional de Equipamentos e Infraestruturas",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 14728
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500912645",
+        "holders": [
+          {
+            "holderId": 8784,
+            "name": "Mariana Campos Carvalho Coelho"
+          },
+          {
+            "holderId": 9270,
+            "name": "Bruno Manuel Curto Marques"
+          },
+          {
+            "holderId": 12184,
+            "name": "Carla Cristina Martins de Sá Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "501597395",
+        "holders": [
+          {
+            "holderId": 7900,
+            "name": "Pedro Gonçalo de Brito Aleixo Bogas"
+          },
+          {
+            "holderId": 7901,
+            "name": "Maria de Albuquerque Rodrigues da Silva Lopes Duarte"
+          }
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "504527380",
+        "holders": [
+          {
+            "holderId": 4956,
+            "name": "Frederico André Branco dos Reis Francisco"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "504874128",
+        "holders": [
+          {
+            "holderId": 10191,
+            "name": "Fernando Manuel Farinha Amaral"
+          }
+        ]
+      },
+      {
+        "nif": "510041477",
+        "holders": [
+          {
+            "holderId": 5974,
+            "name": "Paulo de Faria Lince Núncio"
+          }
+        ]
+      },
+      {
+        "nif": "511007116",
+        "holders": [
           {
             "holderId": 598,
             "name": "Duarte Leovigildo de Faria Sousa"
@@ -122,15 +232,11 @@
             "holderId": 10991,
             "name": "Bruno Desidério Pinto Correia de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 44000
+        ]
       },
       {
         "nif": "516150359",
-        "name": "TML - Transportes Metropolitanos de Lisboa, EMT, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7374,
             "name": "Paula Cristina de Jesus dos Santos e Castro"
@@ -139,83 +245,11 @@
             "holderId": 7780,
             "name": "Joaquim Manuel da Cruz Valente"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 39000
-      },
-      {
-        "nif": "510041477",
-        "name": "Nova Forum Executivos",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5974,
-            "name": "Paulo de Faria Lince Núncio"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 36500
-      },
-      {
-        "nif": "504193279",
-        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22000
-      },
-      {
-        "nif": "501597395",
-        "name": "Carristur - Inovação em Transportes Urbanos e Regionais, Lda",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7900,
-            "name": "Pedro Gonçalo de Brito Aleixo Bogas"
-          },
-          {
-            "holderId": 7901,
-            "name": "Maria de Albuquerque Rodrigues da Silva Lopes Duarte"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 21440
-      },
-      {
-        "nif": "500912645",
-        "name": "Ernst & Young, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8784,
-            "name": "Mariana Campos Carvalho Coelho"
-          },
-          {
-            "holderId": 9270,
-            "name": "Bruno Manuel Curto Marques"
-          },
-          {
-            "holderId": 12184,
-            "name": "Carla Cristina Martins de Sá Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19000
+        ]
       },
       {
         "nif": "671001329",
-        "name": "Secretaria Regional de Equipamentos e Infraestruturas",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2052,
             "name": "António Gil Fraga Gomes Ferreira"
@@ -236,9 +270,7 @@
             "holderId": 6701,
             "name": "Lino Horácio Rocha Pita"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14728
+        ]
       }
     ]
   }

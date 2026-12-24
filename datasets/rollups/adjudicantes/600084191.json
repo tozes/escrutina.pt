@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600084191",
   "name": "Agrupamento de Escolas de Alfena, Valongo",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 29000
       },
@@ -44,14 +38,28 @@
         "nif": "503077089",
         "name": "Sol do Ave - Associação para o Desenvolvimento Integrado do Vale do Ave",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 14850
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "503077089",
+        "holders": [
           {
             "holderId": 10960,
             "name": "António Afonso Ribeiro Barroso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14850
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508304784",
   "name": "MOJU - Associação Movimento Juvenil em Olhão",
   "lifetime": {
@@ -36,7 +36,74 @@
         "nif": "505387271",
         "name": "Universidade do Algarve",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19912.51
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 1577
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 108.97
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
+          {
+            "holderId": 4373,
+            "name": "Nuno Alexandre de Carvalho Martins"
+          },
+          {
+            "holderId": 5218,
+            "name": "Ricardo Manuel Garrido Lino"
+          },
+          {
+            "holderId": 5964,
+            "name": "Patrícia Alexandra da Silva Bento Caixinha"
+          },
+          {
+            "holderId": 6137,
+            "name": "Manuel Domingos Rodrigues Batista"
+          },
+          {
+            "holderId": 7768,
+            "name": "Jean Paulo Gil Barroca"
+          },
+          {
+            "holderId": 8255,
+            "name": "Eduardo José Stock da Cunha"
+          },
+          {
+            "holderId": 10402,
+            "name": "Joaquim Manuel Carvalho e Silva"
+          },
+          {
+            "holderId": 11411,
+            "name": "Sérgio Barbas Afonso"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505387271",
+        "holders": [
           {
             "holderId": 227,
             "name": "José Carlos Capucho Queimado"
@@ -81,63 +148,7 @@
             "holderId": 12336,
             "name": "Joel David Valente Guerreiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19912.51
-      },
-      {
-        "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4373,
-            "name": "Nuno Alexandre de Carvalho Martins"
-          },
-          {
-            "holderId": 5218,
-            "name": "Ricardo Manuel Garrido Lino"
-          },
-          {
-            "holderId": 5964,
-            "name": "Patrícia Alexandra da Silva Bento Caixinha"
-          },
-          {
-            "holderId": 6137,
-            "name": "Manuel Domingos Rodrigues Batista"
-          },
-          {
-            "holderId": 7768,
-            "name": "Jean Paulo Gil Barroca"
-          },
-          {
-            "holderId": 8255,
-            "name": "Eduardo José Stock da Cunha"
-          },
-          {
-            "holderId": 10402,
-            "name": "Joaquim Manuel Carvalho e Silva"
-          },
-          {
-            "holderId": 11411,
-            "name": "Sérgio Barbas Afonso"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 1577
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 108.97
+        ]
       }
     ]
   }

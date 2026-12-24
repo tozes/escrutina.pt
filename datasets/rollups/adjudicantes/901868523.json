@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "901868523",
   "name": "Autoridade de Gestão do PDR 2020",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "502183772",
         "name": "CNEMA Centro Nacional de Exposição Mercados Agricolas, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6766,
-            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 99790
       },
@@ -69,12 +63,6 @@
         "nif": "509144110",
         "name": "Abbey Road,Ld.ª",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11848,
-            "name": "Isabel Margarida Afonso da Silva Baptista"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 40911.5
       },
@@ -82,12 +70,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 38740.88
       },
@@ -95,14 +77,46 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 23276.4
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
           {
             "holderId": 9839,
             "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 23276.4
+        ]
+      },
+      {
+        "nif": "502183772",
+        "holders": [
+          {
+            "holderId": 6766,
+            "name": "Ricardo Gonçalves Ribeiro Gonçalves"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "509144110",
+        "holders": [
+          {
+            "holderId": 11848,
+            "name": "Isabel Margarida Afonso da Silva Baptista"
+          }
+        ]
       }
     ]
   }

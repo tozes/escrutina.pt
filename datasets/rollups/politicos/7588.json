@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7588,
   "name": "Ricardo André Lima Salabert",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7588/declaracoes",
@@ -18,22 +18,6 @@
   "mostRecentDeclarationId": 4443,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "502918829",
-      "displayName": "Foundever Portugal SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4443,
-          "ongoing": true,
-          "declaredRole": "Analista de Qualidade",
-          "declaredStartDate": "2016-04-17T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
     {
       "nif": "503216305",
       "displayName": "Ass. Pais Esc. Básica e Secundária Rodrigues Freitas",
@@ -57,22 +41,6 @@
         }
       ],
       "tier": "B",
-      "exposure": null
-    },
-    {
-      "nif": "517033739",
-      "displayName": "ind. Trab. Grandes Sup. Armazens Serviços Portugal - STGSSP",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4443,
-          "ongoing": true,
-          "declaredRole": "Coordenador",
-          "declaredStartDate": "2022-03-10T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
       "exposure": null
     },
     {
@@ -107,12 +75,42 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "502918829",
+      "displayName": "Foundever Portugal SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4443,
+          "ongoing": true,
+          "declaredRole": "Analista de Qualidade",
+          "declaredStartDate": "2016-04-17T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "517033739",
+      "displayName": "ind. Trab. Grandes Sup. Armazens Serviços Portugal - STGSSP",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4443,
+          "ongoing": true,
+          "declaredRole": "Coordenador",
+          "declaredStartDate": "2022-03-10T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

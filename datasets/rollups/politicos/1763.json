@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1763,
   "name": "João Avelino Noronha Rodrigues de Carvalho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1763/declaracoes",
@@ -46,6 +46,34 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "500822140",
+      "displayName": "Associação Humanitária dos Bombeiros Voluntários de Ribeira",
+      "canonicalName": "Associação H. Bombeiros Volunt. Ribeira de Pena",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4906,
+          "ongoing": false,
+          "declaredRole": "Presidente Direção",
+          "declaredStartDate": "2015-03-02T09:36:00Z",
+          "declaredEndDate": "2023-01-29T09:36:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2025,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "510957579",
       "displayName": "Comunidade Intermunicipal do Alto Tâmega e Barroso",
       "canonicalName": "Comunidade Intermunicipal do Alto Tâmega e Barroso",
@@ -70,69 +98,34 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 45000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 45000,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            45000
+            1
           ]
         ]
       }
     },
     {
-      "nif": "500822140",
-      "displayName": "Associação Humanitária dos Bombeiros Voluntários de Ribeira",
-      "canonicalName": "Associação H. Bombeiros Volunt. Ribeira de Pena",
+      "nif": "516215868",
+      "displayName": "ACDIS - Associação de Cooperação, Desenvolvimento e Inovação",
       "links": [
         {
           "kind": "activity",
-          "declarationId": 4906,
-          "ongoing": false,
-          "declaredRole": "Presidente Direção",
-          "declaredStartDate": "2015-03-02T09:36:00Z",
-          "declaredEndDate": "2023-01-29T09:36:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 382.77,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2025,
-            1,
-            382.77
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "502833092",
-      "displayName": "Probasto - Associação para o Desenvolvimento Rural de Basto",
-      "canonicalName": "Probasto - Associação de Desenvolvimento Rural de Basto",
-      "links": [
+          "declarationId": 12167,
+          "ongoing": true,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2021-02-20T09:43:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 4906,
           "ongoing": true,
-          "declaredRole": "Presidente de Direção",
-          "declaredStartDate": "2024-02-22T09:27:00Z",
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2021-02-20T09:43:00Z",
           "declarationYear": 2025
         }
       ],
@@ -214,23 +207,16 @@
       "exposure": null
     },
     {
-      "nif": "516215868",
-      "displayName": "ACDIS - Associação de Cooperação, Desenvolvimento e Inovação",
+      "nif": "502833092",
+      "displayName": "Probasto - Associação para o Desenvolvimento Rural de Basto",
+      "canonicalName": "Probasto - Associação de Desenvolvimento Rural de Basto",
       "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12167,
-          "ongoing": true,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "2021-02-20T09:43:00Z",
-          "declarationYear": 2026
-        },
         {
           "kind": "activity",
           "declarationId": 4906,
           "ongoing": true,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "2021-02-20T09:43:00Z",
+          "declaredRole": "Presidente de Direção",
+          "declaredStartDate": "2024-02-22T09:27:00Z",
           "declarationYear": 2025
         }
       ],
@@ -238,10 +224,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 7,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 45382.77
+    "companiesWithContracts": 2
   }
 }

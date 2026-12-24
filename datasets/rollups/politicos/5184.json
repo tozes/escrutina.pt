@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5184,
   "name": "Palmira Maciel Fernandes da Costa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5184/declaracoes",
@@ -55,23 +55,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506901173",
-      "displayName": "Assembleia Municipal de Braga",
-      "canonicalName": "Município de Braga",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2562,
-          "ongoing": true,
-          "declaredRole": "Membro da Assembleia Municipal de Braga",
-          "declaredStartDate": "2021-10-08T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600054128",
       "displayName": "Assembleia da República",
       "canonicalName": "Assembleia da República",
@@ -96,12 +79,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "506901173",
+      "displayName": "Assembleia Municipal de Braga",
+      "canonicalName": "Município de Braga",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2562,
+          "ongoing": true,
+          "declaredRole": "Membro da Assembleia Municipal de Braga",
+          "declaredStartDate": "2021-10-08T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

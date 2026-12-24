@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506782832",
   "name": "FREGUESIA DE RAMALDE",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "980420636",
         "name": "ZURICH",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 15255.79
       },
@@ -39,12 +33,6 @@
         "nif": "517289580",
         "name": "Dower CMNS - Sociedade de Advogados, SP, RL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5984,
-            "name": "Pedro Miguel Neves de Sousa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 13200
       },
@@ -52,14 +40,37 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 7213.79
+      }
+    ],
+    "holders": [
+      {
+        "nif": "504615947",
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7213.79
+        ]
+      },
+      {
+        "nif": "517289580",
+        "holders": [
+          {
+            "holderId": 5984,
+            "name": "Pedro Miguel Neves de Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "980420636",
+        "holders": [
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          }
+        ]
       }
     ]
   }

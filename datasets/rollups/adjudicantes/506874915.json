@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506874915",
   "name": "GIATUL - Atividades Lúdicas, Infraestruturas e Rodovias, EM, SA",
   "lifetime": {
@@ -66,12 +66,6 @@
         "nif": "502496878",
         "name": "CONSTRUÇÕES PRAGOSA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9694,
-            "name": "Paulo César da Costa Lourenço"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 1434147.56
       },
@@ -79,28 +73,6 @@
         "nif": "501525882",
         "name": "Banco Comercial Português S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4592,
-            "name": "Francisco Alves Laranjeira"
-          },
-          {
-            "holderId": 5652,
-            "name": "Pedro Trigo de Morais de Albuquerque Reis"
-          },
-          {
-            "holderId": 5658,
-            "name": "José Maria Gonçalves Pereira Brandão de Brito"
-          },
-          {
-            "holderId": 5818,
-            "name": "Alberto Jorge Torres da Silva Fonseca"
-          },
-          {
-            "holderId": 8672,
-            "name": "Rui Manuel Estrela da Silva"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 606624.26
       },
@@ -108,12 +80,6 @@
         "nif": "500870578",
         "name": "Matos & Neves",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8470,
-            "name": "Jorge Marcelo Bernardino Ferreira"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 442682.51
       },
@@ -121,12 +87,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 255000
       },
@@ -134,7 +94,39 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 94857.89
+      },
+      {
+        "nif": "501231811",
+        "name": "ASSOCIAÇÃO HUMANITÁRIA BVMalveira",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 11400
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500870578",
+        "holders": [
+          {
+            "holderId": 8470,
+            "name": "Jorge Marcelo Bernardino Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "500960046",
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -163,22 +155,50 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 94857.89
+        ]
       },
       {
         "nif": "501231811",
-        "name": "ASSOCIAÇÃO HUMANITÁRIA BVMalveira",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 10715,
             "name": "Carla dos Anjos Ferreira Jorge Galrão"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 11400
+        ]
+      },
+      {
+        "nif": "501525882",
+        "holders": [
+          {
+            "holderId": 4592,
+            "name": "Francisco Alves Laranjeira"
+          },
+          {
+            "holderId": 5652,
+            "name": "Pedro Trigo de Morais de Albuquerque Reis"
+          },
+          {
+            "holderId": 5658,
+            "name": "José Maria Gonçalves Pereira Brandão de Brito"
+          },
+          {
+            "holderId": 5818,
+            "name": "Alberto Jorge Torres da Silva Fonseca"
+          },
+          {
+            "holderId": 8672,
+            "name": "Rui Manuel Estrela da Silva"
+          }
+        ]
+      },
+      {
+        "nif": "502496878",
+        "holders": [
+          {
+            "holderId": 9694,
+            "name": "Paulo César da Costa Lourenço"
+          }
+        ]
       }
     ]
   }

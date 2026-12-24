@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 955,
   "name": "Luís Carlos Piteira Dias",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-955/declaracoes",
@@ -159,29 +159,20 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 61040,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 61040,
-        "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            1,
-            30000
+            1
           ],
           [
             2014,
-            2,
-            27790
+            2
           ],
           [
             2019,
-            1,
-            3250
+            1
           ]
         ]
       }
@@ -258,19 +249,12 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 360,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 360,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2019,
-            1,
-            360
+            1
           ]
         ]
       }
@@ -348,46 +332,6 @@
       "exposure": null
     },
     {
-      "nif": "518477371",
-      "displayName": "EPOPEIA GRADUADA - UNIPESSOAL LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 15070,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 7747,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 5398,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 3021,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "600054128",
       "displayName": "Assembleia da República",
       "canonicalName": "Assembleia da República",
@@ -413,12 +357,46 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "518477371",
+      "displayName": "EPOPEIA GRADUADA - UNIPESSOAL LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 15070,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 7747,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 5398,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 3021,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 61400
+    "companiesWithContracts": 2
   }
 }

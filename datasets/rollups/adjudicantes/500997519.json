@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500997519",
   "name": "Companhia de Teatro de Almada C. R. L.",
   "lifetime": {
@@ -51,7 +51,34 @@
         "nif": "508180457",
         "name": "OPART - Organismo de Produção Artística, EPE",
         "tier": "B",
-        "politicians": [
+        "contractCount": 8,
+        "totalValueEUR": 105250
+      },
+      {
+        "nif": "506034585",
+        "name": "Associação Musical do Algarve",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 23000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "506034585",
+        "holders": [
+          {
+            "holderId": 526,
+            "name": "Sara Maria Horta Nogueira Coelho"
+          },
+          {
+            "holderId": 6895,
+            "name": "Ana Paula Fernandes Martins"
+          }
+        ]
+      },
+      {
+        "nif": "508180457",
+        "holders": [
           {
             "holderId": 5607,
             "name": "Joana Maria Amaro da Costa Luz Carneiro"
@@ -64,26 +91,7 @@
             "holderId": 7798,
             "name": "Sara Alexandra Gonçalves Gil Perestrello de Vasconcellos"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 105250
-      },
-      {
-        "nif": "506034585",
-        "name": "Associação Musical do Algarve",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 526,
-            "name": "Sara Maria Horta Nogueira Coelho"
-          },
-          {
-            "holderId": 6895,
-            "name": "Ana Paula Fernandes Martins"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 23000
+        ]
       }
     ]
   }

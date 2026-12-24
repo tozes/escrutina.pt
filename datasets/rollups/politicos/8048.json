@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8048,
   "name": "Carlos Alberto Silva Gonçalves",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8048/declaracoes",
@@ -34,31 +34,6 @@
   },
   "companies": [
     {
-      "nif": "506642798",
-      "displayName": "Município de Vila Velha de Ródão",
-      "canonicalName": "Município de Vila Velha de Ródão",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6668,
-          "ongoing": true,
-          "declaredRole": "Membro da Assembleia Municipal",
-          "declaredStartDate": "2021-10-06T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "support",
-          "declarationId": 6668,
-          "ongoing": true,
-          "declaredRole": "Senha de presença",
-          "declaredStartDate": "2021-10-07T12:54:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "600014576",
       "displayName": "Consulado Geral de Portugal em Paris-MNE",
       "canonicalName": "Secretaria-Geral do Ministério dos Negócios Estrangeiros",
@@ -84,12 +59,35 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "506642798",
+      "displayName": "Município de Vila Velha de Ródão",
+      "canonicalName": "Município de Vila Velha de Ródão",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6668,
+          "ongoing": true,
+          "declaredRole": "Membro da Assembleia Municipal",
+          "declaredStartDate": "2021-10-06T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "support",
+          "declarationId": 6668,
+          "ongoing": true,
+          "declaredRole": "Senha de presença",
+          "declaredStartDate": "2021-10-07T12:54:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

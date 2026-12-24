@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4901,
   "name": "Rui Manuel Costa Martinho",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4901/declaracoes",
@@ -37,6 +37,23 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "600082458",
+      "displayName": "Gabinete de Planeamento, politicas e Admistração Geral",
+      "canonicalName": "Gabinete de Planeamento, Políticas e Administração Geral",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12598,
+          "ongoing": true,
+          "declaredRole": "Técnico Superior",
+          "declaredStartDate": "2025-09-17T10:37:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "500136644",
       "displayName": "IFAP",
       "links": [
@@ -68,29 +85,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "600082458",
-      "displayName": "Gabinete de Planeamento, politicas e Admistração Geral",
-      "canonicalName": "Gabinete de Planeamento, Políticas e Administração Geral",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12598,
-          "ongoing": true,
-          "declaredRole": "Técnico Superior",
-          "declaredStartDate": "2025-09-17T10:37:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "513419306",
   "name": "CNCFS - Centro Nacional Competencias Frutos Secos",
   "lifetime": {
@@ -26,24 +26,6 @@
         "nif": "600013758",
         "name": "Universidade Politécnica de Bragança",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1328,
-            "name": "Aida Maria Oliveira Carvalho"
-          },
-          {
-            "holderId": 5014,
-            "name": "Isabel Cristina Fernandes Rodrigues Ferreira"
-          },
-          {
-            "holderId": 5292,
-            "name": "Fátima Liliana Fontes Correia Pinto"
-          },
-          {
-            "holderId": 8832,
-            "name": "Márcio Manuel Rebelo Félix"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 15040.64
       },
@@ -51,16 +33,6 @@
         "nif": "507643720",
         "name": "Proruris - Empresa Municipal de Desenvolvimento Rural de Vinhais, E. E. M.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 10659,
-            "name": "Martinho Magno Martins"
-          },
-          {
-            "holderId": 10660,
-            "name": "Artur Jorge Pereira dos Santos Marques"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 13400
       },
@@ -68,12 +40,6 @@
         "nif": "503714577",
         "name": "Associação para o Desenvolvimento e Investigação de Viseu",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3188,
-            "name": "Ivo Luís de La Cerda Garcia e Sousa"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 12845.52
       },
@@ -81,7 +47,30 @@
         "nif": "504152980",
         "name": "Universidade Politécnica de Castelo Branco",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 6479.67
+      },
+      {
+        "nif": "680038671",
+        "name": "Universidade Politécnica de Beja",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 6260.16
+      }
+    ],
+    "holders": [
+      {
+        "nif": "503714577",
+        "holders": [
+          {
+            "holderId": 3188,
+            "name": "Ivo Luís de La Cerda Garcia e Sousa"
+          }
+        ]
+      },
+      {
+        "nif": "504152980",
+        "holders": [
           {
             "holderId": 1341,
             "name": "Luís Filipe Reis dos Santos"
@@ -110,15 +99,45 @@
             "holderId": 12491,
             "name": "Daniela Dias José"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 6479.67
+        ]
+      },
+      {
+        "nif": "507643720",
+        "holders": [
+          {
+            "holderId": 10659,
+            "name": "Martinho Magno Martins"
+          },
+          {
+            "holderId": 10660,
+            "name": "Artur Jorge Pereira dos Santos Marques"
+          }
+        ]
+      },
+      {
+        "nif": "600013758",
+        "holders": [
+          {
+            "holderId": 1328,
+            "name": "Aida Maria Oliveira Carvalho"
+          },
+          {
+            "holderId": 5014,
+            "name": "Isabel Cristina Fernandes Rodrigues Ferreira"
+          },
+          {
+            "holderId": 5292,
+            "name": "Fátima Liliana Fontes Correia Pinto"
+          },
+          {
+            "holderId": 8832,
+            "name": "Márcio Manuel Rebelo Félix"
+          }
+        ]
       },
       {
         "nif": "680038671",
-        "name": "Universidade Politécnica de Beja",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5969,
             "name": "João José Severo Arnedo Rolha"
@@ -131,9 +150,7 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 6260.16
+        ]
       }
     ]
   }

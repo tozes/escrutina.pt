@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5076,
   "name": "José Manuel Teixeira Vieira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5076/declaracoes",
@@ -36,124 +36,40 @@
       "tier": "B",
       "exposure": {
         "contractCount": 14,
-        "totalValueEUR": 326075,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 87500,
-        "distinctBuyers": 3,
         "firstYear": 2019,
         "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 154500,
         "byYear": [
           [
             2019,
-            2,
-            30380
+            2
           ],
           [
             2020,
-            3,
-            66195
+            3
           ],
           [
             2021,
-            2,
-            63000
+            2
           ],
           [
             2022,
-            2,
-            57000
+            2
           ],
           [
             2023,
-            2,
-            63000
+            2
           ],
           [
             2024,
-            1,
-            26100
+            1
           ],
           [
             2025,
-            1,
-            8400
+            1
           ],
           [
             2026,
-            1,
-            12000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "508136644",
-      "displayName": "IFAP",
-      "canonicalName": "Instituto de Financiamento da Agricultura e Pescas, IP",
-      "links": [
-        {
-          "kind": "support",
-          "declarationId": 8044,
-          "ongoing": false,
-          "declaredRole": "Pedido unico",
-          "declaredStartDate": "2025-04-10T10:49:00Z",
-          "declaredEndDate": "2026-02-28T11:50:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 22497,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 22497,
-        "distinctBuyers": 1,
-        "firstYear": 2013,
-        "lastYear": 2013,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2013,
-            1,
-            22497
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "501155740",
-      "displayName": "Coopaços",
-      "canonicalName": "COOPAÇOS - Cooperativa Agrícola de Valpaços, C. R. L.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8044,
-          "ongoing": false,
-          "declaredRole": "Presidente do Conselho de Administração",
-          "declaredStartDate": "2022-01-16T11:38:00Z",
-          "declaredEndDate": "2025-12-31T11:39:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 19990,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19990,
-        "distinctBuyers": 1,
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2019,
-            1,
-            19990
+            1
           ]
         ]
       }
@@ -176,24 +92,72 @@
       "tier": "C",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 267.46,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 267.46,
-        "distinctBuyers": 1,
         "firstYear": 2016,
         "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2016,
-            1,
-            115
+            1
           ],
           [
             2017,
-            1,
-            152.46
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501155740",
+      "displayName": "Coopaços",
+      "canonicalName": "COOPAÇOS - Cooperativa Agrícola de Valpaços, C. R. L.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8044,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho de Administração",
+          "declaredStartDate": "2022-01-16T11:38:00Z",
+          "declaredEndDate": "2025-12-31T11:39:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2019,
+        "lastYear": 2019,
+        "byYear": [
+          [
+            2019,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "508136644",
+      "displayName": "IFAP",
+      "canonicalName": "Instituto de Financiamento da Agricultura e Pescas, IP",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 8044,
+          "ongoing": false,
+          "declaredRole": "Pedido unico",
+          "declaredStartDate": "2025-04-10T10:49:00Z",
+          "declaredEndDate": "2026-02-28T11:50:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "firstYear": 2013,
+        "lastYear": 2013,
+        "byYear": [
+          [
+            2013,
+            1
           ]
         ]
       }
@@ -217,10 +181,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 4,
-    "totalExposureEUR": 368829.46
+    "companiesWithContracts": 4
   }
 }

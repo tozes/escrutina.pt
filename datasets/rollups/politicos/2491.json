@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2491,
   "name": "Ricardo Jorge Martins Aires",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2491/declaracoes",
@@ -50,34 +50,24 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 52413.17,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 52413.17,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2016,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            2,
-            12702.4
+            2
           ],
           [
             2014,
-            1,
-            5140.8
+            1
           ],
           [
             2015,
-            2,
-            12582.76
+            2
           ],
           [
             2016,
-            2,
-            21987.21
+            2
           ]
         ]
       }
@@ -100,46 +90,15 @@
       "tier": "B",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 2000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2026,
-            1,
-            2000
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "500835012",
-      "displayName": "Partido Social Democrata de Vila de Rei",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6618,
-          "ongoing": true,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2024-06-14T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 6618,
-          "ongoing": true,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2024-06-14T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "503731919",
@@ -175,12 +134,34 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "500835012",
+      "displayName": "Partido Social Democrata de Vila de Rei",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6618,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2024-06-14T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6618,
+          "ongoing": true,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2024-06-14T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 54413.17
+    "companiesWithContracts": 2
   }
 }

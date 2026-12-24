@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5660,
   "name": "João Alexandre da Silva Lopes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5660/declaracoes",
@@ -54,125 +54,51 @@
       "tier": "B",
       "exposure": {
         "contractCount": 14,
-        "totalValueEUR": 204999.16,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 146169.4,
-        "distinctBuyers": 6,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 69405.21,
         "byYear": [
           [
             2013,
-            1,
-            11142.84
+            1
           ],
           [
             2014,
-            1,
-            5829.12
+            1
           ],
           [
             2016,
-            2,
-            18630.26
+            2
           ],
           [
             2017,
-            1,
-            39219.84
+            1
           ],
           [
             2018,
-            1,
-            58829.76
+            1
           ],
           [
             2019,
-            1,
-            10575.45
+            1
           ],
           [
             2022,
-            1,
-            10307.5
+            1
           ],
           [
             2023,
-            2,
-            24555
+            2
           ],
           [
             2024,
-            3,
-            23885
+            3
           ],
           [
             2026,
-            1,
-            2024.39
+            1
           ]
         ]
       }
-    },
-    {
-      "nif": "500791058",
-      "displayName": "Transolum, S.A.",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6506,
-          "ongoing": false,
-          "declaredRole": "Administrador",
-          "declaredStartDate": "2021-05-26T23:00:00Z",
-          "declaredEndDate": "2024-02-28T00:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 6506,
-          "ongoing": true,
-          "declaredSharePercent": 0.0042,
-          "declaredSocialValueEUR": 840000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 2882,
-          "ongoing": false,
-          "declaredRole": "Administrador",
-          "declaredStartDate": "2021-05-26T23:00:00Z",
-          "declaredEndDate": "2024-02-28T00:00:00Z",
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2882,
-          "ongoing": true,
-          "declaredSharePercent": 0.0042,
-          "declaredSocialValueEUR": 840000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 2376,
-          "ongoing": true,
-          "declaredSharePercent": 0.0042,
-          "declaredSocialValueEUR": 840000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 798,
-          "ongoing": true,
-          "declaredSharePercent": 0.0042,
-          "declaredSocialValueEUR": 840000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     },
     {
       "nif": "510606784",
@@ -226,12 +152,64 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "500791058",
+      "displayName": "Transolum, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6506,
+          "ongoing": false,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2021-05-26T23:00:00Z",
+          "declaredEndDate": "2024-02-28T00:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6506,
+          "ongoing": true,
+          "declaredSharePercent": 0.0042,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2882,
+          "ongoing": false,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2021-05-26T23:00:00Z",
+          "declaredEndDate": "2024-02-28T00:00:00Z",
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2882,
+          "ongoing": true,
+          "declaredSharePercent": 0.0042,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2376,
+          "ongoing": true,
+          "declaredSharePercent": 0.0042,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 798,
+          "ongoing": true,
+          "declaredSharePercent": 0.0042,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 204999.16
+    "companiesWithContracts": 1
   }
 }

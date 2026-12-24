@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6282,
   "name": "Cláudia Alexandra de Oliveira Calado Gaspar",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6282/declaracoes",
@@ -35,89 +35,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 69,
-        "totalValueEUR": 2137372.49,
-        "ajusteDiretoCount": 51,
-        "ajusteDiretoValueEUR": 894295.14,
-        "distinctBuyers": 45,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 48,
-        "duringLinkValueEUR": 1659463.63,
         "byYear": [
           [
             2012,
-            2,
-            51731.17
+            2
           ],
           [
             2013,
-            2,
-            32000
+            2
           ],
           [
             2014,
-            2,
-            53970
+            2
           ],
           [
             2015,
-            1,
-            4604.26
+            1
           ],
           [
             2016,
-            3,
-            93284.93
+            3
           ],
           [
             2017,
-            1,
-            8000
+            1
           ],
           [
             2018,
-            5,
-            81429
+            5
           ],
           [
             2019,
-            4,
-            79889.5
+            4
           ],
           [
             2020,
-            3,
-            116609.63
+            3
           ],
           [
             2021,
-            3,
-            34398.45
+            3
           ],
           [
             2022,
-            7,
-            73537.87
+            7
           ],
           [
             2023,
-            7,
-            114895
+            7
           ],
           [
             2024,
-            13,
-            714770.46
+            13
           ],
           [
             2025,
-            8,
-            310918.08
+            8
           ],
           [
             2026,
-            8,
-            367334.14
+            8
           ]
         ]
       }
@@ -139,67 +118,66 @@
       "tier": "B",
       "exposure": {
         "contractCount": 36,
-        "totalValueEUR": 405967.56,
-        "ajusteDiretoCount": 31,
-        "ajusteDiretoValueEUR": 339347.56,
-        "distinctBuyers": 21,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 29,
-        "duringLinkValueEUR": 353660,
         "byYear": [
           [
             2016,
-            3,
-            29457.56
+            3
           ],
           [
             2017,
-            1,
-            5000
+            1
           ],
           [
             2018,
-            2,
-            13850
+            2
           ],
           [
             2020,
-            1,
-            4000
+            1
           ],
           [
             2021,
-            4,
-            43350
+            4
           ],
           [
             2022,
-            6,
-            76870
+            6
           ],
           [
             2023,
-            2,
-            34920
+            2
           ],
           [
             2024,
-            3,
-            47000
+            3
           ],
           [
             2025,
-            10,
-            107720
+            10
           ],
           [
             2026,
-            4,
-            43800
+            4
           ]
         ]
       }
+    },
+    {
+      "nif": "900699094",
+      "displayName": "Agrícola- Herdeiros de Manuel Calado",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 764,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "202636542",
@@ -224,28 +202,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "900699094",
-      "displayName": "Agrícola- Herdeiros de Manuel Calado",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 764,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 2150,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 2543340.05
+    "companiesWithContracts": 2
   }
 }

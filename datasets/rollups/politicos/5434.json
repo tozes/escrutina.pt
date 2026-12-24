@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5434,
   "name": "Tiago Miguel dos Anjos Correia",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5434/declaracoes",
@@ -35,43 +35,19 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 10669305.8,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 78320.8,
-        "distinctBuyers": 3,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 10669305.8,
         "byYear": [
           [
             2025,
-            1,
-            8500.8
+            1
           ],
           [
             2026,
-            3,
-            10660805
+            3
           ]
         ]
       }
-    },
-    {
-      "nif": "512019770",
-      "displayName": "Filarmónica Recreio dos Artistas",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7306,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2021-12-16T11:28:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "512024510",
@@ -83,23 +59,6 @@
           "ongoing": true,
           "declaredRole": "Secretário",
           "declaredStartDate": "2025-01-20T01:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "512028265",
-      "displayName": "Sport Clube Marítimo",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7306,
-          "ongoing": false,
-          "declaredRole": "Secretário Assembleia Geral",
-          "declaredStartDate": "2021-09-01T10:32:00Z",
-          "declaredEndDate": "2025-09-01T10:32:00Z",
           "declarationYear": 2025
         }
       ],
@@ -121,12 +80,43 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "512019770",
+      "displayName": "Filarmónica Recreio dos Artistas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7306,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2021-12-16T11:28:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "512028265",
+      "displayName": "Sport Clube Marítimo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7306,
+          "ongoing": false,
+          "declaredRole": "Secretário Assembleia Geral",
+          "declaredStartDate": "2021-09-01T10:32:00Z",
+          "declaredEndDate": "2025-09-01T10:32:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 10669305.8
+    "companiesWithContracts": 1
   }
 }

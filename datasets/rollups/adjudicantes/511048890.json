@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511048890",
   "name": "Aeroportos da Madeira - ANAM S.A.",
   "lifetime": {
@@ -26,12 +26,6 @@
         "nif": "500247480",
         "name": "Siemens, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5857,
-            "name": "Daniel Madeira Caetano Batista Teixeira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 337991.76
       },
@@ -39,14 +33,28 @@
         "nif": "504963783",
         "name": "TDGI - Tecnologia de Gestão de Imóveis, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 88650
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500247480",
+        "holders": [
+          {
+            "holderId": 5857,
+            "name": "Daniel Madeira Caetano Batista Teixeira"
+          }
+        ]
+      },
+      {
+        "nif": "504963783",
+        "holders": [
           {
             "holderId": 6591,
             "name": "Luís de Melo Mascarenhas Nunes Cardoso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 88650
+        ]
       }
     ]
   }

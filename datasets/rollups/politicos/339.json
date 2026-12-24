@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 339,
   "name": "Vítor Manuel Simões Dias",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-339/declaracoes",
@@ -54,19 +54,12 @@
       "tier": "B",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 10800,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 10800,
-        "distinctBuyers": 1,
         "firstYear": 2019,
         "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2019,
-            3,
-            10800
+            3
           ]
         ]
       }
@@ -105,7 +98,6 @@
           "declarationId": 13906,
           "ongoing": true,
           "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 300000,
           "declarationYear": 2026
         },
         {
@@ -113,7 +105,28 @@
           "declarationId": 13903,
           "ongoing": true,
           "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 300000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "515490202",
+      "displayName": "Planeta Inesquecível, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13906,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 13903,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
           "declarationYear": 2026
         }
       ],
@@ -146,36 +159,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "515490202",
-      "displayName": "Planeta Inesquecível, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13906,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 750000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 13903,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 750000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 10800
+    "companiesWithContracts": 1
   }
 }

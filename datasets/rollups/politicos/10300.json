@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10300,
   "name": "Manuel José Coimbra Mourato",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10300/declaracoes",
@@ -19,61 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "504218611",
-      "displayName": "IUEM",
-      "canonicalName": "Egas Moniz Coop de Ensino Superior CRL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10772,
-          "ongoing": false,
-          "declaredRole": "Professor Auxiliar Convidado",
-          "declaredStartDate": "2010-02-01T00:00:00Z",
-          "declaredEndDate": "2024-08-30T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 125356.52,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 29781,
-        "distinctBuyers": 6,
-        "firstYear": 2013,
-        "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 116476.52,
-        "byYear": [
-          [
-            2013,
-            1,
-            8500
-          ],
-          [
-            2022,
-            1,
-            12401
-          ],
-          [
-            2023,
-            2,
-            95575.52
-          ],
-          [
-            2024,
-            1,
-            6000
-          ],
-          [
-            2026,
-            1,
-            2880
-          ]
-        ]
-      }
-    },
-    {
       "nif": "506899250",
       "displayName": "Câmara Municipal de Vila Nova da Barquinha",
       "canonicalName": "Município de Vila Nova da Barquinha",
@@ -91,39 +36,72 @@
       "tier": "C",
       "exposure": {
         "contractCount": 8,
-        "totalValueEUR": 34992.65,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 34992.65,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2016,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            1,
-            2641.51
+            1
           ],
           [
             2013,
-            3,
-            3869.22
+            3
           ],
           [
             2014,
-            2,
-            10482.82
+            2
           ],
           [
             2015,
-            1,
-            8999.55
+            1
           ],
           [
             2016,
-            1,
-            8999.55
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "504218611",
+      "displayName": "IUEM",
+      "canonicalName": "Egas Moniz Coop de Ensino Superior CRL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10772,
+          "ongoing": false,
+          "declaredRole": "Professor Auxiliar Convidado",
+          "declaredStartDate": "2010-02-01T00:00:00Z",
+          "declaredEndDate": "2024-08-30T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 6,
+        "firstYear": 2013,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2013,
+            1
+          ],
+          [
+            2022,
+            1
+          ],
+          [
+            2023,
+            2
+          ],
+          [
+            2024,
+            1
+          ],
+          [
+            2026,
+            1
           ]
         ]
       }
@@ -147,10 +125,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 160349.17
+    "companiesWithContracts": 2
   }
 }

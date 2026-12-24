@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "514247517",
   "name": "Instituto de Proteção e Assistência na Doença, IP",
   "lifetime": {
@@ -71,7 +71,126 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 1351736.29
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 12,
+        "totalValueEUR": 479186.76
+      },
+      {
+        "nif": "510342191",
+        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 205175
+      },
+      {
+        "nif": "506694615",
+        "name": "Devscope, S.A.",
+        "tier": "B",
+        "contractCount": 6,
+        "totalValueEUR": 199750
+      },
+      {
+        "nif": "500792887",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 175200
+      },
+      {
+        "nif": "503756237",
+        "name": "Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, EPE",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 142040.65
+      },
+      {
+        "nif": "505988283",
+        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 121150
+      },
+      {
+        "nif": "516480430",
+        "name": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 101792.84
+      },
+      {
+        "nif": "500900469",
+        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "tier": "C",
+        "contractCount": 8,
+        "totalValueEUR": 75340.22
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 9,
+        "totalValueEUR": 71555.1
+      },
+      {
+        "nif": "505128985",
+        "name": "NOESIS PORTUGAL - CONSULTADORIA EM SISTEMAS INFORMÁTICOS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 53081
+      },
+      {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 49000
+      },
+      {
+        "nif": "508080142",
+        "name": "Unidade Local de Saúde de São José, EPE",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 30000
+      },
+      {
+        "nif": "503095303",
+        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 25000
+      },
+      {
+        "nif": "500906840",
+        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 22075.48
+      },
+      {
+        "nif": "500745749",
+        "name": "Cruz Vermelha Portuguesa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10200
+      },
+      {
+        "nif": "509821197",
+        "name": "Unidade Local de Saúde de São João, EPE",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -96,54 +215,53 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 1351736.29
+        ]
       },
       {
         "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9839,
             "name": "Nuno Miguel Pereira de Oliveira"
           }
-        ],
-        "contractCount": 12,
-        "totalValueEUR": 479186.76
+        ]
       },
       {
-        "nif": "510342191",
-        "name": "Entidade de Serviços Partilhados da Administração Pública, IP",
-        "tier": "B",
-        "politicians": [
+        "nif": "500745749",
+        "holders": [
           {
-            "holderId": 7558,
-            "name": "Eugénio Manuel de Lima Antunes"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 205175
-      },
-      {
-        "nif": "506694615",
-        "name": "Devscope, S.A.",
-        "tier": "B",
-        "politicians": [
+            "holderId": 519,
+            "name": "Fernanda Perpétua Rodrigues"
+          },
           {
-            "holderId": 9886,
-            "name": "Carlos Nuno Alves de Oliveira"
+            "holderId": 5185,
+            "name": "Patrícia Monte Pinto Ribeiro Faro"
+          },
+          {
+            "holderId": 5625,
+            "name": "José Ribeiro da Costa Nunes"
+          },
+          {
+            "holderId": 6165,
+            "name": "Octávio Félix de Oliveira"
+          },
+          {
+            "holderId": 6555,
+            "name": "Luís Miguel Pais Antunes"
+          },
+          {
+            "holderId": 7923,
+            "name": "Hernâni Varanda Gerós"
+          },
+          {
+            "holderId": 12283,
+            "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 199750
+        ]
       },
       {
         "nif": "500792887",
-        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7864,
             "name": "Vítor Hugo Miranda Faria"
@@ -156,41 +274,167 @@
             "holderId": 12350,
             "name": "Afonso Reis Cabral"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 175200
+        ]
+      },
+      {
+        "nif": "500900469",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500906840",
+        "holders": [
+          {
+            "holderId": 628,
+            "name": "Pedro Pinto de Jesus"
+          },
+          {
+            "holderId": 5443,
+            "name": "Marcos Sá Rodrigues"
+          },
+          {
+            "holderId": 7951,
+            "name": "Luísa Maria Branco dos Santos Mota Delgado"
+          }
+        ]
+      },
+      {
+        "nif": "503095303",
+        "holders": [
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          }
+        ]
       },
       {
         "nif": "503756237",
-        "name": "Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, EPE",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4845,
             "name": "Juan Miguel Martín Iglesias"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 142040.65
+        ]
+      },
+      {
+        "nif": "504193279",
+        "holders": [
+          {
+            "holderId": 5120,
+            "name": "Alexandre Damasceno da Silva Poço"
+          },
+          {
+            "holderId": 11630,
+            "name": "Joana Cristina Veiga Carvalho Barbosa"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "505128985",
+        "holders": [
+          {
+            "holderId": 8921,
+            "name": "Miguel Filipe Nunes da Silva"
+          }
+        ]
       },
       {
         "nif": "505988283",
-        "name": "Ernst & Young Audit & Associados - SROC, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5249,
             "name": "Susana Isabel Quintal Barroso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 121150
+        ]
+      },
+      {
+        "nif": "506694615",
+        "holders": [
+          {
+            "holderId": 9886,
+            "name": "Carlos Nuno Alves de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "508080142",
+        "holders": [
+          {
+            "holderId": 7,
+            "name": "Helena Cristina de Matos Canhão"
+          },
+          {
+            "holderId": 1825,
+            "name": "João Luís da Costa Rito Dias Martins"
+          },
+          {
+            "holderId": 2179,
+            "name": "Maria Manuel de Figueiredo Barroso Baía Afonso"
+          },
+          {
+            "holderId": 5140,
+            "name": "Ana Isabel Correia dos Santos"
+          },
+          {
+            "holderId": 8241,
+            "name": "Maria João Pereira de Freitas Rodrigues"
+          },
+          {
+            "holderId": 10892,
+            "name": "Eduardo Polena Pacheco Araújo Costa"
+          },
+          {
+            "holderId": 10893,
+            "name": "Raquel Maria Sousa e Silva Ascenção"
+          },
+          {
+            "holderId": 11783,
+            "name": "Luís Manuel Viegas de Campos Pinheiro"
+          }
+        ]
+      },
+      {
+        "nif": "509821197",
+        "holders": [
+          {
+            "holderId": 2710,
+            "name": "Ponciano Manuel Castanheira de Oliveira"
+          },
+          {
+            "holderId": 8118,
+            "name": "Maria João Magalhães Pereira Campos"
+          },
+          {
+            "holderId": 12196,
+            "name": "Helder David Ribeiro Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "510342191",
+        "holders": [
+          {
+            "holderId": 7558,
+            "name": "Eugénio Manuel de Lima Antunes"
+          }
+        ]
       },
       {
         "nif": "516480430",
-        "name": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1050,
             "name": "Mário Manuel Leal Monteiro"
@@ -231,198 +475,7 @@
             "holderId": 8260,
             "name": "António Pedro da Fonseca Delicado"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 101792.84
-      },
-      {
-        "nif": "500900469",
-        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 75340.22
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 9,
-        "totalValueEUR": 71555.1
-      },
-      {
-        "nif": "505128985",
-        "name": "NOESIS PORTUGAL - CONSULTADORIA EM SISTEMAS INFORMÁTICOS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8921,
-            "name": "Miguel Filipe Nunes da Silva"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 53081
-      },
-      {
-        "nif": "504193279",
-        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5120,
-            "name": "Alexandre Damasceno da Silva Poço"
-          },
-          {
-            "holderId": 11630,
-            "name": "Joana Cristina Veiga Carvalho Barbosa"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 49000
-      },
-      {
-        "nif": "508080142",
-        "name": "Unidade Local de Saúde de São José, EPE",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 7,
-            "name": "Helena Cristina de Matos Canhão"
-          },
-          {
-            "holderId": 1825,
-            "name": "João Luís da Costa Rito Dias Martins"
-          },
-          {
-            "holderId": 2179,
-            "name": "Maria Manuel de Figueiredo Barroso Baía Afonso"
-          },
-          {
-            "holderId": 5140,
-            "name": "Ana Isabel Correia dos Santos"
-          },
-          {
-            "holderId": 8241,
-            "name": "Maria João Pereira de Freitas Rodrigues"
-          },
-          {
-            "holderId": 10892,
-            "name": "Eduardo Polena Pacheco Araújo Costa"
-          },
-          {
-            "holderId": 10893,
-            "name": "Raquel Maria Sousa e Silva Ascenção"
-          },
-          {
-            "holderId": 11783,
-            "name": "Luís Manuel Viegas de Campos Pinheiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 30000
-      },
-      {
-        "nif": "503095303",
-        "name": "Morais Leitão, Galvão Teles, Soares da Silva",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25000
-      },
-      {
-        "nif": "500906840",
-        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 628,
-            "name": "Pedro Pinto de Jesus"
-          },
-          {
-            "holderId": 5443,
-            "name": "Marcos Sá Rodrigues"
-          },
-          {
-            "holderId": 7951,
-            "name": "Luísa Maria Branco dos Santos Mota Delgado"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 22075.48
-      },
-      {
-        "nif": "500745749",
-        "name": "Cruz Vermelha Portuguesa",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 519,
-            "name": "Fernanda Perpétua Rodrigues"
-          },
-          {
-            "holderId": 5185,
-            "name": "Patrícia Monte Pinto Ribeiro Faro"
-          },
-          {
-            "holderId": 5625,
-            "name": "José Ribeiro da Costa Nunes"
-          },
-          {
-            "holderId": 6165,
-            "name": "Octávio Félix de Oliveira"
-          },
-          {
-            "holderId": 6555,
-            "name": "Luís Miguel Pais Antunes"
-          },
-          {
-            "holderId": 7923,
-            "name": "Hernâni Varanda Gerós"
-          },
-          {
-            "holderId": 12283,
-            "name": "Ricardo Jorge Correia de Matos"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10200
-      },
-      {
-        "nif": "509821197",
-        "name": "Unidade Local de Saúde de São João, EPE",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2710,
-            "name": "Ponciano Manuel Castanheira de Oliveira"
-          },
-          {
-            "holderId": 8118,
-            "name": "Maria João Magalhães Pereira Campos"
-          },
-          {
-            "holderId": 12196,
-            "name": "Helder David Ribeiro Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7000
+        ]
       }
     ]
   }

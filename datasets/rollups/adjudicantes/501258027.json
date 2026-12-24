@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501258027",
   "name": "Município de Arraiolos",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "502496878",
         "name": "CONSTRUÇÕES PRAGOSA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9694,
-            "name": "Paulo César da Costa Lourenço"
-          }
-        ],
         "contractCount": 14,
         "totalValueEUR": 931698.46
       },
@@ -89,12 +83,6 @@
         "nif": "509723560",
         "name": "WIKIBUILD SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 10564,
-            "name": "João Pedro Diniz Flor de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 599339.46
       },
@@ -102,12 +90,6 @@
         "nif": "503899550",
         "name": "Senpapor - Construções e Obras Públicas, Lda.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1113,
-            "name": "Bruno José Marchão Calha"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 593122.11
       },
@@ -115,7 +97,136 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 327699.33
+      },
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 121465.1
+      },
+      {
+        "nif": "509393284",
+        "name": "Astel Comércio de Equipamentos Industriais, Lda",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 60000
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 29201
+      },
+      {
+        "nif": "500197814",
+        "name": "MOTA-ENGIL - ENGENHARIA",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 27076
+      },
+      {
+        "nif": "500912645",
+        "name": "Ernst & Young, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 14952
+      },
+      {
+        "nif": "504236091",
+        "name": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12140
+      },
+      {
+        "nif": "500906840",
+        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10200
+      },
+      {
+        "nif": "504394029",
+        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8838.29
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6978.09
+      },
+      {
+        "nif": "508457467",
+        "name": "Science4You, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 5157.65
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500906840",
+        "holders": [
+          {
+            "holderId": 628,
+            "name": "Pedro Pinto de Jesus"
+          },
+          {
+            "holderId": 5443,
+            "name": "Marcos Sá Rodrigues"
+          },
+          {
+            "holderId": 7951,
+            "name": "Luísa Maria Branco dos Santos Mota Delgado"
+          }
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
+          {
+            "holderId": 8784,
+            "name": "Mariana Campos Carvalho Coelho"
+          },
+          {
+            "holderId": 9270,
+            "name": "Bruno Manuel Curto Marques"
+          },
+          {
+            "holderId": 12184,
+            "name": "Carla Cristina Martins de Sá Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -148,88 +259,38 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 327699.33
+        ]
+      },
+      {
+        "nif": "502496878",
+        "holders": [
+          {
+            "holderId": 9694,
+            "name": "Paulo César da Costa Lourenço"
+          }
+        ]
       },
       {
         "nif": "503640549",
-        "name": "Caravela Companhia de Seguros SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 121465.1
+        ]
       },
       {
-        "nif": "509393284",
-        "name": "Astel Comércio de Equipamentos Industriais, Lda",
-        "tier": "B",
-        "politicians": [
+        "nif": "503899550",
+        "holders": [
           {
-            "holderId": 8066,
-            "name": "José Frederico Abecassis Dotti"
+            "holderId": 1113,
+            "name": "Bruno José Marchão Calha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 60000
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 29201
-      },
-      {
-        "nif": "500197814",
-        "name": "MOTA-ENGIL - ENGENHARIA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 27076
-      },
-      {
-        "nif": "500912645",
-        "name": "Ernst & Young, S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8784,
-            "name": "Mariana Campos Carvalho Coelho"
-          },
-          {
-            "holderId": 9270,
-            "name": "Bruno Manuel Curto Marques"
-          },
-          {
-            "holderId": 12184,
-            "name": "Carla Cristina Martins de Sá Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14952
+        ]
       },
       {
         "nif": "504236091",
-        "name": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2095,
             "name": "Augusta Manuel Pereira de Jesus Cachoupo"
@@ -242,36 +303,11 @@
             "holderId": 6679,
             "name": "Isabel Luísa Caldeira Gonçalves Ferreira Cardoso Manso Preto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12140
-      },
-      {
-        "nif": "500906840",
-        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 628,
-            "name": "Pedro Pinto de Jesus"
-          },
-          {
-            "holderId": 5443,
-            "name": "Marcos Sá Rodrigues"
-          },
-          {
-            "holderId": 7951,
-            "name": "Luísa Maria Branco dos Santos Mota Delgado"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10200
+        ]
       },
       {
         "nif": "504394029",
-        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3478,
             "name": "Marco André Fernandes Martins"
@@ -284,35 +320,43 @@
             "holderId": 12305,
             "name": "Eugénio Baptista da Cruz"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8838.29
+        ]
       },
       {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6978.09
+        ]
       },
       {
         "nif": "508457467",
-        "name": "Science4You, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5338,
             "name": "Ivan da Costa Gonçalves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5157.65
+        ]
+      },
+      {
+        "nif": "509393284",
+        "holders": [
+          {
+            "holderId": 8066,
+            "name": "José Frederico Abecassis Dotti"
+          }
+        ]
+      },
+      {
+        "nif": "509723560",
+        "holders": [
+          {
+            "holderId": 10564,
+            "name": "João Pedro Diniz Flor de Oliveira"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3911,
   "name": "Raúl Augusto Duarte Violante",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3911/declaracoes",
@@ -19,23 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "505941350",
-      "displayName": "Municipio de Santarém",
-      "canonicalName": "Município de Santarém",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10626,
-          "ongoing": true,
-          "declaredRole": "Deputado Municipal",
-          "declaredStartDate": "2021-10-29T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "507119940",
       "displayName": "Freguesia de Pernes",
       "canonicalName": "Freguesia de Pernes",
@@ -51,12 +34,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "505941350",
+      "displayName": "Municipio de Santarém",
+      "canonicalName": "Município de Santarém",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10626,
+          "ongoing": true,
+          "declaredRole": "Deputado Municipal",
+          "declaredStartDate": "2021-10-29T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

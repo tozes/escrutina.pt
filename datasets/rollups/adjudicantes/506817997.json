@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506817997",
   "name": "Termalistur - Termas de S. Pedro do Sul, EM, SA",
   "lifetime": {
@@ -51,7 +51,77 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 189862.57
+      },
+      {
+        "nif": "507797400",
+        "name": "MicroChem - Ensaios e Análises Técnicas Lda.",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 64424.5
+      },
+      {
+        "nif": "515158895",
+        "name": "MBT, Lda",
+        "tier": "A",
+        "contractCount": 3,
+        "totalValueEUR": 48985
+      },
+      {
+        "nif": "504474170",
+        "name": "FNWAY CONSULTING, LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 47950
+      },
+      {
+        "nif": "502083514",
+        "name": "Universidade da Beira Interior",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 46500
+      },
+      {
+        "nif": "500960046",
+        "name": "Caixa Geral de Depósitos",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 21665.86
+      },
+      {
+        "nif": "501617582",
+        "name": "Universidade de Coimbra (OE)",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 18451.5
+      },
+      {
+        "nif": "503024554",
+        "name": "Rádio Noticias, Produções e Publicidade, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 15200
+      },
+      {
+        "nif": "501507930",
+        "name": "Instituto Superior Técnico",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 14027.6
+      },
+      {
+        "nif": "502379707",
+        "name": "SOSEL - CORRETORES DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -64,83 +134,11 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 189862.57
-      },
-      {
-        "nif": "507797400",
-        "name": "MicroChem - Ensaios e Análises Técnicas Lda.",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 9703,
-            "name": "José Miguel de Vasconcelos Aguiar Soares"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 64424.5
-      },
-      {
-        "nif": "515158895",
-        "name": "MBT, Lda",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 1427,
-            "name": "Tiago José Carrilho Martins Pereira Nabais"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 48985
-      },
-      {
-        "nif": "504474170",
-        "name": "FNWAY CONSULTING, LDA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7801,
-            "name": "João Jorge Arêde Correia Neves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 47950
-      },
-      {
-        "nif": "502083514",
-        "name": "Universidade da Beira Interior",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 1250,
-            "name": "Pedro Manuel Figueiredo Neto"
-          },
-          {
-            "holderId": 5324,
-            "name": "Hugo Daniel Alves Martins de Carvalho"
-          },
-          {
-            "holderId": 6894,
-            "name": "Francisco Goiana Godinho da Silva"
-          },
-          {
-            "holderId": 7464,
-            "name": "Mário Lino Barata Raposo"
-          },
-          {
-            "holderId": 7471,
-            "name": "Ana Isabel de Jesus Martinho"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 46500
+        ]
       },
       {
         "nif": "500960046",
-        "name": "Caixa Geral de Depósitos",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -169,15 +167,60 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 21665.86
+        ]
+      },
+      {
+        "nif": "501507930",
+        "holders": [
+          {
+            "holderId": 1021,
+            "name": "Francisco Miguel Garcia Gonçalves de Lima"
+          },
+          {
+            "holderId": 1237,
+            "name": "Tiago Alexandre Abranches Teixeira Lopes Farias"
+          },
+          {
+            "holderId": 1799,
+            "name": "Carlos Manuel Félix Moedas"
+          },
+          {
+            "holderId": 2065,
+            "name": "Paulo José de Ribeiro Moita de Macedo"
+          },
+          {
+            "holderId": 3188,
+            "name": "Ivo Luís de La Cerda Garcia e Sousa"
+          },
+          {
+            "holderId": 4361,
+            "name": "Arlindo Manuel Limede de Oliveira"
+          },
+          {
+            "holderId": 4956,
+            "name": "Frederico André Branco dos Reis Francisco"
+          },
+          {
+            "holderId": 5682,
+            "name": "Maria João Correia Colunas Pereira"
+          },
+          {
+            "holderId": 5684,
+            "name": "Alberto Manuel Rodrigues da Silva"
+          },
+          {
+            "holderId": 7770,
+            "name": "Raquel Alexandra de Jesus Gil Martins Brízida Castro"
+          },
+          {
+            "holderId": 10892,
+            "name": "Eduardo Polena Pacheco Araújo Costa"
+          }
+        ]
       },
       {
         "nif": "501617582",
-        "name": "Universidade de Coimbra (OE)",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 352,
             "name": "Alexandre Manuel de Oliveira Soares Tavares"
@@ -246,15 +289,45 @@
             "holderId": 11683,
             "name": "António José Barata Figueiredo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 18451.5
+        ]
+      },
+      {
+        "nif": "502083514",
+        "holders": [
+          {
+            "holderId": 1250,
+            "name": "Pedro Manuel Figueiredo Neto"
+          },
+          {
+            "holderId": 5324,
+            "name": "Hugo Daniel Alves Martins de Carvalho"
+          },
+          {
+            "holderId": 6894,
+            "name": "Francisco Goiana Godinho da Silva"
+          },
+          {
+            "holderId": 7464,
+            "name": "Mário Lino Barata Raposo"
+          },
+          {
+            "holderId": 7471,
+            "name": "Ana Isabel de Jesus Martinho"
+          }
+        ]
+      },
+      {
+        "nif": "502379707",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          }
+        ]
       },
       {
         "nif": "503024554",
-        "name": "Rádio Noticias, Produções e Publicidade, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4979,
             "name": "Ana Catarina Veiga dos Santos Mendonça Mendes"
@@ -271,75 +344,34 @@
             "holderId": 5646,
             "name": "Pedro Miguel de Azeredo Duarte"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15200
+        ]
       },
       {
-        "nif": "501507930",
-        "name": "Instituto Superior Técnico",
-        "tier": "C",
-        "politicians": [
+        "nif": "504474170",
+        "holders": [
           {
-            "holderId": 1021,
-            "name": "Francisco Miguel Garcia Gonçalves de Lima"
-          },
-          {
-            "holderId": 1237,
-            "name": "Tiago Alexandre Abranches Teixeira Lopes Farias"
-          },
-          {
-            "holderId": 1799,
-            "name": "Carlos Manuel Félix Moedas"
-          },
-          {
-            "holderId": 2065,
-            "name": "Paulo José de Ribeiro Moita de Macedo"
-          },
-          {
-            "holderId": 3188,
-            "name": "Ivo Luís de La Cerda Garcia e Sousa"
-          },
-          {
-            "holderId": 4361,
-            "name": "Arlindo Manuel Limede de Oliveira"
-          },
-          {
-            "holderId": 4956,
-            "name": "Frederico André Branco dos Reis Francisco"
-          },
-          {
-            "holderId": 5682,
-            "name": "Maria João Correia Colunas Pereira"
-          },
-          {
-            "holderId": 5684,
-            "name": "Alberto Manuel Rodrigues da Silva"
-          },
-          {
-            "holderId": 7770,
-            "name": "Raquel Alexandra de Jesus Gil Martins Brízida Castro"
-          },
-          {
-            "holderId": 10892,
-            "name": "Eduardo Polena Pacheco Araújo Costa"
+            "holderId": 7801,
+            "name": "João Jorge Arêde Correia Neves"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 14027.6
+        ]
       },
       {
-        "nif": "502379707",
-        "name": "SOSEL - CORRETORES DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "507797400",
+        "holders": [
           {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
+            "holderId": 9703,
+            "name": "José Miguel de Vasconcelos Aguiar Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
+      },
+      {
+        "nif": "515158895",
+        "holders": [
+          {
+            "holderId": 1427,
+            "name": "Tiago José Carrilho Martins Pereira Nabais"
+          }
+        ]
       }
     ]
   }

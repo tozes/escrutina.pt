@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9020,
   "name": "Marina Gomes Ferreira Gregório",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9020/declaracoes",
@@ -18,6 +18,22 @@
   "mostRecentDeclarationId": 14379,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "508499070",
+      "displayName": "JFB, Reparação e Manutenção de Automóveis, Unip. Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14379,
+          "ongoing": true,
+          "declaredRole": "gerente/ administrativa",
+          "declaredStartDate": "2009-03-31T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
     {
       "nif": "506956750",
       "displayName": "Junta de Freguesia de Casal Comba",
@@ -43,28 +59,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "508499070",
-      "displayName": "JFB, Reparação e Manutenção de Automóveis, Unip. Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14379,
-          "ongoing": true,
-          "declaredRole": "gerente/ administrativa",
-          "declaredStartDate": "2009-03-31T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

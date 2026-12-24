@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2661,
   "name": "Ricardo Manuel Nogueira Bernardes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2661/declaracoes",
@@ -86,70 +86,54 @@
       "tier": "C",
       "exposure": {
         "contractCount": 7,
-        "totalValueEUR": 51664,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 29539,
-        "distinctBuyers": 7,
         "firstYear": 2015,
         "lastYear": 2025,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 51664,
         "byYear": [
           [
             2015,
-            2,
-            14326
+            2
           ],
           [
             2016,
-            1,
-            6760
+            1
           ],
           [
             2017,
-            1,
-            2053
+            1
           ],
           [
             2023,
-            1,
-            6400
+            1
           ],
           [
             2025,
-            2,
-            22125
+            2
           ]
         ]
       }
     },
     {
-      "nif": "233993240",
-      "displayName": "prestador de serviços",
+      "nif": "600073270",
+      "displayName": "Direção-Geral do Emprego e das Relações de Trabalho",
+      "canonicalName": "Direção-Geral do Emprego e das Relações de Trabalho",
       "links": [
         {
-          "kind": "other_activity",
+          "kind": "activity",
           "declarationId": 14424,
-          "ongoing": true,
-          "declaredRole": "Outros Prestadores de Serviços  - Código 1519",
-          "declaredStartDate": "2024-01-24T16:01:00Z",
+          "ongoing": false,
+          "declaredRole": "Subdiretor-Geral",
+          "declaredStartDate": "2020-11-02T14:50:00Z",
+          "declaredEndDate": "2024-03-15T14:50:00Z",
           "declarationYear": 2026
         },
         {
-          "kind": "other_activity",
+          "kind": "activity",
           "declarationId": 7723,
-          "ongoing": true,
-          "declaredRole": "Outros Prestadores de Serviços  - Código 1519",
-          "declaredStartDate": "2024-01-24T16:01:00Z",
+          "ongoing": false,
+          "declaredRole": "Subdiretor-Geral",
+          "declaredStartDate": "2020-11-02T14:50:00Z",
+          "declaredEndDate": "2024-03-15T14:50:00Z",
           "declarationYear": 2025
-        },
-        {
-          "kind": "other_activity",
-          "declarationId": 2350,
-          "ongoing": true,
-          "declaredRole": "Outros Prestadores de Serviços  - Código 1519",
-          "declaredStartDate": "2024-01-24T16:01:00Z",
-          "declarationYear": 2024
         }
       ],
       "tier": "C",
@@ -207,37 +191,40 @@
       "exposure": null
     },
     {
-      "nif": "600073270",
-      "displayName": "Direção-Geral do Emprego e das Relações de Trabalho",
-      "canonicalName": "Direção-Geral do Emprego e das Relações de Trabalho",
+      "nif": "233993240",
+      "displayName": "prestador de serviços",
       "links": [
         {
-          "kind": "activity",
+          "kind": "other_activity",
           "declarationId": 14424,
-          "ongoing": false,
-          "declaredRole": "Subdiretor-Geral",
-          "declaredStartDate": "2020-11-02T14:50:00Z",
-          "declaredEndDate": "2024-03-15T14:50:00Z",
+          "ongoing": true,
+          "declaredRole": "Outros Prestadores de Serviços  - Código 1519",
+          "declaredStartDate": "2024-01-24T16:01:00Z",
           "declarationYear": 2026
         },
         {
-          "kind": "activity",
+          "kind": "other_activity",
           "declarationId": 7723,
-          "ongoing": false,
-          "declaredRole": "Subdiretor-Geral",
-          "declaredStartDate": "2020-11-02T14:50:00Z",
-          "declaredEndDate": "2024-03-15T14:50:00Z",
+          "ongoing": true,
+          "declaredRole": "Outros Prestadores de Serviços  - Código 1519",
+          "declaredStartDate": "2024-01-24T16:01:00Z",
           "declarationYear": 2025
+        },
+        {
+          "kind": "other_activity",
+          "declarationId": 2350,
+          "ongoing": true,
+          "declaredRole": "Outros Prestadores de Serviços  - Código 1519",
+          "declaredStartDate": "2024-01-24T16:01:00Z",
+          "declarationYear": 2024
         }
       ],
       "tier": "C",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 51664
+    "companiesWithContracts": 1
   }
 }

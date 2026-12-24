@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502924055",
   "name": "Associação de Municípios do Alto Tâmega (AMAT)",
   "lifetime": {
@@ -31,20 +31,6 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 18200.04
       },
@@ -52,7 +38,14 @@
         "nif": "502117524",
         "name": "Instituto de Gestão e Administração Pública",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 5500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502117524",
+        "holders": [
           {
             "holderId": 5461,
             "name": "José Pedro Fernandes Barroso Dias Neto"
@@ -69,9 +62,24 @@
             "holderId": 8276,
             "name": "Alexandre Nuno dos Santos Antunes Capucha"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5500
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510834086",
   "name": "União das Freguesias de Aldeia Galega da Merceana e Aldeia Gavinha",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "501464301",
         "name": "Caixa Central de Crédito Agrí­cola Mútuo, CRL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4976,
-            "name": "João Nuno Marques de Carvalho Mendes"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 91347.26
       },
@@ -44,7 +38,14 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 41093.75
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500960046",
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -73,9 +74,16 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 41093.75
+        ]
+      },
+      {
+        "nif": "501464301",
+        "holders": [
+          {
+            "holderId": 4976,
+            "name": "João Nuno Marques de Carvalho Mendes"
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 10890,
   "name": "Carla Maria Brêa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10890/declaracoes",
@@ -35,29 +35,20 @@
       "tier": "B",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 97900,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 74900,
-        "distinctBuyers": 1,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 18000,
         "byYear": [
           [
             2012,
-            1,
-            74900
+            1
           ],
           [
             2025,
-            1,
-            5000
+            1
           ],
           [
             2026,
-            2,
-            18000
+            2
           ]
         ]
       }
@@ -80,10 +71,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 97900
+    "companiesWithContracts": 1
   }
 }

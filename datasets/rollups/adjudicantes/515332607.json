@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "515332607",
   "name": "RSTJ - Gestão e Tratamento Resíduos, EIM, SA",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "506554791",
         "name": "ECODEAL - Gestão Integral de Resíduos Industriais, S.A",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2549,
-            "name": "Paulo Jorge Mira Lucas Cegonho Queimado"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 254928
       },
@@ -49,12 +43,6 @@
         "nif": "503009482",
         "name": "Abreu & Associados – Sociedade de Advogados, SP, RL",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5645,
-            "name": "Manuel Castro de Almeida"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 102500
       },
@@ -62,12 +50,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 58400.16
       },
@@ -75,12 +57,6 @@
         "nif": "510493858",
         "name": "APPLUS PORTUGAL, LDA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12548,
-            "name": "Rogério Duarte Costa"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 17750
       },
@@ -88,7 +64,46 @@
         "nif": "503657190",
         "name": "Escola Nacional de Bombeiros",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9730
+      },
+      {
+        "nif": "502877472",
+        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8720
+      },
+      {
+        "nif": "512103380",
+        "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 6240
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502877472",
+        "holders": [
+          {
+            "holderId": 8252,
+            "name": "João Pedro Cortez de Morais Rodrigues"
+          }
+        ]
+      },
+      {
+        "nif": "503009482",
+        "holders": [
+          {
+            "holderId": 5645,
+            "name": "Manuel Castro de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "503657190",
+        "holders": [
           {
             "holderId": 3182,
             "name": "Pedro Miguel César Ribeiro"
@@ -105,35 +120,43 @@
             "holderId": 12428,
             "name": "Albertino Pereira Ventura"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9730
+        ]
       },
       {
-        "nif": "502877472",
-        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "504615947",
+        "holders": [
           {
-            "holderId": 8252,
-            "name": "João Pedro Cortez de Morais Rodrigues"
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8720
+        ]
+      },
+      {
+        "nif": "506554791",
+        "holders": [
+          {
+            "holderId": 2549,
+            "name": "Paulo Jorge Mira Lucas Cegonho Queimado"
+          }
+        ]
+      },
+      {
+        "nif": "510493858",
+        "holders": [
+          {
+            "holderId": 12548,
+            "name": "Rogério Duarte Costa"
+          }
+        ]
       },
       {
         "nif": "512103380",
-        "name": "Açorgeo - Sociedade de Estudos Geotécnicos, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3629,
             "name": "Miguel Ângelo Couto Bernardo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 6240
+        ]
       }
     ]
   }

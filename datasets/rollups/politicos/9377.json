@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9377,
   "name": "António Rodrigo da Silva Oliveira Gomes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9377/declaracoes",
@@ -36,100 +36,30 @@
           "declarationId": 11696,
           "ongoing": true,
           "declaredSharePercent": 0.1875,
-          "declaredSocialValueEUR": 8539100,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 12,
-        "totalValueEUR": 1543573.57,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 227890.47,
-        "distinctBuyers": 1,
         "firstYear": 2022,
         "lastYear": 2026,
-        "duringLinkCount": 12,
-        "duringLinkValueEUR": 1543573.57,
         "byYear": [
           [
             2022,
-            1,
-            107050
+            1
           ],
           [
             2023,
-            1,
-            120840.47
+            1
           ],
           [
             2024,
-            5,
-            514608.36
+            5
           ],
           [
             2026,
-            5,
-            801074.74
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "502177101",
-      "displayName": "CÂMARA MUNICIPAL DA LOURINHÃ",
-      "canonicalName": "Município da Lourinhã",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11696,
-          "ongoing": true,
-          "declaredRole": "VEREADOR",
-          "declaredStartDate": "2025-11-01T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 28910.29,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 24476.32,
-        "distinctBuyers": 2,
-        "firstYear": 2013,
-        "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 2830.2,
-        "byYear": [
-          [
-            2013,
-            1,
-            6005.83
-          ],
-          [
-            2014,
-            1,
-            6156.83
-          ],
-          [
-            2015,
-            1,
-            6156.83
-          ],
-          [
-            2016,
-            1,
-            6156.83
-          ],
-          [
-            2025,
-            1,
-            1603.77
-          ],
-          [
-            2026,
-            1,
-            2830.2
+            5
           ]
         ]
       }
@@ -151,32 +81,86 @@
       "tier": "C",
       "exposure": {
         "contractCount": 9,
-        "totalValueEUR": 2589.19,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 500,
-        "distinctBuyers": 3,
         "firstYear": 2014,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            500
+            1
           ],
           [
             2020,
-            7,
-            1914.07
+            7
           ],
           [
             2021,
-            1,
-            175.12
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "502177101",
+      "displayName": "CÂMARA MUNICIPAL DA LOURINHÃ",
+      "canonicalName": "Município da Lourinhã",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11696,
+          "ongoing": true,
+          "declaredRole": "VEREADOR",
+          "declaredStartDate": "2025-11-01T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 6,
+        "firstYear": 2013,
+        "lastYear": 2026,
+        "byYear": [
+          [
+            2013,
+            1
+          ],
+          [
+            2014,
+            1
+          ],
+          [
+            2015,
+            1
+          ],
+          [
+            2016,
+            1
+          ],
+          [
+            2025,
+            1
+          ],
+          [
+            2026,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "514786663",
+      "displayName": "SABORALTERNATIVO",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11696,
+          "ongoing": true,
+          "declaredRole": "GERENTE",
+          "declaredStartDate": "2018-02-20T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     },
     {
       "nif": "509072690",
@@ -195,34 +179,15 @@
           "declarationId": 11696,
           "ongoing": true,
           "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 166666,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "514786663",
-      "displayName": "SABORALTERNATIVO",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11696,
-          "ongoing": true,
-          "declaredRole": "GERENTE",
-          "declaredStartDate": "2018-02-20T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 1575073.05
+    "companiesWithContracts": 3
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3756,
   "name": "Pedro Filipe Goulart Almeida",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3756/declaracoes",
@@ -54,102 +54,59 @@
       "tier": "B",
       "exposure": {
         "contractCount": 138,
-        "totalValueEUR": 254911.72,
-        "ajusteDiretoCount": 129,
-        "ajusteDiretoValueEUR": 237305.21,
-        "distinctBuyers": 15,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 66,
-        "duringLinkValueEUR": 137367.26,
         "byYear": [
           [
             2015,
-            2,
-            5422.44
+            2
           ],
           [
             2016,
-            1,
-            5422.44
+            1
           ],
           [
             2017,
-            14,
-            17622.76
+            14
           ],
           [
             2018,
-            11,
-            17106.01
+            11
           ],
           [
             2019,
-            10,
-            23961.32
+            10
           ],
           [
             2020,
-            6,
-            5807.91
+            6
           ],
           [
             2021,
-            10,
-            15577.18
+            10
           ],
           [
             2022,
-            8,
-            18684.66
+            8
           ],
           [
             2023,
-            20,
-            46075.42
+            20
           ],
           [
             2024,
-            25,
-            52994.5
+            25
           ],
           [
             2025,
-            20,
-            31241
+            20
           ],
           [
             2026,
-            11,
-            14996.08
+            11
           ]
         ]
       }
-    },
-    {
-      "nif": "512028800",
-      "displayName": "Rancho Folclórico Santa Cecília da Fajã de Cima",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14748,
-          "ongoing": false,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "2016-02-16T01:00:00Z",
-          "declaredEndDate": "2026-03-26T01:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 10940,
-          "ongoing": true,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "2016-02-16T01:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "512047618",
@@ -175,12 +132,35 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "512028800",
+      "displayName": "Rancho Folclórico Santa Cecília da Fajã de Cima",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14748,
+          "ongoing": false,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2016-02-16T01:00:00Z",
+          "declaredEndDate": "2026-03-26T01:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 10940,
+          "ongoing": true,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2016-02-16T01:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 254911.72
+    "companiesWithContracts": 1
   }
 }

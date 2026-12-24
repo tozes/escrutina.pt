@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510344755",
   "name": "Adega Verde de Castelo de Paiva, Cooperativa C. R. L.",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "505111667",
         "name": "Urbe - Consultores Associados, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 3936,
-            "name": "Henrique Manuel Azevedo Martins"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 121845
       },
@@ -54,7 +48,21 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 1440
+      },
+      {
+        "nif": "506093190",
+        "name": "Penasegur - Mediação de Seguros, Lda",
+        "tier": "A",
+        "contractCount": 2,
+        "totalValueEUR": 1211.8
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -67,22 +75,25 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 1440
+        ]
+      },
+      {
+        "nif": "505111667",
+        "holders": [
+          {
+            "holderId": 3936,
+            "name": "Henrique Manuel Azevedo Martins"
+          }
+        ]
       },
       {
         "nif": "506093190",
-        "name": "Penasegur - Mediação de Seguros, Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 12523,
             "name": "Sérgio Fernando Alves Brochado"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 1211.8
+        ]
       }
     ]
   }

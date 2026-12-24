@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "503693812",
   "name": "Suldouro - Valorização e Tratamento de Resíduos Sólidos Urbanos, SA",
   "lifetime": {
@@ -41,12 +41,6 @@
         "nif": "501489126",
         "name": "Domingos da Silva teixeira, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5371,
-            "name": "João Diogo da Silva Semedo"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 12988565.66
       },
@@ -54,12 +48,6 @@
         "nif": "500131210",
         "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 49200
       },
@@ -67,20 +55,6 @@
         "nif": "504763202",
         "name": "Águas de Gaia, EM, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4301,
-            "name": "João Pedro Teixeira Brito da Silva"
-          },
-          {
-            "holderId": 9279,
-            "name": "Fernando Barbosa Alves Pereira"
-          },
-          {
-            "holderId": 12405,
-            "name": "Joana Dourado Assoreira Almendra"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 48000
       },
@@ -88,12 +62,6 @@
         "nif": "502790652",
         "name": "TELLES DE ABREU E ASSOCIADOS SOCIEDADE DE ADVOGADOS RL",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5696,
-            "name": "João Rodrigo Pinho de Almeida"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 31825
       },
@@ -101,7 +69,68 @@
         "nif": "504394029",
         "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 19520
+      },
+      {
+        "nif": "504344285",
+        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 17500
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 17392.24
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "501489126",
+        "holders": [
+          {
+            "holderId": 5371,
+            "name": "João Diogo da Silva Semedo"
+          }
+        ]
+      },
+      {
+        "nif": "502790652",
+        "holders": [
+          {
+            "holderId": 5696,
+            "name": "João Rodrigo Pinho de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "504344285",
+        "holders": [
+          {
+            "holderId": 5806,
+            "name": "Tiago Meneses Moutinho Macieirinha"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
+          }
+        ]
+      },
+      {
+        "nif": "504394029",
+        "holders": [
           {
             "holderId": 3478,
             "name": "Marco André Fernandes Martins"
@@ -114,39 +143,33 @@
             "holderId": 12305,
             "name": "Eugénio Baptista da Cruz"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 19520
-      },
-      {
-        "nif": "504344285",
-        "name": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5806,
-            "name": "Tiago Meneses Moutinho Macieirinha"
-          },
-          {
-            "holderId": 12423,
-            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 17500
+        ]
       },
       {
         "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5296,
             "name": "Carlos Manuel Guimarães Oliveira Pinto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 17392.24
+        ]
+      },
+      {
+        "nif": "504763202",
+        "holders": [
+          {
+            "holderId": 4301,
+            "name": "João Pedro Teixeira Brito da Silva"
+          },
+          {
+            "holderId": 9279,
+            "name": "Fernando Barbosa Alves Pereira"
+          },
+          {
+            "holderId": 12405,
+            "name": "Joana Dourado Assoreira Almendra"
+          }
+        ]
       }
     ]
   }

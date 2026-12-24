@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506695018",
   "name": "Gestão de Equipamentos do Município de Chaves, EM, SA",
   "lifetime": {
@@ -61,7 +61,58 @@
         "nif": "503454109",
         "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
         "tier": "C",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 101049.99
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 25072.2
+      },
+      {
+        "nif": "502220473",
+        "name": "Ageas Portugal, Companhia de Seguros de Vida, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 24730.17
+      },
+      {
+        "nif": "515134465",
+        "name": "AQUAVALOR - Centro de Valorização e Transferência de Tecnologia da Água - Associação",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 15640.61
+      },
+      {
+        "nif": "516423240",
+        "name": "Rodrigo Carvalho, Virgílio Macedo e Associados, SROC, LDA",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 12960
+      },
+      {
+        "nif": "504474170",
+        "name": "FNWAY CONSULTING, LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 4500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "502220473",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          }
+        ]
+      },
+      {
+        "nif": "503454109",
+        "holders": [
           {
             "holderId": 488,
             "name": "Rui Sérgio dos Santos Fernandes"
@@ -74,74 +125,43 @@
             "holderId": 7504,
             "name": "Filipe António Osório de Almeida Pontes"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 101049.99
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 25072.2
-      },
-      {
-        "nif": "502220473",
-        "name": "Ageas Portugal, Companhia de Seguros de Vida, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 24730.17
-      },
-      {
-        "nif": "515134465",
-        "name": "AQUAVALOR - Centro de Valorização e Transferência de Tecnologia da Água - Associação",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4119,
-            "name": "Maria de Fátima Pereira Fernandes Alves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 15640.61
-      },
-      {
-        "nif": "516423240",
-        "name": "Rodrigo Carvalho, Virgílio Macedo e Associados, SROC, LDA",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 6208,
-            "name": "Fernando Virgílio Cabral da Cruz Macedo"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12960
+        ]
       },
       {
         "nif": "504474170",
-        "name": "FNWAY CONSULTING, LDA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7801,
             "name": "João Jorge Arêde Correia Neves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 4500
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "515134465",
+        "holders": [
+          {
+            "holderId": 4119,
+            "name": "Maria de Fátima Pereira Fernandes Alves"
+          }
+        ]
+      },
+      {
+        "nif": "516423240",
+        "holders": [
+          {
+            "holderId": 6208,
+            "name": "Fernando Virgílio Cabral da Cruz Macedo"
+          }
+        ]
       }
     ]
   }

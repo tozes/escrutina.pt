@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5309,
   "name": "Cláudia Patrícia Homem de Gouveia Dantas",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5309/declaracoes",
@@ -27,22 +27,6 @@
   "mostRecentDeclarationId": 367,
   "parliamentary": null,
   "companies": [
-    {
-      "nif": "511138199",
-      "displayName": "Lajesol, Lda.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 367,
-          "ongoing": true,
-          "declaredSharePercent": 0.2426,
-          "declaredSocialValueEUR": 122205,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
     {
       "nif": "600054128",
       "displayName": "Assembleia Republica",
@@ -114,12 +98,25 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "511138199",
+      "displayName": "Lajesol, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 367,
+          "ongoing": true,
+          "declaredSharePercent": 0.2426,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

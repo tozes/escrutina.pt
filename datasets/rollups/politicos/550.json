@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 550,
   "name": "Rui Leite de Castro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-550/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "270597913",
-      "displayName": "Rui Leite de Castro",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8235,
-          "ongoing": true,
-          "declaredRole": "Engenheiro Civil",
-          "declaredStartDate": "2022-01-01T19:13:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "510225560",
       "displayName": "MANUEL FERNANDO NOVAIS OLIVEIRA, UNIPESSOAL LDA",
       "links": [
@@ -49,12 +33,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "270597913",
+      "displayName": "Rui Leite de Castro",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8235,
+          "ongoing": true,
+          "declaredRole": "Engenheiro Civil",
+          "declaredStartDate": "2022-01-01T19:13:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

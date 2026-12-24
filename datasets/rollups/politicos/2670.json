@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2670,
   "name": "Maria Isabel Góis Teixeira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2670/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "140316043",
-      "displayName": "Município de Velas",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8180,
-          "ongoing": true,
-          "declaredRole": "Vereadora",
-          "declaredStartDate": "2025-11-04T10:29:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "672000830",
       "displayName": "Assembleia Legislativa Região Autónoma Açores",
       "canonicalName": "Assembleia Legislativa da Região Autónoma dos Açores",
@@ -50,12 +34,26 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "140316043",
+      "displayName": "Município de Velas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8180,
+          "ongoing": true,
+          "declaredRole": "Vereadora",
+          "declaredStartDate": "2025-11-04T10:29:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

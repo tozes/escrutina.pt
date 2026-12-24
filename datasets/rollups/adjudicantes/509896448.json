@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "509896448",
   "name": "Associação de Municípios do Douro e Tâmega",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "514132353",
         "name": "Periodic Table of Events, lda",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 7294,
-            "name": "Ana Maria Esteves Fernandes"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 22764
       },
@@ -44,12 +38,6 @@
         "nif": "517289580",
         "name": "Dower CMNS - Sociedade de Advogados, SP, RL",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5984,
-            "name": "Pedro Miguel Neves de Sousa"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 17000
       },
@@ -57,7 +45,14 @@
         "nif": "501413197",
         "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 5000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501413197",
+        "holders": [
           {
             "holderId": 658,
             "name": "Augusto Ernesto Santos Silva"
@@ -214,9 +209,25 @@
             "holderId": 12515,
             "name": "Sandra Maria Tavares da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5000
+        ]
+      },
+      {
+        "nif": "514132353",
+        "holders": [
+          {
+            "holderId": 7294,
+            "name": "Ana Maria Esteves Fernandes"
+          }
+        ]
+      },
+      {
+        "nif": "517289580",
+        "holders": [
+          {
+            "holderId": 5984,
+            "name": "Pedro Miguel Neves de Sousa"
+          }
+        ]
       }
     ]
   }

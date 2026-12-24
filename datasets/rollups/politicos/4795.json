@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4795,
   "name": "Pedro Daniel Machado Gomes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4795/declaracoes",
@@ -52,89 +52,68 @@
       "tier": "C",
       "exposure": {
         "contractCount": 122,
-        "totalValueEUR": 2725213.56,
-        "ajusteDiretoCount": 86,
-        "ajusteDiretoValueEUR": 1443828.22,
-        "distinctBuyers": 51,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 25,
-        "duringLinkValueEUR": 648352.31,
         "byYear": [
           [
             2012,
-            2,
-            105250
+            2
           ],
           [
             2013,
-            5,
-            123600
+            5
           ],
           [
             2014,
-            4,
-            180714.88
+            4
           ],
           [
             2015,
-            4,
-            38520
+            4
           ],
           [
             2016,
-            5,
-            54994
+            5
           ],
           [
             2017,
-            7,
-            152827.36
+            7
           ],
           [
             2018,
-            7,
-            126400
+            7
           ],
           [
             2019,
-            17,
-            253612.28
+            17
           ],
           [
             2020,
-            10,
-            178639.7
+            10
           ],
           [
             2021,
-            7,
-            120224
+            7
           ],
           [
             2022,
-            10,
-            249990
+            10
           ],
           [
             2023,
-            9,
-            385291
+            9
           ],
           [
             2024,
-            8,
-            70998.03
+            8
           ],
           [
             2025,
-            13,
-            292912.19
+            13
           ],
           [
             2026,
-            14,
-            391240.12
+            14
           ]
         ]
       }
@@ -166,34 +145,24 @@
       "tier": "B",
       "exposure": {
         "contractCount": 6,
-        "totalValueEUR": 209634.08,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 15567.08,
-        "distinctBuyers": 2,
         "firstYear": 2018,
         "lastYear": 2021,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 9103.5,
         "byYear": [
           [
             2018,
-            1,
-            113268
+            1
           ],
           [
             2019,
-            2,
-            15567.08
+            2
           ],
           [
             2020,
-            1,
-            34303.5
+            1
           ],
           [
             2021,
-            2,
-            46495.5
+            2
           ]
         ]
       }
@@ -225,43 +194,45 @@
       "tier": "C",
       "exposure": {
         "contractCount": 3,
-        "totalValueEUR": 18991.78,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 6159.17,
-        "distinctBuyers": 2,
         "firstYear": 2018,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 12832.61,
         "byYear": [
           [
             2018,
-            1,
-            6159.17
+            1
           ],
           [
             2025,
-            2,
-            12832.61
+            2
           ]
         ]
       }
     },
     {
-      "nif": "505279460",
-      "displayName": "Município de Lousada",
-      "canonicalName": "Município de Lousada",
+      "nif": "600034380",
+      "displayName": "CES - Conselho Económico e Social",
+      "canonicalName": "Conselho Económico e Social",
       "links": [
         {
           "kind": "activity",
           "declarationId": 13725,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Municipal",
-          "declaredStartDate": "2025-10-24T23:00:00Z",
+          "ongoing": false,
+          "declaredRole": "Conselheiro",
+          "declaredStartDate": "2023-01-25T00:00:00Z",
+          "declaredEndDate": "2025-01-27T00:00:00Z",
           "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 8995,
+          "ongoing": false,
+          "declaredRole": "Conselheiro",
+          "declaredStartDate": "2023-01-25T00:00:00Z",
+          "declaredEndDate": "2025-01-27T00:00:00Z",
+          "declarationYear": 2025
         }
       ],
-      "tier": "B",
+      "tier": "C",
       "exposure": null
     },
     {
@@ -292,37 +263,25 @@
       "exposure": null
     },
     {
-      "nif": "600034380",
-      "displayName": "CES - Conselho Económico e Social",
-      "canonicalName": "Conselho Económico e Social",
+      "nif": "505279460",
+      "displayName": "Município de Lousada",
+      "canonicalName": "Município de Lousada",
       "links": [
         {
           "kind": "activity",
           "declarationId": 13725,
-          "ongoing": false,
-          "declaredRole": "Conselheiro",
-          "declaredStartDate": "2023-01-25T00:00:00Z",
-          "declaredEndDate": "2025-01-27T00:00:00Z",
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Municipal",
+          "declaredStartDate": "2025-10-24T23:00:00Z",
           "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 8995,
-          "ongoing": false,
-          "declaredRole": "Conselheiro",
-          "declaredStartDate": "2023-01-25T00:00:00Z",
-          "declaredEndDate": "2025-01-27T00:00:00Z",
-          "declarationYear": 2025
         }
       ],
-      "tier": "C",
+      "tier": "B",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 2953839.42
+    "companiesWithContracts": 3
   }
 }

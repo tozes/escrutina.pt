@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "510838120",
   "name": "União das Freguesias de Montijo e Afonsoeiro",
   "lifetime": {
@@ -31,16 +31,6 @@
         "nif": "504473620",
         "name": "MONTIJODIS - SOCIEDADE DE DISTRIBUIÇÃO, SA",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5923,
-            "name": "José Pedro Correia de Aguiar Branco"
-          },
-          {
-            "holderId": 9079,
-            "name": "Gabriela Loureiro Queiroz"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 10131.19
       },
@@ -48,7 +38,14 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 3206.52
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -61,9 +58,20 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 3206.52
+        ]
+      },
+      {
+        "nif": "504473620",
+        "holders": [
+          {
+            "holderId": 5923,
+            "name": "José Pedro Correia de Aguiar Branco"
+          },
+          {
+            "holderId": 9079,
+            "name": "Gabriela Loureiro Queiroz"
+          }
+        ]
       }
     ]
   }

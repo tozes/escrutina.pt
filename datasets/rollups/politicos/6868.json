@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6868,
   "name": "Catarina Soares Martins",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6868/declaracoes",
@@ -107,103 +107,84 @@
       "tier": "C",
       "exposure": {
         "contractCount": 127,
-        "totalValueEUR": 14067719.31,
-        "ajusteDiretoCount": 116,
-        "ajusteDiretoValueEUR": 3805325.66,
-        "distinctBuyers": 73,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 32,
-        "duringLinkValueEUR": 10663408.39,
         "byYear": [
           [
             2012,
-            6,
-            289178.77
+            6
           ],
           [
             2013,
-            7,
-            243976.07
+            7
           ],
           [
             2014,
-            4,
-            71857.19
+            4
           ],
           [
             2015,
-            3,
-            38311.21
+            3
           ],
           [
             2016,
-            9,
-            216674.38
+            9
           ],
           [
             2017,
-            12,
-            363069.75
+            12
           ],
           [
             2018,
-            7,
-            168642.93
+            7
           ],
           [
             2019,
-            12,
-            219586.78
+            12
           ],
           [
             2020,
-            17,
-            1391229.45
+            17
           ],
           [
             2021,
-            8,
-            205067.26
+            8
           ],
           [
             2022,
-            5,
-            72684.84
+            5
           ],
           [
             2023,
-            8,
-            183553.07
+            8
           ],
           [
             2024,
-            10,
-            3109838.11
+            10
           ],
           [
             2025,
-            8,
-            3257354.9
+            8
           ],
           [
             2026,
-            11,
-            4236694.6
+            11
           ]
         ]
       }
     },
     {
-      "nif": "000000000",
-      "displayName": "Parlamento Europeu",
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
       "links": [
         {
           "kind": "activity",
           "declarationId": 9412,
-          "ongoing": true,
+          "ongoing": false,
           "declaredRole": "Deputada",
-          "declaredStartDate": "2024-07-16T23:00:00Z",
+          "declaredStartDate": "2009-10-14T23:00:00Z",
+          "declaredEndDate": "2023-09-13T23:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -269,17 +250,15 @@
       "exposure": null
     },
     {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
+      "nif": "000000000",
+      "displayName": "Parlamento Europeu",
       "links": [
         {
           "kind": "activity",
           "declarationId": 9412,
-          "ongoing": false,
+          "ongoing": true,
           "declaredRole": "Deputada",
-          "declaredStartDate": "2009-10-14T23:00:00Z",
-          "declaredEndDate": "2023-09-13T23:00:00Z",
+          "declaredStartDate": "2024-07-16T23:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -287,10 +266,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 14067719.31
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 4068,
   "name": "Nuno Filipe André Gaudêncio",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4068/declaracoes",
@@ -19,6 +19,37 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "502176482",
+      "displayName": "ANAFRE - Associação Nacional de Freguesias",
+      "canonicalName": "Associação Nacional de Freguesias",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11380,
+          "ongoing": true,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2022-03-13T16:19:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2014,
+        "lastYear": 2020,
+        "byYear": [
+          [
+            2014,
+            1
+          ],
+          [
+            2020,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "504293125",
       "displayName": "Município de Odivelas",
       "canonicalName": "Município de Odivelas",
@@ -36,58 +67,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 19000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19000,
-        "distinctBuyers": 1,
         "firstYear": 2017,
         "lastYear": 2017,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 19000,
         "byYear": [
           [
             2017,
-            1,
-            19000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "502176482",
-      "displayName": "ANAFRE - Associação Nacional de Freguesias",
-      "canonicalName": "Associação Nacional de Freguesias",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11380,
-          "ongoing": true,
-          "declaredRole": "Vice-Presidente",
-          "declaredStartDate": "2022-03-13T16:19:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 10203.6,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 10203.6,
-        "distinctBuyers": 2,
-        "firstYear": 2014,
-        "lastYear": 2020,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2014,
-            1,
-            203.6
-          ],
-          [
-            2020,
-            1,
-            10000
+            1
           ]
         ]
       }
@@ -111,10 +96,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 29203.6
+    "companiesWithContracts": 2
   }
 }

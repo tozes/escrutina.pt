@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "680012907",
   "name": "Serviços Municipalizados de Viana do Castelo",
   "lifetime": {
@@ -81,12 +81,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 953290.9
       },
@@ -94,32 +88,6 @@
         "nif": "500844321",
         "name": "BANCO SANTANDER TOTTA, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4140,
-            "name": "Bruno Alexandre Ornelas de Freitas"
-          },
-          {
-            "holderId": 9495,
-            "name": "Paulo Jorge Araújo do Vale"
-          },
-          {
-            "holderId": 9639,
-            "name": "Ricardo José Fernandes de Andrade"
-          },
-          {
-            "holderId": 9983,
-            "name": "Nuno Miguel Branco Guerreiro"
-          },
-          {
-            "holderId": 11105,
-            "name": "Amândio José Couteiro da Silva"
-          },
-          {
-            "holderId": 11462,
-            "name": "Gregória Fátima de Sousa Pereira Pita"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 691307.84
       },
@@ -127,28 +95,6 @@
         "nif": "501525882",
         "name": "Banco Comercial Português S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4592,
-            "name": "Francisco Alves Laranjeira"
-          },
-          {
-            "holderId": 5652,
-            "name": "Pedro Trigo de Morais de Albuquerque Reis"
-          },
-          {
-            "holderId": 5658,
-            "name": "José Maria Gonçalves Pereira Brandão de Brito"
-          },
-          {
-            "holderId": 5818,
-            "name": "Alberto Jorge Torres da Silva Fonseca"
-          },
-          {
-            "holderId": 8672,
-            "name": "Rui Manuel Estrela da Silva"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 420187.1
       },
@@ -156,12 +102,6 @@
         "nif": "501489126",
         "name": "Domingos da Silva teixeira, S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5371,
-            "name": "João Diogo da Silva Semedo"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 295325.37
       },
@@ -169,32 +109,6 @@
         "nif": "501214534",
         "name": "BPI",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5206,
-            "name": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
-          },
-          {
-            "holderId": 8238,
-            "name": "Bárbara Miranda Dinis Costa Pinto"
-          },
-          {
-            "holderId": 9072,
-            "name": "Cristina Maria Nunes da Veiga Casalinho"
-          },
-          {
-            "holderId": 9790,
-            "name": "Octávio Manuel Matias Correia"
-          },
-          {
-            "holderId": 10699,
-            "name": "Mónica Cristina Lopes Piedade"
-          },
-          {
-            "holderId": 12334,
-            "name": "Francisco Maria Rosa Fialho Camacho"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 266474.92
       },
@@ -202,7 +116,70 @@
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
         "tier": "C",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 182081.34
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 163678.05
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
+        "tier": "B",
+        "contractCount": 3,
+        "totalValueEUR": 147828.57
+      },
+      {
+        "nif": "503761877",
+        "name": "Instituto Politécnico de Viana do Castelo",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 122962.03
+      },
+      {
+        "nif": "500960046",
+        "name": "Caixa Geral de Depósitos",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 119746.16
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 5,
+        "totalValueEUR": 95377.19
+      },
+      {
+        "nif": "500131210",
+        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 33061.68
+      },
+      {
+        "nif": "500512884",
+        "name": "Egeo Tecnologia e Ambiente, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 14400
+      },
+      {
+        "nif": "504474170",
+        "name": "FNWAY CONSULTING, LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7450
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
           {
             "holderId": 1459,
             "name": "António Carlos Saraiva Fernandes"
@@ -223,36 +200,11 @@
             "holderId": 10478,
             "name": "Luís Miguel Gonçalves da Paixão"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 182081.34
-      },
-      {
-        "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5323,
-            "name": "Helga Alexandra Freire Correia"
-          },
-          {
-            "holderId": 5343,
-            "name": "Joana Rita Madaleno Cordeiro"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 163678.05
+        ]
       },
       {
         "nif": "500077568",
-        "name": "CTT CORREIOS DE PORTUGAL SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -277,36 +229,67 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 147828.57
+        ]
       },
       {
-        "nif": "503761877",
-        "name": "Instituto Politécnico de Viana do Castelo",
-        "tier": "C",
-        "politicians": [
+        "nif": "500131210",
+        "holders": [
           {
-            "holderId": 346,
-            "name": "David Paulo Torres Macário"
-          },
-          {
-            "holderId": 5110,
-            "name": "Jorge Manuel Salgueiro Mendes"
-          },
-          {
-            "holderId": 10466,
-            "name": "Álvaro José da Silva"
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 122962.03
+        ]
+      },
+      {
+        "nif": "500512884",
+        "holders": [
+          {
+            "holderId": 11014,
+            "name": "Vasco Miguel Cordeiro Lopes"
+          }
+        ]
+      },
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500844321",
+        "holders": [
+          {
+            "holderId": 4140,
+            "name": "Bruno Alexandre Ornelas de Freitas"
+          },
+          {
+            "holderId": 9495,
+            "name": "Paulo Jorge Araújo do Vale"
+          },
+          {
+            "holderId": 9639,
+            "name": "Ricardo José Fernandes de Andrade"
+          },
+          {
+            "holderId": 9983,
+            "name": "Nuno Miguel Branco Guerreiro"
+          },
+          {
+            "holderId": 11105,
+            "name": "Amândio José Couteiro da Silva"
+          },
+          {
+            "holderId": 11462,
+            "name": "Gregória Fátima de Sousa Pereira Pita"
+          }
+        ]
       },
       {
         "nif": "500960046",
-        "name": "Caixa Geral de Depósitos",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2744,
             "name": "José Fernando Mendes Martins"
@@ -335,61 +318,122 @@
             "holderId": 9141,
             "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 119746.16
+        ]
       },
       {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
+        "nif": "501214534",
+        "holders": [
           {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+            "holderId": 5206,
+            "name": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
+          },
+          {
+            "holderId": 8238,
+            "name": "Bárbara Miranda Dinis Costa Pinto"
+          },
+          {
+            "holderId": 9072,
+            "name": "Cristina Maria Nunes da Veiga Casalinho"
+          },
+          {
+            "holderId": 9790,
+            "name": "Octávio Manuel Matias Correia"
+          },
+          {
+            "holderId": 10699,
+            "name": "Mónica Cristina Lopes Piedade"
+          },
+          {
+            "holderId": 12334,
+            "name": "Francisco Maria Rosa Fialho Camacho"
           }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 95377.19
+        ]
       },
       {
-        "nif": "500131210",
-        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "501489126",
+        "holders": [
           {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+            "holderId": 5371,
+            "name": "João Diogo da Silva Semedo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 33061.68
+        ]
       },
       {
-        "nif": "500512884",
-        "name": "Egeo Tecnologia e Ambiente, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "501525882",
+        "holders": [
           {
-            "holderId": 11014,
-            "name": "Vasco Miguel Cordeiro Lopes"
+            "holderId": 4592,
+            "name": "Francisco Alves Laranjeira"
+          },
+          {
+            "holderId": 5652,
+            "name": "Pedro Trigo de Morais de Albuquerque Reis"
+          },
+          {
+            "holderId": 5658,
+            "name": "José Maria Gonçalves Pereira Brandão de Brito"
+          },
+          {
+            "holderId": 5818,
+            "name": "Alberto Jorge Torres da Silva Fonseca"
+          },
+          {
+            "holderId": 8672,
+            "name": "Rui Manuel Estrela da Silva"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 14400
+        ]
+      },
+      {
+        "nif": "501689168",
+        "holders": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5323,
+            "name": "Helga Alexandra Freire Correia"
+          },
+          {
+            "holderId": 5343,
+            "name": "Joana Rita Madaleno Cordeiro"
+          }
+        ]
+      },
+      {
+        "nif": "503761877",
+        "holders": [
+          {
+            "holderId": 346,
+            "name": "David Paulo Torres Macário"
+          },
+          {
+            "holderId": 5110,
+            "name": "Jorge Manuel Salgueiro Mendes"
+          },
+          {
+            "holderId": 10466,
+            "name": "Álvaro José da Silva"
+          }
+        ]
       },
       {
         "nif": "504474170",
-        "name": "FNWAY CONSULTING, LDA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7801,
             "name": "João Jorge Arêde Correia Neves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7450
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

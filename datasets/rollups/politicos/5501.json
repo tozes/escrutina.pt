@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5501,
   "name": "Marco Henriques Claudino",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5501/declaracoes",
@@ -141,69 +141,52 @@
       "tier": "C",
       "exposure": {
         "contractCount": 75,
-        "totalValueEUR": 1726539.5,
-        "ajusteDiretoCount": 57,
-        "ajusteDiretoValueEUR": 874674,
-        "distinctBuyers": 19,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 14,
-        "duringLinkValueEUR": 442550.5,
         "byYear": [
           [
             2015,
-            1,
-            53800
+            1
           ],
           [
             2016,
-            1,
-            30000
+            1
           ],
           [
             2018,
-            5,
-            109690
+            5
           ],
           [
             2019,
-            7,
-            140800
+            7
           ],
           [
             2020,
-            10,
-            70500
+            10
           ],
           [
             2021,
-            8,
-            132000
+            8
           ],
           [
             2022,
-            5,
-            161190.5
+            5
           ],
           [
             2023,
-            8,
-            237300
+            8
           ],
           [
             2024,
-            9,
-            216660
+            9
           ],
           [
             2025,
-            11,
-            278550
+            11
           ],
           [
             2026,
-            10,
-            296049
+            10
           ]
         ]
       }
@@ -262,22 +245,42 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 16902.86,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
         "firstYear": 2024,
         "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2024,
-            1,
-            16902.86
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13955,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-06-02T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 9592,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-06-02T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "503413259",
@@ -349,39 +352,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da República",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13955,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declaredEndDate": "2025-06-02T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 9592,
-          "ongoing": false,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2024-03-26T00:00:00Z",
-          "declaredEndDate": "2025-06-02T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1743442.36
+    "companiesWithContracts": 2
   }
 }

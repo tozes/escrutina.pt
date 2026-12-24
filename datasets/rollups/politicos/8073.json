@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 8073,
   "name": "Miguel Machado da Silva Rangel da Fonseca",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8073/declaracoes",
@@ -42,7 +42,21 @@
           "declarationId": 6862,
           "ongoing": true,
           "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 1166550,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "516623532",
+      "displayName": "Hfw, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 6862,
+          "ongoing": true,
+          "declaredSharePercent": 0.45,
           "declarationYear": 2025
         }
       ],
@@ -65,28 +79,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "516623532",
-      "displayName": "Hfw, Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 6862,
-          "ongoing": true,
-          "declaredSharePercent": 0.45,
-          "declaredSocialValueEUR": 9000000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

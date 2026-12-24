@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9093,
   "name": "Luís Filipe Moutinho Lopes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9093/declaracoes",
@@ -35,59 +35,44 @@
       "tier": "B",
       "exposure": {
         "contractCount": 36,
-        "totalValueEUR": 853816.54,
-        "ajusteDiretoCount": 26,
-        "ajusteDiretoValueEUR": 496837.49,
-        "distinctBuyers": 5,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 318259.68,
         "byYear": [
           [
             2013,
-            6,
-            117897.16
+            6
           ],
           [
             2014,
-            7,
-            159768.96
+            7
           ],
           [
             2015,
-            2,
-            106375.28
+            2
           ],
           [
             2016,
-            1,
-            92224.24
+            1
           ],
           [
             2019,
-            2,
-            47130.4
+            2
           ],
           [
             2021,
-            9,
-            1083.85
+            9
           ],
           [
             2024,
-            2,
-            24166.6
+            2
           ],
           [
             2025,
-            3,
-            127772.67
+            3
           ],
           [
             2026,
-            4,
-            177397.38
+            4
           ]
         ]
       }
@@ -109,24 +94,16 @@
       "tier": "B",
       "exposure": {
         "contractCount": 13,
-        "totalValueEUR": 11780,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 11780,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            4,
-            3920
+            4
           ],
           [
             2015,
-            9,
-            7860
+            9
           ]
         ]
       }
@@ -140,28 +117,10 @@
           "declarationId": 11901,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 50000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "515579939",
-      "displayName": "Associação Limpeza Urbana",
-      "canonicalName": "ALU - Associação de Limpeza Urbana - Parceria para Cidades + Inteligentes e Sustentáveis",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11901,
-          "ongoing": true,
-          "declaredRole": "Presidente do Conselho Fiscal",
-          "declaredStartDate": "2019-10-30T21:53:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
       "exposure": null
     },
     {
@@ -180,12 +139,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "515579939",
+      "displayName": "Associação Limpeza Urbana",
+      "canonicalName": "ALU - Associação de Limpeza Urbana - Parceria para Cidades + Inteligentes e Sustentáveis",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11901,
+          "ongoing": true,
+          "declaredRole": "Presidente do Conselho Fiscal",
+          "declaredStartDate": "2019-10-30T21:53:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 865596.54
+    "companiesWithContracts": 2
   }
 }

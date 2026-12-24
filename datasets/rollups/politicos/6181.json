@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6181,
   "name": "Domingos Manuel Marques Silva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6181/declaracoes",
@@ -118,48 +118,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "513606181",
-      "displayName": "Águas do Centro Litoral, S.A",
-      "canonicalName": "Águas do Centro Litoral, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13557,
-          "ongoing": true,
-          "declaredRole": "Vogal não executivo",
-          "declaredStartDate": "2026-03-30T10:16:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13556,
-          "ongoing": true,
-          "declaredRole": "Vogal não executivo",
-          "declaredStartDate": "2026-03-30T10:13:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 32314235.98,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
-        "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2025,
-            3,
-            32314235.98
-          ]
-        ]
-      }
-    },
-    {
       "nif": "509107630",
       "displayName": "Adra - Aguas da Região de Aveiro, S.A",
       "canonicalName": "AdRA - Águas da Região de Aveiro, SA",
@@ -192,54 +150,75 @@
       "tier": "B",
       "exposure": {
         "contractCount": 19,
-        "totalValueEUR": 1420486.64,
-        "ajusteDiretoCount": 10,
-        "ajusteDiretoValueEUR": 128579.8,
-        "distinctBuyers": 8,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 292452.82,
         "byYear": [
           [
             2012,
-            1,
-            21226.42
+            1
           ],
           [
             2013,
-            3,
-            75797.52
+            3
           ],
           [
             2014,
-            1,
-            15095.09
+            1
           ],
           [
             2019,
-            1,
-            12000
+            1
           ],
           [
             2021,
-            3,
-            960.77
+            3
           ],
           [
             2024,
-            3,
-            314221.46
+            3
           ],
           [
             2025,
-            3,
-            158474.73
+            3
           ],
           [
             2026,
-            4,
-            822710.65
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "513606181",
+      "displayName": "Águas do Centro Litoral, S.A",
+      "canonicalName": "Águas do Centro Litoral, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13557,
+          "ongoing": true,
+          "declaredRole": "Vogal não executivo",
+          "declaredStartDate": "2026-03-30T10:16:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13556,
+          "ongoing": true,
+          "declaredRole": "Vogal não executivo",
+          "declaredStartDate": "2026-03-30T10:13:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 3,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2025,
+            3
           ]
         ]
       }
@@ -270,10 +249,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 33734722.62
+    "companiesWithContracts": 2
   }
 }

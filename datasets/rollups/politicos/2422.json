@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2422,
   "name": "Adriano Barbeiro Neto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2422/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "501376933",
-      "displayName": "Tj Moldes  Sa",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 9673,
-          "ongoing": true,
-          "declaredSharePercent": 0.0253,
-          "declaredSocialValueEUR": 3415500,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "502216344",
       "displayName": "Ceciter",
       "links": [
@@ -43,23 +27,6 @@
           "declarationId": 9673,
           "ongoing": true,
           "declaredSharePercent": 0.0667,
-          "declaredSocialValueEUR": 100000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "503652296",
-      "displayName": "Itj Internacional moldes Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 9673,
-          "ongoing": true,
-          "declaredSharePercent": 0.02,
-          "declaredSocialValueEUR": 100000,
           "declarationYear": 2025
         }
       ],
@@ -75,7 +42,36 @@
           "declarationId": 9673,
           "ongoing": true,
           "declaredSharePercent": 0.4998,
-          "declaredSocialValueEUR": 2499800,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "503652296",
+      "displayName": "Itj Internacional moldes Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 9673,
+          "ongoing": true,
+          "declaredSharePercent": 0.02,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "501376933",
+      "displayName": "Tj Moldes  Sa",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 9673,
+          "ongoing": true,
+          "declaredSharePercent": 0.0253,
           "declarationYear": 2025
         }
       ],
@@ -91,7 +87,6 @@
           "declarationId": 9673,
           "ongoing": true,
           "declaredSharePercent": 0.1951,
-          "declaredSocialValueEUR": 48511600,
           "declarationYear": 2025
         }
       ],
@@ -99,10 +94,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

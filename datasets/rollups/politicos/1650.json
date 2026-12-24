@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 1650,
   "name": "Carlos Joaquim Pires Fernandes",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1650/declaracoes",
@@ -35,42 +35,47 @@
       "tier": "C",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 1257600,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 791200,
-        "distinctBuyers": 1,
         "firstYear": 2022,
         "lastYear": 2026,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 1257600,
         "byYear": [
           [
             2022,
-            1,
-            280000
+            1
           ],
           [
             2023,
-            1,
-            280000
+            1
           ],
           [
             2024,
-            1,
-            231200
+            1
           ],
           [
             2025,
-            1,
-            233200
+            1
           ],
           [
             2026,
-            1,
-            233200
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "213462974",
+      "displayName": "CARLOS FERNANDES",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8288,
+          "ongoing": true,
+          "declaredRole": "TRABALHADOR INDEPENDENTE",
+          "declaredStartDate": "2013-03-31T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "203045521",
@@ -83,22 +88,6 @@
           "declaredRole": "SERVENTE",
           "declaredStartDate": "2006-05-31T23:00:00Z",
           "declaredEndDate": "2025-10-10T09:01:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "213462974",
-      "displayName": "CARLOS FERNANDES",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8288,
-          "ongoing": true,
-          "declaredRole": "TRABALHADOR INDEPENDENTE",
-          "declaredStartDate": "2013-03-31T23:00:00Z",
           "declarationYear": 2025
         }
       ],
@@ -123,10 +112,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 1257600
+    "companiesWithContracts": 1
   }
 }

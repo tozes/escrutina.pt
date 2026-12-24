@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 7399,
   "name": "Filipa Maria Gomes Pereira Lemos Caldas",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7399/declaracoes",
@@ -19,6 +19,45 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "513319425",
+      "displayName": "Centro de Investigação de Direito Privado",
+      "canonicalName": "INSTITUTO DE DIREITO PRIVADO – IDP",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7024,
+          "ongoing": true,
+          "declaredRole": "Investigação académica",
+          "declaredStartDate": "2014-08-31T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 5,
+        "firstYear": 2016,
+        "lastYear": 2024,
+        "byYear": [
+          [
+            2016,
+            1
+          ],
+          [
+            2017,
+            2
+          ],
+          [
+            2020,
+            1
+          ],
+          [
+            2024,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "nif": "500894191",
       "displayName": "Gomes Pereira, Lda.",
       "canonicalName": "GPTUR - Gomes Pereira, Lda",
@@ -36,73 +75,16 @@
       "tier": "B",
       "exposure": {
         "contractCount": 2,
-        "totalValueEUR": 29000,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 29000,
-        "distinctBuyers": 1,
         "firstYear": 2018,
         "lastYear": 2024,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 29000,
         "byYear": [
           [
             2018,
-            1,
-            14000
+            1
           ],
           [
             2024,
-            1,
-            15000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "513319425",
-      "displayName": "Centro de Investigação de Direito Privado",
-      "canonicalName": "INSTITUTO DE DIREITO PRIVADO – IDP",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7024,
-          "ongoing": true,
-          "declaredRole": "Investigação académica",
-          "declaredStartDate": "2014-08-31T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 24448.41,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 11578.41,
-        "distinctBuyers": 3,
-        "firstYear": 2016,
-        "lastYear": 2024,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 24448.41,
-        "byYear": [
-          [
-            2016,
-            1,
-            178
-          ],
-          [
-            2017,
-            2,
-            1400.41
-          ],
-          [
-            2020,
-            1,
-            10000
-          ],
-          [
-            2024,
-            1,
-            12870
+            1
           ]
         ]
       }
@@ -125,22 +107,33 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 10000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 10000,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2014,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 10000,
         "byYear": [
           [
             2014,
-            1,
-            10000
+            1
           ]
         ]
       }
+    },
+    {
+      "nif": "600082571",
+      "displayName": "Direção-Geral da Política de Justiça",
+      "canonicalName": "Direção-Geral da Política de Justiça",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7024,
+          "ongoing": false,
+          "declaredRole": "Consultora",
+          "declaredStartDate": "2020-09-01T11:55:00Z",
+          "declaredEndDate": "2022-04-11T11:55:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     },
     {
       "nif": "600065944",
@@ -177,30 +170,10 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "600082571",
-      "displayName": "Direção-Geral da Política de Justiça",
-      "canonicalName": "Direção-Geral da Política de Justiça",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7024,
-          "ongoing": false,
-          "declaredRole": "Consultora",
-          "declaredStartDate": "2020-09-01T11:55:00Z",
-          "declaredEndDate": "2022-04-11T11:55:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 6,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 63448.41
+    "companiesWithContracts": 3
   }
 }

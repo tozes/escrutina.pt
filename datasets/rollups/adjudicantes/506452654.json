@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506452654",
   "name": "Instituto da Droga e da Toxicodependência, I.P.",
   "lifetime": {
@@ -21,7 +21,21 @@
         "nif": "501214534",
         "name": "BPI",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 117756.81
+      },
+      {
+        "nif": "509540716",
+        "name": "Serviços Partilhados do Ministério da Saúde, EPE",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 50964.33
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501214534",
+        "holders": [
           {
             "holderId": 5206,
             "name": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
@@ -46,15 +60,11 @@
             "holderId": 12334,
             "name": "Francisco Maria Rosa Fialho Camacho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 117756.81
+        ]
       },
       {
         "nif": "509540716",
-        "name": "Serviços Partilhados do Ministério da Saúde, EPE",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2710,
             "name": "Ponciano Manuel Castanheira de Oliveira"
@@ -79,9 +89,7 @@
             "holderId": 8335,
             "name": "Daniel Alexandre Teixeira Salgueiro da Silva"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 50964.33
+        ]
       }
     ]
   }

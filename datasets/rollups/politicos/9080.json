@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 9080,
   "name": "Matilde Gouveia Rocha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9080/declaracoes",
@@ -51,93 +51,93 @@
       "tier": "C",
       "exposure": {
         "contractCount": 19,
-        "totalValueEUR": 1582319.42,
-        "ajusteDiretoCount": 9,
-        "ajusteDiretoValueEUR": 76400.76,
-        "distinctBuyers": 10,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 13770.64,
         "byYear": [
           [
             2012,
-            1,
-            45000
+            1
           ],
           [
             2013,
-            1,
-            530.16
+            1
           ],
           [
             2016,
-            1,
-            232.15
+            1
           ],
           [
             2017,
-            2,
-            10409.4
+            2
           ],
           [
             2018,
-            1,
-            262.3
+            1
           ],
           [
             2019,
-            1,
-            466.75
+            1
           ],
           [
             2021,
-            2,
-            1549.72
+            2
           ],
           [
             2022,
-            2,
-            10294.72
+            2
           ],
           [
             2023,
-            1,
-            2190.48
+            1
           ],
           [
             2024,
-            4,
-            1210.16
+            4
           ],
           [
             2025,
-            1,
-            620
+            1
           ],
           [
             2026,
-            2,
-            1509553.58
+            2
           ]
         ]
       }
     },
     {
-      "nif": "502384395",
-      "displayName": "Escola de Moda Gudi Lda",
+      "nif": "600054128",
+      "displayName": "Assembleia da Republica",
+      "canonicalName": "Assembleia da República",
       "links": [
         {
           "kind": "activity",
           "declarationId": 11834,
           "ongoing": false,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2000-09-01T12:12:00Z",
-          "declaredEndDate": "2025-10-28T13:12:00Z",
+          "declaredRole": "Assessora",
+          "declaredStartDate": "2024-09-03T12:11:00Z",
+          "declaredEndDate": "2025-10-31T13:11:00Z",
           "declarationYear": 2026
         }
       ],
-      "tier": "B",
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "600027457",
+      "displayName": "Conselho Nacional de Educação",
+      "canonicalName": "Conselho Nacional de Educação",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11834,
+          "ongoing": true,
+          "declaredRole": "Conselheira",
+          "declaredStartDate": "2022-09-15T12:13:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
       "exposure": null
     },
     {
@@ -159,45 +159,25 @@
       "exposure": null
     },
     {
-      "nif": "600027457",
-      "displayName": "Conselho Nacional de Educação",
-      "canonicalName": "Conselho Nacional de Educação",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11834,
-          "ongoing": true,
-          "declaredRole": "Conselheira",
-          "declaredStartDate": "2022-09-15T12:13:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da Republica",
-      "canonicalName": "Assembleia da República",
+      "nif": "502384395",
+      "displayName": "Escola de Moda Gudi Lda",
       "links": [
         {
           "kind": "activity",
           "declarationId": 11834,
           "ongoing": false,
-          "declaredRole": "Assessora",
-          "declaredStartDate": "2024-09-03T12:11:00Z",
-          "declaredEndDate": "2025-10-31T13:11:00Z",
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2000-09-01T12:12:00Z",
+          "declaredEndDate": "2025-10-28T13:12:00Z",
           "declarationYear": 2026
         }
       ],
-      "tier": "C",
+      "tier": "B",
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 1582319.42
+    "companiesWithContracts": 1
   }
 }

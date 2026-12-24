@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600086291",
   "name": "Gabinete da Ministra do Ambiente e Energia",
   "lifetime": {
@@ -56,12 +56,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 221118.79
       },
@@ -69,12 +63,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 43890
       },
@@ -82,12 +70,6 @@
         "nif": "503859486",
         "name": "MACEDO VITORINO - SOCIEDADE DE ADVOGADOS, SP, RL",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5501,
-            "name": "Marco Henriques Claudino"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 30000
       },
@@ -95,12 +77,6 @@
         "nif": "503935107",
         "name": "LUSA - Agência de Notícias de Portugal S.A.",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 7664
       },
@@ -108,14 +84,55 @@
         "nif": "502245816",
         "name": "Companhia de Seguros Mapfre",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 122.58
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "502245816",
+        "holders": [
           {
             "holderId": 9350,
             "name": "Pedro Miguel Segura Gonçalves de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 122.58
+        ]
+      },
+      {
+        "nif": "503859486",
+        "holders": [
+          {
+            "holderId": 5501,
+            "name": "Marco Henriques Claudino"
+          }
+        ]
+      },
+      {
+        "nif": "503935107",
+        "holders": [
+          {
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

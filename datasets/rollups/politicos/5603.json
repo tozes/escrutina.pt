@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5603,
   "name": "Filipe André Frazão Duarte Ralha Valente",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5603/declaracoes",
@@ -55,7 +55,6 @@
           "declarationId": 7896,
           "ongoing": true,
           "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 166667,
           "declarationYear": 2025
         },
         {
@@ -63,7 +62,6 @@
           "declarationId": 5146,
           "ongoing": true,
           "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 166667,
           "declarationYear": 2025
         },
         {
@@ -71,7 +69,6 @@
           "declarationId": 905,
           "ongoing": true,
           "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 166667,
           "declarationYear": 2024
         },
         {
@@ -79,26 +76,18 @@
           "declarationId": 152,
           "ongoing": true,
           "declaredSharePercent": 0.3333,
-          "declaredSocialValueEUR": 166667,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 9000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 9000,
-        "distinctBuyers": 1,
         "firstYear": 2020,
         "lastYear": 2020,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 9000,
         "byYear": [
           [
             2020,
-            1,
-            9000
+            1
           ]
         ]
       }
@@ -235,10 +224,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 9000
+    "companiesWithContracts": 1
   }
 }

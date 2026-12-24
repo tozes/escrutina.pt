@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505349086",
   "name": "ACIBA - Associação Comercial e Industrial da Bairrada e Aguieira",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "501632085",
         "name": "Profiforma - Gabinete de Consultadoria e Formação Profissional, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2559,
-            "name": "Fernando Eirão Queiroga"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 232415
       },
@@ -44,14 +38,28 @@
         "nif": "503201871",
         "name": "Turisforma - Formação Consultoria, LDA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 28700
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501632085",
+        "holders": [
+          {
+            "holderId": 2559,
+            "name": "Fernando Eirão Queiroga"
+          }
+        ]
+      },
+      {
+        "nif": "503201871",
+        "holders": [
           {
             "holderId": 3878,
             "name": "Ana Carolina Pimenta de Jesus"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 28700
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 150,
   "name": "Rosalina Sofia Neves Martins",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-150/declaracoes",
@@ -28,6 +28,43 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "519623908",
+      "displayName": "Ágia Hub Centro de Alta Performance A Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14827,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "514805900",
+      "displayName": "NOGMA-S LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14827,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 12298,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "510836690",
       "displayName": "UNIÃO DE FREGUESIAS DE FÂNZERES E SÃO PEDRO DA COVA",
       "canonicalName": "União das Freguesias de Fânzeres e São Pedro da Cova",
@@ -53,52 +90,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "514805900",
-      "displayName": "NOGMA-S LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14827,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 25000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 12298,
-          "ongoing": true,
-          "declaredSharePercent": 0.25,
-          "declaredSocialValueEUR": 25000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
-      "nif": "519623908",
-      "displayName": "Ágia Hub Centro de Alta Performance A Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14827,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

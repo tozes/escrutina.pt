@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11443,
   "name": "Vitor Miguel Pereira Lourenço",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11443/declaracoes",
@@ -36,59 +36,31 @@
       "tier": "C",
       "exposure": {
         "contractCount": 8,
-        "totalValueEUR": 74896.6,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 60056.6,
-        "distinctBuyers": 8,
         "firstYear": 2013,
         "lastYear": 2025,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 67220,
         "byYear": [
           [
             2013,
-            1,
-            56.6
+            1
           ],
           [
             2020,
-            1,
-            120
+            1
           ],
           [
             2023,
-            1,
-            12500
+            1
           ],
           [
             2024,
-            3,
-            47500
+            3
           ],
           [
             2025,
-            2,
-            14720
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "500731209",
-      "displayName": "Internato de São João",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11622,
-          "ongoing": false,
-          "declaredRole": "tesoureiro",
-          "declaredStartDate": "2022-05-09T23:00:00Z",
-          "declaredEndDate": "2025-12-01T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     },
     {
       "nif": "501201416",
@@ -140,12 +112,27 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "500731209",
+      "displayName": "Internato de São João",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11622,
+          "ongoing": false,
+          "declaredRole": "tesoureiro",
+          "declaredStartDate": "2022-05-09T23:00:00Z",
+          "declaredEndDate": "2025-12-01T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 74896.6
+    "companiesWithContracts": 1
   }
 }

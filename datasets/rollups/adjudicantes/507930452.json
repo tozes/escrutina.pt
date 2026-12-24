@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507930452",
   "name": "Associação Centro de Incubação de Empresas de Base Tecnológica Vasco da Gama",
   "lifetime": {
@@ -36,7 +36,96 @@
         "nif": "504236091",
         "name": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 85400
+      },
+      {
+        "nif": "505387271",
+        "name": "Universidade do Algarve",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 74900
+      },
+      {
+        "nif": "503720364",
+        "name": "Universidade Politécnica de Setúbal",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 61900
+      },
+      {
+        "nif": "680038671",
+        "name": "Universidade Politécnica de Beja",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8500
+      },
+      {
+        "nif": "501201920",
+        "name": "Universidade de Évora",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 7500
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501201920",
+        "holders": [
+          {
+            "holderId": 2115,
+            "name": "António João Coelho de Sousa"
+          },
+          {
+            "holderId": 2592,
+            "name": "António Henriques Martins Guerreiro"
+          },
+          {
+            "holderId": 6335,
+            "name": "Gabriel Cupertino Osório de Barros"
+          },
+          {
+            "holderId": 6696,
+            "name": "José Manuel Godinho Calado"
+          },
+          {
+            "holderId": 10931,
+            "name": "Joaquim José dos Santos Lopes Godinho"
+          },
+          {
+            "holderId": 12215,
+            "name": "Maria Teresa Amado Pinto Correia"
+          },
+          {
+            "holderId": 12416,
+            "name": "Tiago Fernandes Teotónio Pereira"
+          }
+        ]
+      },
+      {
+        "nif": "503720364",
+        "holders": [
+          {
+            "holderId": 8246,
+            "name": "Vítor Manuel dos Ramos Caldeirinha"
+          },
+          {
+            "holderId": 9852,
+            "name": "Rui Nuno de Gouveia Amorim Vilela Dionísio"
+          },
+          {
+            "holderId": 11946,
+            "name": "Pedro Vieira Sales Pereira"
+          },
+          {
+            "holderId": 12112,
+            "name": "Pedro Miguel Pereira Salvado Ferreira"
+          }
+        ]
+      },
+      {
+        "nif": "504236091",
+        "holders": [
           {
             "holderId": 2095,
             "name": "Augusta Manuel Pereira de Jesus Cachoupo"
@@ -49,15 +138,11 @@
             "holderId": 6679,
             "name": "Isabel Luísa Caldeira Gonçalves Ferreira Cardoso Manso Preto"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 85400
+        ]
       },
       {
         "nif": "505387271",
-        "name": "Universidade do Algarve",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 227,
             "name": "José Carlos Capucho Queimado"
@@ -102,40 +187,11 @@
             "holderId": 12336,
             "name": "Joel David Valente Guerreiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74900
-      },
-      {
-        "nif": "503720364",
-        "name": "Universidade Politécnica de Setúbal",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 8246,
-            "name": "Vítor Manuel dos Ramos Caldeirinha"
-          },
-          {
-            "holderId": 9852,
-            "name": "Rui Nuno de Gouveia Amorim Vilela Dionísio"
-          },
-          {
-            "holderId": 11946,
-            "name": "Pedro Vieira Sales Pereira"
-          },
-          {
-            "holderId": 12112,
-            "name": "Pedro Miguel Pereira Salvado Ferreira"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 61900
+        ]
       },
       {
         "nif": "680038671",
-        "name": "Universidade Politécnica de Beja",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5969,
             "name": "João José Severo Arnedo Rolha"
@@ -148,46 +204,7 @@
             "holderId": 12703,
             "name": "Nuno Caetano Lopes de Barros Poiares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8500
-      },
-      {
-        "nif": "501201920",
-        "name": "Universidade de Évora",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2115,
-            "name": "António João Coelho de Sousa"
-          },
-          {
-            "holderId": 2592,
-            "name": "António Henriques Martins Guerreiro"
-          },
-          {
-            "holderId": 6335,
-            "name": "Gabriel Cupertino Osório de Barros"
-          },
-          {
-            "holderId": 6696,
-            "name": "José Manuel Godinho Calado"
-          },
-          {
-            "holderId": 10931,
-            "name": "Joaquim José dos Santos Lopes Godinho"
-          },
-          {
-            "holderId": 12215,
-            "name": "Maria Teresa Amado Pinto Correia"
-          },
-          {
-            "holderId": 12416,
-            "name": "Tiago Fernandes Teotónio Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7500
+        ]
       }
     ]
   }

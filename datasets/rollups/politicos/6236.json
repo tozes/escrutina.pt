@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6236,
   "name": "Diana Isabel Bechet Gonçalves Vale ",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6236/declaracoes",
@@ -46,55 +46,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "505187531",
-      "displayName": "Câmara Municipal de Cascais",
-      "canonicalName": "Município de Cascais",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12696,
-          "ongoing": false,
-          "declaredRole": "Vereadora",
-          "declaredStartDate": "2025-01-20T16:54:00Z",
-          "declaredEndDate": "2025-10-25T15:54:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 9496,
-          "ongoing": false,
-          "declaredRole": "Vereadora",
-          "declaredStartDate": "2025-01-20T16:54:00Z",
-          "declaredEndDate": "2025-10-25T15:54:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 573739,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 67665,
-        "distinctBuyers": 4,
-        "firstYear": 2020,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 30000,
-        "byYear": [
-          [
-            2020,
-            3,
-            543739
-          ],
-          [
-            2025,
-            1,
-            30000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "600084779",
       "displayName": "Autoridade tributária e aduaneira, Finanças",
       "canonicalName": "AUTORIDADE TRIBUTARIA ADUANEIRA",
@@ -135,64 +86,89 @@
       "tier": "C",
       "exposure": {
         "contractCount": 20,
-        "totalValueEUR": 143387.63,
-        "ajusteDiretoCount": 20,
-        "ajusteDiretoValueEUR": 143387.63,
-        "distinctBuyers": 4,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 20,
-        "duringLinkValueEUR": 143387.63,
         "byYear": [
           [
             2014,
-            3,
-            535.79
+            3
           ],
           [
             2015,
-            4,
-            530.04
+            4
           ],
           [
             2016,
-            3,
-            511.55
+            3
           ],
           [
             2017,
-            3,
-            544.59
+            3
           ],
           [
             2018,
-            2,
-            550
+            2
           ],
           [
             2019,
-            1,
-            37.74
+            1
           ],
           [
             2023,
-            1,
-            264
+            1
           ],
           [
             2024,
-            1,
-            45885.72
+            1
           ],
           [
             2025,
-            1,
-            45888.33
+            1
           ],
           [
             2026,
-            1,
-            48639.87
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "505187531",
+      "displayName": "Câmara Municipal de Cascais",
+      "canonicalName": "Município de Cascais",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12696,
+          "ongoing": false,
+          "declaredRole": "Vereadora",
+          "declaredStartDate": "2025-01-20T16:54:00Z",
+          "declaredEndDate": "2025-10-25T15:54:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 9496,
+          "ongoing": false,
+          "declaredRole": "Vereadora",
+          "declaredStartDate": "2025-01-20T16:54:00Z",
+          "declaredEndDate": "2025-10-25T15:54:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 4,
+        "firstYear": 2020,
+        "lastYear": 2025,
+        "byYear": [
+          [
+            2020,
+            3
+          ],
+          [
+            2025,
+            1
           ]
         ]
       }
@@ -242,34 +218,24 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 90214.54,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 90214.54,
-        "distinctBuyers": 1,
         "firstYear": 2020,
         "lastYear": 2024,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 60880.24,
         "byYear": [
           [
             2020,
-            1,
-            2200
+            1
           ],
           [
             2021,
-            1,
-            27134.3
+            1
           ],
           [
             2023,
-            1,
-            30880.24
+            1
           ],
           [
             2024,
-            1,
-            30000
+            1
           ]
         ]
       }
@@ -320,10 +286,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 807341.17
+    "companiesWithContracts": 3
   }
 }

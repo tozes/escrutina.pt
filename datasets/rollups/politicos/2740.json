@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 2740,
   "name": "Eduardo Celso Machado de Queirós Santana",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2740/declaracoes",
@@ -19,22 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "503842206",
-      "displayName": "Marcogrês Representações Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 10064,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 374100,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "510833314",
       "displayName": "Junta de Freguesia do Marco",
       "canonicalName": "Freguesia de Marco",
@@ -50,12 +34,25 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "503842206",
+      "displayName": "Marcogrês Representações Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10064,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

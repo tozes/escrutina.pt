@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506684920",
   "name": "Município de Carregal do Sal",
   "lifetime": {
@@ -76,12 +76,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 6,
         "totalValueEUR": 270895.53
       },
@@ -89,12 +83,6 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 249121.43
       },
@@ -102,7 +90,114 @@
         "nif": "500940231",
         "name": "GENERALI SEGUROS, SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 227220.12
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 8,
+        "totalValueEUR": 196949.93
+      },
+      {
+        "nif": "501108300",
+        "name": "Inerbeiral - Agregados e Betuminosos Lda",
+        "tier": "C",
+        "contractCount": 7,
+        "totalValueEUR": 196061.18
+      },
+      {
+        "nif": "502877472",
+        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 85698.94
+      },
+      {
+        "nif": "500131210",
+        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 83999.04
+      },
+      {
+        "nif": "504255070",
+        "name": "Edições Convite à Música, Lda",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 75250
+      },
+      {
+        "nif": "510474357",
+        "name": "MOBINTEG - SOLUÇÕES EMPRESARIAIS DE MOBILIDADE, LDA.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 74730
+      },
+      {
+        "nif": "503195758",
+        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 67310
+      },
+      {
+        "nif": "509746470",
+        "name": "AMAD - Associação de Música e Artes do Dão",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 60758.79
+      },
+      {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 54540
+      },
+      {
+        "nif": "509295967",
+        "name": "Edubox, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 46500
+      },
+      {
+        "nif": "513781978",
+        "name": "TERRITÓRIO XXI - GESTÃO INTEGRADA DO TERRITÓRIO E DO AMBIENTE",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 22890
+      },
+      {
+        "nif": "514436867",
+        "name": "RVA - Sociedade de Advogados SPRL",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 22800
+      },
+      {
+        "nif": "515627550",
+        "name": "INOVOLT, LDA",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 13414.63
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500131210",
+        "holders": [
+          {
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
+          }
+        ]
+      },
+      {
+        "nif": "500940231",
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -115,15 +210,20 @@
             "holderId": 9728,
             "name": "António João Viegas de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 227220.12
+        ]
+      },
+      {
+        "nif": "501108300",
+        "holders": [
+          {
+            "holderId": 2359,
+            "name": "Nuno Paulo Ferreira Marques"
+          }
+        ]
       },
       {
         "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 301,
             "name": "Jorge Alves Custódio"
@@ -136,106 +236,38 @@
             "holderId": 5498,
             "name": "Paulo Martins de Almeida"
           }
-        ],
-        "contractCount": 8,
-        "totalValueEUR": 196949.93
-      },
-      {
-        "nif": "501108300",
-        "name": "Inerbeiral - Agregados e Betuminosos Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2359,
-            "name": "Nuno Paulo Ferreira Marques"
-          }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 196061.18
+        ]
       },
       {
         "nif": "502877472",
-        "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 8252,
             "name": "João Pedro Cortez de Morais Rodrigues"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 85698.94
-      },
-      {
-        "nif": "500131210",
-        "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 83999.04
-      },
-      {
-        "nif": "504255070",
-        "name": "Edições Convite à Música, Lda",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1995,
-            "name": "Silvio Figueiredo Simões"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 75250
-      },
-      {
-        "nif": "510474357",
-        "name": "MOBINTEG - SOLUÇÕES EMPRESARIAIS DE MOBILIDADE, LDA.",
-        "tier": "A",
-        "politicians": [
-          {
-            "holderId": 5637,
-            "name": "Cláudia Sofia Gomes Monteiro de Aguiar"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74730
+        ]
       },
       {
         "nif": "503195758",
-        "name": "CTGA - Centro Tecnológico de Gestão Ambiental, Lda.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4669,
             "name": "André Miguel Ferreira Ribeiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 67310
+        ]
       },
       {
-        "nif": "509746470",
-        "name": "AMAD - Associação de Música e Artes do Dão",
-        "tier": "C",
-        "politicians": [
+        "nif": "503640549",
+        "holders": [
           {
-            "holderId": 1995,
-            "name": "Silvio Figueiredo Simões"
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 60758.79
+        ]
       },
       {
         "nif": "504193279",
-        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5120,
             "name": "Alexandre Damasceno da Silva Poço"
@@ -244,61 +276,79 @@
             "holderId": 11630,
             "name": "Joana Cristina Veiga Carvalho Barbosa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 54540
+        ]
+      },
+      {
+        "nif": "504255070",
+        "holders": [
+          {
+            "holderId": 1995,
+            "name": "Silvio Figueiredo Simões"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "509295967",
-        "name": "Edubox, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11823,
             "name": "Sérgio Bruno da Graça Quintaneiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 46500
+        ]
+      },
+      {
+        "nif": "509746470",
+        "holders": [
+          {
+            "holderId": 1995,
+            "name": "Silvio Figueiredo Simões"
+          }
+        ]
+      },
+      {
+        "nif": "510474357",
+        "holders": [
+          {
+            "holderId": 5637,
+            "name": "Cláudia Sofia Gomes Monteiro de Aguiar"
+          }
+        ]
       },
       {
         "nif": "513781978",
-        "name": "TERRITÓRIO XXI - GESTÃO INTEGRADA DO TERRITÓRIO E DO AMBIENTE",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4960,
             "name": "Eduardo Nuno Rodrigues e Pinheiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22890
+        ]
       },
       {
         "nif": "514436867",
-        "name": "RVA - Sociedade de Advogados SPRL",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 11832,
             "name": "João Luís Oliveira Figueiredo Ramalhete de Carvalho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 22800
+        ]
       },
       {
         "nif": "515627550",
-        "name": "INOVOLT, LDA",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2165,
             "name": "Luís David Trindade de Moreira Testa"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13414.63
+        ]
       }
     ]
   }

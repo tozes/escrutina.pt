@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5437,
   "name": "Pedro Filipe Tadeia Ferreira",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5437/declaracoes",
@@ -35,19 +35,12 @@
       "tier": "C",
       "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 13000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 13000,
-        "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            13000
+            1
           ]
         ]
       }
@@ -61,7 +54,6 @@
           "declarationId": 8224,
           "ongoing": true,
           "declaredSharePercent": 0.0001,
-          "declaredSocialValueEUR": 1,
           "declarationYear": 2025
         }
       ],
@@ -69,10 +61,8 @@
       "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 13000
+    "companiesWithContracts": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600034976",
   "name": "Escola Profissional Agrícola Conde S. Bento",
   "lifetime": {
@@ -51,12 +51,6 @@
         "nif": "502117940",
         "name": "SORGAL - SOCIEDADE DE ÓLEOS E RAÇÕES, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4538,
-            "name": "Filipe Rodrigues Fernandes Antunes"
-          }
-        ],
         "contractCount": 7,
         "totalValueEUR": 212406.84
       },
@@ -64,12 +58,6 @@
         "nif": "500697370",
         "name": "Petrogal S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 7924.5
       },
@@ -77,12 +65,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 6081.84
       },
@@ -90,14 +72,46 @@
         "nif": "503640549",
         "name": "Caravela Companhia de Seguros SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 743.9
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "502117940",
+        "holders": [
+          {
+            "holderId": 4538,
+            "name": "Filipe Rodrigues Fernandes Antunes"
+          }
+        ]
+      },
+      {
+        "nif": "503640549",
+        "holders": [
           {
             "holderId": 12223,
             "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 743.9
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       }
     ]
   }

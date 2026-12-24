@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "508829569",
   "name": "Polis Litoral Norte - Sociedade para a Requalificação e Valorização do Litoral Norte, S. A.",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "501993339",
         "name": "SOPSEC - Sociedade de Prestação de Serviços de Engenharia Civil, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11771,
-            "name": "Hugo Miguel da Cunha Vieira"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 76900
       },
@@ -49,12 +43,6 @@
         "nif": "502829257",
         "name": "Capgemini  Portugal - Serviços de Consultoria e Informático, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 12568,
-            "name": "José Miguel Guedes Ribeiro"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 15156
       },
@@ -62,7 +50,46 @@
         "nif": "502535369",
         "name": "Global Noticias - Media Group, SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 9990
+      },
+      {
+        "nif": "508668050",
+        "name": "Blueticket – Serviços de Bilhética, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8978.4
+      },
+      {
+        "nif": "500197814",
+        "name": "MOTA-ENGIL - ENGENHARIA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5996
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500197814",
+        "holders": [
+          {
+            "holderId": 12306,
+            "name": "Manuel António Mendes Teixeira "
+          }
+        ]
+      },
+      {
+        "nif": "501993339",
+        "holders": [
+          {
+            "holderId": 11771,
+            "name": "Hugo Miguel da Cunha Vieira"
+          }
+        ]
+      },
+      {
+        "nif": "502535369",
+        "holders": [
           {
             "holderId": 5169,
             "name": "Mariana Rodrigues Mortágua"
@@ -79,35 +106,25 @@
             "holderId": 8809,
             "name": "António José Martins Seguro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9990
+        ]
+      },
+      {
+        "nif": "502829257",
+        "holders": [
+          {
+            "holderId": 12568,
+            "name": "José Miguel Guedes Ribeiro"
+          }
+        ]
       },
       {
         "nif": "508668050",
-        "name": "Blueticket – Serviços de Bilhética, S.A",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 7225,
             "name": "Eugénio Alexandre Ratinho de Oliveira"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8978.4
-      },
-      {
-        "nif": "500197814",
-        "name": "MOTA-ENGIL - ENGENHARIA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 12306,
-            "name": "Manuel António Mendes Teixeira "
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5996
+        ]
       }
     ]
   }

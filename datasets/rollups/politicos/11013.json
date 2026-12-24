@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11013,
   "name": "Joana Filipa Ramos Coimbra",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11013/declaracoes",
@@ -35,22 +35,6 @@
       "exposure": null
     },
     {
-      "nif": "504923250",
-      "displayName": "Centro de Solidarioedade Social de Santo André",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10921,
-          "ongoing": true,
-          "declaredRole": "Diretora Técnica",
-          "declaredStartDate": "2020-02-14T21:45:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "504985078",
       "displayName": "Associação de Solidariedade Social de Guilheiro",
       "links": [
@@ -65,12 +49,26 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "504923250",
+      "displayName": "Centro de Solidarioedade Social de Santo André",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10921,
+          "ongoing": true,
+          "declaredRole": "Diretora Técnica",
+          "declaredStartDate": "2020-02-14T21:45:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

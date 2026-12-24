@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "502753943",
   "name": "ADRIMAG - Associação de Desenvolvimento Rural Integrado das Serras de Montemuro, Arada e Gralheira",
   "lifetime": {
@@ -61,7 +61,98 @@
         "nif": "501461108",
         "name": "Universidade de Aveiro",
         "tier": "B",
-        "politicians": [
+        "contractCount": 3,
+        "totalValueEUR": 73585
+      },
+      {
+        "nif": "501464301",
+        "name": "Caixa Central de Crédito Agrí­cola Mútuo, CRL",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 64409.81
+      },
+      {
+        "nif": "500069514",
+        "name": "Companhia de Seguros Allianz Portugal, S.A",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 61488.95
+      },
+      {
+        "nif": "505111667",
+        "name": "Urbe - Consultores Associados, Lda",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 40968
+      },
+      {
+        "nif": "508565340",
+        "name": "AGA - Associação Geoparque Arouca",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 28000
+      },
+      {
+        "nif": "500122237",
+        "name": "Fundação INATEL",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 5004
+      },
+      {
+        "nif": "508626285",
+        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 2031.25
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500069514",
+        "holders": [
+          {
+            "holderId": 1459,
+            "name": "António Carlos Saraiva Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          },
+          {
+            "holderId": 2425,
+            "name": "Manuel Lima Soares"
+          },
+          {
+            "holderId": 10478,
+            "name": "Luís Miguel Gonçalves da Paixão"
+          }
+        ]
+      },
+      {
+        "nif": "500122237",
+        "holders": [
+          {
+            "holderId": 866,
+            "name": "Armindo Manuel Costa Vilas Boas"
+          },
+          {
+            "holderId": 1867,
+            "name": "Vasco Miguel Gomes Marques de Sousa Casimiro"
+          },
+          {
+            "holderId": 9859,
+            "name": "Paulo Alexandre Ribeiro Sabino"
+          }
+        ]
+      },
+      {
+        "nif": "501461108",
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -98,111 +189,43 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 73585
+        ]
       },
       {
         "nif": "501464301",
-        "name": "Caixa Central de Crédito Agrí­cola Mútuo, CRL",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4976,
             "name": "João Nuno Marques de Carvalho Mendes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 64409.81
-      },
-      {
-        "nif": "500069514",
-        "name": "Companhia de Seguros Allianz Portugal, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1459,
-            "name": "António Carlos Saraiva Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          },
-          {
-            "holderId": 2425,
-            "name": "Manuel Lima Soares"
-          },
-          {
-            "holderId": 10478,
-            "name": "Luís Miguel Gonçalves da Paixão"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 61488.95
+        ]
       },
       {
         "nif": "505111667",
-        "name": "Urbe - Consultores Associados, Lda",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3936,
             "name": "Henrique Manuel Azevedo Martins"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 40968
+        ]
       },
       {
         "nif": "508565340",
-        "name": "AGA - Associação Geoparque Arouca",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 627,
             "name": "António Carlos Gomes Duarte"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 28000
-      },
-      {
-        "nif": "500122237",
-        "name": "Fundação INATEL",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 866,
-            "name": "Armindo Manuel Costa Vilas Boas"
-          },
-          {
-            "holderId": 1867,
-            "name": "Vasco Miguel Gomes Marques de Sousa Casimiro"
-          },
-          {
-            "holderId": 9859,
-            "name": "Paulo Alexandre Ribeiro Sabino"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 5004
+        ]
       },
       {
         "nif": "508626285",
-        "name": "PMDESIGN - Sociedade Unipessoal, Lda.",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9124,
             "name": "Paulo Jorge Leitão Marcelo"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2031.25
+        ]
       }
     ]
   }

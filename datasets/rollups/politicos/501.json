@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 501,
   "name": "Sérgio Alberto Castro da Rocha",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-501/declaracoes",
@@ -63,47 +63,64 @@
       "tier": "B",
       "exposure": {
         "contractCount": 24,
-        "totalValueEUR": 5350249.5,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 44050,
-        "distinctBuyers": 3,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 10,
-        "duringLinkValueEUR": 1629667.92,
         "byYear": [
           [
             2012,
-            2,
-            17650
+            2
           ],
           [
             2013,
-            2,
-            18700
+            2
           ],
           [
             2019,
-            1,
-            42750
+            1
           ],
           [
             2023,
-            1,
-            7700
+            1
           ],
           [
             2025,
-            8,
-            1579217.92
+            8
           ],
           [
             2026,
-            10,
-            3684231.58
+            10
           ]
         ]
       }
+    },
+    {
+      "nif": "517601117",
+      "displayName": "Ecogreentur - Turismo e Eventos, Unipessoal Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13336,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 9847,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 9846,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     },
     {
       "nif": "506994961",
@@ -122,44 +139,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "517601117",
-      "displayName": "Ecogreentur - Turismo e Eventos, Unipessoal Lda",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 13336,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2026
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 9847,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 9846,
-          "ongoing": true,
-          "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 5350249.5
+    "companiesWithContracts": 1
   }
 }

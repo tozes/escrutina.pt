@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "501722335",
   "name": "Instituto da Vinha e do Vinho, IP",
   "lifetime": {
@@ -76,16 +76,6 @@
         "nif": "503222364",
         "name": "INDRA III SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO PORTUGAL, UNIPESSOAL LDA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1238,
-            "name": "Francisca Leal da Silva Ramalhosa"
-          },
-          {
-            "holderId": 6081,
-            "name": "Rui André Alves Castilho Dias"
-          }
-        ],
         "contractCount": 3,
         "totalValueEUR": 636615.98
       },
@@ -93,12 +83,6 @@
         "nif": "503095303",
         "name": "Morais Leitão, Galvão Teles, Soares da Silva",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5871,
-            "name": "Eva Luna Brás Pinho"
-          }
-        ],
         "contractCount": 10,
         "totalValueEUR": 371264
       },
@@ -106,7 +90,58 @@
         "nif": "500912645",
         "name": "Ernst & Young, S.A.",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 91557.49
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 7,
+        "totalValueEUR": 61205.41
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "tier": "C",
+        "contractCount": 3,
+        "totalValueEUR": 19442.8
+      },
+      {
+        "nif": "502857145",
+        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 10250
+      },
+      {
+        "nif": "505355108",
+        "name": "Leadership Business Consulting, S.A",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 7500
+      },
+      {
+        "nif": "501689168",
+        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 129.18
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500697370",
+        "holders": [
+          {
+            "holderId": 9839,
+            "name": "Nuno Miguel Pereira de Oliveira"
+          }
+        ]
+      },
+      {
+        "nif": "500912645",
+        "holders": [
           {
             "holderId": 8784,
             "name": "Mariana Campos Carvalho Coelho"
@@ -119,15 +154,11 @@
             "holderId": 12184,
             "name": "Carla Cristina Martins de Sá Pereira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 91557.49
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -160,66 +191,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 7,
-        "totalValueEUR": 61205.41
-      },
-      {
-        "nif": "500697370",
-        "name": "Petrogal S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9839,
-            "name": "Nuno Miguel Pereira de Oliveira"
-          }
-        ],
-        "contractCount": 3,
-        "totalValueEUR": 19442.8
-      },
-      {
-        "nif": "502857145",
-        "name": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 4905,
-            "name": "Nuno Filipe Morais Pimentel Gomes"
-          },
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          },
-          {
-            "holderId": 7963,
-            "name": "Bernardo Xavier Alabaça"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10250
-      },
-      {
-        "nif": "505355108",
-        "name": "Leadership Business Consulting, S.A",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5662,
-            "name": "Hélder Manuel Gomes dos Reis"
-          },
-          {
-            "holderId": 12495,
-            "name": "João Carlos Pires Mateus"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7500
+        ]
       },
       {
         "nif": "501689168",
-        "name": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 2175,
             "name": "Ricardo Filipe dos Santos Gaspar"
@@ -232,9 +208,59 @@
             "holderId": 5343,
             "name": "Joana Rita Madaleno Cordeiro"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 129.18
+        ]
+      },
+      {
+        "nif": "502857145",
+        "holders": [
+          {
+            "holderId": 4905,
+            "name": "Nuno Filipe Morais Pimentel Gomes"
+          },
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          },
+          {
+            "holderId": 7963,
+            "name": "Bernardo Xavier Alabaça"
+          }
+        ]
+      },
+      {
+        "nif": "503095303",
+        "holders": [
+          {
+            "holderId": 5871,
+            "name": "Eva Luna Brás Pinho"
+          }
+        ]
+      },
+      {
+        "nif": "503222364",
+        "holders": [
+          {
+            "holderId": 1238,
+            "name": "Francisca Leal da Silva Ramalhosa"
+          },
+          {
+            "holderId": 6081,
+            "name": "Rui André Alves Castilho Dias"
+          }
+        ]
+      },
+      {
+        "nif": "505355108",
+        "holders": [
+          {
+            "holderId": 5662,
+            "name": "Hélder Manuel Gomes dos Reis"
+          },
+          {
+            "holderId": 12495,
+            "name": "João Carlos Pires Mateus"
+          }
+        ]
       }
     ]
   }

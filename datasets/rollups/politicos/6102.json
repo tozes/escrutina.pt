@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6102,
   "name": "João Pedro Marquis Garcia Rodrigues",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6102/declaracoes",
@@ -34,46 +34,6 @@
   },
   "companies": [
     {
-      "nif": "506320120",
-      "displayName": "AICEP",
-      "canonicalName": "Agência para o Investimento e Comércio Externo de Portugal, EPE",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 14587,
-          "ongoing": false,
-          "declaredRole": "Advogado",
-          "declaredStartDate": "2022-07-01T12:38:00Z",
-          "declaredEndDate": "2024-04-14T12:38:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 17041.89,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 17041.89,
-        "distinctBuyers": 2,
-        "firstYear": 2013,
-        "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2013,
-            1,
-            8168.67
-          ],
-          [
-            2015,
-            1,
-            8873.22
-          ]
-        ]
-      }
-    },
-    {
       "nif": "505307685",
       "displayName": "Município de Arruda dos Vinhos",
       "canonicalName": "Município de Arruda dos Vinhos",
@@ -91,43 +51,63 @@
       "tier": "C",
       "exposure": {
         "contractCount": 5,
-        "totalValueEUR": 16776.6,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 16776.6,
-        "distinctBuyers": 1,
         "firstYear": 2013,
         "lastYear": 2016,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2013,
-            2,
-            2684.35
+            2
           ],
           [
             2014,
-            1,
-            4696.75
+            1
           ],
           [
             2015,
-            1,
-            4697.75
+            1
           ],
           [
             2016,
-            1,
-            4697.75
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "506320120",
+      "displayName": "AICEP",
+      "canonicalName": "Agência para o Investimento e Comércio Externo de Portugal, EPE",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14587,
+          "ongoing": false,
+          "declaredRole": "Advogado",
+          "declaredStartDate": "2022-07-01T12:38:00Z",
+          "declaredEndDate": "2024-04-14T12:38:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 2,
+        "firstYear": 2013,
+        "lastYear": 2015,
+        "byYear": [
+          [
+            2013,
+            1
+          ],
+          [
+            2015,
+            1
           ]
         ]
       }
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 33818.49
+    "companiesWithContracts": 2
   }
 }

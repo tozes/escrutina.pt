@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "511025971",
   "name": "S.D.M. - Sociedade de Desenvolvimento da Madeira, S.A.",
   "lifetime": {
@@ -31,12 +31,6 @@
         "nif": "510874819",
         "name": "European Mar II, lda. & Comandita",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 8091,
-            "name": "Sofia Alexandra Correia Pereira"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 53950
       },
@@ -44,14 +38,28 @@
         "nif": "506567559",
         "name": "Cunha Vaz & Associados-Consultores em Comunicação, S.A..",
         "tier": "C",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 49200
+      }
+    ],
+    "holders": [
+      {
+        "nif": "506567559",
+        "holders": [
           {
             "holderId": 4965,
             "name": "Bernardo Forjaz Vieira Ivo Cruz"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 49200
+        ]
+      },
+      {
+        "nif": "510874819",
+        "holders": [
+          {
+            "holderId": 8091,
+            "name": "Sofia Alexandra Correia Pereira"
+          }
+        ]
       }
     ]
   }

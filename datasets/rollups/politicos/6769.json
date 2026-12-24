@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 6769,
   "name": "Carla Alexandra Bastos da Silva",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6769/declaracoes",
@@ -18,6 +18,23 @@
   "mostRecentDeclarationId": 2834,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "502437995",
+      "displayName": "Associação de Ginástica de Lisboa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2834,
+          "ongoing": false,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2021-04-12T23:15:00Z",
+          "declaredEndDate": "2024-08-30T23:15:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
     {
       "nif": "501853057",
       "displayName": "Panathlon Clube de Lisboa",
@@ -43,29 +60,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "502437995",
-      "displayName": "Associação de Ginástica de Lisboa",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 2834,
-          "ongoing": false,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "2021-04-12T23:15:00Z",
-          "declaredEndDate": "2024-08-30T23:15:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

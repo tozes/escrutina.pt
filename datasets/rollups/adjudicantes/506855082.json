@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506855082",
   "name": "Freguesia de Almeirim",
   "lifetime": {
@@ -41,14 +41,19 @@
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "tier": "C",
-        "politicians": [
+        "contractCount": 6,
+        "totalValueEUR": 260889.01
+      }
+    ],
+    "holders": [
+      {
+        "nif": "507857542",
+        "holders": [
           {
             "holderId": 11644,
             "name": "Pedro Eduardo Carrola Farinha"
           }
-        ],
-        "contractCount": 6,
-        "totalValueEUR": 260889.01
+        ]
       }
     ]
   }

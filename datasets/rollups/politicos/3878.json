@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 3878,
   "name": "Ana Carolina Pimenta de Jesus",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3878/declaracoes",
@@ -54,54 +54,40 @@
       "tier": "C",
       "exposure": {
         "contractCount": 36,
-        "totalValueEUR": 4633961.56,
-        "ajusteDiretoCount": 17,
-        "ajusteDiretoValueEUR": 292343.06,
-        "distinctBuyers": 30,
         "firstYear": 2012,
         "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2012,
-            5,
-            69789.7
+            5
           ],
           [
             2013,
-            6,
-            74722.5
+            6
           ],
           [
             2017,
-            7,
-            637789.86
+            7
           ],
           [
             2018,
-            1,
-            59132
+            1
           ],
           [
             2019,
-            1,
-            7800
+            1
           ],
           [
             2020,
-            1,
-            14000
+            1
           ],
           [
             2024,
-            11,
-            2344420
+            11
           ],
           [
             2025,
-            4,
-            1426307.5
+            4
           ]
         ]
       }
@@ -124,84 +110,23 @@
       "tier": "C",
       "exposure": {
         "contractCount": 4,
-        "totalValueEUR": 1164859.75,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 39240,
-        "distinctBuyers": 3,
         "firstYear": 2014,
         "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
         "byYear": [
           [
             2014,
-            1,
-            12400
+            1
           ],
           [
             2016,
-            1,
-            8900
+            1
           ],
           [
             2017,
-            2,
-            1143559.75
+            2
           ]
         ]
       }
-    },
-    {
-      "nif": "244951039",
-      "displayName": "Profissional liberal em prática individual",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7569,
-          "ongoing": true,
-          "declaredRole": "Consultoria de Gestão",
-          "declaredStartDate": "2020-05-25T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "506942643",
-      "displayName": "Freguesia de Pombal",
-      "canonicalName": "Freguesia de Pombal",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10874,
-          "ongoing": false,
-          "declaredRole": "Vogal do executivo",
-          "declaredStartDate": "2019-06-30T23:00:00Z",
-          "declaredEndDate": "2021-10-12T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7569,
-          "ongoing": false,
-          "declaredRole": "Tesoureira",
-          "declaredStartDate": "2021-10-12T23:00:00Z",
-          "declaredEndDate": "2025-10-28T23:31:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7179,
-          "ongoing": false,
-          "declaredRole": "Vogal do executivo",
-          "declaredStartDate": "2019-06-30T23:00:00Z",
-          "declaredEndDate": "2021-10-12T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "513836250",
@@ -245,12 +170,62 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "506942643",
+      "displayName": "Freguesia de Pombal",
+      "canonicalName": "Freguesia de Pombal",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10874,
+          "ongoing": false,
+          "declaredRole": "Vogal do executivo",
+          "declaredStartDate": "2019-06-30T23:00:00Z",
+          "declaredEndDate": "2021-10-12T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7569,
+          "ongoing": false,
+          "declaredRole": "Tesoureira",
+          "declaredStartDate": "2021-10-12T23:00:00Z",
+          "declaredEndDate": "2025-10-28T23:31:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7179,
+          "ongoing": false,
+          "declaredRole": "Vogal do executivo",
+          "declaredStartDate": "2019-06-30T23:00:00Z",
+          "declaredEndDate": "2021-10-12T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "244951039",
+      "displayName": "Profissional liberal em prática individual",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7569,
+          "ongoing": true,
+          "declaredRole": "Consultoria de Gestão",
+          "declaredStartDate": "2020-05-25T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 5798821.31
+    "companiesWithContracts": 2
   }
 }

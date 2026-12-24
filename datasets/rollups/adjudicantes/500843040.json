@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "500843040",
   "name": "APCOR - Associação Portuguesa de Cortiça",
   "lifetime": {
@@ -36,7 +36,28 @@
         "nif": "501082522",
         "name": "Universidade Católica Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 4,
+        "totalValueEUR": 128100
+      },
+      {
+        "nif": "502265094",
+        "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 10000
+      },
+      {
+        "nif": "501449752",
+        "name": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9460
+      }
+    ],
+    "holders": [
+      {
+        "nif": "501082522",
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -221,35 +242,25 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 128100
-      },
-      {
-        "nif": "502265094",
-        "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5233,
-            "name": "Rui Miguel Marcelino Tavares Pereira"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10000
+        ]
       },
       {
         "nif": "501449752",
-        "name": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3589,
             "name": "Vítor Bruno Fitas Preto"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9460
+        ]
+      },
+      {
+        "nif": "502265094",
+        "holders": [
+          {
+            "holderId": 5233,
+            "name": "Rui Miguel Marcelino Tavares Pereira"
+          }
+        ]
       }
     ]
   }

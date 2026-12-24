@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "507680316",
   "name": "Ordem dos Notários",
   "lifetime": {
@@ -86,12 +86,6 @@
         "nif": "503882887",
         "name": "Inetum Holding Business Solutions Portugal, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11407,
-            "name": "Rui Vítor Pires Bragança"
-          }
-        ],
         "contractCount": 8,
         "totalValueEUR": 190624
       },
@@ -99,12 +93,6 @@
         "nif": "504615947",
         "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 186155.45
       },
@@ -112,12 +100,6 @@
         "nif": "508602289",
         "name": "Wonderlevel Partners, Lda",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 6216,
-            "name": "João Manuel Varandas Fernandes"
-          }
-        ],
         "contractCount": 4,
         "totalValueEUR": 154200
       },
@@ -125,12 +107,6 @@
         "nif": "503604577",
         "name": "MC - Media Consulting Consultores de Imagem e Comunicação, S.A.,",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 174,
-            "name": "Pedro Miguel Tadeu Costa"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 74400
       },
@@ -138,12 +114,6 @@
         "nif": "508143799",
         "name": "CSA-Sociedade de Advogados, SPRL",
         "tier": "A",
-        "politicians": [
-          {
-            "holderId": 12223,
-            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 72000
       },
@@ -151,7 +121,21 @@
         "nif": "500963126",
         "name": "Ordem dos Solicitadores e dos Agentes de Execução",
         "tier": "C",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 16000
+      },
+      {
+        "nif": "503606251",
+        "name": "Universidade Técnica do Porto",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12000
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500963126",
+        "holders": [
           {
             "holderId": 4215,
             "name": "Adélia Maria Soares Leite"
@@ -172,15 +156,20 @@
             "holderId": 11913,
             "name": "Blandina Maria da Silva Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 16000
+        ]
+      },
+      {
+        "nif": "503604577",
+        "holders": [
+          {
+            "holderId": 174,
+            "name": "Pedro Miguel Tadeu Costa"
+          }
+        ]
       },
       {
         "nif": "503606251",
-        "name": "Universidade Técnica do Porto",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4151,
             "name": "Francisco José Pereira de Assis Miranda"
@@ -209,9 +198,43 @@
             "holderId": 6560,
             "name": "Gabriela Maria Azevedo Pinheiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12000
+        ]
+      },
+      {
+        "nif": "503882887",
+        "holders": [
+          {
+            "holderId": 11407,
+            "name": "Rui Vítor Pires Bragança"
+          }
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "508143799",
+        "holders": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ]
+      },
+      {
+        "nif": "508602289",
+        "holders": [
+          {
+            "holderId": 6216,
+            "name": "João Manuel Varandas Fernandes"
+          }
+        ]
       }
     ]
   }

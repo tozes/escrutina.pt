@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 5165,
   "name": "António Filipe Dias Melo Peixoto",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5165/declaracoes",
@@ -61,6 +61,45 @@
   },
   "companies": [
     {
+      "nif": "514223081",
+      "displayName": "ANTONIO FILIPE DIAS MELO PEIXOTO UNIP LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 2209,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 611,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da Republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7507,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-29T13:01:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "506901173",
       "displayName": "Assembleia Municipal de Braga",
       "canonicalName": "Município de Braga",
@@ -94,30 +133,6 @@
       "exposure": null
     },
     {
-      "nif": "514223081",
-      "displayName": "ANTONIO FILIPE DIAS MELO PEIXOTO UNIP LDA",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 2209,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2024
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 611,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 250000,
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "A",
-      "exposure": null
-    },
-    {
       "nif": "516144324",
       "displayName": "CRISTINA VILAÇA UNIP. LDA",
       "links": [
@@ -126,7 +141,6 @@
           "declarationId": 2209,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 25000,
           "declarationYear": 2024
         },
         {
@@ -134,35 +148,15 @@
           "declarationId": 611,
           "ongoing": true,
           "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 25000,
           "declarationYear": 2024
         }
       ],
       "tier": "A",
       "exposure": null
-    },
-    {
-      "nif": "600054128",
-      "displayName": "Assembleia da Republica",
-      "canonicalName": "Assembleia da República",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7507,
-          "ongoing": true,
-          "declaredRole": "Deputado",
-          "declaredStartDate": "2022-03-29T13:01:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

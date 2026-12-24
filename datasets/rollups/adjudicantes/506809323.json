@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "506809323",
   "name": "Município de Vila Nova de Paiva",
   "lifetime": {
@@ -56,36 +56,6 @@
         "nif": "500960046",
         "name": "Caixa Geral de Depósitos",
         "tier": "B",
-        "politicians": [
-          {
-            "holderId": 2744,
-            "name": "José Fernando Mendes Martins"
-          },
-          {
-            "holderId": 4362,
-            "name": "Francisco Ravara Cary"
-          },
-          {
-            "holderId": 4369,
-            "name": "Maria del Carmen Gil Marín"
-          },
-          {
-            "holderId": 6949,
-            "name": "Maria João Dias Pessoa de Araújo"
-          },
-          {
-            "holderId": 7060,
-            "name": "Martinho Manuel Casaca Azinheira"
-          },
-          {
-            "holderId": 8224,
-            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
-          },
-          {
-            "holderId": 9141,
-            "name": "Paulo Manuel Maia da Silva"
-          }
-        ],
         "contractCount": 1,
         "totalValueEUR": 148561.09
       },
@@ -93,7 +63,84 @@
         "nif": "500918880",
         "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 147406.65
+      },
+      {
+        "nif": "501378669",
+        "name": "AIRC - Associação de Informática da Região Centro",
+        "tier": "B",
+        "contractCount": 4,
+        "totalValueEUR": 121811.13
+      },
+      {
+        "nif": "501214534",
+        "name": "BPI",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 74950
+      },
+      {
+        "nif": "517289580",
+        "name": "Dower CMNS - Sociedade de Advogados, SP, RL",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 39000
+      },
+      {
+        "nif": "501461108",
+        "name": "Universidade de Aveiro",
+        "tier": "B",
+        "contractCount": 2,
+        "totalValueEUR": 38400
+      },
+      {
+        "nif": "502535369",
+        "name": "Global Noticias - Media Group, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 25000
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 22119
+      },
+      {
+        "nif": "504474170",
+        "name": "FNWAY CONSULTING, LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 9950
+      },
+      {
+        "nif": "502529750",
+        "name": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 8772
+      },
+      {
+        "nif": "504394029",
+        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 8130.08
+      },
+      {
+        "nif": "501288171",
+        "name": "Associação Humanitária dos Bombeiros Voluntários do Concelho de Sátão",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 2849
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500918880",
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -126,36 +173,44 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 147406.65
+        ]
       },
       {
-        "nif": "501378669",
-        "name": "AIRC - Associação de Informática da Região Centro",
-        "tier": "B",
-        "politicians": [
+        "nif": "500960046",
+        "holders": [
           {
-            "holderId": 301,
-            "name": "Jorge Alves Custódio"
+            "holderId": 2744,
+            "name": "José Fernando Mendes Martins"
           },
           {
-            "holderId": 1806,
-            "name": "Nuno Miguel Martins Rondão Moita da Costa"
+            "holderId": 4362,
+            "name": "Francisco Ravara Cary"
           },
           {
-            "holderId": 5498,
-            "name": "Paulo Martins de Almeida"
+            "holderId": 4369,
+            "name": "Maria del Carmen Gil Marín"
+          },
+          {
+            "holderId": 6949,
+            "name": "Maria João Dias Pessoa de Araújo"
+          },
+          {
+            "holderId": 7060,
+            "name": "Martinho Manuel Casaca Azinheira"
+          },
+          {
+            "holderId": 8224,
+            "name": "Luísa Marta Santos Soares da Silva Amaro de Matos"
+          },
+          {
+            "holderId": 9141,
+            "name": "Paulo Manuel Maia da Silva"
           }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 121811.13
+        ]
       },
       {
         "nif": "501214534",
-        "name": "BPI",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5206,
             "name": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
@@ -180,28 +235,37 @@
             "holderId": 12334,
             "name": "Francisco Maria Rosa Fialho Camacho"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 74950
+        ]
       },
       {
-        "nif": "517289580",
-        "name": "Dower CMNS - Sociedade de Advogados, SP, RL",
-        "tier": "B",
-        "politicians": [
+        "nif": "501288171",
+        "holders": [
           {
-            "holderId": 5984,
-            "name": "Pedro Miguel Neves de Sousa"
+            "holderId": 5761,
+            "name": "Carlos Alberto Pereira de Sousa"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 39000
+        ]
+      },
+      {
+        "nif": "501378669",
+        "holders": [
+          {
+            "holderId": 301,
+            "name": "Jorge Alves Custódio"
+          },
+          {
+            "holderId": 1806,
+            "name": "Nuno Miguel Martins Rondão Moita da Costa"
+          },
+          {
+            "holderId": 5498,
+            "name": "Paulo Martins de Almeida"
+          }
+        ]
       },
       {
         "nif": "501461108",
-        "name": "Universidade de Aveiro",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1316,
             "name": "Eduardo Elísio Silva Peralta Feio"
@@ -238,66 +302,11 @@
             "holderId": 12328,
             "name": "Pedro Xavier Freitas de Jesus"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 38400
-      },
-      {
-        "nif": "502535369",
-        "name": "Global Noticias - Media Group, SA",
-        "tier": "B",
-        "politicians": [
-          {
-            "holderId": 5169,
-            "name": "Mariana Rodrigues Mortágua"
-          },
-          {
-            "holderId": 5671,
-            "name": "Telmo Augusto Gomes de Noronha Correia"
-          },
-          {
-            "holderId": 5843,
-            "name": "Bruno Miguel Pedrosa Ventura"
-          },
-          {
-            "holderId": 8809,
-            "name": "António José Martins Seguro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 25000
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 22119
-      },
-      {
-        "nif": "504474170",
-        "name": "FNWAY CONSULTING, LDA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 7801,
-            "name": "João Jorge Arêde Correia Neves"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 9950
+        ]
       },
       {
         "nif": "502529750",
-        "name": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
-        "tier": "C",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1769,
             "name": "Rui de Carvalho de Araújo Moreira"
@@ -358,15 +367,32 @@
             "holderId": 7525,
             "name": "Bernardino José Torrão Soares"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8772
+        ]
+      },
+      {
+        "nif": "502535369",
+        "holders": [
+          {
+            "holderId": 5169,
+            "name": "Mariana Rodrigues Mortágua"
+          },
+          {
+            "holderId": 5671,
+            "name": "Telmo Augusto Gomes de Noronha Correia"
+          },
+          {
+            "holderId": 5843,
+            "name": "Bruno Miguel Pedrosa Ventura"
+          },
+          {
+            "holderId": 8809,
+            "name": "António José Martins Seguro"
+          }
+        ]
       },
       {
         "nif": "504394029",
-        "name": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3478,
             "name": "Marco André Fernandes Martins"
@@ -379,22 +405,34 @@
             "holderId": 12305,
             "name": "Eugénio Baptista da Cruz"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 8130.08
+        ]
       },
       {
-        "nif": "501288171",
-        "name": "Associação Humanitária dos Bombeiros Voluntários do Concelho de Sátão",
-        "tier": "C",
-        "politicians": [
+        "nif": "504474170",
+        "holders": [
           {
-            "holderId": 5761,
-            "name": "Carlos Alberto Pereira de Sousa"
+            "holderId": 7801,
+            "name": "João Jorge Arêde Correia Neves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 2849
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
+      },
+      {
+        "nif": "517289580",
+        "holders": [
+          {
+            "holderId": 5984,
+            "name": "Pedro Miguel Neves de Sousa"
+          }
+        ]
       }
     ]
   }

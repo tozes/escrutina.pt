@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 11228,
   "name": "José Augusto Sousa Vilas Boas",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11228/declaracoes",
@@ -28,30 +28,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "507132475",
-      "displayName": "Oak Land - Atividades Turísticas, Unipessoal Lda",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13877,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2017-12-05T11:40:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 10568,
-          "ongoing": true,
-          "declaredRole": "Gerente",
-          "declaredStartDate": "2017-12-05T11:40:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "508358477",
       "displayName": "J. A. & VILAS BOAS - INVESTIMENTOS, LDA.",
       "links": [
@@ -76,7 +52,6 @@
           "declarationId": 10568,
           "ongoing": true,
           "declaredSharePercent": 1,
-          "declaredSocialValueEUR": 28500000,
           "declarationYear": 2025
         }
       ],
@@ -100,18 +75,39 @@
           "declarationId": 13877,
           "ongoing": true,
           "declaredSharePercent": 0.98,
-          "declaredSocialValueEUR": 19600000,
           "declarationYear": 2026
         }
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "507132475",
+      "displayName": "Oak Land - Atividades Turísticas, Unipessoal Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13877,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2017-12-05T11:40:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 10568,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2017-12-05T11:40:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

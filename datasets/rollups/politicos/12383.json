@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "holderId": 12383,
   "name": "Helena Isabel Ribeiro Ferreira Runa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-12383/declaracoes",
@@ -19,6 +19,21 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "518845818",
+      "displayName": "DUARTE & RUNA, LDA.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14494,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "502798670",
       "displayName": "Megameios Publicidade e Meios ACE",
       "links": [
@@ -33,28 +48,10 @@
       ],
       "tier": "B",
       "exposure": null
-    },
-    {
-      "nif": "518845818",
-      "displayName": "DUARTE & RUNA, LDA.",
-      "links": [
-        {
-          "kind": "shareholding",
-          "declarationId": 14494,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
-  "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 0
   }
 }

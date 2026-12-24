@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "600070476",
   "name": "Agrupamento de Escolas Arquiteto Fernando Távora, Guimarães",
   "lifetime": {
@@ -26,7 +26,35 @@
         "nif": "500745749",
         "name": "Cruz Vermelha Portuguesa",
         "tier": "B",
-        "politicians": [
+        "contractCount": 1,
+        "totalValueEUR": 10937.91
+      },
+      {
+        "nif": "502530863",
+        "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 852.8
+      },
+      {
+        "nif": "505993082",
+        "name": "Vimágua - Empresa de Água e Saneamento de Guimarães e Vizela, EIM, SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 373.88
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 219.66
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500745749",
+        "holders": [
           {
             "holderId": 519,
             "name": "Fernanda Perpétua Rodrigues"
@@ -55,15 +83,11 @@
             "holderId": 12283,
             "name": "Ricardo Jorge Correia de Matos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 10937.91
+        ]
       },
       {
         "nif": "502530863",
-        "name": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 628,
             "name": "Pedro Pinto de Jesus"
@@ -88,15 +112,20 @@
             "holderId": 7602,
             "name": "Inês de Drummond Ludovice Mendes Gomes"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 852.8
+        ]
+      },
+      {
+        "nif": "504615947",
+        "holders": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ]
       },
       {
         "nif": "505993082",
-        "name": "Vimágua - Empresa de Água e Saneamento de Guimarães e Vizela, EIM, SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 3136,
             "name": "Vitor Hugo Machado da Costa Salgado de Abreu"
@@ -109,22 +138,7 @@
             "holderId": 3595,
             "name": "Maria Agostinha Ribeiro de Freitas"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 373.88
-      },
-      {
-        "nif": "504615947",
-        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 219.66
+        ]
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nif": "505246473",
   "name": "STCP SERVIÇOS - TRANSPORTES URBANOS, CONSULTORIA E PARTICIPAÇÕES, UNIPESSOAL, LDA",
   "lifetime": {
@@ -36,12 +36,6 @@
         "nif": "500131210",
         "name": "Grupo 8  - Vigilância e Prevenção Electrónica, SA",
         "tier": "C",
-        "politicians": [
-          {
-            "holderId": 11161,
-            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
-          }
-        ],
         "contractCount": 2,
         "totalValueEUR": 196324.38
       },
@@ -49,7 +43,84 @@
         "nif": "500077568",
         "name": "CTT CORREIOS DE PORTUGAL SA",
         "tier": "B",
-        "politicians": [
+        "contractCount": 2,
+        "totalValueEUR": 179000
+      },
+      {
+        "nif": "513505512",
+        "name": "Prosegur, Logistica e Tratamento de Valores Portugal, SA",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 85099.62
+      },
+      {
+        "nif": "500918880",
+        "name": "Companhia de Seguros Fidelidade SA",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 83638.82
+      },
+      {
+        "nif": "502790652",
+        "name": "TELLES DE ABREU E ASSOCIADOS SOCIEDADE DE ADVOGADOS RL",
+        "tier": "C",
+        "contractCount": 2,
+        "totalValueEUR": 72500
+      },
+      {
+        "nif": "503222364",
+        "name": "INDRA III SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO PORTUGAL, UNIPESSOAL LDA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 65000
+      },
+      {
+        "nif": "504527380",
+        "name": "TIS PT - CONSULTORES EM TRANSPORTES, INOVAÇÃO E SISTEMAS, SA",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 58700
+      },
+      {
+        "nif": "501082522",
+        "name": "Universidade Católica Portuguesa",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 50000
+      },
+      {
+        "nif": "506838730",
+        "name": "Associação Porto Digital",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 48640.32
+      },
+      {
+        "nif": "503431397",
+        "name": "Acciona Facilty Services S.A.",
+        "tier": "B",
+        "contractCount": 1,
+        "totalValueEUR": 12747.6
+      },
+      {
+        "nif": "518973174",
+        "name": "Nexaris, Lda",
+        "tier": "A",
+        "contractCount": 1,
+        "totalValueEUR": 7500
+      },
+      {
+        "nif": "500906181",
+        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
+        "tier": "C",
+        "contractCount": 1,
+        "totalValueEUR": 0
+      }
+    ],
+    "holders": [
+      {
+        "nif": "500077568",
+        "holders": [
           {
             "holderId": 2081,
             "name": "Maria Luísa Coutinho Ferreira Leite de Castro Anacoreta Correia"
@@ -74,28 +145,29 @@
             "holderId": 10861,
             "name": "Paulo Miguel Alves Laranjo Ferreira"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 179000
+        ]
       },
       {
-        "nif": "513505512",
-        "name": "Prosegur, Logistica e Tratamento de Valores Portugal, SA",
-        "tier": "C",
-        "politicians": [
+        "nif": "500131210",
+        "holders": [
           {
-            "holderId": 3857,
-            "name": "Vítor Lourenço Alves"
+            "holderId": 11161,
+            "name": "Gustavo Henrique Ramos de Oliveira Lemos"
           }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 85099.62
+        ]
+      },
+      {
+        "nif": "500906181",
+        "holders": [
+          {
+            "holderId": 9674,
+            "name": "Ana Catarina Martins da Cunha Monteiro"
+          }
+        ]
       },
       {
         "nif": "500918880",
-        "name": "Companhia de Seguros Fidelidade SA",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 4373,
             "name": "Nuno Alexandre de Carvalho Martins"
@@ -128,58 +200,11 @@
             "holderId": 11411,
             "name": "Sérgio Barbas Afonso"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 83638.82
-      },
-      {
-        "nif": "502790652",
-        "name": "TELLES DE ABREU E ASSOCIADOS SOCIEDADE DE ADVOGADOS RL",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5696,
-            "name": "João Rodrigo Pinho de Almeida"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 72500
-      },
-      {
-        "nif": "503222364",
-        "name": "INDRA III SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO PORTUGAL, UNIPESSOAL LDA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 1238,
-            "name": "Francisca Leal da Silva Ramalhosa"
-          },
-          {
-            "holderId": 6081,
-            "name": "Rui André Alves Castilho Dias"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 65000
-      },
-      {
-        "nif": "504527380",
-        "name": "TIS PT - CONSULTORES EM TRANSPORTES, INOVAÇÃO E SISTEMAS, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 4956,
-            "name": "Frederico André Branco dos Reis Francisco"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 58700
+        ]
       },
       {
         "nif": "501082522",
-        "name": "Universidade Católica Portuguesa",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 1015,
             "name": "Gonçalo Manoel de Vilhena de Almeida Ribeiro"
@@ -364,15 +389,51 @@
             "holderId": 12423,
             "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 50000
+        ]
+      },
+      {
+        "nif": "502790652",
+        "holders": [
+          {
+            "holderId": 5696,
+            "name": "João Rodrigo Pinho de Almeida"
+          }
+        ]
+      },
+      {
+        "nif": "503222364",
+        "holders": [
+          {
+            "holderId": 1238,
+            "name": "Francisca Leal da Silva Ramalhosa"
+          },
+          {
+            "holderId": 6081,
+            "name": "Rui André Alves Castilho Dias"
+          }
+        ]
+      },
+      {
+        "nif": "503431397",
+        "holders": [
+          {
+            "holderId": 9304,
+            "name": "Diogo Domingues Louro"
+          }
+        ]
+      },
+      {
+        "nif": "504527380",
+        "holders": [
+          {
+            "holderId": 4956,
+            "name": "Frederico André Branco dos Reis Francisco"
+          }
+        ]
       },
       {
         "nif": "506838730",
-        "name": "Associação Porto Digital",
-        "tier": "B",
-        "politicians": [
+        "holders": [
           {
             "holderId": 5462,
             "name": "Ricardo António Beato de Carvalho"
@@ -385,48 +446,25 @@
             "holderId": 9077,
             "name": "Rodrigo Teodoro Passos"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 48640.32
+        ]
       },
       {
-        "nif": "503431397",
-        "name": "Acciona Facilty Services S.A.",
-        "tier": "B",
-        "politicians": [
+        "nif": "513505512",
+        "holders": [
           {
-            "holderId": 9304,
-            "name": "Diogo Domingues Louro"
+            "holderId": 3857,
+            "name": "Vítor Lourenço Alves"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 12747.6
+        ]
       },
       {
         "nif": "518973174",
-        "name": "Nexaris, Lda",
-        "tier": "A",
-        "politicians": [
+        "holders": [
           {
             "holderId": 9290,
             "name": "Hernâni Vítor Ferreira Loureiro"
           }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 7500
-      },
-      {
-        "nif": "500906181",
-        "name": "SABSEG - CORRETOR DE SEGUROS, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 9674,
-            "name": "Ana Catarina Martins da Cunha Monteiro"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 0
+        ]
       }
     ]
   }
