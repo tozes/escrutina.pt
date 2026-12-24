@@ -77,17 +77,25 @@ export interface CaseSummary {
   excerpt: string | null;
 }
 
+const entityNameOf = ({ company }: CaseSource): string =>
+  company.entidade?.canonicalName ?? company.declaredNames?.[0] ?? `NIF ${company.nif}`;
+
+/** The office without an end, or the first one declared. */
+function officeOf({ politico: { officeHistory = [] } }: CaseSource): string | null {
+  return (officeHistory.find((o) => !o.endDate) ?? officeHistory[0])?.role ?? null;
+}
+
 export function caseSummary(f: CaseSource): CaseSummary {
   const rows = f.contracts.supplier;
   const years = rows.flatMap((c) => (c.signingDate ? [Number(c.signingDate.slice(0, 4))] : []));
-  const entityName = f.company.entidade?.canonicalName ?? f.company.declaredNames?.[0] ?? `NIF ${f.company.nif}`;
-  const title = f.editorial?.title;
+  const entityName = entityNameOf(f);
+  const { title, lede, lastReviewedAt } = f.editorial ?? {};
   return {
     findingId: f.findingId,
     title: title && isSafePassage(title) ? title : `${f.politico.name} e ${entityName}`,
     holderId: f.politico.holderId,
     holderName: f.politico.name,
-    office: f.politico.officeHistory?.find((o) => !o.endDate)?.role ?? f.politico.officeHistory?.[0]?.role ?? null,
+    office: officeOf(f),
     parties: f.parliamentary?.matched ? (f.parliamentary.parties ?? []) : [],
     entityNif: f.company.nif,
     entityName,
@@ -96,8 +104,8 @@ export function caseSummary(f: CaseSource): CaseSummary {
     buyers: new Set(rows.map((c) => c.buyerNif ?? c.buyerName)).size,
     years: years.length ? [Math.min(...years), Math.max(...years)] : null,
     extractedDate: f.generatedAt.slice(0, 10),
-    reviewedDate: f.editorial?.lastReviewedAt?.slice(0, 10) ?? null,
-    excerpt: safeText(f.editorial?.lede),
+    reviewedDate: lastReviewedAt?.slice(0, 10) ?? null,
+    excerpt: safeText(lede),
   };
 }
 
@@ -112,12 +120,12 @@ export interface CaseText {
 
 /** The reviewed text around the summary. Lists lose the items that cannot be shown. */
 export function caseText(f: CaseSource): CaseText {
-  const e = f.editorial ?? {};
-  const paragraphs = (e.narrative ?? "").split("\n\n").filter((p) => p.trim());
+  const { narrative: written = "", timeline: dated = [], whatToVerify = [], notableContracts = [] } = f.editorial ?? {};
+  const paragraphs = written.split("\n\n").filter((p) => p.trim());
   const narrative = paragraphs.flatMap((p) => safeText(p) ?? []);
-  const timeline = (e.timeline ?? []).filter((t) => isSafePassage(t.event));
-  const questions = (e.whatToVerify ?? []).filter(isSafePassage);
-  const notes = (e.notableContracts ?? []).flatMap(({ contractId, annotation }) => {
+  const timeline = dated.filter((t) => isSafePassage(t.event));
+  const questions = whatToVerify.filter(isSafePassage);
+  const notes = notableContracts.flatMap(({ contractId, annotation }) => {
     const cited = f.contracts.supplier.find((c) => c.contractId === contractId);
     if (!cited) return [];
     const { signingDate, procedureType, buyerName, object } = cited;
@@ -133,7 +141,7 @@ export function caseText(f: CaseSource): CaseText {
     questions,
     omitted:
       narrative.length < paragraphs.length || narrative.some((p) => p.includes(OMITTED)) ||
-      timeline.length < (e.timeline ?? []).length || questions.length < (e.whatToVerify ?? []).length ||
+      timeline.length < dated.length || questions.length < whatToVerify.length ||
       notes.some((n) => n.text === null || n.text.includes(OMITTED)),
   };
 }

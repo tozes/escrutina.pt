@@ -44,6 +44,15 @@ const isReversed = (s: { start: string | null; end: string | null }) => s.start 
 /** A span and the year of the declaration it comes from. */
 type DeclaredSpan = OfficeSpan & { year: number };
 
+const reaches = (last: DeclaredSpan, next: DeclaredSpan): boolean =>
+  next.start !== null && last.start !== null && (last.end === null || next.start <= last.end);
+
+/** The end of two spans that meet. One without an end takes the one a later declaration gives it. */
+function joinedEnd(last: DeclaredSpan, next: DeclaredSpan): string | null {
+  if (last.end === null) return next.year > last.year ? next.end : null;
+  return next.end === null || next.end > last.end ? next.end : last.end;
+}
+
 /** Spans of one office in one body: overlapping ones become one, a gap stays a gap. */
 function mergeSpans(spans: readonly DeclaredSpan[]): DeclaredSpan[] {
   const ends = new Map<string, string>();
@@ -54,14 +63,8 @@ function mergeSpans(spans: readonly DeclaredSpan[]): DeclaredSpan[] {
     // Declared again with its end once the office was over: that end is the known one.
     const next = { ...span, end: span.end ?? ends.get(span.start ?? "") ?? null };
     const last = merged.at(-1);
-    if (!last || !next.start || !last.start || (last.end !== null && next.start > last.end)) {
-      merged.push(next);
-      continue;
-    }
-    // An office without an end takes the one a later declaration gives it.
-    if (last.end === null) last.end = next.year > last.year ? next.end : null;
-    else if (next.end === null || next.end > last.end) last.end = next.end;
-    last.year = Math.max(last.year, next.year);
+    if (last && reaches(last, next)) Object.assign(last, { end: joinedEnd(last, next), year: Math.max(last.year, next.year) });
+    else merged.push(next);
   }
   return merged;
 }
